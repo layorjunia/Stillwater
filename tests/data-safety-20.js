@@ -28,8 +28,8 @@
     state.thoughts = []; state.grievances = []; state.journals = []; state.deleted = {}; state.daily = {}; state.checkins = []; state.mind = [];
     state.current = { thought: null, grievance: null, journal: null, checkin: null };
     learn = learnNormalize(null);
-    lnState.screen = 'feed'; lnState.filter = 'all'; lnState.queue = []; lnState.next = 0; lnState.last = Date.now(); lnState.vis = ''; lnState.ratio.clear();
-    lnState.dwell = {}; lnState.kinds = {}; lnState.answered = {}; lnState.goalDay = ''; lnState.ticks = 0;
+    lnState.screen = 'feed'; lnState.filter = 'all'; lnState.queue = []; lnState.next = 0; lnState.last = Date.now();
+    lnState.kinds = {}; lnState.answered = {}; lnState.goalDay = ''; lnState.ticks = 0;
     hasLoadedFromCloud = false; currentUser = null;
     localStorage.setItem('stillwater_legacy_prompted_', '1');
     localStorage.setItem('stillwater_legacy_pulled_test@example.invalid', '1');
@@ -41,6 +41,10 @@
     return learnData;
   }
   const quiet = () => { lnState.last = Date.now(); };
+  async function scrollPast(el) {                              // all of it goes up behind the header, as when he has swiped on
+    const sc = $q('#ln-scroll'), head = sc.querySelector('.ln-head');
+    sc.scrollTo({ top: sc.scrollTop + el.getBoundingClientRect().bottom - head.getBoundingClientRect().bottom + 4, behavior: 'instant' }); await wait(150);
+  }
   const stored = () => JSON.parse(localStorage.getItem(LEARN_KEY) || 'null');
   const textOf = (c) => [c.h, c.hook, c.ex, c.k, c.src, c.q.q, c.q.w, ...c.p, ...c.q.o].join(' ');
 
@@ -204,7 +208,7 @@
   });
 
   // ============ remembering ============
-  t('the first answer schedules the idea for tomorrow, reading it for ten active seconds counts it as seen, and a seen idea leaves the new ones', async () => {
+  t('the first answer schedules the idea for tomorrow, scrolling past one counts it as seen, and a seen idea leaves the new ones', async () => {
     await enter();
     const [a, b] = [learnData.cards[0], learnData.cards[1]];
     learnAnswer(a.id, a.q.a, document.createElement('div'));
@@ -212,9 +216,8 @@
     eq(learn.days[today()].n + ',' + learn.days[today()].a + ',' + learn.days[today()].r, '1,1,1', 'counted today:');
     learnAnswer(a.id, a.q.a, document.createElement('div')); eq(learn.cards[a.id].k, 2, 'a second answer is a second right answer, the schedule unchanged:'); eq(learn.cards[a.id].d, ago(-1), 'due date:');
     learnAnswer(b.id, (b.q.a + 1) % 3, document.createElement('div')); eq(learn.cards[b.id].w, 1, 'a wrong first answer is counted:'); eq(learn.cards[b.id].d, ago(-1), 'and still comes back tomorrow:');
-    const c = learnData.cards[2]; lnState.kinds[c.id] = 'new'; lnState.vis = c.id; quiet();
-    for (let i = 0; i < LEARN_DWELL - 1; i++) learnTick(); ok(!learn.cards[c.id], 'nine seconds is not enough');
-    learnTick(); ok(learn.cards[c.id] && learn.cards[c.id].k === 0 && learn.cards[c.id].w === 0, 'ten seconds counts it as seen, not as answered');
+    renderLearn(); await wait(150); const first = $q('#ln-inner .ln-card'), c = { id: first.dataset.id }; ok(!learn.cards[c.id], 'on screen is not yet seen');
+    await scrollPast(first); ok(learn.cards[c.id] && learn.cards[c.id].k === 0 && learn.cards[c.id].w === 0, 'scrolled past: seen, not answered');
     renderLearn(); const shown = [...document.querySelectorAll('#ln-inner .ln-card')].map(x => x.dataset.id);
     ok(!shown.includes(a.id) && !shown.includes(b.id) && !shown.includes(c.id), 'none of the three is in the new ideas now: ' + shown.join());
   });
@@ -597,14 +600,13 @@
     ok(!window.__hit, 'nothing ran'); ok(!$q('#ln-inner img') && !$q('#ln-inner script') && !$q('#ln-inner u') && !$q('#ln-inner i') && !$q('#ln-inner b'), 'and none of it became markup');
   });
 
-  t('a lesson counts as seen after twenty active seconds (two or three paragraphs of reading, so more than the ten a deep idea needs), and not before', async () => {
-    await enter(); const c = learnData.cards.find(x => x.qk); lnState.kinds[c.id] = 'new'; lnState.vis = c.id; quiet();
-    eq(LEARN_DWELL_QUICK, 20, 'the lesson threshold:');
-    for (let i = 0; i < LEARN_DWELL_QUICK - 1; i++) learnTick(); ok(!learn.cards[c.id], 'nineteen seconds is not enough');
-    learnTick(); ok(learn.cards[c.id] && learn.cards[c.id].b === 1 && learn.cards[c.id].d === ago(-1), 'twenty counts it, due tomorrow');
-    const dp = learnData.cards.find(x => !x.qk); lnState.kinds[dp.id] = 'new'; lnState.vis = dp.id;
-    for (let i = 0; i < LEARN_DWELL - 1; i++) learnTick(); ok(!learn.cards[dp.id], 'a deep idea does not count before ten');
-    learnTick(); ok(learn.cards[dp.id], 'and counts at ten');
+  t('a lesson counts as seen the moment it has been scrolled past, and time alone never does it', async () => {
+    await enter(); renderLearn(); await wait(150);
+    const cards = [...document.querySelectorAll('#ln-inner .ln-card')], first = cards[0], id = first.dataset.id;
+    quiet(); for (let i = 0; i < 90; i++) { quiet(); learnTick(); } ok(!learn.cards[id], 'ninety seconds looking at it does not mark it: he has not left it');
+    await scrollPast(first); ok(learn.cards[id] && learn.cards[id].b === 1 && learn.cards[id].d === ago(-1), 'left behind: seen, and due tomorrow');
+    ok(!learn.cards[cards[1].dataset.id], 'the one he is on now is still new');
+    ok(JSON.parse(localStorage.getItem(LEARN_KEY)).cards[id], 'and it is saved at once, in case the app is closed');
   });
 
   t('a lesson comes back as a recall: the title first, then "Show the idea", then the whole lesson, then Remembered or Not yet, on the same schedule as the others', async () => {

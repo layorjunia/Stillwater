@@ -362,28 +362,59 @@
     const next = semPick(ago(-60)); ok(next && next.id !== undefined, 'a lesson is still offered');
   });
 
-  t('a lesson taller than the screen still counts as the one in view: it is marked seen after its seconds, and does not come back as new', async () => {
-    reset(); localStorage.removeItem(LEARN_KEY); localStorage.removeItem(LEARN_KEY + '_bak'); learn = learnNormalize(null); lnState.dwell = {}; lnState.kinds = {}; lnState.screen = 'feed'; lnState.filter = 'all';
+  async function learnOpen() {
+    reset(); localStorage.removeItem(LEARN_KEY); localStorage.removeItem(LEARN_KEY + '_bak'); learn = learnNormalize(null); lnState.kinds = {}; lnState.screen = 'feed'; lnState.filter = 'all';
     if (!learnData) await learnFetchData(); ok(learnData && learnData.cards.length > 100, 'the library loaded');
-    setMode('learn'); await wait(500); clearInterval(lnState.timer); lnState.timer = null; renderLearn(); await wait(300);
-    const card = $q('#ln-inner .ln-card'), id = card.dataset.id; eq(lnState.kinds[id], 'new', 'the first card is new:');
-    const ps = [...card.querySelectorAll('.ln-p')], anchor = ps[ps.length - 1]; for (let i = 0; i < 18; i++) anchor.after(ps[i % ps.length].cloneNode(true));   // as tall as the longest lesson on a phone, or more
-    const sc = $q('#ln-scroll'); ok(card.getBoundingClientRect().height > sc.clientHeight * 1.6, 'the card is taller than the screen: ' + Math.round(card.getBoundingClientRect().height) + ' vs ' + sc.clientHeight);
-    const top = card.getBoundingClientRect().top - sc.getBoundingClientRect().top + sc.scrollTop;
-    for (const off of [100, 500, 900]) { sc.scrollTop = top + off; await wait(350); }
-    eq(lnState.vis, id, 'the tall card is the one in view:');
-    lnState.last = Date.now(); const need = learnById.get(id).qk ? LEARN_DWELL_QUICK : LEARN_DWELL; for (let i = 0; i < need; i++) learnTick();
-    ok(learn.cards[id], 'marked seen after ' + need + ' seconds'); ok(!learnBuildQueue().some(q => q.c.id === id && q.kind === 'new'), 'and it is not offered as new again');
-    ok(learnDue(dayKey(addDays(new Date(), 1))).includes(id), 'it comes back tomorrow as a recall, not as new');
-    setMode('daily'); await wait(100); learn = learnNormalize(null); localStorage.removeItem(LEARN_KEY);
+  }
+  const feed = () => [...document.querySelectorAll('#ln-inner .ln-card')];
+  async function scrollPast(el) {
+    const sc = $q('#ln-scroll'), head = sc.querySelector('.ln-head');
+    sc.scrollTo({ top: sc.scrollTop + el.getBoundingClientRect().bottom - head.getBoundingClientRect().bottom + 4, behavior: 'instant' }); await wait(150);
+  }
+
+  t('the neuron card: left behind once, it is not at the top the next time he opens the app', async () => {
+    await learnOpen(); const at = learnData.order.indexOf('how-many-neurons'); ok(at >= 0, 'the card is in the library');
+    for (const id of learnData.order.slice(0, at)) learn.cards[id] = { t: 1, b: 5, d: ago(-30), k: 1, w: 0, ts: 1 };     // everything before it is read, as on his phone
+    setMode('learn'); await wait(500); eq(feed()[0].dataset.id, 'how-many-neurons', 'it leads the feed:');
+    setMode('daily'); await wait(100); setMode('learn'); await wait(400); eq(feed()[0].dataset.id, 'how-many-neurons', 'merely seeing it does not remove it:');
+    await scrollPast(feed()[0]); ok(learn.cards['how-many-neurons'], 'swiped past: counted');
+    setMode('daily'); await wait(100); setMode('learn'); await wait(400); ok(feed()[0].dataset.id !== 'how-many-neurons', 'next time something else leads: ' + feed()[0].dataset.id);
+    learnLoad(); ok(learn.cards['how-many-neurons'], 'and after a restart (read back from storage)');
+    ok(!learnBuildQueue().some(q => q.c.id === 'how-many-neurons' && q.kind === 'new'), 'it is never offered as new again');
+    ok(learnDue(dayKey(addDays(new Date(), 1))).includes('how-many-neurons'), 'it comes back tomorrow as a recall');
   });
 
-  t('a short card is still the one in view when it fills the screen: the change measures the screen, not only the card', async () => {
-    learn = learnNormalize(null); lnState.dwell = {}; lnState.kinds = {}; setMode('learn'); await wait(400); clearInterval(lnState.timer); lnState.timer = null; renderLearn(); await wait(300);
-    const sc = $q('#ln-scroll'), cards = [...document.querySelectorAll('#ln-inner .ln-card')]; ok(cards.length >= 3, 'cards on screen');
-    const c = cards[1], top = c.getBoundingClientRect().top - sc.getBoundingClientRect().top + sc.scrollTop; sc.scrollTop = top - 120; await wait(400);
-    ok(lnState.vis && lnState.vis !== '', 'some card is in view'); ok(lnState.ratio.size >= 2, 'several cards are being measured');
-    sc.scrollTop = 0; await wait(300); setMode('daily');
+  t('scrolling back shows what he passed: nothing is taken off the screen, and an idea he is still on stays new', async () => {
+    await learnOpen(); setMode('learn'); await wait(500); const before = feed().map(c => c.dataset.id), sc = $q('#ln-scroll');
+    await scrollPast(feed()[0]); await scrollPast(feed()[1]);
+    ok(learn.cards[before[0]] && learn.cards[before[1]], 'the two he passed are counted'); ok(!learn.cards[before[2]], 'the one in front of him is not');
+    sc.scrollTo({ top: 0, behavior: 'instant' }); await wait(150); eq(feed()[0].dataset.id, before[0], 'scrolled back up, the first is still there:'); ok(feed()[0].getBoundingClientRect().height > 100, 'and showing');
+    eq(feed().slice(0, 3).map(c => c.dataset.id).join(), before.slice(0, 3).join(), 'in the same order');
+  });
+
+  t('a fast swipe past several counts them all, and a very tall one counts only when all of it has gone by', async () => {
+    await learnOpen(); setMode('learn'); await wait(500); const cards = feed(), sc = $q('#ln-scroll');
+    const ps = [...cards[0].querySelectorAll('.ln-p')], anchor = ps[ps.length - 1]; for (let i = 0; i < 60; i++) anchor.after(ps[i % ps.length].cloneNode(true));
+    ok(cards[0].getBoundingClientRect().height > sc.clientHeight * 1.5, 'taller than the screen: ' + Math.round(cards[0].getBoundingClientRect().height) + ' vs ' + sc.clientHeight);
+    sc.scrollTo({ top: Math.round(cards[0].getBoundingClientRect().height / 2), behavior: 'instant' }); await wait(150); ok(!learn.cards[cards[0].dataset.id], 'half way down it, still new');
+    await scrollPast(cards[3]); for (let i = 0; i < 4; i++) ok(learn.cards[cards[i].dataset.id], 'passed number ' + (i + 1)); ok(!learn.cards[cards[4].dataset.id], 'not the fifth');
+  });
+
+  t('coming back to Learn after scrolling far counts nothing he has not seen: the new feed starts at the top without gliding through it', async () => {
+    await learnOpen(); setMode('learn'); await wait(500); await scrollPast(feed()[3]); const counted = Object.keys(learn.cards).length; ok(counted >= 4, 'passed four: ' + counted);
+    setMode('daily'); await wait(100); setMode('learn'); await wait(1200);
+    eq(Object.keys(learn.cards).length, counted, 'coming back marks nothing:'); const first = feed().slice(0, 3).map(c => c.dataset.id); ok(first.every(id => !learn.cards[id]), 'the first three of the new feed are still new');
+    await scrollPast(feed()[2]); const more = Object.keys(learn.cards).length;
+    learnGo({ dataset: { ln: 'filter', v: 'all' }, closest: () => null }); await wait(1200); eq(Object.keys(learn.cards).length, more, 'nor does changing the filter:');
+    eq($q('#ln-scroll').scrollTop, 0, 'and it is at the top');
+  });
+
+  t('no timer decides it: the page has no dwell clock, and the five-minute clock only counts minutes', async () => {
+    const page = await (await fetch('/Stillwater.html')).text();
+    ok(!/LEARN_DWELL|lnState\.dwell|lnState\.vis\b/.test(page), 'the dwell code is gone');
+    await learnOpen(); setMode('learn'); await wait(500); const id = feed()[0].dataset.id; clearInterval(lnState.timer); lnState.timer = null;
+    for (let i = 0; i < 400; i++) { lnState.last = Date.now(); learnTick(); }
+    ok(!learn.cards[id], 'six minutes on one card marks nothing'); ok(learnToday() >= LEARN_GOAL, 'though the minutes count'); setMode('daily'); learn = learnNormalize(null); localStorage.removeItem(LEARN_KEY);
   });
 
   t('the app opens on Learn: it is marked as the showing tab in the page itself, and the startup sets it', async () => {

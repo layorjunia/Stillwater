@@ -3815,7 +3815,7 @@ const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
 const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
 
 const STORAGE_KEY = 'stillwater_v4';
-const APP_VERSION = "1.20.1";
+const APP_VERSION = "1.20.2";
 const APP_BUILT = "Nov 25";
 const UPDATE_ORIGIN = 'https://stillwater-space.vercel.app';
 
@@ -6537,8 +6537,6 @@ const LEARN_REV = 15;
 const LEARN_CACHE = 'sw-learn-v' + LEARN_REV;
 const LEARN_GOAL = 300;                       // seconds of active learning that make a day
 const LEARN_IDLE_MS = 75000;                  // no touch for this long and the clock stops
-const LEARN_DWELL = 10;                       // active seconds on a new idea that count it as seen
-const LEARN_DWELL_QUICK = 20;                 // ... on a written lesson (two or three paragraphs of prose)
 const LEARN_GAPS = [1, 3, 7, 16, 35];         // days to the next review after 1, 2, ... successes
 const LEARN_BATCH = 5;
 const LEARN_CONF = { solid: 'Well established', mixed: 'Evidence is mixed', contested: 'Popular but contested' };
@@ -6546,7 +6544,7 @@ const LEARN_DAY = /^\d{4}-\d{2}-\d{2}$/;
 let learn = { v: 1, days: {}, cards: {}, saved: {} };
 let learnData = null;                         // null = not fetched, false = could not be, else { tracks, cards, order }
 const learnById = new Map();
-const lnState = { screen: 'feed', filter: 'all', queue: [], next: 0, last: 0, vis: '', ratio: new Map(), dwell: {}, kinds: {}, answered: {}, obs: null,
+const lnState = { screen: 'feed', filter: 'all', queue: [], next: 0, last: 0, kinds: {}, answered: {}, obs: null,
                   timer: null, saveTimer: null, dirty: false, ticks: 0, goalDay: '', clockOpen: false };
 const lnE = (s) => stEsc(s);
 
@@ -6718,11 +6716,6 @@ function learnTick() {
   if (!learnActive()) return;
   const k = dayKey(), d = learnDayEdit(k), before = d.s;
   d.s = Math.min(86400, d.s + 1);
-  const id = lnState.vis;                                         // an idea in view long enough counts as seen
-  if (id && lnState.kinds[id] === 'new' && !learn.cards[id]) {
-    lnState.dwell[id] = (lnState.dwell[id] || 0) + 1;
-    if (lnState.dwell[id] >= (learnById.get(id) && learnById.get(id).qk ? LEARN_DWELL_QUICK : LEARN_DWELL)) learnMarkSeen(id, null);
-  }
   lnState.dirty = true;
   if (++lnState.ticks % 5 === 0) learnSaveNow();
   if (d.s % 30 === 0) learnPushWidget();                          // the widget's ring follows the five minutes, a few times a minute at most
@@ -6847,8 +6840,10 @@ function learnStatsHtml() {
 }
 function renderLearn() {
   const root = $('#ln-inner'); if (!root) return;
+  // A new feed always starts at the top, and it must JUMP there, before the new ideas are drawn: the screen scrolls smoothly, and gliding
+  // back up through a new feed would count ideas he never saw as passed.
+  const top = $('#ln-scroll'); if (top && top.scrollTop) top.scrollTo({ top: 0, behavior: 'instant' });
   if (lnState.obs) lnState.obs.disconnect();
-  lnState.vis = ''; lnState.ratio.clear();
   let h = learnHeadHtml();
   if (learnData === null) h += '<div class="mm-card ln-empty">Loading…</div>';
   else if (learnData === false) h += '<div class="mm-card ln-empty">The ideas need a connection the first time.<br><button class="mm-small" data-ln="retry" style="margin-top:12px">Try again</button></div>';
@@ -6866,16 +6861,9 @@ function learnAfterRender(scope) {
     lnState.obs = new IntersectionObserver((entries) => {
       for (const en of entries) {
         if (en.target.classList.contains('ln-sentinel')) { if (en.isIntersecting) learnMore(); continue; }
-        const id = en.target.dataset.id;
-        // How much of the SCREEN the card fills, as well as how much of itself shows: a lesson taller than the screen can never show more than
-        // part of itself, so by its own ratio it was never "the one in view", never counted as seen, and came back as new the next day.
-        const rootH = en.rootBounds ? en.rootBounds.height : window.innerHeight, share = Math.max(en.intersectionRatio, rootH ? en.intersectionRect.height / rootH : 0);
-        if (share >= 0.2) en.target.classList.add('on'); else if (en.intersectionRatio === 0) en.target.classList.remove('on');
-        lnState.ratio.set(id, share);
+        if (en.isIntersecting) en.target.classList.add('on'); else en.target.classList.remove('on');     // the animations play while it is on screen
       }
-      let best = '', br = 0.3; for (const [id, r] of lnState.ratio) if (r > br) { best = id; br = r; }
-      lnState.vis = best;
-    }, { root: $('#ln-scroll'), threshold: Array.from({ length: 21 }, (_, i) => i / 20), rootMargin: '-100px 0px 0px 0px' });
+    }, { root: $('#ln-scroll'), threshold: [0, 0.05], rootMargin: '-100px 0px 0px 0px' });
   }
   cards.forEach(c => lnState.obs.observe(c)); if (sent) lnState.obs.observe(sent);
 }
@@ -6902,6 +6890,24 @@ function learnLeave() {
   learnFlush();
   learnPushWidget();
 }
+
+/* ---- seen = scrolled past ---- */
+/** An idea he has scrolled past is done: it is not offered as new again. No timer. Nothing is taken off the screen, so scrolling back shows it,
+    and the one he is on stays new until he leaves it. An idea is left when all of it has gone up behind the header. */
+let learnPassQueued = false;
+function learnPassed() {
+  learnPassQueued = false;
+  const sc = $('#ln-scroll'); if (!sc || state.mode !== 'learn' || lnState.screen !== 'feed') return;
+  const head = sc.querySelector('.ln-head'), line = head ? head.getBoundingClientRect().bottom : sc.getBoundingClientRect().top;
+  let marked = 0;
+  for (const el of sc.querySelectorAll('.ln-card')) {
+    if (el.getBoundingClientRect().bottom > line + 24) break;           // cards run in order: this one and all below it have not been left
+    const id = el.dataset.id;
+    if (lnState.kinds[id] === 'new' && !learn.cards[id]) { learnMarkSeen(id, null); marked++; }
+  }
+  if (marked) { learnSaveNow(); learnPushWidget(); }                   // saved at once: the app may be closed right after
+}
+$('#ln-scroll').addEventListener('scroll', () => { if (!learnPassQueued) { learnPassQueued = true; requestAnimationFrame(learnPassed); } }, { passive: true });
 
 /* ---- what the taps do ---- */
 function learnGo(t) {
