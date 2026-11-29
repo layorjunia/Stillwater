@@ -3197,6 +3197,9 @@
   .sm-next { margin-top: 24px; }
   .sm-track { font-size: 12px; letter-spacing: 1.4px; text-transform: uppercase; font-weight: 700; color: #F4D9A4; }
   .sm-min { font-size: 14px; font-weight: 700; color: #F4D9A4; letter-spacing: 0.4px; white-space: nowrap; }
+  .rd-notes { margin: 0; }
+  .sm-sub { font-size: 16px; font-weight: 700; color: #F4D9A4; margin: 14px 0 6px; line-height: 1.3; }
+  .rd-notes .sm-sub:first-child { margin-top: 2px; }
   .sm-title { font-size: 24px; font-weight: 700; color: var(--ink); line-height: 1.2; }
   .sm-row em { flex: none; color: #F4D9A4; }
   .sm-row span { flex: 1; min-width: 0; color: var(--ink); font-weight: 600; font-size: 15px; }
@@ -3815,7 +3818,7 @@ const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
 const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
 
 const STORAGE_KEY = 'stillwater_v4';
-const APP_VERSION = "1.20.2";
+const APP_VERSION = "1.21.0";
 const APP_BUILT = "Nov 25";
 const UPDATE_ORIGIN = 'https://stillwater-space.vercel.app';
 
@@ -5801,6 +5804,8 @@ function studyNormalize(raw) {
       a.push(id); r.push(id && ts > 0 ? ts : 0);               // a mark only means something on a lesson
     }
     out.days[k] = { a: a.some(Boolean) ? a : null, r, n: typeof d.n === 'string' ? d.n : '' };
+    // the day's Seminary lesson, when it is part of the day (m: which one; mr: when he read it)
+    if (typeof d.m === 'string' && /^[a-z0-9-]{3,40}$/.test(d.m)) { out.days[k].m = d.m; out.days[k].mr = Number(d.mr) > 0 ? Number(d.mr) : 0; }
   }
   for (const [j, m] of Object.entries(raw.topics || {})) {
     if (!m || typeof m !== 'object') continue;
@@ -5866,8 +5871,10 @@ function studyAssign(day) {
 }
 const studyItem = (rec, i) => (rec && rec.a && rec.a[i]) ? (STUDY_BY_ID.get(rec.a[i]) || null) : null;
 const studySlots = (rec) => Array.from({ length: STUDY_SLOTS }, (_, i) => i).filter(i => studyItem(rec, i));
-/** A day counts when EVERY lesson it offered was read (there is always at least one). */
-const studyDayDone = (k) => { const d = study.days[k]; return !!d && !!d.a && d.a.some(Boolean) && d.a.every((id, i) => !id || d.r[i] > 0); };
+/** A day counts when EVERY lesson it offered was read (there is always at least one Bible lesson), and, from the day the Seminary became part of
+    the day, that day's Seminary lesson too. Days saved before then have no such lesson, so they stay exactly as they were. */
+const studyDayDone = (k) => { const d = study.days[k]; return !!d && !!d.a && d.a.some(Boolean) && d.a.every((id, i) => !id || d.r[i] > 0) && (!d.m || d.mr > 0); };
+const studyNeeded = (d) => (d && d.a ? d.a.filter(Boolean).length : 0) + (d && d.m ? 1 : 0);        // how many readings the day asks for
 function studyStreaks(now) {
   const base = now ? new Date(now) : new Date();
   const done = new Set(Object.keys(study.days).filter(studyDayDone));
@@ -5881,11 +5888,11 @@ function studyStreaks(now) {
   }
   return { current, longest: Math.max(longest, current), total: done.size };
 }
-const studyToday = (day) => { const d = study.days[day || dayKey()]; return d ? d.r.filter(x => x > 0).length : 0; };
+const studyToday = (day) => { const d = study.days[day || dayKey()]; return d ? d.r.filter(x => x > 0).length + (d.m && d.mr > 0 ? 1 : 0) : 0; };
 function studyLastDoneDay() { const k = Object.keys(study.days).filter(studyDayDone).sort(); return k.length ? k[k.length - 1] : ''; }
 /** What the Study widget needs. The widget draws today's progress out of 3, so a day of two lessons is scaled: all read is 3 of 3. */
 function studyWidgetFields() {
-  const s = studyStreaks(), day = dayKey(), n = studyToday(day), d = study.days[day], N = d && d.a ? d.a.filter(Boolean).length : 0;
+  const s = studyStreaks(), day = dayKey(), n = studyToday(day), d = study.days[day], N = d && d.a && d.a.some(Boolean) ? studyNeeded(d) : 0;
   return { studyCurrent: s.current, studyLongest: s.longest, studyTotal: s.total, studyToday: N ? Math.floor(STUDY_SLOTS * n / N) : 0,
     studyDone: studyDayDone(day), studyDayKey: day, studyLastDoneDay: studyLastDoneDay() };
 }
@@ -5909,6 +5916,8 @@ function studyImport(raw) {
       if (d.r[i] > mine.r[j]) { mine.r[j] = d.r[i]; added++; }
     });
     if (!(mine.n || '').trim() && (d.n || '').trim()) mine.n = d.n;
+    // a Seminary reading made elsewhere counts here too; an unread one never adds a requirement to a day (Import only ever adds progress)
+    if (d.m && d.mr > 0 && !(mine.mr > 0)) { if (!mine.m) mine.m = d.m; mine.mr = d.mr; added++; }
   }
   for (const [j, m] of Object.entries(inc.topics)) {
     const mine = study.topics[j] || (study.topics[j] = {});
@@ -6023,6 +6032,9 @@ function rdLessonHtml(S, chap, lo, hi) {
   const d = studyMem[S.code] && studyMem[S.code][String(S.ch)];
   let h = '<h4 class="rd-h">Read · ' + P.m + ' min in all</h4>' + rdWeave(chap, lo, hi, P.x);
   if (P.x.length) h += '<button class="mm-link rd-more" data-rd="tab:comm">All of Henry on these verses</button>';
+  const note = semNoteFor(S.lesson);
+  if (note) h += '<h4 class="rd-h">Seminary notes</h4><div class="rd-notes">' + semBlocksHtml(note, 'sm-sub') + '</div>';
+  else if (semHasNotes(S.lesson) && semNotes[S.lesson.code] === undefined) h += '<p class="rd-msg">Loading the notes…</p>';
   h += '<h4 class="rd-h">Think about it</h4><ul class="rd-q">' + rdQuestions(S).map(q => '<li>' + stEsc(q) + '</li>').join('') + '</ul>';
   if (S.lesson.n === 0 && d && d.p) h += '<h4 class="rd-h">Pray</h4><p class="rd-c">' + stEsc(d.p) + '</p>';
   return h;
@@ -6076,7 +6088,7 @@ function readerMarkRender() {
 function readerEnsure() {
   const S = rdState, seq = S.seq, need = [rdBible(S.code)];
   if (S.tab === 'comm') need.push(rdComm(S.code, S.ch));
-  if (S.tab === 'lesson') { need.push(rdLes(S.code, S.ch)); need.push(studyEnsure([S.code])); }
+  if (S.tab === 'lesson') { need.push(rdLes(S.code, S.ch)); need.push(studyEnsure([S.code])); if (S.lesson) need.push(semNotesReady(S.lesson)); }
   return Promise.all(need).then(() => { if (S.open && S.seq === seq) readerRender(true); });
 }
 /** opts: {code, name, ch, v1, v2, tab, lesson (a plan item), mark: {on(), toggle()}}. v1 = 0 reads the whole chapter. */
@@ -6084,7 +6096,7 @@ function readerOpen(opts) {
   const S = rdState;
   for (const k of Object.keys(rdMem)) if (rdMem[k] === false) delete rdMem[k];       // a book that failed is tried again
   Object.assign(S, { open: true, code: opts.code, name: opts.name, ch: opts.ch, v1: opts.v1 || 0, v2: opts.v2 || opts.v1 || 0,
-    whole: !opts.v1, lesson: opts.lesson || null, mark: opts.mark || null, opener: document.activeElement, seq: S.seq + 1 });
+    whole: !opts.v1, lesson: opts.lesson || null, mark: opts.mark || null, opener: document.activeElement, seq: S.seq + 1, back: null });
   S.tab = opts.tab === 'lesson' && S.lesson ? 'lesson' : opts.tab === 'comm' ? 'comm' : 'text';
   $('#reader [data-rd="tab:lesson"]').hidden = !S.lesson;
   $('#reader').hidden = false;
@@ -6092,8 +6104,18 @@ function readerOpen(opts) {
   readerEnsure();
   const back = $('#rd-back'); if (back) back.focus();
 }
+/** A verse looked up from inside the reader (a reference in the notes): it shows, and closing it goes back to where he was reading. */
+function readerPeek(ref) {
+  const p = readerParseRef(ref); if (!p) return;
+  const S = rdState, back = { code: S.code, name: S.name, ch: S.ch, v1: S.whole ? 0 : S.v1, v2: S.v2, tab: S.tab, lesson: S.lesson, mark: S.mark, opener: S.opener, top: $('#rd-scroll').scrollTop, back: S.back };
+  readerOpen({ code: p.code, name: p.name, ch: p.ch, v1: p.v1, v2: p.v2, tab: 'text' });
+  S.back = back;
+}
 function readerClose() {
   const S = rdState; if (!S.open) return;
+  if (S.back) {
+    const b = S.back; readerOpen(b); S.opener = b.opener; S.back = b.back || null; $('#rd-scroll').scrollTo({ top: b.top, behavior: 'instant' }); return;
+  }
   S.open = false; S.mark = null; S.lesson = null;
   $('#reader').hidden = true;
   try { if (S.opener && S.opener.focus) S.opener.focus(); } catch (e) {}
@@ -6127,7 +6149,7 @@ function studyWeekHtml() {
 const studyMinutes = (item) => item.m;
 function studyCardHtml(i, rec) {
   const item = studyItem(rec, i); if (!item) return '';
-  const d = studyData(item), done = studyRead(rec, i), m = studyMinutes(item);
+  const d = studyData(item), done = studyRead(rec, i), m = studyMinutes(item) + semNoteMin(item);
   return '<section class="mm-card st-card' + (done ? ' done' : '') + '" data-t="' + i + '">' +
     '<div class="st-top"><span class="st-track">' + stEsc(item.kind) + '</span><span class="st-min">' + m + ' min</span></div>' +
     '<h3 class="st-ref">' + stEsc(item.ref) + '</h3>' +
@@ -6137,9 +6159,10 @@ function studyCardHtml(i, rec) {
     '<button class="st-check' + (done ? ' on' : '') + '" data-st="done:' + i + '" aria-pressed="' + done + '"><span class="st-box">✓</span>' + (done ? 'Read' : 'Mark as read') + '</button></section>';
 }
 function studyHomeHtml() {
-  const day = dayKey(), rec = studyAssign(day), S = studyStreaks(), n = studyToday(day), slots = studySlots(rec), N = slots.length;
+  const day = dayKey(), rec = studyAssign(day); studyRequireSem(day);
+  const S = studyStreaks(), n = studyToday(day), slots = studySlots(rec), N = studyNeeded(rec);
   const C = 2 * Math.PI * 52, off = (C * (1 - (N ? Math.min(1, n / N) : 0))).toFixed(1);
-  const tot = slots.reduce((a, i) => a + studyMinutes(studyItem(rec, i)), 0);
+  const tot = slots.reduce((a, i) => a + studyMinutes(studyItem(rec, i)) + semNoteMin(studyItem(rec, i)), 0) + (rec.m && semIndex && semIndex.byId.get(rec.m) ? semIndex.byId.get(rec.m).m : 0);
   let h = '<header class="ev-header st-hd"><h2 class="daily-title">Study</h2>' + (tot ? '<span class="st-tot">' + tot + ' min</span>' : '') + '</header>' +
     '<section class="mm-card st-head"><div class="st-ringwrap"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="stGrad" x1="0%" y1="0%" x2="100%" y2="100%">' +
     '<stop offset="0%" stop-color="#7FE3D4"/><stop offset="55%" stop-color="#4FC3DC"/><stop offset="100%" stop-color="#E8B86D"/></linearGradient></defs>' +
@@ -6191,7 +6214,7 @@ function renderStudy(keepScroll) {
   if (rec) { const w = readerPrefetch(rec); if (w) w.then(() => { if (state.mode === 'study' && stState.screen === 'home') renderStudy(true); }); }
   const need = codes.filter(c => studyMem[c] === undefined && !studyTried.has(c));
   if (need.length) studyEnsure(need).then(() => { if (state.mode === 'study' && stState.screen === 'home') renderStudy(true); });
-  semEnsureIndex();
+  semEnsureIndex(); semEnsureNotesIndex();
   if (studyJourneys === null) {
     studyJourneys = undefined;   // in flight
     studyFetchJson('journeys.json').then(j => { studyJourneys = j; }, () => { studyJourneys = false; })
@@ -6205,6 +6228,8 @@ function studyEnter() {
   rdPrefetched.clear();
   if (studyJourneys === false) studyJourneys = null;
   if (semIndex === false) semIndex = null;
+  if (semNotesIndex === false) semNotesIndex = null;
+  for (const m of [semBodies, semNotes]) for (const k of Object.keys(m)) if (m[k] === false) delete m[k];
   stState.screen = 'home';
   renderStudy();
 }
@@ -6259,14 +6284,15 @@ studyLoad();
    Bible text. A Bible reference inside a lesson opens the verse in the reader, here in the app.
 
    One lesson is picked each day (a different course each time round, the first one he has not read in it), and is kept for that day. He can
-   read any lesson, any time, from the courses. It is NOT part of the Study streak or the widget: those stay as they were.
+   read any lesson, any time, from the courses. The day's lesson IS part of the Study day: it is needed for the streak (see studyRequireSem),
+   along with the Bible lessons, which carry seminary notes on their passage (study/sem/notes/, from scripts/build-notes.py).
 
    STORAGE. Its own key (stillwater_seminary_v1, plus one previous copy), apart from journals, answers, check-ins and the Study record: the
    lessons he has read (by id and time) and which lesson each day offered. It never trusts what it reads. Export carries it; Import only adds.
    The files under study/sem/ are kept on the device (Cache API); SEM_REV goes up whenever they change, and names the cache.
    --------------------------------------------------------------------------- */
 const SEM_KEY = 'stillwater_seminary_v1';
-const SEM_REV = 2;
+const SEM_REV = 3;
 const SEM_CACHE = 'sw-sem-v' + SEM_REV;
 const SEM_ID = /^[a-z0-9-]{3,40}$/;
 const SEM_DAY = /^\d{4}-\d{2}-\d{2}$/;
@@ -6361,7 +6387,10 @@ function semPrefetch() {
   if (semPrefetched || !semIndex) return;
   semPrefetched = true;
   const ids = semIndex.courses.filter((c, i) => c.id && semIndex.byCourse[i].length).map(c => c.id);
-  (async () => { for (const c of ids) { try { await semLoadBody(c); } catch (e) {} await new Promise(r => setTimeout(r, 600)); } })();
+  (async () => {
+    for (const c of ids) { try { await semLoadBody(c); } catch (e) {} await new Promise(r => setTimeout(r, 600)); }
+    try { const n = await semEnsureNotesIndex(); for (const code of Object.keys(n || {})) { await semLoadNotes(code); await new Promise(r => setTimeout(r, 600)); } } catch (e) {}
+  })();
 }
 
 /* ---- which lesson, and how far he is ---- */
@@ -6370,6 +6399,7 @@ const semCount = (ci) => { const l = semIndex.byCourse[ci]; return [l.filter(x =
 /** The day's lesson: the one already chosen for it, else the first unread lesson of the course whose turn it is (turns advance with each day chosen). */
 function semPick(day) {
   if (!semIndex) return null;
+  const asked = study.days[day] && study.days[day].m && semIndex.byId.get(study.days[day].m); if (asked) return asked;   // the card is always the lesson the day needs
   const kept = sem.days[day] && semIndex.byId.get(sem.days[day]); if (kept) return kept;
   const n = Object.keys(sem.days).length, C = semIndex.byCourse.length;
   for (let k = 0; k < C; k++) {
@@ -6383,6 +6413,44 @@ function semAssign(day) {
   if (L && sem.days[day] !== L.id) { sem.days[day] = L.id; semSaveNow(); }
   return L;
 }
+/** The day's Seminary lesson is part of the day: it is needed for the Study streak. It is added only once its text is on this device (a
+    requirement that cannot be read would be unfair), and never to a day that is already finished. */
+function studyRequireSem(day) {
+  const rec = study.days[day]; if (!rec || !rec.a || !semIndex) return;
+  if (rec.m && semIndex.byId.has(rec.m)) return;
+  if (!rec.m && studyDayDone(day)) return;
+  const L = semAssign(day); if (!L) return;
+  const body = semBodies[L.cid];
+  if (!body || !body[L.id]) { if (body === undefined) semLoadBody(L.cid).then(() => { if (state.mode === 'study' && !semState.open) renderStudy(true); }); return; }
+  rec.m = L.id; rec.mr = sem.read[L.id] > 0 ? sem.read[L.id] : 0;
+  studySaveNow(); studyPushWidget();
+}
+
+/* ---- seminary notes on the day's Bible passages (study/sem/notes/, built by scripts/build-notes.py) ---- */
+let semNotesIndex = null, semNotesIndexFlight = null;     // { book code: { "chapter:first verse": minutes } }
+const semNotes = {};                                      // book code -> { "chapter:first verse": blocks }, or false
+function semEnsureNotesIndex() {
+  if (semNotesIndex) return Promise.resolve(semNotesIndex);
+  if (semNotesIndex === false) return Promise.resolve(false);
+  if (!semNotesIndexFlight) {
+    semNotesIndex = undefined;
+    semNotesIndexFlight = semFetchJson('notes/index.json').then(d => { semNotesIndex = d && typeof d === 'object' ? d : false; }, () => { semNotesIndex = false; })
+      .then(() => { semNotesIndexFlight = null; if (state.mode === 'study' && !semState.open && !rdState.open) renderStudy(true); return semNotesIndex; });
+  }
+  return semNotesIndexFlight;
+}
+const semNoteKey = (item) => item.ch + ':' + item.v1;
+const semNoteMin = (item) => { const m = item && semNotesIndex && semNotesIndex[item.code] && Number(semNotesIndex[item.code][semNoteKey(item)]); return m > 0 ? Math.min(30, Math.floor(m)) : 0; };
+const semHasNotes = (item) => semNoteMin(item) > 0;
+function semLoadNotes(code) {
+  if (semNotes[code] !== undefined) return Promise.resolve(semNotes[code]);
+  const key = 'notes:' + code;
+  return semFlight[key] || (semFlight[key] = semFetchJson('notes/' + code + '.json').then(d => (semNotes[code] = d && typeof d === 'object' ? d : false), () => (semNotes[code] = false))
+    .then(d => { delete semFlight[key]; return d; }));
+}
+const semNotesReady = (item) => semEnsureNotesIndex().then(() => semHasNotes(item) ? semLoadNotes(item.code) : null);
+const semNoteFor = (item) => { const b = item && semNotes[item.code]; const n = b && b[semNoteKey(item)]; return Array.isArray(n) && n.length ? n : null; };
+
 const SEM_BOOK_ALIAS = { '2SA': '1SA', '2KI': '1KI', '2CH': '1CH', NEH: 'EZR', '2JN': '1JN', '3JN': '1JN' };   // books whose note covers a pair or a trio
 const semBookIntro = (code) => { const c = String(code).toUpperCase(); return (semIndex && semIndex.byId.get('book-' + (SEM_BOOK_ALIAS[c] || c).toLowerCase())) || null; };
 
@@ -6400,10 +6468,10 @@ function semRich(text) {
   }
   return out + stEsc(src.slice(last));
 }
-function semBlocksHtml(blocks) {
+function semBlocksHtml(blocks, headCls) {
   return blocks.map(b => {
     if (typeof b !== 'string') return '';
-    if (b.startsWith('## ')) return '<h4 class="rd-h">' + stEsc(b.slice(3)) + '</h4>';
+    if (b.startsWith('## ')) return headCls ? '<h5 class="' + headCls + '">' + stEsc(b.slice(3)) + '</h5>' : '<h4 class="rd-h">' + stEsc(b.slice(3)) + '</h4>';
     if (b.startsWith('- ')) return '<ul class="sm-ul">' + b.split('\n').map(x => '<li>' + semRich(x.replace(/^- /, '')) + '</li>').join('') + '</ul>';
     return '<p class="rd-c">' + semRich(b) + '</p>';
   }).join('');
@@ -6472,7 +6540,9 @@ function semAutoCheck() {
   const L = semIndex && semIndex.byId.get(semState.id); if (!L || semRead(L.id)) return;
   const D = semBodies[L.cid] && semBodies[L.cid][L.id], sc = $('#sm-scroll'); if (!D || !sc) return;
   const atEnd = sc.scrollTop + sc.clientHeight >= sc.scrollHeight - 48, spent = Date.now() - semState.since;
-  if (atEnd && spent >= Math.max(20000, L.m * 60000 * 0.3)) { semToggle(L.id); toast('Marked as read'); }
+  if (atEnd && spent >= Math.max(20000, L.m * 60000 * 0.3)) {
+    const day = dayKey(), was = studyDayDone(day); semToggle(L.id); if (was || !studyDayDone(day)) toast('Marked as read');
+  }
 }
 function semOpen(id) {
   const L = semIndex && semIndex.byId.get(id); if (!L) return;
@@ -6499,6 +6569,11 @@ function semToggle(id) {
   if (!semIndex || !semIndex.byId.has(id)) return;
   if (semRead(id)) delete sem.read[id]; else sem.read[id] = Date.now();
   semSaveNow();
+  const day = dayKey(), rec = study.days[day];
+  if (rec && rec.m === id) {                                        // today's lesson is part of today
+    const was = studyDayDone(day); rec.mr = sem.read[id] || 0; studySaveNow(); studyPushWidget();
+    if (!was && studyDayDone(day)) toast('Study day complete');
+  }
   if (semState.open) semRender(true);
   if (state.mode === 'study') renderStudy(true);
 }
@@ -6513,11 +6588,11 @@ function semGo(act) {
   else if (verb === 'retry') { const L = semIndex && semIndex.byId.get(semState.id); if (L) { delete semBodies[L.cid]; semRender(true); semLoadBody(L.cid).then(() => { if (semState.open) semRender(true); }); } }
   else if (verb === 'ref') {
     const p = readerParseRef(arg); if (!p) return;
-    readerOpen({ code: p.code, name: p.name, ch: p.ch, v1: p.v1, v2: p.v2, tab: 'text' });
+    if (rdState.open) readerPeek(arg); else readerOpen({ code: p.code, name: p.name, ch: p.ch, v1: p.v1, v2: p.v2, tab: 'text' });
   }
 }
 document.addEventListener('click', (e) => {
-  const t = e.target.closest && e.target.closest('#study-view [data-sm], #semreader [data-sm]');
+  const t = e.target.closest && e.target.closest('#study-view [data-sm], #semreader [data-sm], #reader [data-sm]');
   if (t) semGo(t.dataset.sm);
 });
 semLoad();

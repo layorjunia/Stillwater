@@ -13,6 +13,8 @@
   const ok = (v, m) => { if (!v) throw new Error(m || 'expected truthy'); };
   const eq = (a, b, m) => { if (a !== b) throw new Error(`${m || ''} expected ${JSON.stringify(b)}, got ${JSON.stringify(a)}`); };
   const wait = ms => new Promise(r => setTimeout(r, ms));
+  // The pane running these may be hidden and draw only now and then: wait for the app to have had real frames, not for a fixed time.
+  const painted = () => Promise.race([new Promise(r => requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(r, 40)))), wait(4000)]);
   const KEY = STORAGE_KEY;
   const $q = s => document.querySelector(s);
   const tap = sel => { const el = $q(sel); if (!el) throw new Error('nothing to tap: ' + sel); el.click(); };
@@ -43,7 +45,7 @@
   const quiet = () => { lnState.last = Date.now(); };
   async function scrollPast(el) {                              // all of it goes up behind the header, as when he has swiped on
     const sc = $q('#ln-scroll'), head = sc.querySelector('.ln-head');
-    sc.scrollTo({ top: sc.scrollTop + el.getBoundingClientRect().bottom - head.getBoundingClientRect().bottom + 4, behavior: 'instant' }); await wait(150);
+    sc.scrollTo({ top: sc.scrollTop + el.getBoundingClientRect().bottom - head.getBoundingClientRect().bottom + 4, behavior: 'instant' }); await painted();
   }
   const stored = () => JSON.parse(localStorage.getItem(LEARN_KEY) || 'null');
   const textOf = (c) => [c.h, c.hook, c.ex, c.k, c.src, c.q.q, c.q.w, ...c.p, ...c.q.o].join(' ');

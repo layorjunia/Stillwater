@@ -15,15 +15,19 @@
   const KEY = STORAGE_KEY;
   const clone = v => JSON.parse(JSON.stringify(v));
   const tap = sel => { const el = document.querySelector(sel); if (!el) throw new Error('nothing to tap: ' + sel); el.click(); };
+  // The day also asks for its Seminary lesson once that has loaded: wait for it, so these tests do not depend on how fast it comes.
+  const requireReady = async () => { for (let i = 0; i < 50 && !(study.days[dayKey()] && study.days[dayKey()].m); i++) { renderStudy(true); await wait(120); }
+    const r = study.days[dayKey()]; ok(r && r.m, 'today asks for a Seminary lesson'); return r.m; };
   const opt = (k, v) => CHECKIN.find(c => c.k === k).opts.find(o => o.v === v);
 
   function reset() {
     clearTimeout(studySaveTimer); studySaveTimer = null; studyDirty = false;
-    [STUDY_KEY, STUDY_KEY + '_bak', 'stillwater_wal', 'stillwater_wal_checkins', 'stillwater_wal_mind', KEY + '_hwm', KEY + '_prev'].forEach(k => localStorage.removeItem(k));
+    [SEM_KEY, SEM_KEY + '_bak', STUDY_KEY, STUDY_KEY + '_bak', 'stillwater_wal', 'stillwater_wal_checkins', 'stillwater_wal_mind', KEY + '_hwm', KEY + '_prev'].forEach(k => localStorage.removeItem(k));
     localStorage.setItem(KEY, JSON.stringify({ thoughts: [], grievances: [], journals: [], daily: {}, checkins: [], mind: [], deleted: {} }));
     state.thoughts = []; state.grievances = []; state.journals = []; state.deleted = {}; state.daily = {}; state.checkins = []; state.mind = [];
     state.current = { thought: null, grievance: null, journal: null, checkin: null };
-    study = studyNormalize(null);
+    clearTimeout(semSaveTimer); semSaveTimer = null; semDirty = false;
+    study = studyNormalize(null); sem = semNormalize(null);
     stState.screen = 'home'; stState.jid = null; stState.open = {};
     for (const k of Object.keys(studyMem)) delete studyMem[k];
     studyTried.clear(); studyJourneys = null;
@@ -471,13 +475,13 @@
   const captureOpen = () => { openedUrls.length = 0; window.open = (u) => { openedUrls.push(String(u)); return null; }; };
   const releaseOpen = () => { window.open = realOpen; };
   t('the Study tab shows today’s lessons with their stories and minutes, loaded from the site', async () => {
-    reset(); setMode('study'); await wait(900);
+    reset(); setMode('study'); await wait(900); const m = await requireReady();
     eq([...document.querySelectorAll('.st-ref')].map(x => x.textContent).join(' | '), refsOf(dayKey()), 'the lessons:');
     eq(document.querySelectorAll('.st-card').length, 2, 'day one is two lessons:');
     eq([...document.querySelectorAll('.st-story')].length, 2, 'a story title under each lesson that begins a chapter (both do on day one): ' + document.querySelectorAll('.st-story').length);
     eq(document.querySelectorAll('.st-min').length, 2, 'minutes on each:');
     const mins = [...document.querySelectorAll('.st-min')].map(x => parseInt(x.textContent, 10));
-    eq(document.querySelector('.st-tot').textContent, mins.reduce((a, b) => a + b, 0) + ' min', 'and the day’s total:');
+    eq(document.querySelector('.st-tot').textContent, mins.reduce((a, b) => a + b, 0) + semIndex.byId.get(m).m + ' min', 'and the day’s total, the Seminary lesson included:');
     eq([...document.querySelectorAll('#workspace > .view.active')].map(v => v.id).join(','), 'study-view', 'only the Study screen shows:');
     setMode('daily');
   });
@@ -493,16 +497,18 @@
   });
 
   t('Mark as read saves at once, moves the ring, can be undone, and finishing the last lesson of the day completes it', async () => {
-    reset(); leadToThree(); setMode('study'); await wait(700);
+    reset(); leadToThree(); setMode('study'); await wait(700); const m = await requireReady();
     tap('[data-st="done:0"]');
     ok(stored().days[dayKey()].r[0] > 0, 'on disk straight away');
-    eq(document.querySelector('.st-meta b').textContent, '1/3', 'today:');
+    eq(document.querySelector('.st-meta b').textContent, '1/4', 'today:');
     ok(document.querySelector('.st-card[data-t="0"]').classList.contains('done'), 'the card shows it is read');
     ok(!studyDayDone(dayKey()), 'one lesson of three is not yet a day');
     tap('[data-st="done:0"]');
-    eq(stored().days[dayKey()].r[0], 0, 'un-marked on disk:'); eq(document.querySelector('.st-meta b').textContent, '0/3', 'today:');
+    eq(stored().days[dayKey()].r[0], 0, 'un-marked on disk:'); eq(document.querySelector('.st-meta b').textContent, '0/4', 'today:');
     [0, 1, 2].forEach(x => tap('[data-st="done:' + x + '"]'));
-    eq(document.querySelector('.st-meta b').textContent, '3/3', 'all three:');
+    eq(document.querySelector('.st-meta b').textContent, '3/4', 'all three Bible lessons:'); ok(!studyDayDone(dayKey()), 'the Seminary lesson is still to read');
+    tap('#study-view [data-sm="done:' + m + '"]');
+    eq(document.querySelector('.st-meta b').textContent, '4/4', 'and the Seminary lesson:');
     ok(studyDayDone(dayKey()) && studyStreaks().current === 1, 'the day counts and the streak is 1');
     eq(document.querySelector('.st-core b').textContent, '1', 'the ring shows the streak:');
     setMode('daily');

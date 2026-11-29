@@ -16,6 +16,9 @@
   const KEY = STORAGE_KEY;
   const $q = s => document.querySelector(s);
   const tap = sel => { const el = $q(sel); if (!el) throw new Error('nothing to tap: ' + sel); el.click(); };
+  // The day also asks for its Seminary lesson once that has loaded: wait for it, so these tests do not depend on how fast it comes.
+  const requireReady = async () => { for (let i = 0; i < 50 && !(study.days[dayKey()] && study.days[dayKey()].m); i++) { renderStudy(true); await wait(120); }
+    const r = study.days[dayKey()]; ok(r && r.m, 'today asks for a Seminary lesson'); return r.m; };
   const getJson = async (p) => { const r = await fetch('/study/' + p, { cache: 'no-store' }); if (!r.ok) throw new Error(p + ' ' + r.status); return r.json(); };
   const norm = s => s.replace(/\s+/g, ' ').trim();
   const words = s => s.split(/\s+/).filter(Boolean).length;
@@ -23,11 +26,12 @@
   function reset() {
     try { readerClose(); } catch (e) {}
     clearTimeout(studySaveTimer); studySaveTimer = null; studyDirty = false;
-    [STUDY_KEY, STUDY_KEY + '_bak', 'stillwater_wal', 'stillwater_wal_checkins', 'stillwater_wal_mind', KEY + '_hwm', KEY + '_prev'].forEach(k => localStorage.removeItem(k));
+    [SEM_KEY, SEM_KEY + '_bak', STUDY_KEY, STUDY_KEY + '_bak', 'stillwater_wal', 'stillwater_wal_checkins', 'stillwater_wal_mind', KEY + '_hwm', KEY + '_prev'].forEach(k => localStorage.removeItem(k));
     localStorage.setItem(KEY, JSON.stringify({ thoughts: [], grievances: [], journals: [], daily: {}, checkins: [], mind: [], deleted: {} }));
     state.thoughts = []; state.grievances = []; state.journals = []; state.deleted = {}; state.daily = {}; state.checkins = []; state.mind = [];
     state.current = { thought: null, grievance: null, journal: null, checkin: null };
-    study = studyNormalize(null);
+    clearTimeout(semSaveTimer); semSaveTimer = null; semDirty = false;
+    study = studyNormalize(null); sem = semNormalize(null);
     stState.screen = 'home'; stState.jid = null; stState.open = {};
     for (const k of Object.keys(studyMem)) delete studyMem[k];
     for (const k of Object.keys(rdMem)) delete rdMem[k];
@@ -437,7 +441,7 @@
   });
 
   t('a lesson can be marked read from its tab and the card, the ring and the streak all follow', async () => {
-    await enterStudy();
+    await enterStudy(); const m = await requireReady();
     const slots = studySlots(todayRecNow()), last = slots[slots.length - 1];
     tap('[data-st="lesson:' + last + '"]'); await wait(900);
     tap('#rd-mark'); await wait(50);
@@ -445,7 +449,9 @@
     ok($q('#study-view .st-card[data-t="' + last + '"]').classList.contains('done'), 'its card shows it');
     readerClose();
     slots.filter(x => x !== last).forEach(x => tap('[data-st="done:' + x + '"]'));
-    ok(studyDayDone(dayKey()) && studyStreaks().current === 1, 'all of the day’s lessons make a day and a streak of 1');
+    ok(!studyDayDone(dayKey()), 'not a day until the Seminary lesson is read');
+    tap('#study-view [data-sm="done:' + m + '"]');
+    ok(studyDayDone(dayKey()) && studyStreaks().current === 1, 'all of the day’s readings make a day and a streak of 1');
     const pay = (window.__stillwaterWidget || {});
     eq(pay.studyToday, 3, 'the widget is told 3 of 3:');
   });

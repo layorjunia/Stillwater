@@ -14,6 +14,8 @@
   const ok = (v, m) => { if (!v) throw new Error(m || 'expected truthy'); };
   const eq = (a, b, m) => { if (a !== b) throw new Error(`${m || ''} expected ${JSON.stringify(b)}, got ${JSON.stringify(a)}`); };
   const wait = ms => new Promise(r => setTimeout(r, ms));
+  // The pane running these may be hidden and draw only now and then: wait for the app to have had real frames, not for a fixed time.
+  const painted = () => Promise.race([new Promise(r => requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(r, 40)))), wait(4000)]);
   const KEY = STORAGE_KEY;
   const $q = s => document.querySelector(s);
   const getJson = async (p) => { const r = await fetch('/study/' + p, { cache: 'no-store' }); if (!r.ok) throw new Error(p + ' ' + r.status); return r.json(); };
@@ -266,13 +268,114 @@
     } finally { was[L.id] = JSON.parse(keep); semClose(); }
   });
 
-  t('reading lessons never touches the Study record, its streak or its plan', async () => {
-    await enterStudy(); studyAssign(today()); const rec = JSON.stringify(study), streak = JSON.stringify(studyStreaks());
-    for (const L of semIndex.byCourse[0].slice(0, 3)) semToggle(L.id);
-    semAssign(today()); semOpen(semIndex.byCourse[1][0].id); await wait(300); semClose();
+  t('reading other lessons never touches the Study record: only the day\'s own lesson is part of the day', async () => {
+    await enterStudy(); await requireReady(); const day = today(), want = study.days[day].m; ok(want, 'a lesson is part of today');
+    const rec = JSON.stringify(study), streak = JSON.stringify(studyStreaks());
+    const others = [...semIndex.byId.keys()].filter(id => id !== want).slice(0, 3); for (const id of others) semToggle(id);
+    semOpen(others[0]); await wait(300); semClose();
     eq(JSON.stringify(study), rec, 'the Study record is unchanged:'); eq(JSON.stringify(studyStreaks()), streak, 'and so is the streak:');
-    ok(!studyDayDone(today()), 'reading Seminary lessons does not finish the Study day'); eq(studyWidgetFields().studyToday, 0, 'nor move the widget:');
-    ok(!('seminary' in study) && !JSON.stringify(study).includes('book-'), 'nothing of it inside the Study record');
+    ok(!studyDayDone(day), 'reading other lessons does not finish the day'); eq(studyWidgetFields().studyToday, 0, 'nor move the widget:');
+    ok(!('seminary' in study) && !JSON.stringify(study).includes('book-'), 'no lesson text or notes inside the Study record');
+  });
+
+  // ============ the day's lesson is part of the streak ============
+  async function requireReady() {
+    for (let i = 0; i < 50 && !(study.days[today()] && study.days[today()].m); i++) { renderStudy(true); await wait(120); }
+    ok(study.days[today()] && study.days[today()].m, 'today asks for a Seminary lesson');
+  }
+  const bibleSlots = () => studySlots(study.days[today()]);
+
+  t('the day asks for its Seminary lesson as well as the Bible lessons: the streak needs both', async () => {
+    await enterStudy(); await requireReady(); const rec = study.days[today()], L = semIndex.byId.get(rec.m);
+    eq(L.id, sem.days[today()], 'the lesson on the card is the one asked for:'); eq(studyNeeded(rec), bibleSlots().length + 1, 'one more reading than the Bible lessons:');
+    const head = $q('#st-inner .st-meta b').textContent; eq(head, '0/' + (bibleSlots().length + 1), 'the header counts it:');
+    for (const i of bibleSlots()) studyGo('done:' + i);
+    ok(!studyDayDone(today()), 'all the Bible lessons read: not yet a day'); eq(studyStreaks().current, 0, 'no streak yet:'); eq(studyWidgetFields().studyDone, false, 'widget not done:');
+    semToggle(rec.m); ok(studyDayDone(today()), 'with the Seminary lesson: the day counts'); eq(studyStreaks().current, 1, 'streak:'); eq(studyWidgetFields().studyDone, true, 'widget done:'); eq(studyWidgetFields().studyToday, 3, 'widget full:');
+    semToggle(rec.m); ok(!studyDayDone(today()), 'unmarked: not a day'); semToggle(rec.m);
+    const saved = JSON.parse(localStorage.getItem(STUDY_KEY)).days[today()]; eq(saved.m, rec.m, 'saved:'); ok(saved.mr > 0, 'with when it was read');
+    studyLoad(); ok(studyDayDone(today()), 'and still counts after a restart');
+  });
+
+  t('the card is the lesson the day asks for, even if the Seminary side remembers another one', async () => {
+    await enterStudy(); await requireReady(); const want = study.days[today()].m, other = [...semIndex.byId.keys()].find(id => id !== want);
+    sem.days[today()] = other; renderStudy(true); await wait(150);
+    ok($q('#study-view .sm-card [data-sm="done:' + want + '"]'), 'the card marks the lesson that counts'); eq(sem.days[today()], want, 'and the two agree again:');
+  });
+
+  t('reading the Seminary lesson first, then the Bible lessons, makes a day the same way; reading it from the course list counts too', async () => {
+    await enterStudy(); await requireReady(); const id = study.days[today()].m;
+    semGo('course:' + semIndex.byId.get(id).cid); await wait(200); const btn = $q('#st-inner [data-sm="done:' + id + '"]'); ok(btn, 'in its course'); btn.click(); await wait(100);
+    ok(study.days[today()].mr > 0, 'counted from the course list'); semGo('cback'); await wait(200);
+    for (const i of bibleSlots()) studyGo('done:' + i); ok(studyDayDone(today()), 'a day');
+  });
+
+  t('days saved before this stay exactly as they were: no requirement is added to a finished day, today or any day before', async () => {
+    reset(); await indexReady(); const y = ago(1), old = ago(2);
+    study = studyNormalize({ v: 3, days: { [y]: { a: ['GEN:1:1', 'MAT:1:1', null], r: [5, 5, 0], n: '' }, [old]: { a: ['GEN:1:20', 'MAT:1:18', null], r: [5, 5, 0], n: '' } }, topics: {} });
+    ok(studyDayDone(y) && studyDayDone(old), 'old days count as before'); eq(studyStreaks().current, 2, 'and the streak is kept:'); ok(!('m' in study.days[y]), 'no requirement was invented');
+    studyAssign(today()); for (const i of bibleSlots()) study.days[today()].r[i] = Date.now(); studySaveNow(); ok(studyDayDone(today()), 'today was finished before the requirement arrived');
+    setMode('study'); for (let i = 0; i < 12; i++) { renderStudy(true); await wait(150); }
+    ok(!study.days[today()].m, 'a finished day is not reopened'); ok(studyDayDone(today()), 'and stays done'); eq(studyStreaks().current, 3, 'streak 3:');
+  });
+
+  t('stored days keep the requirement only if it is sound, and Import only ever adds a reading, never a new requirement', () => {
+    const day = '2026-01-02';
+    const n = studyNormalize({ v: 3, days: { [day]: { a: ['GEN:1:1', null, null], r: [5, 0, 0], m: 'book-gen', mr: 'x' }, '2026-01-03': { a: ['GEN:1:1', null, null], r: [5, 0, 0], m: 'BAD ID', mr: 9 }, '2026-01-04': { a: ['GEN:1:1', null, null], r: [5, 0, 0], mr: 9 } } });
+    eq(n.days[day].m, 'book-gen', 'kept:'); eq(n.days[day].mr, 0, 'a bad time is unread:'); ok(!('m' in n.days['2026-01-03']), 'a bad id is dropped'); ok(!('mr' in n.days['2026-01-04']), 'a time without a lesson is dropped');
+    study = studyNormalize({ v: 3, days: { [day]: { a: ['GEN:1:1', null, null], r: [5, 0, 0] } } });
+    ok(studyDayDone(day), 'a day with no requirement is done');
+    studyImport({ v: 3, days: { [day]: { a: ['GEN:1:1', null, null], r: [5, 0, 0], m: 'book-gen', mr: 0 } } }); ok(studyDayDone(day) && !study.days[day].m, 'an unread requirement from elsewhere is not added');
+    study.days[day].m = 'book-exo'; study.days[day].mr = 0; ok(!studyDayDone(day), 'needs its lesson');
+    studyImport({ v: 3, days: { [day]: { a: ['GEN:1:1', null, null], r: [5, 0, 0], m: 'book-gen', mr: 77 } } }); ok(studyDayDone(day), 'a reading made elsewhere counts'); eq(study.days[day].mr, 77, 'with its time:');
+    study = studyNormalize(null);
+  });
+
+  t('when the lessons cannot be had, the day is not held hostage: the Bible lessons alone make it', async () => {
+    reset(); const was = window.fetch, keep = semIndex; await caches.delete(SEM_CACHE); semPurged = null; semIndex = null; semPrefetched = true; for (const k of Object.keys(semBodies)) delete semBodies[k];
+    window.fetch = (u, o) => String(u).includes('/study/sem/') ? Promise.reject(new Error('offline')) : was(u, o);
+    try {
+      setMode('study'); await wait(900); ok(!study.days[today()].m, 'no requirement without the lessons'); for (const i of studySlots(study.days[today()])) studyGo('done:' + i); ok(studyDayDone(today()), 'the day counts');
+    } finally { window.fetch = was; semPrefetched = false; semIndex = keep; for (const k of Object.keys(semBodies)) delete semBodies[k]; }
+  });
+
+  // ============ seminary notes on the passages ============
+  t('every passage note sits on a real lesson passage, reads as written, and every reference in it is real', async () => {
+    const idx = await getJson('sem/notes/index.json'); const books = Object.keys(idx); ok(books.length >= 2, 'books with notes: ' + books.join()); let n = 0, refs = 0;
+    for (const code of books) {
+      const notes = await getJson('sem/notes/' + code + '.json'); eq(Object.keys(notes).sort().join(), Object.keys(idx[code]).sort().join(), code + ' index matches the file:');
+      for (const [key, blocks] of Object.entries(notes)) {
+        const [ch, v1] = key.split(':').map(Number); ok(STUDY_BY_ID.has(code + ':' + ch + ':' + v1), code + ' ' + key + ' is a lesson of the plan'); n++;
+        const text = blocks.join(' '); ok(text.split(/\s+/).length >= 100, code + ' ' + key + ' has substance'); ok(!/[–—]/.test(text), code + ' ' + key + ' has a dash'); ok(!/\b(?:BCE|CE)\b/.test(text), 'BC and AD');
+        SEM_REF_RE.lastIndex = 0; let m; while ((m = SEM_REF_RE.exec(text))) {
+          const r = m[2] + ' ' + m[3] + (m[4] ? ':' + m[4] + (m[5] ? '-' + m[5] : '') : ''), p = readerParseRef(r); ok(p, code + ' ' + key + ': ' + r); refs++;
+          if (!BSB[p.code]) BSB[p.code] = await (await fetch('/study/bsb/' + p.code + '.json')).json();
+          const chap = BSB[p.code][p.ch - 1]; ok(chap, r + ' chapter'); if (p.v1) ok(chap[p.v1 - 1] && chap[p.v2 - 1], r + ' verses');
+        }
+      }
+    }
+    ok(n >= 70, 'notes: ' + n); ok(refs >= n, 'references: ' + refs);
+  });
+
+  t('the lesson shows the passage\'s seminary notes, its minutes include them, and a reference in them opens the verse and Back returns to the same place', async () => {
+    reset(); await indexReady(); await semEnsureNotesIndex(); study.days[ago(1)] = { a: ['GEN:4:1', 'MAT:4:18', null], r: [5, 5, 0], n: '' };
+    const item = STUDY_BY_ID.get('GEN:4:16'); ok(item, 'the next lesson');
+    ok(semNoteMin(item) >= 1, 'it has notes: ' + semNoteMin(item));
+    readerOpen({ code: item.code, name: item.name, ch: item.ch, v1: item.v1, v2: item.v2, tab: 'lesson', lesson: item }); await wait(1200);
+    const head = [...document.querySelectorAll('#rd-inner .rd-h')].map(x => x.textContent); ok(head.includes('Seminary notes'), 'the notes are in the lesson: ' + head.join(' | '));
+    ok(document.querySelectorAll('#rd-inner .rd-notes .sm-sub').length >= 2, 'with their headings'); ok(document.querySelectorAll('#rd-inner .rd-notes .rd-c').length >= 3, 'and paragraphs');
+    const link = $q('#rd-inner .rd-notes .sm-ref'); ok(link, 'a reference in the notes'); const want = readerParseRef(link.dataset.sm.slice(4));
+    const sc = $q('#rd-scroll'); sc.scrollTo({ top: sc.scrollHeight, behavior: 'instant' }); await wait(100); const at = sc.scrollTop;
+    link.click(); await wait(900); ok($q('#rd-title').textContent.startsWith(want.name + ' ' + want.ch), 'the verse: ' + $q('#rd-title').textContent);
+    $q('#rd-back').click(); await wait(600); ok(!$q('#reader').hidden, 'still reading'); ok($q('#rd-title').textContent.startsWith(item.name + ' ' + item.ch), 'back in the lesson: ' + $q('#rd-title').textContent);
+    ok([...document.querySelectorAll('#rd-inner .rd-h')].some(x => x.textContent === 'Seminary notes'), 'with its notes'); ok(Math.abs(sc.scrollTop - at) < 4, 'at the same place: ' + sc.scrollTop + ' vs ' + at);
+    $q('#rd-back').click(); await wait(100); ok($q('#reader').hidden, 'and then it closes');
+  });
+
+  t('a passage without notes simply has none, and nothing breaks', async () => {
+    reset(); await indexReady(); await semEnsureNotesIndex(); const item = STUDY_BY_ID.get('GEN:1:1'); eq(semNoteMin(item), 0, 'no notes:');
+    readerOpen({ code: item.code, name: item.name, ch: item.ch, v1: item.v1, v2: item.v2, tab: 'lesson', lesson: item }); await wait(900);
+    ok(![...document.querySelectorAll('#rd-inner .rd-h')].some(x => x.textContent === 'Seminary notes'), 'no section'); ok($q('#rd-inner .rd-text'), 'the passage is there'); readerClose();
   });
 
   t('the Bible lesson card offers the note for a new book, on its first lesson only, and the note opens', async () => {
@@ -287,12 +390,12 @@
 
   // ============ fetching and keeping ============
   t('the files are kept under their own revision, so a phone never shows an old library, and the Bible text cache is not touched', async () => {
-    eq(SEM_REV, 2, 'revision:'); eq(SEM_CACHE, 'sw-sem-v2', 'cache:'); ok(SEM_CACHE !== STUDY_CACHE, 'apart from the Bible and Henry');
+    eq(SEM_REV, 3, 'revision:'); eq(SEM_CACHE, 'sw-sem-v3', 'cache:'); ok(SEM_CACHE !== STUDY_CACHE, 'apart from the Bible and Henry');
     await caches.delete(SEM_CACHE); semPurged = null; const was = window.fetch, urls = []; window.fetch = (u, o) => { urls.push(String(u)); return was(u, o); };
     try {
-      await semFetchJson('index.json'); ok(urls.some(u => /\/study\/sem\/index\.json\?r=2$/.test(u)), 'the fetch carries the revision: ' + urls.join(' '));
+      await semFetchJson('index.json'); ok(urls.some(u => /\/study\/sem\/index\.json\?r=3$/.test(u)), 'the fetch carries the revision: ' + urls.join(' '));
       urls.length = 0; await semFetchJson('index.json'); eq(urls.length, 0, 'the second time nothing is fetched:');
-      await (await caches.open('sw-sem-v1')).put('/old', new Response('x')); semPurged = null; await semFetchJson('index.json'); ok(!(await caches.keys()).includes('sw-sem-v1'), 'an older revision is deleted');
+      await (await caches.open('sw-sem-v2')).put('/old', new Response('x')); semPurged = null; await semFetchJson('index.json'); ok(!(await caches.keys()).includes('sw-sem-v2'), 'an older revision is deleted');
       ok((await caches.keys()).includes(SEM_CACHE), 'and this one is kept');
     } finally { window.fetch = was; }
   });
@@ -369,7 +472,7 @@
   const feed = () => [...document.querySelectorAll('#ln-inner .ln-card')];
   async function scrollPast(el) {
     const sc = $q('#ln-scroll'), head = sc.querySelector('.ln-head');
-    sc.scrollTo({ top: sc.scrollTop + el.getBoundingClientRect().bottom - head.getBoundingClientRect().bottom + 4, behavior: 'instant' }); await wait(150);
+    sc.scrollTo({ top: sc.scrollTop + el.getBoundingClientRect().bottom - head.getBoundingClientRect().bottom + 4, behavior: 'instant' }); await painted();
   }
 
   t('the neuron card: left behind once, it is not at the top the next time he opens the app', async () => {
@@ -388,7 +491,7 @@
     await learnOpen(); setMode('learn'); await wait(500); const before = feed().map(c => c.dataset.id), sc = $q('#ln-scroll');
     await scrollPast(feed()[0]); await scrollPast(feed()[1]);
     ok(learn.cards[before[0]] && learn.cards[before[1]], 'the two he passed are counted'); ok(!learn.cards[before[2]], 'the one in front of him is not');
-    sc.scrollTo({ top: 0, behavior: 'instant' }); await wait(150); eq(feed()[0].dataset.id, before[0], 'scrolled back up, the first is still there:'); ok(feed()[0].getBoundingClientRect().height > 100, 'and showing');
+    sc.scrollTo({ top: 0, behavior: 'instant' }); await painted(); eq(feed()[0].dataset.id, before[0], 'scrolled back up, the first is still there:'); ok(feed()[0].getBoundingClientRect().height > 100, 'and showing');
     eq(feed().slice(0, 3).map(c => c.dataset.id).join(), before.slice(0, 3).join(), 'in the same order');
   });
 
@@ -396,16 +499,16 @@
     await learnOpen(); setMode('learn'); await wait(500); const cards = feed(), sc = $q('#ln-scroll');
     const ps = [...cards[0].querySelectorAll('.ln-p')], anchor = ps[ps.length - 1]; for (let i = 0; i < 60; i++) anchor.after(ps[i % ps.length].cloneNode(true));
     ok(cards[0].getBoundingClientRect().height > sc.clientHeight * 1.5, 'taller than the screen: ' + Math.round(cards[0].getBoundingClientRect().height) + ' vs ' + sc.clientHeight);
-    sc.scrollTo({ top: Math.round(cards[0].getBoundingClientRect().height / 2), behavior: 'instant' }); await wait(150); ok(!learn.cards[cards[0].dataset.id], 'half way down it, still new');
+    sc.scrollTo({ top: Math.round(cards[0].getBoundingClientRect().height / 2), behavior: 'instant' }); await painted(); ok(!learn.cards[cards[0].dataset.id], 'half way down it, still new');
     await scrollPast(cards[3]); for (let i = 0; i < 4; i++) ok(learn.cards[cards[i].dataset.id], 'passed number ' + (i + 1)); ok(!learn.cards[cards[4].dataset.id], 'not the fifth');
   });
 
   t('coming back to Learn after scrolling far counts nothing he has not seen: the new feed starts at the top without gliding through it', async () => {
     await learnOpen(); setMode('learn'); await wait(500); await scrollPast(feed()[3]); const counted = Object.keys(learn.cards).length; ok(counted >= 4, 'passed four: ' + counted);
-    setMode('daily'); await wait(100); setMode('learn'); await wait(1200);
+    setMode('daily'); await wait(100); setMode('learn'); await wait(1200); await painted();
     eq(Object.keys(learn.cards).length, counted, 'coming back marks nothing:'); const first = feed().slice(0, 3).map(c => c.dataset.id); ok(first.every(id => !learn.cards[id]), 'the first three of the new feed are still new');
     await scrollPast(feed()[2]); const more = Object.keys(learn.cards).length;
-    learnGo({ dataset: { ln: 'filter', v: 'all' }, closest: () => null }); await wait(1200); eq(Object.keys(learn.cards).length, more, 'nor does changing the filter:');
+    learnGo({ dataset: { ln: 'filter', v: 'all' }, closest: () => null }); await wait(1200); await painted(); eq(Object.keys(learn.cards).length, more, 'nor does changing the filter:');
     eq($q('#ln-scroll').scrollTop, 0, 'and it is at the top');
   });
 
