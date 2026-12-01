@@ -21,19 +21,19 @@ Watch the promise. God speaks it to Abraham in chapter 12, repeats it to Isaac a
 # Exodus
 @id book-exo
 @ref EXO 3:13-15; EXO 12:12-13; EXO 20:1-3
+@q Which part of Exodus do you already know, and which part have you never read?
 
-Exodus, the second book, has forty chapters. The English title is the Greek word for "departure," and it names the event at the center of the Old Testament, the rescue of Israel from slavery in Egypt. The Hebrew title, Shemot, means "Names," from its opening words listing the sons of Jacob who came down to Egypt.
+Exodus is the second book of the Bible and has forty chapters. The English title is a Greek word meaning "departure," and it names the event at the center of the Old Testament, the rescue of Israel from slavery in Egypt. The Hebrew title, Shemot, means "Names," because the book begins, "These are the names of the sons of Israel who went to Egypt with Jacob." Both titles point at something true about the book, that it is about a people being brought out and also about a people being named and known by God.
 
-By tradition Moses is the author, and the book itself says he wrote down some of what happened (Exodus 24:4). The date of the exodus is debated. The early view puts it about 1446 BC, based on 1 Kings 6:1, and the later one about 1260 BC, based on the Egyptian city Rameses mentioned in Exodus 1:11.
+By tradition Moses is the author, and the book says that he wrote down at least some of what happened: "Moses wrote down all the words of the LORD" (Exodus 24:4). The date of the exodus is much discussed. One view puts it about 1446 BC, counting back from 1 Kings 6:1, which says that Solomon began to build the temple in the four hundred and eightieth year after Israel left Egypt. Another view puts it around 1260 BC, because Exodus 1:11 says the Israelites built the store city of Rameses, and the great pharaoh Ramesses II ruled in the thirteenth century. No Egyptian record of the exodus survives, which is one reason the question stays open.
 
-## How it is arranged
-- Chapters 1 to 15: slavery, the call of Moses at the burning bush, the ten plagues, the first Passover and the crossing of the sea.
-- Chapters 15 to 18: the first weeks in the wilderness, with bitter water, manna and quail, and water from the rock.
-- Chapters 19 to 24: the covenant at Sinai, with the Ten Commandments and the laws that follow.
-- Chapters 25 to 40: the tabernacle, the golden calf and its aftermath, and the glory of the LORD filling the tent.
+## The shape of the book
+The first fifteen chapters tell the story of slavery and rescue: the call of Moses at the burning bush, the ten plagues, the first Passover, and the crossing of the sea. Chapters 15 to 18 follow the people through their first weeks in the wilderness, where there is bitter water, then manna and quail, then water from a rock. Chapters 19 to 24 bring them to Mount Sinai, where God makes a covenant with them and gives the Ten Commandments and the laws that go with them. The last sixteen chapters are about the tabernacle, the portable tent where God will live among them. In the middle of that section the people make a golden calf, and Moses has to plead for them, and in the end the glory of the LORD fills the tent.
 
 ## What to look for
-The book is about redemption and presence. God saves first and then gives the law, and he saves in order to live among his people. The name he reveals at the bush, "I AM WHO I AM," is the name the rest of the Bible keeps returning to. Look for the Passover lamb, the mediator who goes up the mountain, the bread from heaven and the tent of meeting. The New Testament reads every one of them as pointing to Jesus.
+The main themes are rescue and presence. God saves first and gives the law afterward, and he saves in order to live among his people. When Moses asks God his name, the answer is, "I AM WHO I AM," and God adds, "This is My name forever" (Exodus 3:14-15). In most English Bibles that name appears as "the LORD," in capital letters. It is the name the rest of the Bible keeps coming back to.
+
+The New Testament reads many pieces of Exodus as pointing to Jesus. Paul says, "Christ, our Passover lamb, has been sacrificed" (1 Corinthians 5:7). John writes that the Word "made His dwelling among us" (John 1:14), and the Greek verb there means "pitched his tent," the same picture as the tabernacle. And Jesus calls himself the bread that came down from heaven, as the manna had come down in the wilderness. Look for the Passover lamb, the mediator who goes up the mountain, the bread from heaven and the tent of meeting, and watch how the New Testament picks each one up.
 
 # Leviticus
 @id book-lev
