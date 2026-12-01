@@ -72,7 +72,7 @@
     for (const [id, ci, title, mins, cf] of idx.lessons) {
       ok(/^[a-z0-9-]{3,40}$/.test(id), id + ' is a well formed id');
       ok(idx.courses[ci], id + ' belongs to a course'); ok(title.length >= 2 && title.length <= 60, id + ' title');
-      ok(Number.isInteger(mins) && mins >= 2 && mins <= 6, id + ' minutes: ' + mins); ok([0, 1, 2].includes(cf), id + ' label');
+      ok(Number.isInteger(mins) && mins >= 2 && mins <= 8, id + ' minutes: ' + mins); ok([0, 1, 2].includes(cf), id + ' label');
       const B = bodies[idx.courses[ci][0]]; ok(B, 'the file for ' + idx.courses[ci][0] + ' is there');
       const D = B[id]; ok(D && Array.isArray(D.b) && D.b.length >= 2 && D.b.every(x => typeof x === 'string' && x.length > 0), id + ' has a body');
       ok(Array.isArray(D.r) && typeof D.q === 'string', id + ' key passages and question');
@@ -81,12 +81,12 @@
     for (const [cid, B] of Object.entries(bodies)) if (B) for (const id of Object.keys(B)) ok(seen.has(id), id + ' is in the index (nothing hidden in a file)');
   });
 
-  t('every lesson is a real piece of writing: 130 to 560 words, whole sentences, American spelling, BC and AD, no dashes, no markup', async () => {
+  t('every lesson is a real piece of writing: 130 to 1000 words, whole sentences, American spelling, BC and AD, no dashes, no markup', async () => {
     const bodies = await loadBodies(), BR = /\b(?:colour|honour|favour|behaviour|neighbour|labour|flavour|humour|centre|metre|theatre|fibre|organise|recognise|realise|emphasise|programme|defence|offence|licence|practise|grey|towards|whilst|amongst|learnt|judgement|holiday|saviour)\b/i;
     let n = 0;
     for (const [cid, B] of Object.entries(bodies)) for (const [id, D] of Object.entries(B || {})) {
       const text = D.b.join(' '), w = text.split(/\s+/).length; n++;
-      ok(w >= 130 && w <= 650, id + ' words: ' + w);
+      ok(w >= 130 && w <= 1100, id + ' words: ' + w);
       ok(!/\b(?:BCE|CE)\b/.test(text), id + ' uses BCE/CE'); ok(!BR.test(text.replace(/burnt offerings?/gi, '').replace(/\bTyre\b/g, '')), id + ' British spelling: ' + (BR.exec(text) || [])[0]);
       ok(!/[–—]/.test(text + D.q), id + ' has a dash'); ok(!/\*\*|`|\]\(/.test(text), id + ' has markup');
       for (const b of D.b) if (!b.startsWith('## ') && !b.startsWith('- ')) ok(/[.?!"”:]$/.test(b.trim()), id + ' paragraph ends mid-sentence: ...' + b.slice(-30));
@@ -390,12 +390,12 @@
 
   // ============ fetching and keeping ============
   t('the files are kept under their own revision, so a phone never shows an old library, and the Bible text cache is not touched', async () => {
-    eq(SEM_REV, 4, 'revision:'); eq(SEM_CACHE, 'sw-sem-v4', 'cache:'); ok(SEM_CACHE !== STUDY_CACHE, 'apart from the Bible and Henry');
+    eq(SEM_REV, 5, 'revision:'); eq(SEM_CACHE, 'sw-sem-v5', 'cache:'); ok(SEM_CACHE !== STUDY_CACHE, 'apart from the Bible and Henry');
     await caches.delete(SEM_CACHE); semPurged = null; const was = window.fetch, urls = []; window.fetch = (u, o) => { urls.push(String(u)); return was(u, o); };
     try {
-      await semFetchJson('index.json'); ok(urls.some(u => /\/study\/sem\/index\.json\?r=4$/.test(u)), 'the fetch carries the revision: ' + urls.join(' '));
+      await semFetchJson('index.json'); ok(urls.some(u => /\/study\/sem\/index\.json\?r=5$/.test(u)), 'the fetch carries the revision: ' + urls.join(' '));
       urls.length = 0; await semFetchJson('index.json'); eq(urls.length, 0, 'the second time nothing is fetched:');
-      await (await caches.open('sw-sem-v3')).put('/old', new Response('x')); semPurged = null; await semFetchJson('index.json'); ok(!(await caches.keys()).includes('sw-sem-v3'), 'an older revision is deleted');
+      await (await caches.open('sw-sem-v4')).put('/old', new Response('x')); semPurged = null; await semFetchJson('index.json'); ok(!(await caches.keys()).includes('sw-sem-v4'), 'an older revision is deleted');
       ok((await caches.keys()).includes(SEM_CACHE), 'and this one is kept');
     } finally { window.fetch = was; }
   });

@@ -11,7 +11,10 @@ Sources: scripts/notes-src/*.md, written by hand.
     ## Where we are               short headings, then prose; "- " lines make a list
     Paragraph...
 
-Checks, each fatal: the passage is one the plan really has; 110 to 450 words; American spelling; BC and AD; no em or en dashes; no markup;
+A note is study notes, not a retelling: the text's own language, manuscript differences, background with its source, how it has been read and by
+whom, and the arguments on each side. Check every outside claim against a source before writing it.
+
+Checks, each fatal: the passage is one the plan really has; 110 to 1100 words; American spelling; BC and AD; no em or en dashes; no markup;
 every Bible reference is a real verse. Quotations of four words or more that are not word for word in the Bible text are listed.
 A passage whose note shipped may not disappear (unless run with --allow-drop). Output: study/sem/notes/<BOOK>.json
 {"chapter:first": [blocks]} and study/sem/notes/index.json {book: {"chapter:first": minutes}}. These are fetched like the Seminary lessons,
@@ -88,8 +91,8 @@ def lint(code, N):
     if (N['v1'], N['v2']) not in plan(code, N['ch']):
         bad.append('not a passage of the plan: %s %d has %s' % (code, N['ch'], ', '.join('%d-%d' % p for p in plan(code, N['ch'])) or 'nothing'))
     words = sum(len(b.split()) for b in N['blocks'] if not b.startswith('## '))
-    if not 110 <= words <= 450:
-        bad.append('%d words (110 to 450)' % words)
+    if not 110 <= words <= 1100:
+        bad.append('%d words (110 to 1100)' % words)
     for b in N['blocks']:
         if not b.startswith(('## ', '- ')) and not b.rstrip().endswith(('.', '?', '!', '"', ':')):
             bad.append('paragraph does not end a sentence: ...%s' % b[-30:])

@@ -19,7 +19,7 @@ One file holds lessons for ONE course. Header lines first, then lessons:
     ## A short heading                  (book introductions and long lessons only)
     - a list item                       (consecutive lines make one list)
 
-Checks, each fatal: ids unique and well formed; length (130 to 560 words); every paragraph a whole sentence or more; American spelling;
+Checks, each fatal: ids unique and well formed; length (130 to 1000 words); every paragraph a whole sentence or more; American spelling;
 BC and AD (never BCE or CE); no em or en dashes; and EVERY Bible reference, in the text and in @ref, must exist in the Berean Standard Bible
 text in study/bsb (a chapter or verse that is not there stops the build). A lesson id that was shipped before may not disappear (a retitled
 lesson would lose his mark), unless this is run with --allow-drop. Quotation marks around six words or more that are NOT in the Bible text
@@ -226,7 +226,7 @@ def lint(L, course):
         body_words += words(b)
         if words(b) < 12 and not b.endswith((':', '.', '?', '!')): bad.append('short paragraph: %s' % b[:40])
         if not b.rstrip().endswith(('.', '?', '!', '"', '”', ':')): bad.append('paragraph does not end a sentence: ...%s' % b[-30:])
-    if not 130 <= body_words <= 560: bad.append('%d words (130 to 560)' % body_words)
+    if not 130 <= body_words <= 1000: bad.append('%d words (130 to 1000)' % body_words)
     if not any(not b.startswith(('## ', '- ')) for b in L['blocks']): bad.append('no prose paragraph')
     text = ' '.join([t, L['q']] + L['blocks'])
     if re.search(r'\b(?:BCE|CE|B\.C\.E\.|C\.E\.)\b', text): bad.append('BCE/CE: write BC and AD')

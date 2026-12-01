@@ -3,15 +3,38 @@
 # Four portraits of one life
 @ref LUK 1:1-4; JHN 20:30-31; MRK 1:1
 @conf scholars
-@q Which of the four Gospels have you read the least, and what do you expect to find in it?
+@q Read Mark 6:3-5 beside Matthew 13:55-58. What changes, and what explanation do you find most honest?
 
-The New Testament opens with four accounts of Jesus. The word gospel means "good news," and each of the four tells the same story of a ministry, a death and a resurrection, from a distinct angle. They are not four rival versions, and they are not carbon copies. Think of four portraits of one face, painted by four artists who each noticed different things.
+## The problem
+Matthew, Mark and Luke can be set in parallel columns (hence "Synoptic," seen together). They often share order and exact wording, and then differ. Any account of their origin has to explain both. This is the Synoptic Problem.
 
-Matthew, Mark and Luke are called the Synoptic Gospels, from a Greek word meaning "seen together," because they can be laid side by side and they share much of their material, often in the same order and wording. Most scholars think Mark was written first, and that Matthew and Luke each used it, along with a collection of sayings and material of their own. John is different. It has its own events, such as the wedding at Cana and the raising of Lazarus, and long conversations about who Jesus is.
+## Ancient testimony
+- Luke says many had written before him, and that he investigated what eyewitnesses handed down (Luke 1:1-4).
+- Papias, early second century, passes on from "the Elder" that Mark was Peter's interpreter and wrote accurately, though not in order, what he remembered. He also says Matthew arranged sayings in the Hebrew dialect.
+- Irenaeus argued that there must be four Gospels, as there are four winds.
+- Augustine held that they were written in the order Matthew, Mark, Luke, John, with Mark following Matthew.
 
-Each has a flavor. Matthew writes for readers who knew the Hebrew Scriptures, and shows Jesus as the Messiah and the new Moses. Mark, short and fast, shows the Son of God who serves and suffers. Luke, a careful researcher, shows Jesus as the Savior of outsiders and the poor. John, who gives his purpose in plain words, writes "so that you may believe that Jesus is the Christ, the Son of God" (John 20:31).
+## Why most scholars put Mark first
+Where the same story differs, Mark often has the rougher or more startling form.
+- Mark 6:5 says Jesus could not do any miracle in Nazareth. Matthew 13:58 says he did not do many.
+- Mark 10:18 has "Why do you call Me good?" Matthew 19:17 has "Why do you ask Me about what is good?"
+- Mark 6:3 calls him the carpenter, the son of Mary. Matthew 13:55 has the carpenter's son.
 
-Scholars call the Gospels a kind of ancient biography. They were not written as neutral reports. Their authors wanted readers to believe, and the church has always held that this makes them more trustworthy and not less, since the people who knew Jesus best were the ones convinced that the world should know him. Reading all four gives a fuller picture than any one of them.
+A later writer smoothing a hard line is easier to imagine than one creating it. Most of Mark also reappears in Matthew, and it is hard to see why Mark would cut so much from a fuller Gospel while lengthening the stories he kept.
+
+## The main theories
+- Two sources: Matthew and Luke used Mark, plus a lost collection of sayings called Q, which would explain what they share that Mark lacks. This is the majority view.
+- Farrer: Mark first, then Matthew, and Luke used both. No Q is needed. It has been gaining ground.
+- Griesbach: Matthew first, Luke second, and Mark combined and shortened them.
+- Augustinian: Matthew, then Mark, then Luke, each knowing the one before.
+
+No copy of Q has ever been found. It is an inference.
+
+## John
+John has Cana, Nicodemus, Lazarus and long discourses. He puts the clearing of the temple early (John 2:13-15) where Mark puts it in the final week (Mark 11:15). Some think there were two clearings; others that John moved the event to state his theme at the start. On the day of the cross, Mark says the third hour (Mark 15:25), while John has Pilate still presenting Jesus about the sixth (John 19:14). Explanations include a different way of counting hours and rough timekeeping.
+
+## Why it matters
+The church could have merged the four. Tatian tried, in a single harmony called the Diatessaron, and it was long used in Syria. The church kept four. The differences are therefore part of what was received, and reading each Gospel on its own terms (what it stresses, what it leaves out, where it places a story) is the beginning of redaction criticism. Questions of date and dependence do not by themselves settle whether the accounts are true. They are about how the testimony reached us. John states his own aim openly: these things are written so that you may believe (John 20:31).
 
 # The birth stories
 @ref MAT 1:18-25; LUK 2:1-20; MAT 2:1-12

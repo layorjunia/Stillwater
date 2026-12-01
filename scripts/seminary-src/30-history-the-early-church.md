@@ -3,14 +3,37 @@
 # The church in the first century
 @ref ACT 28:30-31; 1PE 4:12-16; REV 1:9
 @conf scholars
+@q Pliny found people who had pledged not to steal or deceive and who sang to Christ. What would an unfriendly outsider record about a church today?
 
-The first generation of the church is the best documented, because Luke tells the story in Acts and the apostles wrote the letters that fill the rest of the New Testament. By the time Paul reaches Rome around AD 60, congregations of Jews and Gentiles had been planted across the eastern Mediterranean, in cities such as Antioch, Ephesus, Corinth and Philippi, and Christianity was already known to the authorities in Rome as a movement distinct from Judaism.
+## What outsiders wrote
+Acts and the letters are the main sources, but four non-Christians also notice the movement.
+- Suetonius says Claudius expelled Jews from Rome (about AD 49) for disturbances stirred up by "Chrestus." Most historians hear a quarrel over Christ. Compare Acts 18:2.
+- Josephus reports that the high priest Ananus had James, "the brother of Jesus, who was called Christ," stoned (about AD 62).
+- Tacitus says Nero blamed the great fire of AD 64 on the Christians, and that Christ had been executed under Tiberius by Pontius Pilate.
+- Pliny, a governor writing to Trajan about AD 112, found that Christians met before daylight and sang to Christ "as to a god."
 
-The Roman historian Tacitus records the first state action. In AD 64 a great fire destroyed much of Rome, and Nero, who was rumored to have started it, blamed the Christians. Tacitus says they were arrested in large numbers, and some were torn by dogs or burned as torches at night. Early tradition holds that both Peter and Paul were killed in Rome in the aftermath, though the New Testament does not tell us. Their graves were honored from very early on.
+Tacitus calls them hated for their abominations. His contempt is why he matters: no Christian wrote that line.
 
-In AD 70 the Romans crushed the Jewish revolt, and the temple in Jerusalem was burned. This was an enormous event for the young church. Jesus had foretold that not one stone of the temple would be left on another (Mark 13:2), and Christians took the destruction as a sign that the old system of sacrifice had given way to the new. The church in Jerusalem, according to a tradition recorded by Eusebius, had left the city for Pella before the siege.
+## From Jewish movement to church
+The first believers were Jews who still met in the temple courts (Acts 2:46). The pressing question was what Gentiles had to become, argued out in Acts 15 and Galatians 2.
 
-By the end of the century the apostles had mostly died. John, according to tradition, lived the longest, in Ephesus, and wrote his Gospel, letters and Revelation late in life. Christians now spread through the empire as a community with no temples, images or priests of the kind the Romans knew. They met in homes. They refused to sacrifice to the emperor. And as they grew, they came to be seen as a danger, and sometimes as an enemy, by the world around them.
+How did church and synagogue separate? An older account saw a clean break, tied to a synagogue curse on heretics said to have been fixed at Yavneh under Gamaliel II after the war. Many historians now see a slow, uneven parting that ran well into the second century, and dispute whom the curse first targeted.
+
+In AD 70 Rome destroyed the temple. Jesus had foretold it (Mark 13:2). Eusebius says the Jerusalem believers, warned by revelation, left for Pella before the end. Some historians doubt the story.
+
+## Who led
+- In Acts the same men are called elders and overseers (Acts 20:17, 28). Philippians 1:1 names overseers and deacons.
+- The Didache says to appoint bishops and deacons, alongside traveling prophets and teachers.
+- 1 Clement, from Rome to Corinth about AD 96, says the apostles appointed bishops and deacons, and rebukes Corinth for removing good men.
+- Ignatius, about AD 110, has one bishop above presbyters and deacons, and says nothing connected with the church should be done without the bishop.
+
+Catholics and Orthodox see here apostolic succession unfolding. Presbyterians point to the earlier equivalence of elder and overseer. Congregational churches point to the local assembly's part. All agree there was development within a century. The argument is over whether it was meant to bind.
+
+## Persecution
+It was mostly local and irregular, driven by neighbors and governors. 1 Peter 4:16 speaks of suffering as a Christian. Domitian (AD 81-96) is traditionally the second imperial persecutor and the background to Revelation, but evidence for an empire-wide campaign under him is thin.
+
+## How the apostles ended
+1 Clement says Peter suffered martyrdom, and that Paul, having reached the limit of the west, died under the rulers. That may mean Spain, which Paul hoped to visit (Romans 15:24). Acts stops with him under house arrest and still preaching (Acts 28:30-31), and never says how he died.
 
 # Why Christians were persecuted
 @ref 1PE 2:12; REV 2:10; ACT 17:6-7
