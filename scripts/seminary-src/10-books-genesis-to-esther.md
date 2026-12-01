@@ -38,37 +38,46 @@ The New Testament reads many pieces of Exodus as pointing to Jesus. Paul says, "
 # Leviticus
 @id book-lev
 @ref LEV 16:29-30; LEV 19:1-2; LEV 19:18
+@conf scholars
 
-Leviticus has twenty-seven chapters, and it is the instruction manual for life with God in the middle of the camp. Its English name comes from the Greek and Latin titles, which refer to the tribe of Levi, whose men served as priests and helpers in the sanctuary. Jews call it Vayikra, "And he called," from the first words.
+Leviticus has twenty-seven chapters, and it reads like a manual for living with a holy God in the middle of the camp. Its English name comes from the Greek and Latin titles, which refer to the tribe of Levi, whose men served as priests and helpers in the sanctuary. Jews call it Vayikra, "And He called," from its first words: "Then the LORD called to Moses and spoke to him from the Tent of Meeting." The book is set at the foot of Mount Sinai. It comes after the building of the tent of meeting, the portable sanctuary, at the end of Exodus, and before the departure in Numbers, and tradition says that Moses wrote it. Most of it is spoken by God, and the phrase "the LORD spoke to Moses" comes up again and again.
 
-The book is set at Sinai, at the foot of the mountain, between the building of the tabernacle at the end of Exodus and the departure at the beginning of Numbers. Tradition assigns it to Moses. Most of it is spoken by God directly, and the phrase "the LORD spoke to Moses" comes up over and over.
+## Offerings and priests
+The book begins with offerings, in chapters 1 to 7: the burnt offering, which is burned completely on the altar, the grain offering, the peace offering, which is shared in a meal, and the sin offering and the guilt offering, which deal with wrongdoing. The sacrifices show that a person cannot simply walk into the presence of God. Chapters 8 to 10 tell how Aaron and his sons are made priests, and then a terrible event follows. Aaron's sons Nadab and Abihu offer "unauthorized fire," and "fire came out from the presence of the LORD and consumed them." Moses explains, "To those who come near Me I will show My holiness." Aaron "remained silent."
 
-## How it is arranged
-- Chapters 1 to 7: the five main offerings (the burnt offering, grain offering, peace offering, sin offering and guilt offering) and how priests handle them.
-- Chapters 8 to 10: the ordination of Aaron and his sons, and the death of two priests who offered unauthorized fire.
-- Chapters 11 to 15: what is clean and unclean, including food, childbirth, skin disease and bodily discharges.
-- Chapter 16: the Day of Atonement.
-- Chapters 17 to 27: the call to holiness in daily life, including love for neighbor, festivals, the Sabbath year and the year of Jubilee.
+## Clean and unclean
+Chapters 11 to 15 sort things into clean and unclean: animals that may be eaten, childbirth, skin diseases, and bodily discharges. These rules are not mainly about hygiene, and being unclean was not the same as being sinful. They are about what a person must set right before he can come into God's presence, and they taught Israel that life and death are not things to be taken lightly. Christians have long distinguished between the moral laws of Leviticus, which still bind, and the ceremonial laws, which Christ fulfilled. The sixteenth-century Reformers and Thomas Aquinas before them drew that line, and the New Testament speaks to it in Mark 7 and Acts 10.
 
-## What to look for
-Two ideas hold the book together: God is holy, and sin is costly. Sacrifices let a sinner come near without being consumed, and they teach that forgiveness takes a life. Hebrews explains that these were shadows, and that Christ is the final sacrifice and the true high priest. Notice also how much of the book is about ordinary things such as honest scales and care for foreigners. Holiness is not only for priests.
+## The Day of Atonement
+Chapter 16 is the center of the book. Once a year the high priest enters the most holy place of the tent of meeting to make atonement for the nation. "On this day atonement will be made for you to cleanse you, and you will be clean from all your sins before the LORD." He also lays both hands on a live goat, confesses all the sins of Israel over it, and sends it "into the wilderness," so that "The goat will carry on itself all their iniquities." Chapter 17 gives the reason sacrifices work: "the life of the flesh is in the blood, and I have given it to you to make atonement for your souls upon the altar."
+
+## The call to holiness
+The last section, chapters 17 to 27, applies holiness to ordinary life. "Be holy because I, the LORD your God, am holy" (Leviticus 19:2). The rules that follow are concrete. Farmers must leave the edges of their fields for the poor and the foreigner. People must keep honest scales and weights. A foreigner must be treated "as native-born," and "love him as yourself, for you were foreigners in the land of Egypt." In the middle of this comes the line that Jesus called the second great commandment: "love your neighbor as yourself" (Leviticus 19:18). The Sabbath year and the year of Jubilee, every fiftieth year, when debts were canceled and land returned to its family, close the book: "proclaim liberty in the land for all its inhabitants" (Leviticus 25:10).
+
+## Leviticus and Christ
+Two ideas hold the book together: God is holy, and sin is costly. The sacrifices let sinners come near without being destroyed. The letter to the Hebrews says that the law was "only a shadow of the good things to come" (Hebrews 10:1), and that "without the shedding of blood there is no forgiveness" (Hebrews 9:22). In its view, Christ is the final sacrifice and the true high priest. Notice also how much of the book is about ordinary things, such as honest scales and care for the poor. Holiness here is not only for priests.
 
 # Numbers
 @id book-num
 @ref NUM 6:24-26; NUM 14:1-10; NUM 21:4-9
+@conf scholars
 
-Numbers has thirty-six chapters. The English title, from the Greek, refers to the two censuses of Israel's men that open the book and begin its second half. The Hebrew name, Bemidbar, "In the wilderness," is closer to the story, which is about forty years of wandering between Sinai and the edge of the promised land.
+Numbers has thirty-six chapters. Its English title comes from the Greek and refers to the two censuses of Israel's men, one near the start of the book and one in the second half. The Hebrew name, Bemidbar, "In the wilderness," fits the story better. The book is about forty years of wandering between Mount Sinai and the edge of the promised land. Tradition names Moses as the author, and its events fall in the years after the exodus, whether that is dated to about 1446 or to the thirteenth century BC. Some of the stories are told with plain honesty about the failures of Israel and also of Moses and Aaron.
 
-Tradition names Moses as author. Its events fall in the years after the exodus, whether you date that to 1446 or 1260 BC. Some stories are told with plain frankness about the failures of Israel and also of Moses and Aaron.
+## At Sinai
+The book opens at Sinai with a count of the fighting men: "all those counted totaled 603,550" (Numbers 1:46). That number is a puzzle, because it implies a total population of two million or more, and scholars have proposed that the Hebrew word translated "thousand" could mean a clan or military unit. It is still debated. Next come the order of the camp, the work of the Levites and laws about purity. In chapter 6 are the priestly words, "May the LORD bless you and keep you; may the LORD cause His face to shine upon you and be gracious to you; may the LORD lift up His countenance toward you and give you peace." Two tiny silver scrolls with that blessing, from about 600 BC, were found in a tomb near Jerusalem, and they are among the oldest pieces of Bible text that survive.
 
-## How it is arranged
-- Chapters 1 to 10: at Sinai. The census, the order of the camp, the work of the Levites, laws for purity, and the priestly blessing.
-- Chapters 11 to 20: the journey and the rebellions. The spies at Kadesh, the refusal to enter the land, Korah's revolt, and Moses striking the rock.
-- Chapters 21 to 25: the approach to Canaan, including the bronze serpent, Balaam and his donkey, and trouble with Moab.
-- Chapters 26 to 36: the second census, the new generation, Joshua named as successor, and instructions for settling the land.
+## The refusal at Kadesh
+In chapters 11 to 20 the people travel and complain. They grumble about food and water and leadership. At Kadesh, on the edge of Canaan, Moses sends twelve spies into the land. Ten come back afraid: "We cannot go up against the people, for they are stronger than we are!" Only Caleb and Joshua urge the people to trust God. The congregation weeps and says, "If only we had died in the land of Egypt," and talks of choosing a new leader and returning to Egypt. God's answer is that this generation will not enter the land. They will wander for forty years, a year for each of the forty days the spies were gone, until the children are old enough to enter. Then Korah leads a revolt against Moses and Aaron, claiming "everyone in the entire congregation is holy." In chapter 20 Moses and Aaron are told to speak to a rock for water, and Moses strikes it twice, and God tells them that because they did not trust him to show his holiness they will not lead the people into the land.
+
+## The bronze serpent and Balaam
+In chapter 21 the people complain again and venomous snakes bite many of them. God tells Moses to make a bronze snake and put it on a pole, and anyone who looks at it lives. Jesus uses this to describe his own death: "Just as Moses lifted up the snake in the wilderness, so the Son of Man must be lifted up, that everyone who believes in Him may have eternal life" (John 3:14-15). Then the king of Moab hires a seer named Balaam to curse Israel, and each time Balaam opens his mouth, a blessing comes out, even a vision of "A star will come forth from Jacob, and a scepter will arise from Israel" (Numbers 24:17). A plaster inscription found in 1967 at Deir 'Alla in Jordan mentions a seer named Balaam, son of Beor, which is the name the Bible gives him.
+
+## The new generation
+Chapters 26 to 36 count the new generation and prepare for the land. Joshua is named Moses' successor. The daughters of Zelophehad, whose father had no sons, ask for their father's share of the land and are given it, which makes a rule that daughters could inherit in such a case (Numbers 27:1-8). The book ends with instructions about borders and the cities of refuge.
 
 ## What to look for
-The theme is the contrast between God's faithfulness and Israel's unbelief. People grumble about food, water and leaders, and at Kadesh they refuse to trust God's promise, so an entire generation dies in the desert. Yet God keeps feeding them and does not cancel the plan. Even Balaam, hired to curse Israel, ends up blessing them. Paul uses the wilderness years as a warning for Christians (1 Corinthians 10), and Jesus uses the bronze serpent as a picture of his own cross.
+The theme is the contrast between God's faithfulness and Israel's unbelief. Even after the rebellion at Kadesh, he keeps feeding them and guiding them, and he does not cancel the promise. Paul uses the wilderness years as a warning for Christians. "These things took place as examples to keep us from craving evil things as they did" (1 Corinthians 10:6), and he lists some of the failures from Numbers.
 
 # Deuteronomy
 @id book-deu
