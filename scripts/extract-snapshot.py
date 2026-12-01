@@ -41,7 +41,7 @@ for key, name in want.items():
     json.dump(data, open(os.path.join(root, name), 'w'), indent=1)
     if key == 'stillwater_v4':
         n = lambda k: len(data.get(k) or [])
-        print('stored data: %d journals, %d days, %d check-ins, %d thought webs, %d grievances, %d deleted, %d mind'
+        print('stored data: %d journals, %d days, %d check-ins, %d thought webs, %d grievances, %d deleted, %d mind, %d letters'
               % (n('journals'), len(data.get('daily') or {}), n('checkins'), n('thoughts'), n('grievances'),
-                 len(data.get('deleted') or {}), n('mind')))
+                 len(data.get('deleted') or {}), n('mind'), n('letters')))
     print('wrote', name)

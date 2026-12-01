@@ -9,3 +9,6 @@ backups
 
 # scratch and test copies — never deployed
 build
+
+# this Mac only: the update button and its note at the top of the folder
+\! *
