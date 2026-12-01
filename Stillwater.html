@@ -2905,24 +2905,42 @@
   .mode-btn { justify-content: center; }
 
   /* ================= LETTERS ================= */
-  #letters-view { --mm-card: rgba(2, 6, 11, 0.8); --mm-edge: rgba(234, 245, 249, 0.22); }
+  #letters-view { --lt-card: rgba(2, 6, 11, 0.8); --lt-edge: rgba(234, 245, 249, 0.2); }
   #lt-inner { gap: 14px; }
-  #lt-text { display: block; min-height: 210px; }
-  #lt-date { color-scheme: dark; margin-top: 10px; display: block; }
-  .lt-chips { display: flex; flex-wrap: wrap; gap: 8px; }
-  .lt-chip { min-height: 42px; padding: 8px 14px; border-radius: 11px; font-size: 14px; font-weight: 650; color: var(--ink);
-             background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.34); }
-  .lt-chip.on { background: #4FC3DC; border-color: #4FC3DC; color: #06182C; }
-  .lt-seal { width: 100%; min-height: 52px; margin-top: 18px; border-radius: 13px; font-size: 16px; font-weight: 750; background: #F4D9A4; color: #06182C; }
-  .lt-arrived { border-color: #F4D9A4; }
-  .lt-open { display: block; width: 100%; min-height: 52px; margin-top: 8px; padding: 10px 14px; border-radius: 13px; font-size: 16px; font-weight: 750; background: #F4D9A4; color: #06182C; }
-  .lt-row { display: flex; align-items: center; gap: 12px; border-top: 1px solid var(--mm-edge); }
-  .lt-row .lt-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; padding: 11px 0; text-align: left; color: var(--ink); }
+  #lt-top, #lt-lists { display: flex; flex-direction: column; gap: 10px; }
+  #lt-top:empty, #lt-lists:empty { display: none; }
+  .lt-hd { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .lt-seal { flex: none; min-height: 44px; padding: 0 28px; border-radius: 22px; font-size: 16px; font-weight: 750; background: #F4D9A4; color: #06182C; }
+  .lt-seal:active { transform: scale(0.96); }
+  .lt-compose { display: flex; flex-direction: column; gap: 8px; }
+  .lt-when { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 2px; padding: 3px; border-radius: 14px; background: var(--lt-card); border: 1px solid var(--lt-edge); }
+  .lt-seg { min-height: 40px; padding: 0 2px; border-radius: 11px; font-size: 13px; font-weight: 650; white-space: nowrap; color: var(--ink); }
+  .lt-seg.on { background: #4FC3DC; color: #06182C; }
+  #lt-date { display: block; width: 100%; min-height: 44px; padding: 8px 14px; border-radius: 14px; color-scheme: dark; color: var(--ink); background: var(--lt-card); border: 1px solid var(--lt-edge); }
+  #lt-date[hidden] { display: none; }
+  #lt-text { display: block; width: 100%; height: min(48vh, 460px); min-height: 200px; resize: none; padding: 18px 20px; border-radius: 18px;
+             background: rgba(255, 255, 255, 0.085); border: 1px solid rgba(234, 245, 249, 0.34); color: #EDE6D6; font-family: Georgia, 'Iowan Old Style', serif; font-size: 17px; line-height: 1.65; }
+  #lt-text:focus { outline: none; border-color: var(--teal-lt); }
+  .lt-arrived { display: flex; align-items: center; gap: 14px; width: 100%; padding: 16px 18px; border-radius: 18px; text-align: left; background: #F4D9A4; color: #06182C; }
+  .lt-arrived span { display: flex; flex-direction: column; gap: 3px; }
+  .lt-arrived b { font-size: 17px; font-weight: 750; }
+  .lt-arrived em { font-style: normal; font-size: 13.5px; font-weight: 600; }
+  .lt-off { width: 100%; min-height: 44px; border-radius: 14px; font-size: 14px; font-weight: 650; color: #FFB8B0; background: var(--lt-card); border: 1px solid rgba(255, 184, 176, 0.6); }
+  .lt-undo { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 8px 0 18px; border-radius: 14px; font-size: 15px; font-weight: 650;
+             color: var(--ink); background: var(--lt-card); border: 1px solid var(--teal); }
+  .lt-keep { flex: none; min-height: 44px; padding: 0 14px; font-size: 15px; font-weight: 750; color: #FFD79A; }
+  .lt-h { margin: 8px 4px 0; font-size: 12px; letter-spacing: 1.4px; text-transform: uppercase; font-weight: 700; color: #BFE6F2; }
+  .lt-list { border-radius: 18px; padding: 0 6px 0 16px; background: var(--lt-card); border: 1px solid var(--lt-edge); }
+  .lt-row { display: flex; align-items: center; gap: 6px; min-height: 60px; }
+  .lt-row + .lt-row { border-top: 1px solid var(--lt-edge); }
+  .lt-row .lt-main { flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; padding: 10px 0; text-align: left; color: var(--ink); }
+  .lt-row .lt-main > span { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .lt-row .lt-env { flex: none; color: #F4D9A4; }
   .lt-row b { font-size: 15px; font-weight: 650; color: var(--ink); }
-  .lt-row em { font-style: normal; font-size: 13.5px; color: #F4D9A4; }
-  .lt-del { flex: none; min-height: 44px; padding: 8px 4px; font-size: 14px; font-weight: 650; color: #FFB8B0; }
-  .lt-when { margin: 4px 0 16px; font-size: 14px; font-weight: 650; color: #F4D9A4; }
-  .lt-body { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 18px; line-height: 1.65; color: #EDE6D6; }
+  .lt-row em { font-style: normal; font-size: 13px; color: #F4D9A4; }
+  .lt-del { flex: none; width: 44px; height: 44px; display: grid; place-items: center; color: #FFB8B0; }
+  .lt-when-written { margin: 4px 0 16px; font-size: 14px; font-weight: 650; color: #F4D9A4; }
+  .lt-body { white-space: pre-wrap; overflow-wrap: anywhere; font-family: Georgia, 'Iowan Old Style', serif; font-size: 18px; line-height: 1.65; color: #EDE6D6; }
 
   /* ================= LEARN ================= */
   #learn-view { --mm-card: rgba(2, 6, 11, 0.82); --mm-edge: rgba(234, 245, 249, 0.22); --mm-sub: #CFEAF3; --ln-good: #9FE49A; --ln-warn: #F4D9A4; --ln-bad: #FFB8B0; }
@@ -3366,7 +3384,7 @@
     /* Deliberately larger fields keep their size — ID + !important outranks
        the floor above, and they are already well over 16px. */
     #journal-title, #journal-title-companion { font-size: 19px !important; }
-    #journal-text, #journal-text-companion, #grievance-text { font-size: 17px !important; }
+    #journal-text, #journal-text-companion, #grievance-text, #lt-text { font-size: 17px !important; }
   }
 </style>
 </head>
@@ -3855,7 +3873,7 @@ const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
 const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
 
 const STORAGE_KEY = 'stillwater_v4';
-const APP_VERSION = "1.23.0";
+const APP_VERSION = "1.24.0";
 const APP_BUILT = "Nov 25";
 const UPDATE_ORIGIN = 'https://stillwater-space.vercel.app';
 
@@ -6642,13 +6660,15 @@ semLoad();
 
 /* ===== LETTERS: notes to his future self, sealed until they arrive =====
    One record each in state.letters: {id, createdAt, updatedAt, at (when it arrives), pick, text, openedAt}. They sit inside
-   every safety layer the journals have. A sealed letter cannot be read before its time, and for a random window the date is
-   never shown. The notification carries one fixed sentence: the words of a letter never leave the page except inside the
-   encrypted cloud copy. */
-const LT_WINDOWS = { '1-3m': [1, 3, '1 to 3 months'], '3-6m': [3, 6, '3 to 6 months'], '9-12m': [9, 12, '9 to 12 months'], '1-3y': [12, 36, '1 to 3 years'] };
-const LT_HOURS = { 10: '10 AM', 19: '7 PM' };
+   every safety layer the journals have. A sealed letter cannot be read before its time, and neither a random day nor the
+   time of day is shown. No pop-ups: a button does its job and offers Undo for a few seconds. The notification carries one
+   fixed sentence: the words of a letter never leave the page except inside the encrypted cloud copy. */
+const LT_WINDOWS = { '1-3m': [1, 3, '1 to 3 months', '1-3 mo'], '3-6m': [3, 6, '3 to 6 months', '3-6 mo'], '9-12m': [9, 12, '9 to 12 months', '9-12 mo'], '1-3y': [12, 36, '1 to 3 years', '1-3 yr'] };
+const LT_FIRST = 10 * 60, LT_LAST = 19 * 60;        // a letter arrives some minute from 10 AM to 7 PM
+const LT_UNDO_MS = 8000;
 const LT_DRAFT_KEY = 'stillwater_wal_letter';
-const lt = { draft: null, signedOut: false, perm: '', booted: false };
+const lt = { draft: null, signedOut: false, perm: '', booted: false, last: null, lastTimer: null };
+const ltGone = new Map();                            // letters just deleted, still undoable: id -> timer
 const ltAll = () => (state.letters = Array.isArray(state.letters) ? state.letters : []);
 const ltFind = (id) => ltAll().find(l => l.id === id) || null;
 const ltArrived = (l, now) => !l.openedAt && l.at <= (now || Date.now());
@@ -6661,18 +6681,29 @@ function ltAddMonths(d, n) {
   const last = new Date(first.getFullYear(), first.getMonth() + 1, 0).getDate();
   return new Date(first.getFullYear(), first.getMonth(), Math.min(d.getDate(), last));
 }
-/** A day picked evenly from the whole window, both ends included, at the chosen hour. */
-function ltRandomAt(pick, hour, now, rand) {
-  const w = LT_WINDOWS[pick], today = now || new Date();
+/** A random minute of that day, from `from` (minutes after midnight) to 7 PM, both ends included. */
+function ltAtTime(y, m, d, rand, from) {
+  const a = from || LT_FIRST, mins = a + Math.min(LT_LAST - a, Math.floor(rand() * (LT_LAST - a + 1)));
+  return new Date(y, m, d, Math.floor(mins / 60), mins % 60, 0, 0).getTime();
+}
+/** A day picked evenly from the whole window, both ends included, then a time on it. */
+function ltRandomAt(pick, now, rand) {
+  const w = LT_WINDOWS[pick], today = now || new Date(), r = rand || Math.random;
   const from = ltAddMonths(today, w[0]), to = ltAddMonths(today, w[1]);
   const span = Math.round((to - from) / 86400000);
-  const step = Math.min(span, Math.floor((rand || Math.random)() * (span + 1)));
-  return new Date(from.getFullYear(), from.getMonth(), from.getDate() + step, hour, 0, 0, 0).getTime();
+  const step = Math.min(span, Math.floor(r() * (span + 1)));
+  return ltAtTime(from.getFullYear(), from.getMonth(), from.getDate() + step, r);
 }
-function ltDateAt(ymd, hour) {
+/** The chosen day at a random time; for today, a time still to come. 0 if that day cannot be had. */
+function ltDateAt(ymd, now, rand) {
   const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(ymd || ''); if (!m) return 0;
-  const d = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]), hour, 0, 0, 0);
-  return d.getMonth() === Number(m[2]) - 1 && d.getDate() === Number(m[3]) ? d.getTime() : 0;
+  const y = Number(m[1]), mo = Number(m[2]) - 1, day = Number(m[3]), today = now || new Date();
+  const d = new Date(y, mo, day);
+  if (d.getMonth() !== mo || d.getDate() !== day) return 0;
+  const sameDay = ltYmd(d) === ltYmd(today);
+  const from = sameDay ? Math.max(LT_FIRST, today.getHours() * 60 + today.getMinutes() + 2) : LT_FIRST;
+  if (from > LT_LAST || (!sameDay && d < today)) return 0;
+  return ltAtTime(y, mo, day, rand || Math.random, from);
 }
 
 /* ---- the letter being written: on disk at every keystroke ---- */
@@ -6682,51 +6713,59 @@ function ltDraft() {
   try { d = JSON.parse(localStorage.getItem(LT_DRAFT_KEY) || 'null'); } catch (e) {}
   d = d && typeof d === 'object' ? d : {};
   lt.draft = { text: typeof d.text === 'string' ? d.text : '', pick: d.pick === 'date' || LT_WINDOWS[d.pick] ? d.pick : '1-3m',
-    date: typeof d.date === 'string' ? d.date : '', hour: LT_HOURS[d.hour] ? Number(d.hour) : 19 };
+    date: typeof d.date === 'string' ? d.date : '' };
   return lt.draft;
 }
 function ltDraftSave() { safeSetItem(LT_DRAFT_KEY, JSON.stringify(ltDraft())); }
 
 /* ---- screens ---- */
-function ltChips(kind, items, on) {
-  return '<div class="lt-chips" role="radiogroup" aria-label="' + kind + '">' + items.map(([v, label]) =>
-    '<button type="button" class="lt-chip' + (String(on) === String(v) ? ' on' : '') + '" role="radio" aria-checked="' + (String(on) === String(v)) + '" data-lt="' + kind + ':' + v + '">' + label + '</button>').join('') + '</div>';
+const LT_ENVELOPE = '<svg class="lt-env" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>';
+const LT_TRASH = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 12.5A1.5 1.5 0 0 0 8.5 21h7a1.5 1.5 0 0 0 1.5-1.5L18 7M9 7V4h6v3"/></svg>';
+/** Built once; after that only the parts that change are redrawn, so typing is never interrupted. */
+function ltBuild(el) {
+  const seg = [...Object.entries(LT_WINDOWS).map(([k, w]) => [k, w[3]]), ['date', 'Date']];
+  el.innerHTML = '<header class="ev-header lt-hd"><h2 class="daily-title">Letters</h2><button type="button" class="lt-seal" data-lt="seal">Seal</button></header>' +
+    '<div id="lt-top"></div>' +
+    '<div class="lt-compose">' +
+    '<div class="lt-when" role="radiogroup" aria-label="Arrives">' + seg.map(([k, label]) => '<button type="button" class="lt-seg" role="radio" data-lt="pick:' + k + '">' + label + '</button>').join('') + '</div>' +
+    '<input type="date" id="lt-date" aria-label="Date it arrives" hidden>' +
+    '<textarea id="lt-text" maxlength="20000" aria-label="Letter to your future self"></textarea>' +
+    '</div><div id="lt-lists"></div>';
 }
 function ltRow(l, line, canOpen) {
-  const head = '<b>Written ' + ltDay(l.createdAt) + '</b><em>' + line + '</em>';
-  return '<div class="lt-row">' + (canOpen ? '<button type="button" class="lt-main" data-lt="open:' + stEsc(l.id) + '">' + head + '</button>' : '<div class="lt-main">' + head + '</div>') +
-    '<button type="button" class="lt-del" data-lt="del:' + stEsc(l.id) + '" aria-label="Delete the letter written ' + ltDay(l.createdAt) + '">Delete</button></div>';
+  if (ltGone.has(l.id)) return '<div class="lt-row gone"><span class="lt-main"><span><b>Deleted</b></span></span><button type="button" class="lt-keep" data-lt="keep:' + stEsc(l.id) + '">Undo</button></div>';
+  const inner = LT_ENVELOPE + '<span><b>' + ltDay(l.createdAt) + '</b><em>' + line + '</em></span>';
+  return '<div class="lt-row">' + (canOpen ? '<button type="button" class="lt-main" data-lt="open:' + stEsc(l.id) + '">' + inner + '</button>' : '<div class="lt-main">' + inner + '</div>') +
+    '<button type="button" class="lt-del" data-lt="del:' + stEsc(l.id) + '" aria-label="Delete the letter written ' + ltDay(l.createdAt) + '">' + LT_TRASH + '</button></div>';
 }
-function lettersHtml() {
-  const now = Date.now(), all = ltAll(), d = ltDraft();
-  const arrived = all.filter(l => ltArrived(l, now)).sort((a, b) => a.at - b.at);
-  // sealed letters are listed by when they were WRITTEN: listing them by arrival would give a random date away
-  const sealed = all.filter(l => !l.openedAt && l.at > now).sort((a, b) => b.createdAt - a.createdAt);
-  const opened = all.filter(l => l.openedAt).sort((a, b) => b.openedAt - a.openedAt);
-  let h = '<header class="ev-header"><h2 class="daily-title">Letters</h2></header>';
-  if (arrived.length) {
-    h += '<section class="mm-card lt-arrived"><h3 class="mm-h">' + (arrived.length === 1 ? 'A message is waiting for you' : arrived.length + ' messages are waiting for you') + '</h3>' +
-      arrived.map(l => '<button type="button" class="lt-open" data-lt="open:' + stEsc(l.id) + '">Open the letter from ' + ltDay(l.createdAt) + '</button>').join('') + '</section>';
-  }
-  if (lt.perm === 'denied') h += '<section class="mm-card lt-off"><h3 class="mm-h">Notifications are off</h3><button type="button" class="mm-small" data-lt="settings">Open Settings</button></section>';
-  h += '<section class="mm-card lt-write"><label class="mm-q" for="lt-text">To your future self</label>' +
-    '<textarea id="lt-text" class="ci-input mm-ta" rows="9" maxlength="20000">' + stEsc(d.text) + '</textarea>' +
-    '<h3 class="mm-h sp">Arrives</h3>' + ltChips('pick', [['date', 'On a date']].concat(Object.entries(LT_WINDOWS).map(([k, w]) => [k, w[2]])), d.pick) +
-    (d.pick === 'date' ? '<input type="date" id="lt-date" class="mm-note" aria-label="Date it arrives" min="' + ltYmd(new Date()) + '" value="' + stEsc(d.date) + '">' : '') +
-    '<h3 class="mm-h sp">At</h3>' + ltChips('hour', Object.entries(LT_HOURS), d.hour) +
-    '<button type="button" class="lt-seal" data-lt="seal">Seal letter</button></section>';
-  if (sealed.length) {
-    h += '<section class="mm-card"><h3 class="mm-h">Sealed</h3>' + sealed.map(l => ltRow(l, l.pick === 'date' || !LT_WINDOWS[l.pick]
-      ? 'Arrives ' + ltDay(l.at) + ', ' + (LT_HOURS[new Date(l.at).getHours()] || '') : 'Arrives ' + LT_WINDOWS[l.pick][2] + ' after writing', false)).join('') + '</section>';
-  }
-  if (opened.length) h += '<section class="mm-card"><h3 class="mm-h">Opened</h3>' + opened.map(l => ltRow(l, 'Opened ' + ltDay(l.openedAt), true)).join('') + '</section>';
+function ltTopHtml() {
+  const arrived = ltAll().filter(l => ltArrived(l)).sort((a, b) => a.at - b.at);
+  let h = arrived.map(l => '<button type="button" class="lt-arrived" data-lt="open:' + stEsc(l.id) + '">' + LT_ENVELOPE + '<span><b>A message is waiting for you</b><em>Written ' + ltDay(l.createdAt) + '</em></span></button>').join('');
+  if (lt.perm === 'denied') h += '<button type="button" class="lt-off" data-lt="settings">Notifications are off. Open Settings</button>';
+  if (lt.last) h += '<div class="lt-undo" role="status"><span>Sealed</span><button type="button" class="lt-keep" data-lt="unseal">Undo</button></div>';
   return h;
 }
-function renderLetters(keepScroll) {
+function ltListsHtml() {
+  const now = Date.now(), all = ltAll();
+  // sealed letters are listed by when they were WRITTEN: listing them by arrival would give a random day away
+  const sealed = all.filter(l => !l.openedAt && l.at > now).sort((a, b) => b.createdAt - a.createdAt);
+  const opened = all.filter(l => l.openedAt).sort((a, b) => b.openedAt - a.openedAt);
+  let h = '';
+  if (sealed.length) h += '<h3 class="lt-h">Sealed</h3><div class="lt-list">' + sealed.map(l => ltRow(l, l.pick === 'date' || !LT_WINDOWS[l.pick]
+    ? 'Arrives ' + ltDay(l.at) : 'Arrives ' + LT_WINDOWS[l.pick][2] + ' after writing', false)).join('') + '</div>';
+  if (opened.length) h += '<h3 class="lt-h">Opened</h3><div class="lt-list">' + opened.map(l => ltRow(l, 'Opened ' + ltDay(l.openedAt), true)).join('') + '</div>';
+  return h;
+}
+function renderLetters(fromTop) {
   const el = $('#lt-inner'); if (!el) return;
-  const sc = $('#lt-scroll'), top = sc ? sc.scrollTop : 0;
-  el.innerHTML = lettersHtml();
-  if (sc) sc.scrollTop = keepScroll ? top : 0;
+  if (!$('#lt-text')) ltBuild(el);
+  const d = ltDraft(), text = $('#lt-text'), date = $('#lt-date');
+  if (text.value !== d.text) text.value = d.text;
+  el.querySelectorAll('.lt-seg').forEach(b => { const on = b.dataset.lt === 'pick:' + d.pick; b.classList.toggle('on', on); b.setAttribute('aria-checked', String(on)); });
+  date.hidden = d.pick !== 'date'; date.min = ltYmd(new Date()); if (date.value !== d.date) date.value = d.date;
+  $('#lt-top').innerHTML = ltTopHtml();
+  $('#lt-lists').innerHTML = ltListsHtml();
+  if (fromTop) { const sc = $('#lt-scroll'); if (sc) sc.scrollTop = 0; }
 }
 function ltBadge() {
   const b = $('#mode-letter-badge'); if (!b) return;
@@ -6735,7 +6774,7 @@ function ltBadge() {
 }
 function ltReaderOpen(l) {
   $('#lt-title').textContent = 'From ' + ltDay(l.createdAt);
-  $('#ltr-inner').innerHTML = '<p class="lt-when">Written ' + ltDay(l.createdAt) + ' at ' + new Date(l.createdAt).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }) + '</p>' +
+  $('#ltr-inner').innerHTML = '<p class="lt-when-written">Written ' + ltDay(l.createdAt) + ' at ' + new Date(l.createdAt).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }) + '</p>' +
     '<div class="lt-body">' + stEsc(l.text) + '</div>';
   $('#ltreader').hidden = false;
   $('#ltr-scroll').scrollTop = 0;
@@ -6752,41 +6791,74 @@ function ltOpen(id) {
   ltReaderOpen(l);
   return true;
 }
+
+/* ---- seal, and undo ---- */
+function ltForgetLast() { clearTimeout(lt.lastTimer); lt.lastTimer = null; lt.last = null; const bar = document.querySelector('#lt-top .lt-undo'); if (bar) bar.remove(); }
 function ltSeal() {
   const d = ltDraft(), text = d.text.trim();
   if (!text) { toast('Write your letter first'); return null; }
   let at;
   if (d.pick === 'date') {
-    at = ltDateAt(d.date, d.hour);
-    if (!at) { toast('Choose a date'); return null; }
-    if (at <= Date.now()) { toast('Choose a later date or time'); return null; }
-  } else at = ltRandomAt(d.pick, d.hour);
-  if (!confirm('Seal this letter? It stays closed until it arrives.')) return null;
+    if (!d.date) { toast('Choose a date'); return null; }
+    at = ltDateAt(d.date);
+    if (!at) { toast('Choose a later date'); return null; }
+  } else at = ltRandomAt(d.pick);
   const now = Date.now(), rec = { id: 'lt-' + uid(), createdAt: now, updatedAt: now, at, pick: d.pick, text, openedAt: 0 };
   ltAll().push(rec);
   persist();
   let onDisk = false;
   try { onDisk = (JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}').letters || []).some(x => x.id === rec.id && x.text === text); } catch (e) {}
-  if (onDisk) { d.text = ''; d.date = ''; ltDraftSave(); }      // the draft goes only once the letter is safely saved
-  renderLetters(false); ltBadge();
-  toast('Sealed');
-  ltAskPermission().then(ltSyncNotifications);
+  if (!onDisk) { state.letters = ltAll().filter(x => x !== rec); toast('Could not save. Your words are still here.'); return null; }   // the draft stays
+  ltForgetLast();
+  lt.last = { id: rec.id, text: d.text, pick: d.pick, date: d.date };
+  lt.lastTimer = setTimeout(ltForgetLast, LT_UNDO_MS);
+  d.text = ''; d.date = ''; ltDraftSave();
+  if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+  renderLetters(true); ltBadge();
+  ltAskPermission().then(ltSyncNotifications);        // the phone asks about notifications once, ever
   return rec;
 }
-function ltDelete(id) {
-  if (!ltFind(id) || !confirm('Delete this letter for good?')) return false;
-  state.deleted[id] = Date.now();
+/** Take back the letter just sealed: the words go back to the page first, then the record goes. */
+function ltUnseal() {
+  const u = lt.last; if (!u) return false;
+  const l = ltFind(u.id); ltForgetLast();
+  if (!l || l.openedAt) return false;
+  const d = ltDraft();
+  d.text = d.text.trim() ? u.text + '\n\n' + d.text : u.text; d.pick = u.pick; d.date = u.date; ltDraftSave();
+  state.deleted[u.id] = Date.now();
   applyTombstones(); persist();
-  ltClose(); lettersChanged();
+  lettersChanged();
   return true;
 }
+
+/* ---- delete, and undo: nothing is removed until the few seconds are up ---- */
+function ltDelete(id) {
+  if (!ltFind(id) || ltGone.has(id)) return false;
+  if (lt.last && lt.last.id === id) ltForgetLast();
+  ltGone.set(id, setTimeout(() => ltDeleteNow(id), LT_UNDO_MS));
+  ltClose(); renderLetters();
+  return true;
+}
+function ltKeep(id) { clearTimeout(ltGone.get(id)); ltGone.delete(id); renderLetters(); }
+function ltDeleteNow(id) {
+  if (!ltGone.has(id)) return;
+  clearTimeout(ltGone.get(id)); ltGone.delete(id);
+  state.deleted[id] = Date.now();
+  applyTombstones(); persist();
+  lettersChanged();
+}
+/** Leaving the screen or the app finishes what was deleted. */
+function ltCommit() { [...ltGone.keys()].forEach(ltDeleteNow); }
+function ltLeave() { ltCommit(); ltForgetLast(); ltClose(); }
+
 function ltGo(act) {
   const k = act.indexOf(':'), verb = k < 0 ? act : act.slice(0, k), arg = k < 0 ? '' : act.slice(k + 1);
-  if (verb === 'pick') { ltDraft().pick = arg; ltDraftSave(); renderLetters(true); }
-  else if (verb === 'hour') { ltDraft().hour = Number(arg); ltDraftSave(); renderLetters(true); }
+  if (verb === 'pick') { ltDraft().pick = arg; ltDraftSave(); renderLetters(); }
   else if (verb === 'seal') ltSeal();
+  else if (verb === 'unseal') ltUnseal();
   else if (verb === 'open') ltOpen(arg);
   else if (verb === 'del') ltDelete(arg);
+  else if (verb === 'keep') ltKeep(arg);
   else if (verb === 'close') ltClose();
   else if (verb === 'settings') { const p = ltPlugin(); if (p) p.openSettings().catch(() => {}); }
 }
@@ -6795,11 +6867,11 @@ function ltGo(act) {
 const ltPlugin = () => (window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.StillwaterLetters) || null;
 async function ltRefreshPermission() {
   const p = ltPlugin(); if (!p) return;
-  try { const r = await p.status(), was = lt.perm; lt.perm = (r && r.permission) || ''; if (was !== lt.perm && state.mode === 'letters') renderLetters(true); } catch (e) {}
+  try { const r = await p.status(), was = lt.perm; lt.perm = (r && r.permission) || ''; if (was !== lt.perm && state.mode === 'letters') renderLetters(); } catch (e) {}
 }
 async function ltAskPermission() {
   const p = ltPlugin(); if (!p) return;
-  try { const r = await p.request(); lt.perm = (r && r.permission) || ''; if (state.mode === 'letters') renderLetters(true); } catch (e) {}
+  try { const r = await p.request(); lt.perm = (r && r.permission) || ''; if (state.mode === 'letters') renderLetters(); } catch (e) {}
 }
 /** Hand the phone the whole list of reminders still to come; it replaces what it had. Only ids and times go. */
 async function ltSyncNotifications() {
@@ -6818,11 +6890,11 @@ async function ltTakeTapped() {
   } catch (e) {}
 }
 function lettersChanged() {
-  if (state.mode === 'letters') renderLetters(true);
+  if (state.mode === 'letters') renderLetters();
   ltBadge();
   ltSyncNotifications();
 }
-function lettersEnter() { renderLetters(false); ltBadge(); ltRefreshPermission(); }
+function lettersEnter() { renderLetters(true); ltBadge(); ltRefreshPermission(); }
 
 document.addEventListener('click', (e) => {
   const t = e.target.closest && e.target.closest('#letters-view [data-lt], #ltreader [data-lt]');
@@ -6844,7 +6916,7 @@ function ltStart() {
 }
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) return;
-  if (state.mode === 'letters') renderLetters(true);
+  if (state.mode === 'letters') renderLetters();
   ltBadge(); ltRefreshPermission(); ltSyncNotifications(); ltTakeTapped();
 });
 setInterval(ltBadge, 60000);
@@ -7488,7 +7560,7 @@ function setMode(mode) {
   if (mode === 'daily') renderDaily();
   if (mode === 'checkin') renderCheckinTab();
   if (mode === 'mind') mmEnter(); else if (wasMind) mmFlush();
-  if (mode === 'letters') lettersEnter(); else ltClose();
+  if (mode === 'letters') lettersEnter(); else ltLeave();
   if (mode === 'study') studyEnter(); else if (wasStudy) studyFlush();
   if (mode === 'learn') learnEnter(); else if (wasLearn) learnLeave();
   // The canvas measures 0x0 while its view is display:none, so any bubbles
@@ -12317,6 +12389,7 @@ function flushPending() {
   try { mmFlush(); } catch (e) {}
   try { studyFlush(); } catch (e) {}
   try { learnFlush(); } catch (e) {}
+  try { ltCommit(); } catch (e) {}
 }
 document.addEventListener('visibilitychange', () => { if (document.hidden) flushPending(); });
 window.addEventListener('pagehide', flushPending);

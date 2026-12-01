@@ -21,8 +21,8 @@
   const letter = (id, over) => Object.assign({ id, createdAt: Date.now() - 100 * DAY, updatedAt: Date.now() - 100 * DAY, at: Date.now() + 100 * DAY, pick: '3-6m', text: SECRET + ' ' + id, openedAt: 0 }, over || {});
   const due = (id, over) => letter(id, Object.assign({ at: Date.now() - DAY }, over || {}));
   const seed = (...ls) => { state.letters = ls.map(l => JSON.parse(JSON.stringify(l))); persist(); };
-  const realConfirm = window.confirm;
-  let asked = [], answer = true, calls = [], tapped = '', perm = 'granted';
+  const realConfirm = window.confirm, realAlert = window.alert;
+  let asked = [], calls = [], tapped = '', perm = 'granted';
 
   function reset() {
     if (typeof cloudSaveTimer !== 'undefined' && cloudSaveTimer) { clearTimeout(cloudSaveTimer); cloudSaveTimer = null; }
@@ -30,13 +30,14 @@
     localStorage.setItem(KEY, JSON.stringify({ thoughts: [], grievances: [], journals: [], daily: {}, checkins: [], mind: [], letters: [], deleted: {} }));
     state.thoughts = []; state.grievances = []; state.journals = []; state.deleted = {}; state.daily = {}; state.checkins = []; state.mind = []; state.letters = [];
     state.current = { thought: null, grievance: null, journal: null, checkin: null };
-    lt.draft = null; lt.signedOut = false; lt.perm = '';
+    for (const t of ltGone.values()) clearTimeout(t); ltGone.clear(); ltForgetLast(); lt.draft = null; lt.signedOut = false; lt.perm = '';
     ltClose(); hasLoadedFromCloud = false; currentUser = null;
     localStorage.setItem('stillwater_legacy_prompted_', '1');
     localStorage.setItem('stillwater_legacy_pulled_test@example.invalid', '1');
     TestCloud.resetE2ee(PIN); hideUnlock();
-    asked = []; answer = true; calls = []; tapped = ''; perm = 'granted';
-    window.confirm = (m) => { asked.push(m); return answer; };
+    asked = []; calls = []; tapped = ''; perm = 'granted';
+    window.confirm = (m) => { asked.push(m); return true; }; window.alert = (m) => { asked.push(m); };
+    const el = $q('#lt-inner'); if (el) el.innerHTML = '';
   }
   function fakePhone() {                       // the native side, as the web page sees it
     const had = window.Capacitor;
@@ -68,12 +69,25 @@
     lt.draft = null; setMode('daily'); setMode('letters'); eq($q('#lt-text').value, 'half a thought', 'after a restart:');
   });
 
-  t('Seal saves the letter first, then lets the draft go; a cancelled confirm keeps everything', () => {
-    reset(); write(SECRET + ' one'); answer = false; tap('[data-lt="seal"]');
-    eq((stored().letters || []).length, 0, 'nothing saved on Cancel:'); eq($q('#lt-text').value, SECRET + ' one', 'and the words stay'); eq(asked.length, 1, 'asked once:');
-    answer = true; tap('[data-lt="seal"]');
+  t('Seal does it at once, with no pop-up: saved first, then a fresh page', () => {
+    reset(); write(SECRET + ' one'); tap('[data-lt="seal"]');
+    eq(asked.length, 0, 'nothing asked:');
     const s = stored().letters; eq(s.length, 1, 'saved:'); eq(s[0].text, SECRET + ' one', 'with the words'); eq(s[0].pick, '1-3m', 'default window:'); eq(s[0].openedAt, 0, 'unopened');
     eq($q('#lt-text').value, '', 'a fresh page to write on'); eq(JSON.parse(localStorage.getItem(LT_DRAFT_KEY)).text, '', 'and on disk');
+    ok($q('#lt-inner .lt-undo').textContent.includes('Sealed'), 'says so, with Undo');
+  });
+
+  t('Undo takes the letter back: the words return to the page and the record goes for good', () => {
+    reset(); write(SECRET + ' hasty'); tap('[data-lt="pick:3-6m"]'); tap('[data-lt="seal"]'); const id = state.letters[0].id;
+    tap('[data-lt="unseal"]');
+    eq($q('#lt-text').value, SECRET + ' hasty', 'back on the page:'); eq(JSON.parse(localStorage.getItem(LT_DRAFT_KEY)).text, SECRET + ' hasty', 'and on disk:'); eq(ltDraft().pick, '3-6m', 'same window:');
+    eq(stored().letters.length, 0, 'record gone:'); ok(stored().deleted[id] > 0, 'and marked deleted'); healFromHighWaterMark(); eq(state.letters.length, 0, 'the safety copy does not bring it back:');
+    eq($q('#lt-inner .lt-undo'), null, 'the offer goes');
+  });
+
+  t('Undo keeps anything typed since', () => {
+    reset(); write('first'); tap('[data-lt="seal"]'); type('#lt-text', 'second'); tap('[data-lt="unseal"]');
+    eq($q('#lt-text').value, 'first\n\nsecond', 'both kept:');
   });
 
   t('if the letter cannot be saved, the draft is kept', () => {
@@ -87,34 +101,41 @@
   });
 
   t('an empty letter, a missing date and a date gone by are refused', () => {
-    reset(); enter(); tap('[data-lt="seal"]'); eq(state.letters.length, 0, 'empty:'); eq(asked.length, 0, 'no confirm for nothing');
+    reset(); enter(); tap('[data-lt="seal"]'); eq(state.letters.length, 0, 'empty:'); eq(asked.length, 0, 'no pop-up:');
     type('#lt-text', 'x'); tap('[data-lt="pick:date"]'); tap('[data-lt="seal"]'); eq(state.letters.length, 0, 'no date:');
     type('#lt-date', '2001-01-01'); tap('[data-lt="seal"]'); eq(state.letters.length, 0, 'past date:');
-    eq(ltDateAt('2027-02-30', 10), 0, 'a day that does not exist:');
+    eq(ltDateAt('2027-02-30'), 0, 'a day that does not exist:');
   });
 
-  t('a chosen date arrives that day at the chosen hour, and the row shows it', () => {
-    reset(); write('x'); tap('[data-lt="pick:date"]'); const y = new Date().getFullYear() + 1; type('#lt-date', y + '-03-09');
-    tap('[data-lt="hour:10"]'); tap('[data-lt="seal"]');
-    const at = new Date(state.letters[0].at); eq([at.getFullYear(), at.getMonth(), at.getDate(), at.getHours(), at.getMinutes()].join('-'), [y, 2, 9, 10, 0].join('-'), 'when:');
-    ok($q('#lt-inner').textContent.includes('Arrives Mar 9, ' + y + ', 10 AM'), 'shown: ' + $q('#lt-inner').textContent.slice(-120));
+  const minute = (ts) => { const d = new Date(ts); return d.getHours() * 60 + d.getMinutes(); };
+  t('there is no time to choose, and a chosen date arrives that day at some time from 10 AM to 7 PM', () => {
+    reset(); write('x'); eq($q('#lt-inner [data-lt^="hour:"]'), null, 'no time buttons');
+    tap('[data-lt="pick:date"]'); const y = new Date().getFullYear() + 1; type('#lt-date', y + '-03-09'); tap('[data-lt="seal"]');
+    const at = new Date(state.letters[0].at); eq([at.getFullYear(), at.getMonth(), at.getDate()].join('-'), [y, 2, 9].join('-'), 'the day:');
+    ok(minute(state.letters[0].at) >= 600 && minute(state.letters[0].at) <= 1140, 'the time: ' + at);
+    const row = $q('#lt-inner .lt-row em').textContent; eq(row, 'Arrives Mar 9, ' + y, 'the day is shown, not the time:');
   });
 
-  t('the four random windows stay inside their months, at 10 AM or 7 PM, ends included', () => {
+  t('the four windows stay inside their months, every time from 10 AM to 7 PM, ends included and really random', () => {
     const now = new Date(2027, 0, 31, 22, 15);
     for (const [pick, [a, b]] of Object.entries(LT_WINDOWS)) {
-      const lo = ltAddMonths(now, a), hi = ltAddMonths(now, b), span = Math.round((hi - lo) / DAY);
-      for (const hour of [10, 19]) {
-        const first = new Date(ltRandomAt(pick, hour, now, () => 0)), last = new Date(ltRandomAt(pick, hour, now, () => 0.9999999));
-        eq(first.toDateString(), lo.toDateString(), pick + ' earliest:'); eq(last.toDateString(), hi.toDateString(), pick + ' latest:');
-        eq(first.getHours() + ',' + last.getHours(), hour + ',' + hour, 'the hour:');
-        for (let i = 0; i < 200; i++) { const d = ltRandomAt(pick, hour, now); ok(d >= first.getTime() && d <= last.getTime() && new Date(d).getHours() === hour, pick + ' out of range: ' + new Date(d)); }
-      }
-      ok(span > 50, pick + ' has a real spread: ' + span);
+      const lo = ltAddMonths(now, a), hi = ltAddMonths(now, b);
+      const first = new Date(ltRandomAt(pick, now, () => 0)), last = new Date(ltRandomAt(pick, now, () => 0.9999999));
+      eq(first.toDateString(), lo.toDateString(), pick + ' earliest day:'); eq(last.toDateString(), hi.toDateString(), pick + ' latest day:');
+      eq(minute(first.getTime()), 600, 'earliest time 10:00:'); eq(minute(last.getTime()), 1140, 'latest time 7:00 PM:');
+      for (let i = 0; i < 500; i++) { const d = ltRandomAt(pick, now); ok(d >= first.getTime() && d <= last.getTime() && minute(d) >= 600 && minute(d) <= 1140, pick + ' out of range: ' + new Date(d)); }
     }
     eq(ltAddMonths(new Date(2027, 0, 31), 1).toDateString(), new Date(2027, 1, 28).toDateString(), 'Jan 31 plus a month:');
     eq(Object.keys(LT_WINDOWS).join(), '1-3m,3-6m,9-12m,1-3y', 'the windows he asked for:');
-    const got = new Set(); for (let i = 0; i < 60; i++) got.add(ltRandomAt('1-3y', 19, now)); ok(got.size > 40, 'really random: ' + got.size);
+    const times = new Set(), days = new Set(); for (let i = 0; i < 400; i++) { const d = ltRandomAt('1-3y', now); times.add(minute(d)); days.add(new Date(d).toDateString()); }
+    ok(times.size > 200 && days.size > 200, 'varied: ' + times.size + ' times, ' + days.size + ' days');
+  });
+
+  t('today can be chosen only while there is time left before 7 PM, and the time is still ahead', () => {
+    const noon = new Date(2027, 4, 5, 12, 30), late = new Date(2027, 4, 5, 19, 5), early = new Date(2027, 4, 5, 7, 0);
+    for (let i = 0; i < 200; i++) { const at = ltDateAt('2027-05-05', noon); ok(at > noon.getTime() && minute(at) <= 1140, 'ahead of now: ' + new Date(at)); }
+    eq(minute(ltDateAt('2027-05-05', early, () => 0)), 600, 'early morning: from 10:');
+    eq(ltDateAt('2027-05-05', late), 0, 'after 7 PM: not today'); eq(ltDateAt('2027-05-04', noon), 0, 'not yesterday');
   });
 
   t('a random date is never shown, and sealed letters are listed by when they were written', () => {
@@ -154,10 +175,16 @@
   });
 
   // ============ deleting ============
-  t('Delete asks first, and a deleted letter never comes back from the safety copy or a backup', async () => {
-    reset(); seed(letter('go'), letter('stay')); const backup = collectForExport(); enter();
-    answer = false; tap('[data-lt="del:go"]'); eq(state.letters.length, 2, 'Cancel keeps it:');
-    answer = true; tap('[data-lt="del:go"]'); eq(stored().letters.map(l => l.id).join(), 'stay', 'deleted:');
+  t('Delete needs no pop-up and can be undone; nothing is removed until then', () => {
+    reset(); seed(letter('go'), letter('stay')); enter(); tap('[data-lt="del:go"]');
+    eq(asked.length, 0, 'nothing asked:'); ok($q('#lt-inner .lt-row.gone'), 'the row says Deleted'); eq(stored().letters.length, 2, 'still saved while it can be undone:');
+    tap('[data-lt="keep:go"]'); eq($q('#lt-inner .lt-row.gone'), null, 'back:'); eq(state.letters.length, 2, 'both:'); ok(!stored().deleted.go, 'not marked');
+  });
+
+  t('leaving the screen or the app finishes a delete, and it never comes back from the safety copy or a backup', async () => {
+    reset(); seed(letter('go'), letter('also'), letter('stay')); const backup = collectForExport(); enter();
+    tap('[data-lt="del:go"]'); setMode('daily'); eq(stored().letters.map(l => l.id).sort().join(), 'also,stay', 'left the screen:');
+    setMode('letters'); tap('[data-lt="del:also"]'); flushPending(); eq(stored().letters.map(l => l.id).join(), 'stay', 'left the app:');
     healFromHighWaterMark(); eq(state.letters.map(l => l.id).join(), 'stay', 'after healing:');
     await importBackup({ text: async () => JSON.stringify(backup) }); eq(state.letters.map(l => l.id).join(), 'stay', 'after importing an old backup:');
   });
@@ -211,6 +238,26 @@
     } finally { un(); currentUser = null; hasLoadedFromCloud = false; TestCloud.resetE2ee(null); hideUnlock(); }
   });
 
+  // ============ the screen ============
+  t('everything needed to write and seal fits one screen: Seal, one row of choices, then the page', () => {
+    reset(); enter(); const seal = $q('#lt-inner .lt-seal').getBoundingClientRect(), segs = [...document.querySelectorAll('#lt-inner .lt-seg')], page = $q('#lt-text').getBoundingClientRect();
+    eq(segs.map(b => b.textContent).join(' | '), '1-3 mo | 3-6 mo | 9-12 mo | 1-3 yr | Date', 'the choices:');
+    eq(new Set(segs.map(b => Math.round(b.getBoundingClientRect().top))).size, 1, 'on one row:');
+    segs.forEach(b => ok(b.scrollWidth <= b.clientWidth + 1, b.textContent + ' is cut off'));
+    ok(seal.bottom <= segs[0].getBoundingClientRect().top && segs[0].getBoundingClientRect().bottom <= page.top, 'in that order');
+    ok(page.bottom <= innerHeight && page.height >= 200, 'the page fits: bottom ' + Math.round(page.bottom) + ' of ' + innerHeight);
+  });
+
+  t('redrawing never interrupts typing', async () => {
+    reset(); const un = fakePhone();
+    try {
+      seed(letter('a'), due('b')); enter(); const box = $q('#lt-text'); box.focus(); type('#lt-text', 'mid sentence'); box.setSelectionRange(3, 3);
+      lettersChanged(); await ltRefreshPermission(); ltDelete('a'); ltDeleteNow('a');
+      ok($q('#lt-text') === box, 'the same page, not a new one'); eq(box.value, 'mid sentence', 'words:'); eq(box.selectionStart, 3, 'the cursor stays:');
+      if (document.hasFocus()) ok(document.activeElement === box, 'still typing there');
+    } finally { un(); }
+  });
+
   // ============ the reminders ============
   t('sealing asks for notifications and hands the phone ids and times only', async () => {
     reset(); const un = fakePhone();
@@ -235,7 +282,7 @@
   t('deleting a letter takes its reminder away', async () => {
     reset(); const un = fakePhone();
     try {
-      seed(letter('d1'), letter('d2')); enter(); tap('[data-lt="del:d1"]'); await wait(30);
+      seed(letter('d1'), letter('d2')); enter(); tap('[data-lt="del:d1"]'); ltCommit(); await wait(30);
       eq(lastSchedule()[1].letters.map(l => l.id).join(), 'd2', 'left:');
     } finally { un(); }
   });
@@ -289,8 +336,9 @@
     reset(); const un = fakePhone(); perm = 'denied';
     try {
       seed(due('r1'), letter('r2'), letter('r3', { pick: 'date' }), due('r4', { openedAt: 5 })); enter(); await wait(60);
-      let a = audit($q('#lt-inner')); ok(a.checked > 15, 'looked at ' + a.checked); eq(a.bad.join(' | '), '', 'screen:');
+      let a = audit($q('#lt-inner')); ok(a.checked > 12, 'looked at ' + a.checked); eq(a.bad.join(' | '), '', 'screen:');
       tap('[data-lt="pick:date"]'); a = audit($q('#lt-inner')); eq(a.bad.join(' | '), '', 'with a date picker:');
+      tap('[data-lt="del:r2"]'); type('#lt-text', 'x'); tap('[data-lt="pick:1-3m"]'); tap('[data-lt="seal"]'); a = audit($q('#lt-inner')); eq(a.bad.join(' | '), '', 'with Undo showing:');
       tap('[data-lt="open:r1"]'); a = audit($q('#ltreader')); ok(a.checked >= 3, 'reader ' + a.checked); eq(a.bad.join(' | '), '', 'reader:'); ltClose();
     } finally { un(); }
   });
@@ -307,7 +355,7 @@
       catch (e) { fail.push(name + ' — ' + e.message); }
     }
     try { reset(); setMode('daily'); TestCloud.resetE2ee(null); } catch (e) {}
-    window.confirm = realConfirm;
+    window.confirm = realConfirm; window.alert = realAlert;
     return { total: passed + fail.length, passed, failed: fail.length, failures: fail };
   }
   window.runAll22 = runAll22;
