@@ -49,18 +49,18 @@ Third, Christians have to ask how the law relates to Christ. Jesus said, "I have
 Even where we do not keep a law, we can learn from it. The laws show what God values: justice, honesty, mercy, care for the poor and the stranger, and the difference between what is holy and what is not.
 
 # Reading Hebrew poetry
-@ref PSA 1:1-3; PSA 136:1-9; PSA 51:1-2; PRO 10:1
+@ref PSA 1:1-3; PSA 51:1-2; PRO 10:1; PSA 136:1-9
 @conf scholars
 
-About a third of the Old Testament is poetry, not just the Psalms but much of Job, Proverbs, the Song of Songs, Lamentations and most of the prophets. Hebrew poetry has its own way of working, and it is quite different from English poetry, since it does not rely on rhyme. Its main device is something called parallelism, the way a line is echoed or answered by a second line.
+About a third of the Old Testament is poetry. It includes the Psalms, most of Job, Proverbs, the Song of Songs, Lamentations and a large part of the prophets. Hebrew poetry works differently from English poetry. It does not depend on rhyme. Its main device is called parallelism, which means that a line of verse is echoed or answered by a second line.
 
-In 1753 an English bishop, Robert Lowth, described the main types. In synonymous parallelism, the second line says the same thing in other words: "Have mercy on me, O God, according to Your loving devotion; according to Your great compassion, blot out my transgressions" (Psalm 51:1). In antithetic parallelism, the second line contrasts with the first, which is common in Proverbs: "A wise son brings joy to his father, but a foolish son grief to his mother." In synthetic parallelism, the second line builds on the first and carries the thought further.
+In 1753 an English bishop named Robert Lowth described the main kinds. In synonymous parallelism, the second line says the same thing in other words: "Have mercy on me, O God, according to Your loving devotion; according to Your great compassion, blot out my transgressions" (Psalm 51:1). In antithetic parallelism, the second line contrasts with the first, as often in Proverbs: "A wise son brings joy to his father, but a foolish son grief to his mother" (Proverbs 10:1). In synthetic parallelism, the second line builds on the first and carries the thought further. Many scholars today think that Lowth's categories are too tidy. In their view the second line usually does more than repeat the first. It sharpens it, makes it more specific, or carries it forward, so that a pair of lines says something like this, and what is more, that.
 
-Reading poetry requires a different approach from reading a legal text. Poets use images and metaphors, and they expect the reader to feel them: God is a rock, a shepherd, a shield, and his people are sheep, wheat, a vine. The Bible's poetry is also very emotional, so the Psalms are full of joy, anger, despair, awe and doubt. Many are laments, and a lament often follows a pattern: a cry to God, a complaint, a request, and a turn to trust.
+Poetry has to be read differently from a legal text. Poets use images and expect the reader to feel them. God is a rock, a shepherd, a shield, and his people are sheep, wheat or a vine. A man who delights in the law of the LORD "is like a tree planted by streams of water, yielding its fruit in season" (Psalm 1:3), and no one thinks that he literally has leaves. The poetry of the Bible is also very emotional. The Psalms are full of joy, anger, despair, awe and doubt, and a good many of them are laments. A lament usually follows a pattern: a cry to God, a complaint, a request, and then a turn to trust.
 
-Nine psalms are acrostics, in which each line starts with the next letter of the Hebrew alphabet, and this is the form of Psalm 119. The device is lost in English, but it signals completeness, as if to say everything from A to Z is being brought before God.
+Some poems use a device that does not show in English. Nine of the psalms are acrostics, in which each line, or each group of lines, begins with the next letter of the Hebrew alphabet. Psalm 119 is the longest, with twenty-two sections of eight verses each, one for each letter. The pattern suggests completeness, as if everything from A to Z were being brought before God. Poetry also shows up in the middle of the prophets, and a reader who takes it for a literal report of events will often miss what it is saying. A prophet who says that the mountains will drip with wine is not describing the weather.
 
-The right way to read a psalm is slowly, and aloud if possible, paying attention to its images and its movement. The psalms are not so much teaching about prayer as the prayer itself.
+The best way to read a psalm is slowly, and aloud if possible, noticing its images and where it turns. The psalms are less teaching about prayer than prayer itself.
 
 # Reading wisdom: Proverbs, Job and Ecclesiastes
 @ref PRO 26:4-5; PRO 22:6; JOB 42:7-8; ECC 3:1-8

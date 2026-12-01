@@ -84,19 +84,18 @@ The theme is the contrast between God's faithfulness and Israel's unbelief. Even
 @ref DEU 6:4-9; DEU 30:19-20; DEU 34:10-12
 @conf scholars
 
-Deuteronomy has thirty-four chapters. Its name means "second law" in Greek, a mistranslation of a phrase meaning a copy of this instruction, but the title fits, since Moses restates the law to a new generation on the plains of Moab. The Hebrew title, Devarim, simply means "Words."
+Deuteronomy has thirty-four chapters. The Hebrew title is Devarim, "Words," from the opening line: "These are the words that Moses spoke to all Israel in the wilderness east of the Jordan." The English name comes from the Greek, where it means "second law," because the Greek translators misread a phrase in Deuteronomy 17:18 that means "a copy of this instruction." The name fits well enough, since Moses restates the law to a new generation, on the plains of Moab across the Jordan from Jericho, in the fortieth year after the exodus. The book is a series of farewell speeches.
 
-Tradition holds that Moses spoke and wrote it just before his death, with a later hand adding the account of his burial in chapter 34. Many scholars connect the book with the reforms of King Josiah in the seventh century BC, in which "the Book of the Law" was found in the temple. Its form closely follows that of ancient treaties between kings and their subjects, which suggests that it is deliberately a covenant document.
+Tradition holds that Moses spoke and wrote it just before his death, with a later hand adding the account of his burial in the last chapter. Many scholars connect the book with the reforms of King Josiah in the seventh century BC, when the high priest said, "I have found the Book of the Law in the house of the LORD!" (2 Kings 22:8), and some think that the scroll found then was an early form of Deuteronomy. The book's form closely follows the pattern of ancient treaties between a great king and the lesser kings under him, with an introduction, a history of past kindness, a list of terms, blessings and curses, and witnesses. This suggests that it is deliberately a covenant document.
 
 ## How it is arranged
-- Chapters 1 to 4: Moses looks back on the journey from Sinai and urges obedience.
-- Chapters 5 to 11: the Ten Commandments repeated, the Shema, and the call to love God wholeheartedly.
-- Chapters 12 to 26: detailed laws about worship, justice, family, and care for the poor.
-- Chapters 27 to 30: blessings and curses, and the covenant renewal.
-- Chapters 31 to 34: Joshua commissioned, Moses' song and blessing, and his death on Mount Nebo.
+Chapters 1 to 4 look back on the journey from Sinai and urge obedience. Chapters 5 to 11 repeat the Ten Commandments and give the Shema, the call to love the LORD with the whole heart: "Hear, O Israel: The LORD our God, the LORD is One. And you shall love the LORD your God with all your heart and with all your soul and with all your strength." Chapters 12 to 26 give detailed laws about worship, justice, family life and care for the poor. They say that worship is to be offered at "the place the LORD your God will choose" (Deuteronomy 12:5), and that "there will never cease to be poor in the land; that is why I am commanding you to open wide your hand" (Deuteronomy 15:11). Chapters 27 to 30 give the blessings and curses and the renewal of the covenant, with the famous appeal: "I have set before you life and death, blessing and cursing. Therefore choose life" (Deuteronomy 30:19). Chapters 31 to 34 tell of Joshua being commissioned as the next leader, Moses' song and blessing, and his death on Mount Nebo.
+
+## The death of Moses
+In the last chapter Moses climbs Mount Nebo, and the LORD shows him the whole land, from Gilead to the Negev and the valley of Jericho. God says to him, "This is the land that I swore to give Abraham, Isaac, and Jacob," and Moses dies there, looking at it and not entering it. The book closes with a tribute: "no prophet has risen in Israel like Moses, whom the LORD knew face to face" (Deuteronomy 34:10).
 
 ## What to look for
-Deuteronomy asks for love, not just rule keeping: "Love the LORD your God with all your heart." It stresses remembering, teaching children and choosing life. It also predicts that Israel will fail and be scattered, and then be brought back, which is why later prophets keep quoting it. Jesus quotes Deuteronomy three times to answer the devil in the wilderness (Matthew 4), and he calls the Shema's command the greatest of all.
+Deuteronomy asks for love, not just rule keeping. It stresses remembering, teaching children, and choosing life. It also predicts that Israel will fail and be scattered, and then be brought back, which is why the prophets keep returning to it. Jesus answered the devil in the wilderness with three quotations from Deuteronomy (Matthew 4), and he called the commandment of the Shema the greatest of all.
 
 # Joshua
 @id book-jos
