@@ -3,12 +3,14 @@
 
     python3 -I ios-app/scripts/signing.py status             what Apple and this Mac have (changes nothing)
     python3 -I ios-app/scripts/signing.py profiles <folder>  new development profiles for the app and the widget
+    python3 -I ios-app/scripts/signing.py renew [--now]      a new certificate, only if under 180 days remain (or --now)
 
 A development build stops opening when EITHER its profile or its certificate expires. Each run therefore makes
 a new one-year profile and signs with whichever certificate on this Mac lasts longest.
-It never revokes or creates a certificate (revoking one would stop other apps opening).
+When the certificate has under 180 days left, `renew` adds a new one (Jacob's yes, 2026-11-30). It never revokes
+one: revoking would stop other apps opening.
 """
-import base64, hashlib, json, os, plistlib, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
+import base64, hashlib, json, os, plistlib, re, shutil, subprocess, sys, tempfile, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -30,6 +32,7 @@ KEY_FILE = os.path.expanduser('~/.appstoreconnect/private_keys/AuthKey_%s.p8' % 
 PHONE_UDID = '00008150-000548D13EDB401C'
 TARGETS = {'App': 'com.illuminatedrones.stillwater', 'StillwaterWidget': 'com.illuminatedrones.stillwater.StillwaterWidget'}
 PREFIX = 'Stillwater Dev'
+RENEW_UNDER = 180                        # days left on the certificate before a new one is made
 
 def b64u(b): return base64.urlsafe_b64encode(b).rstrip(b'=')
 
@@ -104,6 +107,42 @@ def status():
     mine = [p for p in api('/v1/profiles?limit=200')['data'] if p['attributes']['name'].startswith(PREFIX)]
     print('profiles     %d made by this script so far' % len(mine))
 
+def days_left(c): return (c['until'] - datetime.now(timezone.utc)).days
+
+def renew(now_please=False):
+    certs = certificates()
+    if certs and not now_please and days_left(certs[0]) >= RENEW_UNDER:
+        print('certificate good for %d more days, no new one needed' % days_left(certs[0])); return
+    work = os.path.join(HERE, '..', '..', 'build', 'signing')
+    os.makedirs(work, exist_ok=True)
+    tmp = tempfile.mkdtemp(prefix='cert.', dir=work)                     # private to this user (0700)
+    key, csr, cer = (os.path.join(tmp, n) for n in ('key.pem', 'request.csr', 'certificate.cer'))
+    keep = False
+    try:
+        old_mask = os.umask(0o077)
+        subprocess.run(['openssl', 'req', '-new', '-newkey', 'rsa:2048', '-nodes', '-keyout', key, '-out', csr, '-subj', '/CN=Stillwater Dev/C=US'],
+                       check=True, capture_output=True)
+        trad = key + '.rsa'                                              # the form the Mac's keychain tool reads best
+        if subprocess.run(['openssl', 'rsa', '-in', key, '-out', trad, '-traditional'], capture_output=True).returncode == 0: os.replace(trad, key)
+        os.umask(old_mask)
+        with open(csr) as f: request = f.read()
+        r = api('/v1/certificates', 'POST', {'data': {'type': 'certificates',
+            'attributes': {'certificateType': 'DEVELOPMENT', 'csrContent': request}}})
+        der = base64.b64decode(r['data']['attributes']['certificateContent'])
+        with open(cer, 'wb') as f: f.write(der)
+        keep = True                                                      # Apple has issued it: the key must not be lost now
+        keychain = os.path.expanduser('~/Library/Keychains/login.keychain-db')
+        for args in ([key, '-t', 'priv', '-f', 'openssl', '-T', '/usr/bin/codesign', '-T', '/usr/bin/security'], [cer]):
+            p = subprocess.run(['security', 'import', args[0], '-k', keychain] + args[1:], capture_output=True, text=True)
+            if p.returncode: sys.exit('could not put it in the keychain: %s\nThe key is kept in %s' % (p.stderr.strip()[:300], tmp))
+        sha = hashlib.sha1(der).hexdigest().upper()
+        if not any(c['sha1'] == sha for c in certificates()):
+            sys.exit('the new certificate is in the keychain but does not show as usable. The key is kept in ' + tmp)
+        keep = False
+        print('new certificate %s, good until %s' % (sha[:8], r['data']['attributes']['expirationDate'][:10]))
+    finally:
+        if not keep: shutil.rmtree(tmp, ignore_errors=True)             # the temporary key file goes; the keychain holds it
+
 def profiles(folder):
     certs = certificates()
     if not certs: sys.exit('no usable Apple Development certificate on this Mac: open Xcode, Settings, Accounts, Manage Certificates, +')
@@ -112,7 +151,7 @@ def profiles(folder):
     cache = os.path.expanduser('~/Library/Developer/Xcode/UserData/Provisioning Profiles')     # where Xcode looks; the Mac requires it there
     os.makedirs(cache, exist_ok=True)
     stamp = datetime.now().strftime('%Y-%m-%d %H%M%S')
-    result = {'identity': cert['sha1'], 'certificate_until': cert['until'].isoformat(), 'profiles': {}}
+    result = {'identity': cert['sha1'], 'certificate_until': cert['until'].astimezone().isoformat(), 'profiles': {}}      # dates as read on this Mac, not UTC
     until = cert['until']
     for target in TARGETS:
         name = '%s %s %s' % (PREFIX, 'Widget' if target != 'App' else 'App', stamp)
@@ -129,12 +168,13 @@ def profiles(folder):
             with open(os.path.join(d, p['UUID'] + '.mobileprovision'), 'wb') as f: f.write(content)
         result['profiles'][target] = {'name': p['Name'], 'uuid': p['UUID'], 'until': p['ExpirationDate'].replace(tzinfo=timezone.utc).isoformat()}
         until = min(until, p['ExpirationDate'].replace(tzinfo=timezone.utc))
-        print('new signing file for %-17s good until %s' % (target, p['ExpirationDate'].date()))
-    result['good_until'] = until.isoformat()
+        print('new signing file for %-17s good until %s' % (target, p['ExpirationDate'].replace(tzinfo=timezone.utc).astimezone().date()))
+    result['good_until'] = until.astimezone().isoformat()
     with open(os.path.join(folder, 'signing.json'), 'w') as f: json.dump(result, f, indent=1)
-    print('certificate %s good until %s, so this build opens until %s' % (cert['sha1'][:8], cert['until'].date(), until.date()))
+    print('certificate %s good until %s, so this build opens until %s' % (cert['sha1'][:8], cert['until'].astimezone().date(), until.astimezone().date()))
 
 if __name__ == '__main__':
     if len(sys.argv) > 1 and sys.argv[1] == 'status': status()
     elif len(sys.argv) > 2 and sys.argv[1] == 'profiles': profiles(sys.argv[2])
+    elif len(sys.argv) > 1 and sys.argv[1] == 'renew': renew('--now' in sys.argv[2:])
     else: sys.exit(__doc__)

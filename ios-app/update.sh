@@ -39,8 +39,10 @@ python3 "$ROOT/scripts/extract-snapshot.py" "$BEFORE" | tee -a "$LOG" | grep "st
 
 say "2/6  Getting a new signing file from Apple"
 rm -f "$ROOT/build/signing/signing.json"
+python3 -I "$IOS/scripts/signing.py" renew 2>&1 | tee -a "$LOG"     # a new certificate only when under 180 days remain
 python3 -I "$IOS/scripts/signing.py" profiles "$ROOT/build/signing" 2>&1 | tee -a "$LOG"
 [ -f "$ROOT/build/signing/signing.json" ] || stop "Apple did not give a new signing file."
+echo "If a box appears saying codesign wants to use a key, enter your Mac password and click Always Allow."
 get() { python3 -I -c "import json,sys; d=json.load(open('$ROOT/build/signing/signing.json')); print(eval(sys.argv[1]))" "$1"; }
 IDENTITY="$(get "d['identity']")"
 APP_PROFILE="$(get "d['profiles']['App']['name']")"; APP_UUID="$(get "d['profiles']['App']['uuid']")"
@@ -88,7 +90,7 @@ text = ('TO RE-SIGN AND UPDATE STILLWATER ON YOUR IPHONE: double-click "! Update
         'Last done: %s, version %s.\nThe app on your phone opens until %s. Run this again before then.\n'
         % (root, datetime.datetime.now().strftime('%B %-d, %Y at %-I:%M %p'), version, day(good)))
 if left < 180:
-    text += '\nThe signing certificate itself runs out on %s. Ask Claude to renew it before then.\n' % day(cert)
+    text += '\nThe signing certificate runs out on %s; renewing it did not work last time. Ask Claude before then.\n' % day(cert)
 open(note, 'w', encoding='utf-8').write(text)
 PY
 printf '\n\033[1;32mDone. Version %s is installed %s.\nIt opens until %s.\033[0m\n' "$VERSION" "$OPENED" "$GOOD_UNTIL"
