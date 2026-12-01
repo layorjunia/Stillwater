@@ -3,37 +3,26 @@
 # The church in the first century
 @ref ACT 28:30-31; 1PE 4:12-16; REV 1:9
 @conf scholars
-@q Pliny found people who had pledged not to steal or deceive and who sang to Christ. What would an unfriendly outsider record about a church today?
+@q Pliny found people who had pledged not to steal or deceive and who sang to Christ. What would an unfriendly outsider write about your church?
 
-## What outsiders wrote
-Acts and the letters are the main sources, but four non-Christians also notice the movement.
-- Suetonius says Claudius expelled Jews from Rome (about AD 49) for disturbances stirred up by "Chrestus." Most historians hear a quarrel over Christ. Compare Acts 18:2.
-- Josephus reports that the high priest Ananus had James, "the brother of Jesus, who was called Christ," stoned (about AD 62).
-- Tacitus says Nero blamed the great fire of AD 64 on the Christians, and that Christ had been executed under Tiberius by Pontius Pilate.
-- Pliny, a governor writing to Trajan about AD 112, found that Christians met before daylight and sang to Christ "as to a god."
+Almost everything we know about the first Christians comes from the New Testament, from the book of Acts and the letters. But a few outsiders, who had no wish to praise the church, mention it too, and what they say is useful precisely because believers did not write it.
 
-Tacitus calls them hated for their abominations. His contempt is why he matters: no Christian wrote that line.
+The Roman historian Suetonius says that the emperor Claudius expelled the Jews from Rome because of constant disturbances "at the instigation of Chrestus." Chrestus was a common name, but most historians think this is a garbled memory of quarrels in Rome's Jewish community about Christ. That would be about AD 49, and it fits Acts 18:2, where Paul meets Aquila and Priscilla in Corinth, a couple who had "recently come from Italy" because Claudius had ordered all the Jews to leave Rome. The Jewish historian Josephus, writing about AD 93, tells how the high priest had James, "the brother of Jesus, who was called Christ," stoned to death in Jerusalem around AD 62. Tacitus, the greatest Roman historian of the period, writing about AD 116, describes how the emperor Nero blamed the Christians for the great fire of Rome in AD 64. He says the name came from a man called Christus, who was put to death in the reign of Tiberius by the governor Pontius Pilate. Tacitus despised the Christians, which is exactly why his report can be trusted. He goes on to say that many were killed in cruel ways, some torn apart by dogs and some set on fire to light the night. Finally, around AD 112 a Roman governor named Pliny, who ruled in what is now northern Turkey, wrote to the emperor Trajan to ask what to do with Christians. He had found that they met before dawn on a fixed day, sang a hymn to Christ "as to a god," and bound themselves by an oath not to steal, commit adultery, or break their word.
 
-## From Jewish movement to church
-The first believers were Jews who still met in the temple courts (Acts 2:46). The pressing question was what Gentiles had to become, argued out in Acts 15 and Galatians 2.
+## Church and synagogue
+The first Christians were Jews, and they went on worshiping in the temple courts (Acts 2:46). The first great question was what non-Jewish believers had to become, and Acts 15 and Paul's letter to the Galatians show the argument being settled. How and when the church and the synagogue finally separated is much debated. An older view saw one clean break, tied to a prayer against heretics that Jewish teachers are said to have added to the synagogue service at the town of Yavneh after the war with Rome. Many historians now think the parting was slow and uneven, that it went on well into the second century, and they disagree about whom that prayer was first aimed at.
 
-How did church and synagogue separate? An older account saw a clean break, tied to a synagogue curse on heretics said to have been fixed at Yavneh under Gamaliel II after the war. Many historians now see a slow, uneven parting that ran well into the second century, and dispute whom the curse first targeted.
+A different kind of turning point came in AD 70, when the Romans crushed the Jewish revolt and burned the temple. Jesus had said that not one stone of it would be left on another (Mark 13:2). Eusebius, the church historian who wrote around AD 325, says that the Christians of Jerusalem were warned by a revelation and left the city for a town called Pella before the siege began. Some historians doubt the story.
 
-In AD 70 Rome destroyed the temple. Jesus had foretold it (Mark 13:2). Eusebius says the Jerusalem believers, warned by revelation, left for Pella before the end. Some historians doubt the story.
+## Who led the churches
+The New Testament uses the words "elder" and "overseer" for the same people (Acts 20:17, 28), and Paul writes to "the overseers and deacons" at Philippi (Philippians 1:1). The Didache, an early handbook of church life from about AD 100, tells congregations to appoint for themselves bishops and deacons. A letter from the church in Rome to the church in Corinth, known as 1 Clement and written about AD 96, says the apostles appointed such leaders, and it scolds the Corinthians for throwing out men who had served well. By about AD 110, Ignatius, the bishop of Antioch, writing to churches while he traveled to his death in Rome, speaks of one bishop in each city with elders and deacons beneath him, and he says that nothing should be done without the bishop.
 
-## Who led
-- In Acts the same men are called elders and overseers (Acts 20:17, 28). Philippians 1:1 names overseers and deacons.
-- The Didache says to appoint bishops and deacons, alongside traveling prophets and teachers.
-- 1 Clement, from Rome to Corinth about AD 96, says the apostles appointed bishops and deacons, and rebukes Corinth for removing good men.
-- Ignatius, about AD 110, has one bishop above presbyters and deacons, and says nothing connected with the church should be done without the bishop.
+Catholic and Orthodox Christians see this as the apostles' authority being handed down in an unbroken line. Presbyterians point to the earlier time when elder and overseer were the same office. Many Baptists and others point to the part the whole local congregation played. Everyone agrees that church order developed during that one century. The argument is over whether the later pattern was meant to bind every church.
 
-Catholics and Orthodox see here apostolic succession unfolding. Presbyterians point to the earlier equivalence of elder and overseer. Congregational churches point to the local assembly's part. All agree there was development within a century. The argument is over whether it was meant to bind.
+## Suffering and the apostles
+Persecution in this century was mostly local and irregular, driven by neighbors and governors and not by a standing law. Peter writes to people who suffer "as a Christian" (1 Peter 4:16). The emperor Domitian, who ruled from AD 81 to 96, is traditionally counted as the second emperor to persecute the church and as the background to the book of Revelation, but historians find little evidence of a campaign across the whole empire under him.
 
-## Persecution
-It was mostly local and irregular, driven by neighbors and governors. 1 Peter 4:16 speaks of suffering as a Christian. Domitian (AD 81-96) is traditionally the second imperial persecutor and the background to Revelation, but evidence for an empire-wide campaign under him is thin.
-
-## How the apostles ended
-1 Clement says Peter suffered martyrdom, and that Paul, having reached the limit of the west, died under the rulers. That may mean Spain, which Paul hoped to visit (Romans 15:24). Acts stops with him under house arrest and still preaching (Acts 28:30-31), and never says how he died.
+The book of Acts leaves Paul in Rome under house arrest, still "proclaiming the kingdom of God" (Acts 28:30-31), and does not say how his life ended. The letter of Clement says that Peter suffered martyrdom, and that Paul, having come to "the limit of the west," died under the rulers. That may mean Spain, which Paul hoped to visit (Romans 15:24).
 
 # Why Christians were persecuted
 @ref 1PE 2:12; REV 2:10; ACT 17:6-7
