@@ -116,7 +116,7 @@
     const row = $q('#lt-inner .lt-row em').textContent; eq(row, 'Arrives Mar 9, ' + y, 'the day is shown, not the time:');
   });
 
-  t('the four windows stay inside their months, every time from 10 AM to 7 PM, ends included and really random', () => {
+  t('the five windows stay inside their months, every time from 10 AM to 7 PM, ends included and really random', () => {
     const now = new Date(2027, 0, 31, 22, 15);
     for (const [pick, [a, b]] of Object.entries(LT_WINDOWS)) {
       const lo = ltAddMonths(now, a), hi = ltAddMonths(now, b);
@@ -126,7 +126,8 @@
       for (let i = 0; i < 500; i++) { const d = ltRandomAt(pick, now); ok(d >= first.getTime() && d <= last.getTime() && minute(d) >= 600 && minute(d) <= 1140, pick + ' out of range: ' + new Date(d)); }
     }
     eq(ltAddMonths(new Date(2027, 0, 31), 1).toDateString(), new Date(2027, 1, 28).toDateString(), 'Jan 31 plus a month:');
-    eq(Object.keys(LT_WINDOWS).join(), '1-3m,3-6m,9-12m,1-3y', 'the windows he asked for:');
+    eq(Object.keys(LT_WINDOWS).join(), '1-3m,3-6m,9-12m,1-3y,3-5y', 'the windows he asked for:');
+    eq(LT_WINDOWS['3-5y'].slice(0, 2).join('-'), '36-60', 'three to five years, in months:');
     const times = new Set(), days = new Set(); for (let i = 0; i < 400; i++) { const d = ltRandomAt('1-3y', now); times.add(minute(d)); days.add(new Date(d).toDateString()); }
     ok(times.size > 200 && days.size > 200, 'varied: ' + times.size + ' times, ' + days.size + ' days');
   });
@@ -239,12 +240,40 @@
   });
 
   // ============ the screen ============
-  t('everything needed to write and seal fits one screen: Seal, one row of choices, then the page', () => {
-    reset(); enter(); const seal = $q('#lt-inner .lt-seal').getBoundingClientRect(), segs = [...document.querySelectorAll('#lt-inner .lt-seg')], page = $q('#lt-text').getBoundingClientRect();
-    eq(segs.map(b => b.textContent).join(' | '), '1-3 mo | 3-6 mo | 9-12 mo | 1-3 yr | Date', 'the choices:');
-    eq(new Set(segs.map(b => Math.round(b.getBoundingClientRect().top))).size, 1, 'on one row:');
-    segs.forEach(b => ok(b.scrollWidth <= b.clientWidth + 1, b.textContent + ' is cut off'));
-    ok(seal.bottom <= segs[0].getBoundingClientRect().top && segs[0].getBoundingClientRect().bottom <= page.top, 'in that order');
+  const slide = (i) => { const r = $q('#lt-range'); r.value = String(i); r.dispatchEvent(new Event('input', { bubbles: true })); };
+  t('the slider has a stop for each choice; sliding picks it, says it, and it is remembered', () => {
+    reset(); enter(); const r = $q('#lt-range'); eq([r.type, r.min, r.max, r.step].join(), 'range,0,5,1', 'six stops:');
+    const want = [['1-3m', '1 to 3 months'], ['3-6m', '3 to 6 months'], ['9-12m', '9 to 12 months'], ['1-3y', '1 to 3 years'], ['3-5y', '3 to 5 years'], ['date', 'A date you choose']];
+    want.forEach(([pick, words], i) => {
+      slide(i); eq(ltDraft().pick, pick, 'stop ' + i + ':'); eq($q('#lt-out').textContent, words, 'said:'); eq(r.getAttribute('aria-valuetext'), words, 'to a screen reader:');
+      eq([...document.querySelectorAll('#lt-inner .lt-stop')].findIndex(b => b.classList.contains('on')), i, 'its label lights:'); eq($q('#lt-date').hidden, pick !== 'date', 'date field:');
+    });
+    slide(4); lt.draft = null; $q('#lt-inner').innerHTML = ''; setMode('daily'); setMode('letters'); eq($q('#lt-range').value, '4', 'after a restart:');
+    tap('#lt-inner [data-lt="pick:3-6m"]'); eq($q('#lt-range').value, '1', 'tapping a label moves the slider:');
+  });
+
+  t('a 3 to 5 year letter is sealed from the slider, arrives within those years and gets its reminder', async () => {
+    reset(); const un = fakePhone();
+    try {
+      write(SECRET + ' far'); slide(4); tap('[data-lt="seal"]'); await wait(60);
+      const l = stored().letters[0], now = new Date(); eq(l.pick, '3-5y', 'window:');
+      ok(l.at >= ltAddMonths(now, 36).getTime() && l.at < ltAddMonths(now, 60).getTime() + DAY, 'when: ' + new Date(l.at).getFullYear());
+      eq(lastSchedule()[1].letters[0].at, l.at, 'reminder:'); ok($q('#lt-inner').textContent.includes('Arrives 3 to 5 years after writing'), 'shown as a window only');
+    } finally { un(); }
+  });
+
+  t('a chosen date shows above the slider', () => {
+    reset(); enter(); slide(5); const y = new Date().getFullYear() + 1; type('#lt-date', y + '-03-09'); eq($q('#lt-out').textContent, 'Mar 9, ' + y, 'said:');
+  });
+
+  t('everything needed to write and seal fits one screen: Seal, the slider, then the page', () => {
+    reset(); enter(); const seal = $q('#lt-inner .lt-seal').getBoundingClientRect(), stops = [...document.querySelectorAll('#lt-inner .lt-stop')], page = $q('#lt-text').getBoundingClientRect();
+    eq(stops.map(b => b.textContent).join(' | '), '1-3 mo | 3-6 mo | 9-12 mo | 1-3 yr | 3-5 yr | Date', 'the labels:');
+    const boxes = stops.map(b => b.getBoundingClientRect()), card = $q('#lt-inner .lt-when').getBoundingClientRect();
+    eq(new Set(boxes.map(r => Math.round(r.top))).size, 1, 'on one row:');
+    for (let i = 1; i < boxes.length; i++) ok(boxes[i].left >= boxes[i - 1].right, stops[i].textContent + ' overlaps its neighbor');
+    ok(boxes[0].left >= card.left && boxes[5].right <= card.right, 'inside the card');
+    ok(seal.bottom <= card.top && card.bottom <= page.top, 'in that order');
     ok(page.bottom <= innerHeight && page.height >= 200, 'the page fits: bottom ' + Math.round(page.bottom) + ' of ' + innerHeight);
   });
 

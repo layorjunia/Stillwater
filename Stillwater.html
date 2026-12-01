@@ -2913,12 +2913,22 @@
   .lt-seal { flex: none; min-height: 44px; padding: 0 28px; border-radius: 22px; font-size: 16px; font-weight: 750; background: #F4D9A4; color: #06182C; }
   .lt-seal:active { transform: scale(0.96); }
   .lt-compose { display: flex; flex-direction: column; gap: 8px; }
-  .lt-when { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 2px; padding: 3px; border-radius: 14px; background: var(--lt-card); border: 1px solid var(--lt-edge); }
-  .lt-seg { min-height: 40px; padding: 0 2px; border-radius: 11px; font-size: 13px; font-weight: 650; white-space: nowrap; color: var(--ink); }
-  .lt-seg.on { background: #4FC3DC; color: #06182C; }
+  .lt-when { padding: 12px 4px 4px; border-radius: 18px; background: var(--lt-card); border: 1px solid var(--lt-edge); }
+  #lt-out { display: block; text-align: center; font-size: 17px; font-weight: 750; color: var(--ink); }
+  .lt-slide, .lt-stops { position: relative; margin: 0 20px; }
+  .lt-slide { height: 40px; }
+  .lt-dots i { position: absolute; top: 15px; width: 10px; height: 10px; margin-left: -5px; border-radius: 50%; background: #8FA9B8;
+               left: calc(14px + var(--i) * (100% - 28px) / 5); }
+  #lt-range { -webkit-appearance: none; appearance: none; position: relative; z-index: 1; display: block; width: 100%; height: 40px; margin: 0; padding: 0; background: transparent; }
+  #lt-range::-webkit-slider-runnable-track { height: 4px; border-radius: 2px; background: linear-gradient(to right, #4FC3DC var(--fill, 0%), rgba(234, 245, 249, 0.3) var(--fill, 0%)); }
+  #lt-range::-webkit-slider-thumb { -webkit-appearance: none; width: 28px; height: 28px; margin-top: -12px; border-radius: 50%; background: #F4D9A4; border: 3px solid #06182C; box-shadow: 0 0 0 2px #F4D9A4; }
+  .lt-stops { height: 34px; }
+  .lt-stop { position: absolute; top: 0; left: calc(14px + var(--i) * (100% - 28px) / 5); transform: translateX(-50%); min-height: 34px; padding: 0 2px;
+             font-size: 11.5px; font-weight: 650; white-space: nowrap; color: var(--ink); }
+  .lt-stop.on { color: #F4D9A4; font-weight: 800; }
   #lt-date { display: block; width: 100%; min-height: 44px; padding: 8px 14px; border-radius: 14px; color-scheme: dark; color: var(--ink); background: var(--lt-card); border: 1px solid var(--lt-edge); }
   #lt-date[hidden] { display: none; }
-  #lt-text { display: block; width: 100%; height: min(48vh, 460px); min-height: 200px; resize: none; padding: 18px 20px; border-radius: 18px;
+  #lt-text { display: block; width: 100%; height: min(43vh, 440px); min-height: 200px; resize: none; padding: 18px 20px; border-radius: 18px;
              background: rgba(255, 255, 255, 0.085); border: 1px solid rgba(234, 245, 249, 0.34); color: #EDE6D6; font-family: Georgia, 'Iowan Old Style', serif; font-size: 17px; line-height: 1.65; }
   #lt-text:focus { outline: none; border-color: var(--teal-lt); }
   .lt-arrived { display: flex; align-items: center; gap: 14px; width: 100%; padding: 16px 18px; border-radius: 18px; text-align: left; background: #F4D9A4; color: #06182C; }
@@ -3873,7 +3883,7 @@ const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
 const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
 
 const STORAGE_KEY = 'stillwater_v4';
-const APP_VERSION = "1.24.0";
+const APP_VERSION = "1.25.0";
 const APP_BUILT = "Nov 25";
 const UPDATE_ORIGIN = 'https://stillwater-space.vercel.app';
 
@@ -6663,7 +6673,8 @@ semLoad();
    every safety layer the journals have. A sealed letter cannot be read before its time, and neither a random day nor the
    time of day is shown. No pop-ups: a button does its job and offers Undo for a few seconds. The notification carries one
    fixed sentence: the words of a letter never leave the page except inside the encrypted cloud copy. */
-const LT_WINDOWS = { '1-3m': [1, 3, '1 to 3 months', '1-3 mo'], '3-6m': [3, 6, '3 to 6 months', '3-6 mo'], '9-12m': [9, 12, '9 to 12 months', '9-12 mo'], '1-3y': [12, 36, '1 to 3 years', '1-3 yr'] };
+const LT_WINDOWS = { '1-3m': [1, 3, '1 to 3 months', '1-3 mo'], '3-6m': [3, 6, '3 to 6 months', '3-6 mo'], '9-12m': [9, 12, '9 to 12 months', '9-12 mo'], '1-3y': [12, 36, '1 to 3 years', '1-3 yr'], '3-5y': [36, 60, '3 to 5 years', '3-5 yr'] };
+const LT_STOPS = [...Object.keys(LT_WINDOWS), 'date'];   // the slider's stops, left to right
 const LT_FIRST = 10 * 60, LT_LAST = 19 * 60;        // a letter arrives some minute from 10 AM to 7 PM
 const LT_UNDO_MS = 8000;
 const LT_DRAFT_KEY = 'stillwater_wal_letter';
@@ -6723,11 +6734,13 @@ const LT_ENVELOPE = '<svg class="lt-env" width="22" height="22" viewBox="0 0 24 
 const LT_TRASH = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 12.5A1.5 1.5 0 0 0 8.5 21h7a1.5 1.5 0 0 0 1.5-1.5L18 7M9 7V4h6v3"/></svg>';
 /** Built once; after that only the parts that change are redrawn, so typing is never interrupted. */
 function ltBuild(el) {
-  const seg = [...Object.entries(LT_WINDOWS).map(([k, w]) => [k, w[3]]), ['date', 'Date']];
   el.innerHTML = '<header class="ev-header lt-hd"><h2 class="daily-title">Letters</h2><button type="button" class="lt-seal" data-lt="seal">Seal</button></header>' +
     '<div id="lt-top"></div>' +
     '<div class="lt-compose">' +
-    '<div class="lt-when" role="radiogroup" aria-label="Arrives">' + seg.map(([k, label]) => '<button type="button" class="lt-seg" role="radio" data-lt="pick:' + k + '">' + label + '</button>').join('') + '</div>' +
+    '<div class="lt-when"><output id="lt-out" for="lt-range"></output>' +
+    '<div class="lt-slide"><div class="lt-dots" aria-hidden="true">' + LT_STOPS.map((k, i) => '<i style="--i:' + i + '"></i>').join('') + '</div>' +
+    '<input type="range" id="lt-range" min="0" max="' + (LT_STOPS.length - 1) + '" step="1" aria-label="When it arrives"></div>' +
+    '<div class="lt-stops">' + LT_STOPS.map((k, i) => '<button type="button" class="lt-stop" style="--i:' + i + '" data-lt="pick:' + k + '">' + (LT_WINDOWS[k] ? LT_WINDOWS[k][3] : 'Date') + '</button>').join('') + '</div></div>' +
     '<input type="date" id="lt-date" aria-label="Date it arrives" hidden>' +
     '<textarea id="lt-text" maxlength="20000" aria-label="Letter to your future self"></textarea>' +
     '</div><div id="lt-lists"></div>';
@@ -6756,13 +6769,25 @@ function ltListsHtml() {
   if (opened.length) h += '<h3 class="lt-h">Opened</h3><div class="lt-list">' + opened.map(l => ltRow(l, 'Opened ' + ltDay(l.openedAt), true)).join('') + '</div>';
   return h;
 }
+/** The slider, its labels, the line above it and the date field all follow the draft. */
+function ltPaintWhen() {
+  const range = $('#lt-range'); if (!range) return;
+  const d = ltDraft(), i = Math.max(0, LT_STOPS.indexOf(d.pick)), chosen = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d.date || '');
+  const label = LT_WINDOWS[d.pick] ? LT_WINDOWS[d.pick][2] : chosen ? ltDay(new Date(Number(chosen[1]), Number(chosen[2]) - 1, Number(chosen[3])).getTime()) : 'A date you choose';
+  if (range.value !== String(i)) range.value = String(i);
+  range.setAttribute('aria-valuetext', label);
+  range.style.setProperty('--fill', (i / (LT_STOPS.length - 1) * 100) + '%');
+  $('#lt-out').textContent = label;
+  document.querySelectorAll('#lt-inner .lt-stop').forEach((b, k) => { b.classList.toggle('on', k === i); b.setAttribute('aria-pressed', String(k === i)); });
+  $('#lt-date').hidden = d.pick !== 'date';
+}
 function renderLetters(fromTop) {
   const el = $('#lt-inner'); if (!el) return;
   if (!$('#lt-text')) ltBuild(el);
   const d = ltDraft(), text = $('#lt-text'), date = $('#lt-date');
   if (text.value !== d.text) text.value = d.text;
-  el.querySelectorAll('.lt-seg').forEach(b => { const on = b.dataset.lt === 'pick:' + d.pick; b.classList.toggle('on', on); b.setAttribute('aria-checked', String(on)); });
-  date.hidden = d.pick !== 'date'; date.min = ltYmd(new Date()); if (date.value !== d.date) date.value = d.date;
+  date.min = ltYmd(new Date()); if (date.value !== d.date) date.value = d.date;
+  ltPaintWhen();
   $('#lt-top').innerHTML = ltTopHtml();
   $('#lt-lists').innerHTML = ltListsHtml();
   if (fromTop) { const sc = $('#lt-scroll'); if (sc) sc.scrollTop = 0; }
@@ -6901,9 +6926,12 @@ document.addEventListener('click', (e) => {
   if (t) ltGo(t.dataset.lt);
 });
 const ltTyped = (e) => {
-  if (!e.target || (e.target.id !== 'lt-text' && e.target.id !== 'lt-date')) return;
-  ltDraft()[e.target.id === 'lt-text' ? 'text' : 'date'] = e.target.value;
+  const id = e.target && e.target.id;
+  if (id !== 'lt-text' && id !== 'lt-date' && id !== 'lt-range') return;
+  if (id === 'lt-range') ltDraft().pick = LT_STOPS[Number(e.target.value)] || '1-3m';
+  else ltDraft()[id === 'lt-text' ? 'text' : 'date'] = e.target.value;
   ltDraftSave();
+  if (id !== 'lt-text') ltPaintWhen();
 };
 document.addEventListener('input', ltTyped);
 document.addEventListener('change', ltTyped);
