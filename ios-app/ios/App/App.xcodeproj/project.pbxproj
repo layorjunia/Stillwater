@@ -17,6 +17,7 @@
 		504EC30F1FED79650016851F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 504EC30E1FED79650016851F /* Assets.xcassets */; };
 		504EC3121FED79650016851F /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 504EC3101FED79650016851F /* LaunchScreen.storyboard */; };
 		50B271D11FEDC1A000F3C39B /* public in Resources */ = {isa = PBXBuildFile; fileRef = 50B271D01FEDC1A000F3C39B /* public */; };
+		A1E77E25000000000000A002 /* StillwaterLettersPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1E77E25000000000000A001 /* StillwaterLettersPlugin.swift */; };
 		6E7307D154CFAE573B6AAD15 /* StillwaterWidgetPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4336310AB79E0E6172E7DDD6 /* StillwaterWidgetPlugin.swift */; };
 		8408442C86485EFF0BA08092 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E89275108009400C604EEEEC /* Foundation.framework */; };
 		8E5A36D941FAC3ED5BF0A86E /* StillwaterWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBEFEA4A0ED1979E0BCB294C /* StillwaterWidget.swift */; };
@@ -54,6 +55,7 @@
 
 /* Begin PBXFileReference section */
 		2FAD9762203C412B000D30F8 /* config.xml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = config.xml; sourceTree = "<group>"; };
+		A1E77E25000000000000A001 /* StillwaterLettersPlugin.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StillwaterLettersPlugin.swift; sourceTree = "<group>"; };
 		4336310AB79E0E6172E7DDD6 /* StillwaterWidgetPlugin.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StillwaterWidgetPlugin.swift; sourceTree = "<group>"; };
 		4C18C9287DBD16BEBA70AAF8 /* StillwaterWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = StillwaterWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		50379B222058CBB4000EE86E /* capacitor.config.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = capacitor.config.json; sourceTree = "<group>"; };
@@ -138,6 +140,7 @@
 				2FAD9762203C412B000D30F8 /* config.xml */,
 				50B271D01FEDC1A000F3C39B /* public */,
 				4336310AB79E0E6172E7DDD6 /* StillwaterWidgetPlugin.swift */,
+				A1E77E25000000000000A001 /* StillwaterLettersPlugin.swift */,
 				70AB10E0EB262FAD7F6B50F7 /* MainViewController.swift */,
 			);
 			path = App;
@@ -280,6 +283,7 @@
 				9582B6832FE993A70072D4E8 /* SceneDelegate.swift in Sources */,
 				25446FE9856FE028F26F4A2C /* StillwaterShared.swift in Sources */,
 				6E7307D154CFAE573B6AAD15 /* StillwaterWidgetPlugin.swift in Sources */,
+				A1E77E25000000000000A002 /* StillwaterLettersPlugin.swift in Sources */,
 				AEFA3FC862AFEACA20A8F92A /* MainViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

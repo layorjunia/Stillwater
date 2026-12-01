@@ -15,6 +15,9 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         window?.rootViewController = MainViewController()
         window?.makeKeyAndVisible()
 
+        // opened by tapping a letter's notification: keep which one until the page asks
+        if let response = connectionOptions.notificationResponse { StillwaterLettersPlugin.remember(response) }
+
         SceneDelegateProxy.shared.scene(scene, willConnectTo: session, options: connectionOptions)
     }
 

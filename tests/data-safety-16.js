@@ -651,9 +651,9 @@
   t('the bottom bar has six tabs, in order, all the same width and evenly spaced', () => {
     reset(); setMode('daily');
     const tabs = [...document.querySelectorAll('.mode-btn')];
-    eq(tabs.map(b => b.dataset.mode).join(','), 'learn,journal,daily,study,checkin,mind', 'tabs:');
+    eq(tabs.map(b => b.dataset.mode).join(','), 'learn,journal,daily,study,checkin,letters', 'tabs:');
     const word = b => (b.querySelector('.l-full') || b.querySelector('.label')).textContent;
-    eq(tabs.map(word).join(','), 'Learn,Journal,Daily,Study,Check-In,Mind Map', 'labels:');
+    eq(tabs.map(word).join(','), 'Learn,Journal,Daily,Study,Check-In,Letters', 'labels:');
     const r = tabs.map(b => b.getBoundingClientRect()), last = r.length - 1;
     ok(r[0].width > 0, 'visible');
     r.forEach(x => near(x.width, r[0].width, 0.6, 'a tab’s width differs from the first:'));
@@ -674,8 +674,8 @@
     reset();
     eq(document.querySelectorAll('.mode-btn[data-mode="grievance"], .mode-btn[data-mode="grief"]').length, 0, 'tabs for them:');
     const all = [...document.querySelectorAll('#sidebar .side-link')];
-    eq(all.map(b => b.dataset.mode).join(','), 'thought,grievance,grief', 'sidebar links (Thought Web moved here when Learn took its tab):');
-    eq(all.map(b => b.textContent.trim()).join(','), 'Thought Web,Grievance,Grief', 'names:');
+    eq(all.map(b => b.dataset.mode).join(','), 'thought,grievance,grief,mind', 'sidebar links (Thought Web and the Mind Map moved here when others took their tabs):');
+    eq(all.map(b => b.textContent.trim()).join(','), 'Thought Web,Grievance,Grief,Mind Map', 'names:');
     const links = all.slice(1);
     $('#sidebar').classList.add('open');
     links[0].click();

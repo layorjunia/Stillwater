@@ -2894,15 +2894,35 @@
   .mm-opt.alt { text-align: center; border-style: dashed; }
   .mm-runfoot { display: flex; justify-content: space-between; align-items: center; min-height: 40px; padding: 0 12px; background: var(--mm-card); border-radius: 12px; }
 
-  /* Grievance and Grief live in the sidebar */
-  .side-nav { display: flex; gap: 8px; margin: 2px 0 14px; padding: 0 16px; }
-  .side-link { flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 10px; border-radius: 12px;
+  /* Thought Web, Grievance, Grief and the Mind Map live in the sidebar, two to a row so none spills out of it */
+  .side-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 2px 0 14px; padding: 0 16px; }
+  .side-link { display: flex; align-items: center; justify-content: center; gap: 8px; min-width: 0; min-height: 44px; padding: 10px 8px; border-radius: 12px; white-space: nowrap;
                font-size: 14px; font-weight: 650; color: var(--ink); background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.28); }
   .side-link.active { background: #7FD3E6; border-color: #7FD3E6; color: #06182C; }
 
   /* Tabs: every one the same width, however long its label */
   .mode-switch { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
   .mode-btn { justify-content: center; }
+
+  /* ================= LETTERS ================= */
+  #letters-view { --mm-card: rgba(2, 6, 11, 0.8); --mm-edge: rgba(234, 245, 249, 0.22); }
+  #lt-inner { gap: 14px; }
+  #lt-text { display: block; min-height: 210px; }
+  #lt-date { color-scheme: dark; margin-top: 10px; display: block; }
+  .lt-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .lt-chip { min-height: 42px; padding: 8px 14px; border-radius: 11px; font-size: 14px; font-weight: 650; color: var(--ink);
+             background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.34); }
+  .lt-chip.on { background: #4FC3DC; border-color: #4FC3DC; color: #06182C; }
+  .lt-seal { width: 100%; min-height: 52px; margin-top: 18px; border-radius: 13px; font-size: 16px; font-weight: 750; background: #F4D9A4; color: #06182C; }
+  .lt-arrived { border-color: #F4D9A4; }
+  .lt-open { display: block; width: 100%; min-height: 52px; margin-top: 8px; padding: 10px 14px; border-radius: 13px; font-size: 16px; font-weight: 750; background: #F4D9A4; color: #06182C; }
+  .lt-row { display: flex; align-items: center; gap: 12px; border-top: 1px solid var(--mm-edge); }
+  .lt-row .lt-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; padding: 11px 0; text-align: left; color: var(--ink); }
+  .lt-row b { font-size: 15px; font-weight: 650; color: var(--ink); }
+  .lt-row em { font-style: normal; font-size: 13.5px; color: #F4D9A4; }
+  .lt-del { flex: none; min-height: 44px; padding: 8px 4px; font-size: 14px; font-weight: 650; color: #FFB8B0; }
+  .lt-when { margin: 4px 0 16px; font-size: 14px; font-weight: 650; color: #F4D9A4; }
+  .lt-body { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 18px; line-height: 1.65; color: #EDE6D6; }
 
   /* ================= LEARN ================= */
   #learn-view { --mm-card: rgba(2, 6, 11, 0.82); --mm-edge: rgba(234, 245, 249, 0.22); --mm-sub: #CFEAF3; --ln-good: #9FE49A; --ln-warn: #F4D9A4; --ln-bad: #FFB8B0; }
@@ -3370,6 +3390,7 @@
       <button class="side-link" data-mode="thought"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="5" cy="6" r="2"/><circle cx="19" cy="7" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="17" r="2"/><line x1="9.5" y1="11" x2="6.5" y2="7"/><line x1="14.5" y1="11" x2="17.5" y2="8"/><line x1="9.5" y1="13" x2="7" y2="17"/><line x1="14.5" y1="13" x2="17" y2="16"/></svg>Thought Web</button>
       <button class="side-link" data-mode="grievance"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="16" x2="13" y2="16"/></svg>Grievance</button>
       <button class="side-link" data-mode="grief"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6c3 0 3 2 6 2s3-2 6-2 3 2 6 2"/><path d="M3 12c3 0 3 2 6 2s3-2 6-2 3 2 6 2"/><path d="M3 18c3 0 3 2 6 2s3-2 6-2 3 2 6 2"/></svg>Grief</button>
+      <button class="side-link" data-mode="mind"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="4.5" cy="12" r="2.2"/><circle cx="19.5" cy="5" r="2"/><circle cx="19.5" cy="12" r="2"/><circle cx="19.5" cy="19" r="2"/><path d="M6.7 12c4 0 4-7 10.8-7M6.7 12h10.8M6.7 12c4 0 4 7 10.8 7"/></svg>Mind Map</button>
     </div>
     <div class="lib-tabs">
       <button class="lib-tab" data-tab="thought">Thoughts</button>
@@ -3433,9 +3454,10 @@
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 12 7 12 10 5 14 19 17 12 21 12"/></svg>
           <span class="label">Check-In</span>
         </button>
-        <button class="mode-btn" data-mode="mind">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="4.5" cy="12" r="2.2"/><circle cx="19.5" cy="5" r="2"/><circle cx="19.5" cy="12" r="2"/><circle cx="19.5" cy="19" r="2"/><path d="M6.7 12c4 0 4-7 10.8-7M6.7 12h10.8M6.7 12c4 0 4 7 10.8 7"/></svg>
-          <span class="label">Mind Map</span>
+        <button class="mode-btn" data-mode="letters">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>
+          <span class="label">Letters</span>
+          <span class="mode-streak" id="mode-letter-badge" hidden></span>
         </button>
       </div>
 
@@ -3652,6 +3674,12 @@
         </div>
       </div>
 
+      <div class="view" id="letters-view">
+        <div class="ev-scroll" id="lt-scroll">
+          <div class="ev-inner" id="lt-inner"></div>
+        </div>
+      </div>
+
       <div class="view active" id="learn-view">
         <div class="ev-scroll" id="ln-scroll">
           <div class="ev-inner" id="ln-inner"></div>
@@ -3717,6 +3745,15 @@
   </div>
   <div class="rd-scroll" id="sm-scroll"><div class="rd-inner" id="sm-inner"></div></div>
   <div class="rd-foot"><button class="st-check" id="sm-mark" data-sm="mark" aria-pressed="false"><span class="st-box">✓</span><span id="sm-mark-t">Mark as read</span></button></div>
+</div>
+
+<!-- A letter that has arrived. -->
+<div id="ltreader" class="rd" hidden role="dialog" aria-modal="true" aria-label="Letter">
+  <div class="rd-bar">
+    <button class="mm-back" id="lt-back" data-lt="close" aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <h2 class="rd-title" id="lt-title"></h2>
+  </div>
+  <div class="rd-scroll" id="ltr-scroll"><div class="rd-inner" id="ltr-inner"></div></div>
 </div>
 
 <!-- The reader: a chapter of the Bible and Matthew Henry's commentary on it. See the reader in STUDY. -->
@@ -3818,7 +3855,7 @@ const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
 const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
 
 const STORAGE_KEY = 'stillwater_v4';
-const APP_VERSION = "1.21.1";
+const APP_VERSION = "1.22.0";
 const APP_BUILT = "Nov 25";
 const UPDATE_ORIGIN = 'https://stillwater-space.vercel.app';
 
@@ -3892,6 +3929,7 @@ const state = {
   daily: {},
   checkins: [],   // standalone check-ins, kept apart from daily
   mind: [],       // Mind Map: assessments, exercise entries, predictions (merged by id, like check-ins)
+  letters: [],    // Letters to his future self, sealed until they arrive (merged by id)
   // Tombstones: id -> deletedAt. Sync merges by id and is additive, so without
   // these a deleted entry is simply re-added by the next merge from the cloud,
   // another device, or the local high-water-mark snapshot. A delete has to be
@@ -3913,6 +3951,8 @@ function loadState() {
         ? data.checkins.filter(x => x && typeof x === 'object' && x.id) : [];
       state.mind = Array.isArray(data.mind)
         ? data.mind.filter(x => x && typeof x === 'object' && x.id) : [];
+      state.letters = Array.isArray(data.letters)
+        ? data.letters.filter(x => x && typeof x === 'object' && x.id) : [];
       state.deleted = data.deleted || {};
       applyTombstones();
     }
@@ -4068,7 +4108,7 @@ function updateHighWaterMark(snapshot) {
     // exactly the days being written — one real day held 2 of its 14 answers.
     const size = o => JSON.stringify({
       thoughts: o.thoughts || [], grievances: o.grievances || [], journals: o.journals || [],
-      daily: o.daily || {}, checkins: o.checkins || [], mind: o.mind || [] }).length;
+      daily: o.daily || {}, checkins: o.checkins || [], mind: o.mind || [], letters: o.letters || [] }).length;
     const prev = JSON.parse(localStorage.getItem(HWM_KEY) || 'null');
     if (!prev || size(snapshot) > size(prev)) {
       safeSetItem(HWM_KEY, JSON.stringify(
@@ -4094,9 +4134,9 @@ function healFromHighWaterMark() {
   let inc;
   try { inc = normalizeCloudPayload(hwm); } catch (e) { return 0; }
   const fingerprint = () => JSON.stringify([state.thoughts, state.grievances, state.journals,
-    state.daily, state.checkins, state.mind, state.deleted]);
+    state.daily, state.checkins, state.mind, state.letters, state.deleted]);
   const items = () => state.thoughts.length + state.grievances.length + state.journals.length
-    + Object.keys(state.daily || {}).length + (state.checkins || []).length + (state.mind || []).length;
+    + Object.keys(state.daily || {}).length + (state.checkins || []).length + (state.mind || []).length + (state.letters || []).length;
   const before = fingerprint(), count = items();
   // Tombstones first: mergeById consults state.deleted.
   state.deleted    = mergeDeleted(state.deleted || {}, inc.deleted);
@@ -4105,6 +4145,7 @@ function healFromHighWaterMark() {
   state.journals   = mergeById(state.journals   || [], inc.journals,   'savedAt');
   state.checkins   = mergeById(state.checkins   || [], inc.checkins,   'updatedAt');
   state.mind       = mergeById(state.mind       || [], inc.mind,       'updatedAt');
+  state.letters    = mergeById(state.letters    || [], inc.letters,    'updatedAt');
   state.daily      = mergeDaily(state.daily || {}, inc.daily);
   applyTombstones();
   if (fingerprint() === before) return 0;
@@ -4120,7 +4161,7 @@ function guardShrink(next) {
       + (o.journals || []).length + Object.keys(o.daily || {}).length
       + Object.values(o.daily || {}).reduce((n, d) => n + filledCount(d), 0)
       + (o.checkins || []).length + (o.checkins || []).reduce((n, c) => n + checkinFilled(c), 0)
-      + (o.mind || []).length;
+      + (o.mind || []).length + (o.letters || []).length;
     const prevRaw = localStorage.getItem(STORAGE_KEY);
     if (!prevRaw) return;
     const prev = JSON.parse(prevRaw);
@@ -4139,6 +4180,7 @@ function persist() {
     daily: state.daily,
     checkins: state.checkins,
     mind: state.mind,
+    letters: state.letters,
     deleted: state.deleted,
   };
   guardShrink(snapshot);
@@ -6598,6 +6640,216 @@ document.addEventListener('click', (e) => {
 semLoad();
 /* ===== END SEMINARY ===== */
 
+/* ===== LETTERS: notes to his future self, sealed until they arrive =====
+   One record each in state.letters: {id, createdAt, updatedAt, at (when it arrives), pick, text, openedAt}. They sit inside
+   every safety layer the journals have. A sealed letter cannot be read before its time, and for a random window the date is
+   never shown. The notification carries one fixed sentence: the words of a letter never leave the page except inside the
+   encrypted cloud copy. */
+const LT_WINDOWS = { '1-3m': [1, 3, '1 to 3 months'], '3-6m': [3, 6, '3 to 6 months'], '9-12m': [9, 12, '9 to 12 months'], '1-3y': [12, 36, '1 to 3 years'] };
+const LT_HOURS = { 10: '10 AM', 19: '7 PM' };
+const LT_DRAFT_KEY = 'stillwater_wal_letter';
+const lt = { draft: null, signedOut: false, perm: '', booted: false };
+const ltAll = () => (state.letters = Array.isArray(state.letters) ? state.letters : []);
+const ltFind = (id) => ltAll().find(l => l.id === id) || null;
+const ltArrived = (l, now) => !l.openedAt && l.at <= (now || Date.now());
+const ltDay = (ts) => new Date(ts).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+const ltYmd = (d) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+
+/** n months on, staying inside the target month (Jan 31 plus one month is the end of February, not March). */
+function ltAddMonths(d, n) {
+  const first = new Date(d.getFullYear(), d.getMonth() + n, 1);
+  const last = new Date(first.getFullYear(), first.getMonth() + 1, 0).getDate();
+  return new Date(first.getFullYear(), first.getMonth(), Math.min(d.getDate(), last));
+}
+/** A day picked evenly from the whole window, both ends included, at the chosen hour. */
+function ltRandomAt(pick, hour, now, rand) {
+  const w = LT_WINDOWS[pick], today = now || new Date();
+  const from = ltAddMonths(today, w[0]), to = ltAddMonths(today, w[1]);
+  const span = Math.round((to - from) / 86400000);
+  const step = Math.min(span, Math.floor((rand || Math.random)() * (span + 1)));
+  return new Date(from.getFullYear(), from.getMonth(), from.getDate() + step, hour, 0, 0, 0).getTime();
+}
+function ltDateAt(ymd, hour) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(ymd || ''); if (!m) return 0;
+  const d = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]), hour, 0, 0, 0);
+  return d.getMonth() === Number(m[2]) - 1 && d.getDate() === Number(m[3]) ? d.getTime() : 0;
+}
+
+/* ---- the letter being written: on disk at every keystroke ---- */
+function ltDraft() {
+  if (lt.draft) return lt.draft;
+  let d = null;
+  try { d = JSON.parse(localStorage.getItem(LT_DRAFT_KEY) || 'null'); } catch (e) {}
+  d = d && typeof d === 'object' ? d : {};
+  lt.draft = { text: typeof d.text === 'string' ? d.text : '', pick: d.pick === 'date' || LT_WINDOWS[d.pick] ? d.pick : '1-3m',
+    date: typeof d.date === 'string' ? d.date : '', hour: LT_HOURS[d.hour] ? Number(d.hour) : 19 };
+  return lt.draft;
+}
+function ltDraftSave() { safeSetItem(LT_DRAFT_KEY, JSON.stringify(ltDraft())); }
+
+/* ---- screens ---- */
+function ltChips(kind, items, on) {
+  return '<div class="lt-chips" role="radiogroup" aria-label="' + kind + '">' + items.map(([v, label]) =>
+    '<button type="button" class="lt-chip' + (String(on) === String(v) ? ' on' : '') + '" role="radio" aria-checked="' + (String(on) === String(v)) + '" data-lt="' + kind + ':' + v + '">' + label + '</button>').join('') + '</div>';
+}
+function ltRow(l, line, canOpen) {
+  const head = '<b>Written ' + ltDay(l.createdAt) + '</b><em>' + line + '</em>';
+  return '<div class="lt-row">' + (canOpen ? '<button type="button" class="lt-main" data-lt="open:' + stEsc(l.id) + '">' + head + '</button>' : '<div class="lt-main">' + head + '</div>') +
+    '<button type="button" class="lt-del" data-lt="del:' + stEsc(l.id) + '" aria-label="Delete the letter written ' + ltDay(l.createdAt) + '">Delete</button></div>';
+}
+function lettersHtml() {
+  const now = Date.now(), all = ltAll(), d = ltDraft();
+  const arrived = all.filter(l => ltArrived(l, now)).sort((a, b) => a.at - b.at);
+  // sealed letters are listed by when they were WRITTEN: listing them by arrival would give a random date away
+  const sealed = all.filter(l => !l.openedAt && l.at > now).sort((a, b) => b.createdAt - a.createdAt);
+  const opened = all.filter(l => l.openedAt).sort((a, b) => b.openedAt - a.openedAt);
+  let h = '<header class="ev-header"><h2 class="daily-title">Letters</h2></header>';
+  if (arrived.length) {
+    h += '<section class="mm-card lt-arrived"><h3 class="mm-h">' + (arrived.length === 1 ? 'A message is waiting for you' : arrived.length + ' messages are waiting for you') + '</h3>' +
+      arrived.map(l => '<button type="button" class="lt-open" data-lt="open:' + stEsc(l.id) + '">Open the letter from ' + ltDay(l.createdAt) + '</button>').join('') + '</section>';
+  }
+  if (lt.perm === 'denied') h += '<section class="mm-card lt-off"><h3 class="mm-h">Notifications are off</h3><button type="button" class="mm-small" data-lt="settings">Open Settings</button></section>';
+  h += '<section class="mm-card lt-write"><label class="mm-q" for="lt-text">To your future self</label>' +
+    '<textarea id="lt-text" class="ci-input mm-ta" rows="9" maxlength="20000">' + stEsc(d.text) + '</textarea>' +
+    '<h3 class="mm-h sp">Arrives</h3>' + ltChips('pick', [['date', 'On a date']].concat(Object.entries(LT_WINDOWS).map(([k, w]) => [k, w[2]])), d.pick) +
+    (d.pick === 'date' ? '<input type="date" id="lt-date" class="mm-note" aria-label="Date it arrives" min="' + ltYmd(new Date()) + '" value="' + stEsc(d.date) + '">' : '') +
+    '<h3 class="mm-h sp">At</h3>' + ltChips('hour', Object.entries(LT_HOURS), d.hour) +
+    '<button type="button" class="lt-seal" data-lt="seal">Seal letter</button></section>';
+  if (sealed.length) {
+    h += '<section class="mm-card"><h3 class="mm-h">Sealed</h3>' + sealed.map(l => ltRow(l, l.pick === 'date' || !LT_WINDOWS[l.pick]
+      ? 'Arrives ' + ltDay(l.at) + ', ' + (LT_HOURS[new Date(l.at).getHours()] || '') : 'Arrives ' + LT_WINDOWS[l.pick][2] + ' after writing', false)).join('') + '</section>';
+  }
+  if (opened.length) h += '<section class="mm-card"><h3 class="mm-h">Opened</h3>' + opened.map(l => ltRow(l, 'Opened ' + ltDay(l.openedAt), true)).join('') + '</section>';
+  return h;
+}
+function renderLetters(keepScroll) {
+  const el = $('#lt-inner'); if (!el) return;
+  const sc = $('#lt-scroll'), top = sc ? sc.scrollTop : 0;
+  el.innerHTML = lettersHtml();
+  if (sc) sc.scrollTop = keepScroll ? top : 0;
+}
+function ltBadge() {
+  const b = $('#mode-letter-badge'); if (!b) return;
+  const n = ltAll().filter(l => ltArrived(l)).length;
+  b.textContent = n; b.hidden = !n;
+}
+function ltReaderOpen(l) {
+  $('#lt-title').textContent = 'From ' + ltDay(l.createdAt);
+  $('#ltr-inner').innerHTML = '<p class="lt-when">Written ' + ltDay(l.createdAt) + ' at ' + new Date(l.createdAt).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }) + '</p>' +
+    '<div class="lt-body">' + stEsc(l.text) + '</div>';
+  $('#ltreader').hidden = false;
+  $('#ltr-scroll').scrollTop = 0;
+}
+function ltClose() { const r = $('#ltreader'); if (r) { r.hidden = true; $('#ltr-inner').innerHTML = ''; } }
+/** Open a letter that has arrived (or one already opened). A sealed one stays shut. */
+function ltOpen(id) {
+  const l = ltFind(id); if (!l) return false;
+  if (!l.openedAt) {
+    if (l.at > Date.now() + 60000) return false;
+    l.openedAt = Date.now(); l.updatedAt = Date.now(); persist();
+    lettersChanged();
+  }
+  ltReaderOpen(l);
+  return true;
+}
+function ltSeal() {
+  const d = ltDraft(), text = d.text.trim();
+  if (!text) { toast('Write your letter first'); return null; }
+  let at;
+  if (d.pick === 'date') {
+    at = ltDateAt(d.date, d.hour);
+    if (!at) { toast('Choose a date'); return null; }
+    if (at <= Date.now()) { toast('Choose a later date or time'); return null; }
+  } else at = ltRandomAt(d.pick, d.hour);
+  if (!confirm('Seal this letter? It stays closed until it arrives.')) return null;
+  const now = Date.now(), rec = { id: 'lt-' + uid(), createdAt: now, updatedAt: now, at, pick: d.pick, text, openedAt: 0 };
+  ltAll().push(rec);
+  persist();
+  let onDisk = false;
+  try { onDisk = (JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}').letters || []).some(x => x.id === rec.id && x.text === text); } catch (e) {}
+  if (onDisk) { d.text = ''; d.date = ''; ltDraftSave(); }      // the draft goes only once the letter is safely saved
+  renderLetters(false); ltBadge();
+  toast('Sealed');
+  ltAskPermission().then(ltSyncNotifications);
+  return rec;
+}
+function ltDelete(id) {
+  if (!ltFind(id) || !confirm('Delete this letter for good?')) return false;
+  state.deleted[id] = Date.now();
+  applyTombstones(); persist();
+  ltClose(); lettersChanged();
+  return true;
+}
+function ltGo(act) {
+  const k = act.indexOf(':'), verb = k < 0 ? act : act.slice(0, k), arg = k < 0 ? '' : act.slice(k + 1);
+  if (verb === 'pick') { ltDraft().pick = arg; ltDraftSave(); renderLetters(true); }
+  else if (verb === 'hour') { ltDraft().hour = Number(arg); ltDraftSave(); renderLetters(true); }
+  else if (verb === 'seal') ltSeal();
+  else if (verb === 'open') ltOpen(arg);
+  else if (verb === 'del') ltDelete(arg);
+  else if (verb === 'close') ltClose();
+  else if (verb === 'settings') { const p = ltPlugin(); if (p) p.openSettings().catch(() => {}); }
+}
+
+/* ---- the reminders (the iPhone app only; a web page has none) ---- */
+const ltPlugin = () => (window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.StillwaterLetters) || null;
+async function ltRefreshPermission() {
+  const p = ltPlugin(); if (!p) return;
+  try { const r = await p.status(), was = lt.perm; lt.perm = (r && r.permission) || ''; if (was !== lt.perm && state.mode === 'letters') renderLetters(true); } catch (e) {}
+}
+async function ltAskPermission() {
+  const p = ltPlugin(); if (!p) return;
+  try { const r = await p.request(); lt.perm = (r && r.permission) || ''; if (state.mode === 'letters') renderLetters(true); } catch (e) {}
+}
+/** Hand the phone the whole list of reminders still to come; it replaces what it had. Only ids and times go. */
+async function ltSyncNotifications() {
+  const p = ltPlugin(); if (!p || lt.signedOut) return;
+  const now = Date.now();
+  const letters = ltAll().filter(l => !l.openedAt && l.at > now).sort((a, b) => a.at - b.at).slice(0, 60).map(l => ({ id: l.id, at: l.at }));
+  const clear = ltAll().filter(l => l.openedAt).map(l => l.id);
+  try { await p.schedule({ letters, clear }); } catch (e) {}
+}
+/** He tapped the notification: go to the letter. */
+async function ltTakeTapped() {
+  const p = ltPlugin(); if (!p || !lt.booted) return;   // before the first screen is up, startup would put Learn over the letter; the phone keeps the tap
+  try {
+    const r = await p.takeTapped(); if (!r || !r.id) return;
+    setMode('letters'); ltOpen(r.id);
+  } catch (e) {}
+}
+function lettersChanged() {
+  if (state.mode === 'letters') renderLetters(true);
+  ltBadge();
+  ltSyncNotifications();
+}
+function lettersEnter() { renderLetters(false); ltBadge(); ltRefreshPermission(); }
+
+document.addEventListener('click', (e) => {
+  const t = e.target.closest && e.target.closest('#letters-view [data-lt], #ltreader [data-lt]');
+  if (t) ltGo(t.dataset.lt);
+});
+const ltTyped = (e) => {
+  if (!e.target || (e.target.id !== 'lt-text' && e.target.id !== 'lt-date')) return;
+  ltDraft()[e.target.id === 'lt-text' ? 'text' : 'date'] = e.target.value;
+  ltDraftSave();
+};
+document.addEventListener('input', ltTyped);
+document.addEventListener('change', ltTyped);
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !$('#ltreader').hidden) ltClose(); });
+function ltStart() {
+  ltBadge(); ltRefreshPermission();
+  const p = ltPlugin();
+  if (p && p.addListener) { try { p.addListener('tapped', ltTakeTapped); } catch (e) {} }
+  ltSyncNotifications();
+}
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) return;
+  if (state.mode === 'letters') renderLetters(true);
+  ltBadge(); ltRefreshPermission(); ltSyncNotifications(); ltTakeTapped();
+});
+setInterval(ltBadge, 60000);
+/* ===== END LETTERS ===== */
+
 /* ===== LEARN =====
    The Learn tab: a feed of short ideas (how you learn, thinking clearly, mind and emotion, brain and body, science, numbers and evidence,
    people). Each is ONE idea with an animated picture, an example and a recall check, and says how settled the evidence is. It keeps its
@@ -7228,6 +7480,7 @@ function setMode(mode) {
   $('#daily-view').classList.toggle('active', mode === 'daily');
   $('#checkin-view').classList.toggle('active', mode === 'checkin');
   $('#mind-view').classList.toggle('active', mode === 'mind');
+  $('#letters-view').classList.toggle('active', mode === 'letters');
   $('#study-view').classList.toggle('active', mode === 'study');
   $('#learn-view').classList.toggle('active', mode === 'learn');
   $$('.side-link').forEach(b => b.classList.toggle('active', b.dataset.mode === mode));
@@ -7235,6 +7488,7 @@ function setMode(mode) {
   if (mode === 'daily') renderDaily();
   if (mode === 'checkin') renderCheckinTab();
   if (mode === 'mind') mmEnter(); else if (wasMind) mmFlush();
+  if (mode === 'letters') lettersEnter(); else ltClose();
   if (mode === 'study') studyEnter(); else if (wasStudy) studyFlush();
   if (mode === 'learn') learnEnter(); else if (wasLearn) learnLeave();
   // The canvas measures 0x0 while its view is display:none, so any bubbles
@@ -7242,7 +7496,7 @@ function setMode(mode) {
   if (mode === 'thought') renderThoughtWeb(false);
   // The library has no Grief tab (releases are ephemeral) and no Check-In tab
   // (check-ins are listed in their own tab), so keep the prior tab for those.
-  if (mode !== 'grief' && mode !== 'checkin' && mode !== 'mind' && mode !== 'study' && mode !== 'learn') setLibTab(mode);
+  if (mode !== 'grief' && mode !== 'checkin' && mode !== 'mind' && mode !== 'study' && mode !== 'learn' && mode !== 'letters') setLibTab(mode);
   if (state.selected && state.selected.source === 'workspace') clearSelection();
   updateShredButton();
   // Start/stop the babbling stream when entering/leaving the Grief view.
@@ -11021,7 +11275,12 @@ function normalizeCloudPayload(data) {
       if (typeof r.at !== 'number') r.at = Number(r.updatedAt) || 0;
     } else if (typeof r.at !== 'number') r.at = Number(r.updatedAt) || 0;
   }
-  return { thoughts, grievances: arr(d.grievances), journals, daily, checkins, mind, deleted };
+  const letters = arr(d.letters).filter(l => typeof l.text === 'string' && l.text && Number(l.at) > 0);
+  for (const l of letters) {
+    l.at = Number(l.at); l.createdAt = Number(l.createdAt) || l.at; l.openedAt = Number(l.openedAt) > 0 ? Number(l.openedAt) : 0;
+    l.updatedAt = Number(l.updatedAt) || l.createdAt; if (typeof l.pick !== 'string') l.pick = 'date';
+  }
+  return { thoughts, grievances: arr(d.grievances), journals, daily, checkins, mind, letters, deleted };
 }
 
 /* Daily entries merge per-date (newest wins) so editing on two devices
@@ -11073,7 +11332,7 @@ function mergeDaily(localD, cloudD) {
 const E2EE_KEY_STORE = 'sw_e2ee_key';
 const E2EE_CHUNK = 200000;            // characters per stored piece; one Firestore string tops out near 1 MB
 const E2EE_DOC_LIMIT = 1000000;       // a document may be 1 MiB; stay clear of it
-const CLOUD_FIELDS = ['thoughts', 'grievances', 'journals', 'daily', 'checkins', 'mind', 'deleted'];
+const CLOUD_FIELDS = ['thoughts', 'grievances', 'journals', 'daily', 'checkins', 'mind', 'letters', 'deleted'];
 const e2ee = {
   iter: 600000,          // PBKDF2 rounds for a NEW key; an existing key records its own
   uid: null, salt: null, key: null, keyBytes: null, iterUsed: 0,
@@ -11184,7 +11443,7 @@ function unionPayload(a, b) {
   return {
     thoughts: by(a.thoughts, b.thoughts, 'createdAt'), grievances: by(a.grievances, b.grievances, 'forgivenAt'),
     journals: by(a.journals, b.journals, 'savedAt'), checkins: by(a.checkins, b.checkins, 'updatedAt'),
-    mind: by(a.mind, b.mind, 'updatedAt'),
+    mind: by(a.mind, b.mind, 'updatedAt'), letters: by(a.letters, b.letters, 'updatedAt'),
     daily: mergeDaily(a.daily, b.daily), deleted: dead,
   };
 }
@@ -11217,7 +11476,7 @@ function firestoreProblem(doc) {
 
 function currentPayload() {
   return stripUndefined({ thoughts: state.thoughts, grievances: state.grievances, journals: state.journals,
-    daily: state.daily, checkins: state.checkins, mind: state.mind, deleted: state.deleted });
+    daily: state.daily, checkins: state.checkins, mind: state.mind, letters: state.letters, deleted: state.deleted });
 }
 
 /** Open an encrypted copy with whatever key this device can produce, in order:
@@ -11490,7 +11749,8 @@ async function cloudLoadOrMigrate(uid) {
     (cloudData.journals && cloudData.journals.length) ||
     (cloudData.daily && Object.keys(cloudData.daily).length) ||
     (cloudData.checkins && cloudData.checkins.length) ||
-    (cloudData.mind && cloudData.mind.length)
+    (cloudData.mind && cloudData.mind.length) ||
+    (cloudData.letters && cloudData.letters.length)
   );
 
   if (cloudHasContent) {
@@ -11518,6 +11778,7 @@ async function cloudLoadOrMigrate(uid) {
       journals:   mergeById(state.journals   || [], stored.journals   || [], 'savedAt'),
       checkins:   mergeById(state.checkins   || [], stored.checkins   || [], 'updatedAt'),
       mind:       mergeById(state.mind       || [], stored.mind       || [], 'updatedAt'),
+      letters:    mergeById(state.letters    || [], stored.letters    || [], 'updatedAt'),
       daily:      mergeDaily(state.daily || {}, stored.daily || {}),
     };
     const normalized = normalizeCloudPayload(cloudData);
@@ -11528,6 +11789,7 @@ async function cloudLoadOrMigrate(uid) {
     state.journals   = mergeById(localSnap.journals   || [], normalized.journals,   'savedAt');
     state.checkins   = mergeById(localSnap.checkins   || [], normalized.checkins,   'updatedAt');
     state.mind       = mergeById(localSnap.mind       || [], normalized.mind,       'updatedAt');
+    state.letters    = mergeById(localSnap.letters    || [], normalized.letters,    'updatedAt');
     state.daily      = mergeDaily(localSnap.daily || {}, normalized.daily);
 
     // If the merged result is bigger than what the cloud held, this device was
@@ -11540,6 +11802,7 @@ async function cloudLoadOrMigrate(uid) {
       state.journals.length   > (normalized.journals   || []).length ||
       state.checkins.length   > (normalized.checkins   || []).length ||
       state.mind.length       > (normalized.mind       || []).length ||
+      state.letters.length    > (normalized.letters    || []).length ||
       Object.keys(state.daily).length > Object.keys(normalized.daily || {}).length;
     // Refresh localStorage cache so offline works
     try {
@@ -11550,6 +11813,7 @@ async function cloudLoadOrMigrate(uid) {
         daily: state.daily,
         checkins: state.checkins,
         mind: state.mind,
+        letters: state.letters,
         deleted: state.deleted,
       }));
     } catch (e) {}
@@ -11565,7 +11829,7 @@ async function cloudLoadOrMigrate(uid) {
     loadState(); // populates state from localStorage (safe to call now)
     const localTotal = state.thoughts.length + state.grievances.length
       + state.journals.length + Object.keys(state.daily || {}).length
-      + (state.checkins || []).length + (state.mind || []).length;
+      + (state.checkins || []).length + (state.mind || []).length + (state.letters || []).length;
     if (localTotal > 0) {
       hasLoadedFromCloud = true; // allow the save below
       syncStatus = await e2eeSyncUp(uid, { migrate: false });
@@ -11584,7 +11848,7 @@ async function cloudLoadOrMigrate(uid) {
   } else {
     const total = state.thoughts.length + state.grievances.length
       + state.journals.length + Object.keys(state.daily || {}).length
-      + (state.checkins || []).length + (state.mind || []).length;
+      + (state.checkins || []).length + (state.mind || []).length + (state.letters || []).length;
     // Distinct key from the "pulled" marker — a dismissed prompt must never
     // block the automatic sweep from running later.
     let asked = false;
@@ -11620,6 +11884,7 @@ async function cloudLoadOrMigrate(uid) {
     if (state.mode === 'daily') renderDaily(); else renderStreakUI(state.daily[dayKey()]);
     if (state.mode === 'checkin') renderCheckinList();
     if (state.mode === 'mind') renderMind(true);
+    lettersChanged();
     lastStreakSeen = computeStreaks().current;
     updateShredButton();
   } catch (err) {
@@ -11738,6 +12003,7 @@ function applyTombstones() {
   state.journals   = (state.journals   || []).filter(x => !dead[x.id]);
   state.checkins   = (state.checkins   || []).filter(x => !dead[x.id]);
   state.mind       = (state.mind       || []).filter(x => !dead[x.id]);
+  state.letters    = (state.letters    || []).filter(x => !dead[x.id]);
 }
 
 /** Permanently remove a library entry, everywhere, for good. */
@@ -11824,6 +12090,7 @@ function describeAdded(added) {
   if (added.t) parts.push(`${added.t} thought web${added.t === 1 ? '' : 's'}`);
   if (added.d) parts.push(`${added.d} daily reflection${added.d === 1 ? '' : 's'}`);
   if (added.c) parts.push(`${added.c} check-in${added.c === 1 ? '' : 's'}`);
+  if (added.l) parts.push(`${added.l} letter${added.l === 1 ? '' : 's'}`);
   if (added.m) parts.push(`${added.m} Mind Map item${added.m === 1 ? '' : 's'}`);
   return parts;
 }
@@ -11892,6 +12159,7 @@ function collectForExport() {
     journals:   pick(state.journals,   local.journals,   hwm.journals),
     checkins:   pick(state.checkins,   local.checkins,   hwm.checkins),
     mind:       pick(state.mind,       local.mind,       hwm.mind),
+    letters:    pick(state.letters,    local.letters,    hwm.letters),
     deleted:    mergeDeleted(state.deleted, mergeDeleted(local.deleted, hwm.deleted)),
     daily: mergeDaily(mergeDaily(hwm.daily || {}, local.daily || {}), state.daily || {}),
     study: (() => { try { return studyForExport(); } catch (e) { return {}; } })(),
@@ -11920,7 +12188,7 @@ function exportBackup() {
   const data = collectForExport();
   const count = data.thoughts.length + data.grievances.length
     + data.journals.length + Object.keys(data.daily).length
-    + (data.checkins || []).length + (data.mind || []).length;
+    + (data.checkins || []).length + (data.mind || []).length + (data.letters || []).length;
   const stamp = new Date().toISOString().slice(0, 10);
   const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
   const url = URL.createObjectURL(blob);
@@ -11944,7 +12212,7 @@ async function importBackup(file) {
   const before = {
     t: state.thoughts.length, g: state.grievances.length,
     j: state.journals.length, d: Object.keys(state.daily || {}).length,
-    c: (state.checkins || []).length, m: (state.mind || []).length,
+    c: (state.checkins || []).length, m: (state.mind || []).length, l: (state.letters || []).length,
   };
   const incoming = normalizeCloudPayload(data);
   state.deleted    = mergeDeleted(state.deleted, incoming.deleted);
@@ -11953,12 +12221,13 @@ async function importBackup(file) {
   state.journals   = mergeById(state.journals, incoming.journals, 'savedAt');
   state.checkins   = mergeById(state.checkins || [], incoming.checkins, 'updatedAt');
   state.mind       = mergeById(state.mind || [], incoming.mind, 'updatedAt');
+  state.letters    = mergeById(state.letters || [], incoming.letters, 'updatedAt');
   state.daily      = mergeDaily(state.daily, incoming.daily);
 
   const added = {
     t: state.thoughts.length - before.t, g: state.grievances.length - before.g,
     j: state.journals.length - before.j, d: Object.keys(state.daily).length - before.d,
-    c: state.checkins.length - before.c, m: state.mind.length - before.m,
+    c: state.checkins.length - before.c, m: state.mind.length - before.m, l: state.letters.length - before.l,
   };
 
   persist();
@@ -11969,6 +12238,7 @@ async function importBackup(file) {
   renderLibrary();
   if (state.mode === 'daily') renderDaily(); else renderStreakUI();
   if (state.mode === 'checkin') renderCheckinList();
+  lettersChanged();
 
   const parts = describeAdded(added);
   toast(parts.length ? 'Imported ' + parts.join(', ') : 'Nothing new in that backup');
@@ -12024,6 +12294,7 @@ function renderAccountChip(user) {
       state.daily = {};
       state.checkins = [];
       state.mind = [];
+      state.letters = []; lt.signedOut = true; ltClose(); lettersChanged();   // the phone keeps the reminders already set
       mm.screen = 'home'; mm.exRec = null; mm.draft = null; mm.pred = null;
       state.current.checkin = null;
       state.current.thought = makeFreshWeb();
@@ -12055,6 +12326,7 @@ fbAuth.onAuthStateChanged(async (user) => {
   currentUser = user;
   if (user) {
     hideAuth();
+    lt.signedOut = false;
     renderAccountChip(user);
     applySyncResult(await cloudLoadOrMigrate(user.uid));
   } else {
@@ -12096,6 +12368,7 @@ function restoreOnLaunch() {
 }
 loadPrefs();
 restoreOnLaunch();
+ltStart();
 syncMuteButton();
 renderLibrary();
 renderStreakUI();
@@ -12107,6 +12380,7 @@ function bootInitialRender() {
   renderThoughtWeb(true);
   applyTransform();
   setMode('learn');          // the app opens on Learn
+  lt.booted = true; ltTakeTapped();      // unless a letter's notification was tapped
   updateShredButton();
   // Only allow the drawer to animate once we've painted, otherwise it
   // slides in from open on first load.

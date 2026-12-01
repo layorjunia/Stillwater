@@ -414,7 +414,7 @@
   t('Learn is in the bottom bar where Thought Web was, and Thought Web is in the sidebar with every saved web still there', async () => {
     reset(); setMode('daily');
     const tabs = [...document.querySelectorAll('.mode-btn')];
-    eq(tabs.map(b => b.dataset.mode).join(','), 'learn,journal,daily,study,checkin,mind', 'the bar:');
+    eq(tabs.map(b => b.dataset.mode).join(','), 'learn,journal,daily,study,checkin,letters', 'the bar:');
     const link = document.querySelector('#sidebar .side-link[data-mode="thought"]'); ok(link, 'a Thought Web link in the menu'); eq(link.textContent.trim(), 'Thought Web', 'its name:');
     ok(!document.querySelector('.mode-btn[data-mode="thought"]'), 'and none in the bar');
     const web = (id, title, at) => ({ id, title, createdAt: at, bubbles: [{ id: id + 'b', parentId: null, text: title, x: 0.5, y: 0.5, type: 'negative' }] });
