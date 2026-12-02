@@ -77,6 +77,19 @@
     ok($q('#lt-inner .lt-undo').textContent.includes('Sealed'), 'says so, with Undo');
   });
 
+  t('sealed letters are out of sight: a quiet line at the bottom, no count, shown only after a tap and hidden again on every visit', () => {
+    reset(); seed(letter('s1'), letter('s2'), due('o1', { openedAt: 5 })); enter();
+    eq($q('#lt-inner .lt-row [data-lt="del:s1"]'), null, 'no sealed letter is listed on entering');
+    const peek = $q('#lt-inner [data-lt="peek"]'); ok(peek, 'a line to show them'); eq(peek.textContent, 'Sealed letters', 'it says only that:');
+    ok(!/\d/.test(peek.textContent), 'no count'); ok(!$q('#lt-inner').textContent.includes(SECRET + ' s1'), 'no words, ever');
+    const lists = [...$q('#lt-lists').children]; eq(lists[lists.length - 1], peek, 'it is the last thing on the screen:');
+    tap('[data-lt="peek"]'); ok($q('#lt-inner [data-lt="del:s1"]') && $q('#lt-inner [data-lt="del:s2"]'), 'a tap shows them');
+    ok(!$q('#lt-inner').textContent.includes(SECRET), 'still without their words'); eq($q('#lt-inner [data-lt="open:s1"]'), null, 'and they cannot be opened');
+    tap('[data-lt="peek"]'); eq($q('#lt-inner [data-lt="del:s1"]'), null, 'a second tap hides them');
+    tap('[data-lt="peek"]'); setMode('daily'); setMode('letters'); eq($q('#lt-inner [data-lt="del:s1"]'), null, 'and leaving hides them again');
+    reset(); seed(due('o2', { openedAt: 5 })); enter(); eq($q('#lt-inner [data-lt="peek"]'), null, 'with nothing sealed there is no line at all');
+  });
+
   t('Undo takes the letter back: the words return to the page and the record goes for good', () => {
     reset(); write(SECRET + ' hasty'); tap('[data-lt="pick:3-6m"]'); tap('[data-lt="seal"]'); const id = state.letters[0].id;
     tap('[data-lt="unseal"]');
@@ -113,7 +126,7 @@
     tap('[data-lt="pick:date"]'); const y = new Date().getFullYear() + 1; type('#lt-date', y + '-03-09'); tap('[data-lt="seal"]');
     const at = new Date(state.letters[0].at); eq([at.getFullYear(), at.getMonth(), at.getDate()].join('-'), [y, 2, 9].join('-'), 'the day:');
     ok(minute(state.letters[0].at) >= 600 && minute(state.letters[0].at) <= 1140, 'the time: ' + at);
-    const row = $q('#lt-inner .lt-row em').textContent; eq(row, 'Arrives Mar 9, ' + y, 'the day is shown, not the time:');
+    tap('[data-lt="peek"]'); const row = $q('#lt-inner .lt-row em').textContent; eq(row, 'Arrives Mar 9, ' + y, 'the day is shown, not the time:');
   });
 
   t('the five windows stay inside their months, every time from 10 AM to 7 PM, ends included and really random', () => {
@@ -142,7 +155,7 @@
   t('a random date is never shown, and sealed letters are listed by when they were written', () => {
     reset();
     const far = letter('old', { createdAt: Date.now() - 20 * DAY, at: Date.now() + 900 * DAY, pick: '1-3y' }), soon = letter('new', { createdAt: Date.now() - 10 * DAY, at: Date.now() + 40 * DAY, pick: '1-3m' });
-    seed(far, soon); enter();
+    seed(far, soon); enter(); tap('[data-lt="peek"]');
     const text = $q('#lt-inner').textContent;
     ok(!text.includes(ltDay(far.at)) && !text.includes(ltDay(soon.at)), 'no arrival date on screen');
     ok(text.includes('Arrives 1 to 3 years after writing') && text.includes('Arrives 1 to 3 months after writing'), 'the window is shown');
@@ -177,15 +190,15 @@
 
   // ============ deleting ============
   t('Delete needs no pop-up and can be undone; nothing is removed until then', () => {
-    reset(); seed(letter('go'), letter('stay')); enter(); tap('[data-lt="del:go"]');
+    reset(); seed(letter('go'), letter('stay')); enter(); tap('[data-lt="peek"]'); tap('[data-lt="del:go"]');
     eq(asked.length, 0, 'nothing asked:'); ok($q('#lt-inner .lt-row.gone'), 'the row says Deleted'); eq(stored().letters.length, 2, 'still saved while it can be undone:');
     tap('[data-lt="keep:go"]'); eq($q('#lt-inner .lt-row.gone'), null, 'back:'); eq(state.letters.length, 2, 'both:'); ok(!stored().deleted.go, 'not marked');
   });
 
   t('leaving the screen or the app finishes a delete, and it never comes back from the safety copy or a backup', async () => {
     reset(); seed(letter('go'), letter('also'), letter('stay')); const backup = collectForExport(); enter();
-    tap('[data-lt="del:go"]'); setMode('daily'); eq(stored().letters.map(l => l.id).sort().join(), 'also,stay', 'left the screen:');
-    setMode('letters'); tap('[data-lt="del:also"]'); flushPending(); eq(stored().letters.map(l => l.id).join(), 'stay', 'left the app:');
+    tap('[data-lt="peek"]'); tap('[data-lt="del:go"]'); setMode('daily'); eq(stored().letters.map(l => l.id).sort().join(), 'also,stay', 'left the screen:');
+    setMode('letters'); tap('[data-lt="peek"]'); tap('[data-lt="del:also"]'); flushPending(); eq(stored().letters.map(l => l.id).join(), 'stay', 'left the app:');
     healFromHighWaterMark(); eq(state.letters.map(l => l.id).join(), 'stay', 'after healing:');
     await importBackup({ text: async () => JSON.stringify(backup) }); eq(state.letters.map(l => l.id).join(), 'stay', 'after importing an old backup:');
   });
@@ -258,7 +271,7 @@
       write(SECRET + ' far'); slide(4); tap('[data-lt="seal"]'); await wait(60);
       const l = stored().letters[0], now = new Date(); eq(l.pick, '3-5y', 'window:');
       ok(l.at >= ltAddMonths(now, 36).getTime() && l.at < ltAddMonths(now, 60).getTime() + DAY, 'when: ' + new Date(l.at).getFullYear());
-      eq(lastSchedule()[1].letters[0].at, l.at, 'reminder:'); ok($q('#lt-inner').textContent.includes('Arrives 3 to 5 years after writing'), 'shown as a window only');
+      eq(lastSchedule()[1].letters[0].at, l.at, 'reminder:'); tap('[data-lt="peek"]'); ok($q('#lt-inner').textContent.includes('Arrives 3 to 5 years after writing'), 'shown as a window only (once the sealed letters are shown)');
     } finally { un(); }
   });
 
@@ -311,7 +324,7 @@
   t('deleting a letter takes its reminder away', async () => {
     reset(); const un = fakePhone();
     try {
-      seed(letter('d1'), letter('d2')); enter(); tap('[data-lt="del:d1"]'); ltCommit(); await wait(30);
+      seed(letter('d1'), letter('d2')); enter(); tap('[data-lt="peek"]'); tap('[data-lt="del:d1"]'); ltCommit(); await wait(30);
       eq(lastSchedule()[1].letters.map(l => l.id).join(), 'd2', 'left:');
     } finally { un(); }
   });
@@ -367,6 +380,7 @@
       seed(due('r1'), letter('r2'), letter('r3', { pick: 'date' }), due('r4', { openedAt: 5 })); enter(); await wait(60);
       let a = audit($q('#lt-inner')); ok(a.checked > 12, 'looked at ' + a.checked); eq(a.bad.join(' | '), '', 'screen:');
       tap('[data-lt="pick:date"]'); a = audit($q('#lt-inner')); eq(a.bad.join(' | '), '', 'with a date picker:');
+      tap('[data-lt="peek"]'); a = audit($q('#lt-inner')); eq(a.bad.join(' | '), '', 'with the sealed letters shown:');
       tap('[data-lt="del:r2"]'); type('#lt-text', 'x'); tap('[data-lt="pick:1-3m"]'); tap('[data-lt="seal"]'); a = audit($q('#lt-inner')); eq(a.bad.join(' | '), '', 'with Undo showing:');
       tap('[data-lt="open:r1"]'); a = audit($q('#ltreader')); ok(a.checked >= 3, 'reader ' + a.checked); eq(a.bad.join(' | '), '', 'reader:'); ltClose();
     } finally { un(); }

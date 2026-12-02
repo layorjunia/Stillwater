@@ -15,9 +15,9 @@
   const KEY = STORAGE_KEY;
   const clone = v => JSON.parse(JSON.stringify(v));
   const tap = sel => { const el = document.querySelector(sel); if (!el) throw new Error('nothing to tap: ' + sel); el.click(); };
-  // The day also asks for its Seminary lesson once that has loaded: wait for it, so these tests do not depend on how fast it comes.
-  const requireReady = async () => { for (let i = 0; i < 50 && !(study.days[dayKey()] && study.days[dayKey()].m); i++) { renderStudy(true); await wait(120); }
-    const r = study.days[dayKey()]; ok(r && r.m, 'today asks for a Seminary lesson'); return r.m; };
+  // A day is planned once the Seminary and notes indexes are here: wait for it, so these tests do not depend on how fast they come.
+  const planned = async () => { for (let i = 0; i < 50 && !(study.days[dayKey()] && study.days[dayKey()].l); i++) { renderStudy(true); await wait(120); }
+    const r = study.days[dayKey()]; ok(r && r.l, 'today is planned'); return r; };
   const opt = (k, v) => CHECKIN.find(c => c.k === k).opts.find(o => o.v === v);
 
   function reset() {
@@ -36,13 +36,16 @@
     localStorage.setItem('stillwater_legacy_pulled_test@example.invalid', '1');
   }
   const daysFrom = (start, n) => Array.from({ length: n }, (_, i) => dayKey(addDays(keyToDate(start), i)));
-  const readAll = (d) => { const r = studyAssign(d); r.r = r.a.map(id => id ? Date.now() : 0); };           // every lesson the day offers
+  const readAll = (d) => { const r = studyAssign(d); r.r = r.a.map(id => id ? Date.now() : 0); if (r.m) { sem.read[r.m] = Date.now(); r.mr = sem.read[r.m]; } if (r.m2) { sem.read[r.m2] = Date.now(); r.mr2 = sem.read[r.m2]; } };   // every reading the day offers
   const refsOf = (d) => { const r = studyAssign(d); return studySlots(r).map(i => studyItem(r, i).ref).join(' | '); };
   const stored = () => JSON.parse(localStorage.getItem(STUDY_KEY) || 'null');
   const ago = (n) => dayKey(addDays(new Date(), -n));
-  /** Nine days read, ending twelve days ago (so no streak runs into today): TODAY is then day 10, the first day of three lessons
-      (Genesis 5:25–32 | Genesis 6:1–12 | Matthew 5:33–48), whatever the date. Day one is two lessons, so tests of a day of three start here. */
+  /** Nine days read, ending twelve days ago (so no streak runs into today): TODAY is then the tenth day, led by the Old Testament
+      again (the nine were led Old, New, Seminary, three times over), whatever the date. */
   const leadToThree = () => { for (let n = 20; n >= 12; n--) readAll(ago(n)); };
+  /** Today as a day of several readings, written as the planner writes one: two Bible lessons and a Seminary lesson. */
+  const severalToday = () => { const L = semIndex.byCourse.find(l => l.length)[0];
+    study.days[dayKey()] = { a: [STUDY_OT[0].id, STUDY_NT[0].id, null], r: [0, 0, 0], n: '', l: 'o', m: L.id, mr: 0 }; studySaveNow(); return L.id; };
   const dayRec = (k, over) => Object.assign({ d: k, ci: {}, sc: { done: false, note: '' }, rf: { bother: '', opposite: '' }, dp: [], ts: 1 }, over || {});
   function fullDay(d, withReading) {
     const e = dayRec(d, { sc: { done: !!withReading, note: '' } });
@@ -174,30 +177,35 @@
     ok(STUDY_OT.every(x => x.kind === 'Old Testament') && STUDY_NT.every(x => x.kind === 'New Testament'), 'each is labelled Old or New Testament');
   });
 
-  t('the first day: Genesis 1:1–19 and Matthew 1:1–17, nine minutes; the tenth day is the first of three lessons', () => {
+  t('the first days take turns: Genesis 1:1–19, then Matthew 1:1–17, then a Seminary lesson, each 15 to 20 minutes', () => {
     reset();
-    eq(refsOf('2026-11-22'), 'Genesis 1:1–19 | Matthew 1:1–17', 'today’s lessons:');
-    const r = study.days['2026-11-22']; eq(studySlots(r).reduce((n, i) => n + studyItem(r, i).m, 0), 9, 'minutes:');
+    eq(refsOf('2026-11-22'), 'Genesis 1:1–19', 'the first day:'); const r = study.days['2026-11-22'];
+    eq(r.l, 'o', 'led by the Old Testament:'); eq(r.m, undefined, 'no Seminary lesson fits beside it:');
+    const real = studySlots(r).reduce((n, i) => n + studyEst(studyItem(r, i)), 0) * STUDY_PACE; ok(real >= 15 && real <= 20, 'its minutes: ' + real);
     eq(passageFor('2026-11-22'), 'Psalms 71', 'the Daily plan’s chapter on its last day (the Daily tab is unchanged):');
-    reset(); leadToThree();
-    eq(refsOf(dayKey()), 'Genesis 5:25–32 | Genesis 6:1–12 | Matthew 5:33–48', 'the tenth day, three lessons, on any date:');
-    const t3 = study.days[dayKey()]; eq(studySlots(t3).reduce((n, i) => n + studyItem(t3, i).m, 0), 13, 'minutes:');
+    readAll('2026-11-22'); eq(refsOf('2026-11-23'), 'Matthew 1:1–17', 'the second day, led by the New Testament:'); eq(study.days['2026-11-23'].l, 'n', 'so marked:');
+    readAll('2026-11-23'); const s3 = studyAssign('2026-11-24');
+    eq(s3.l + ' ' + studySlots(s3).length + ' ' + semIndex.byId.has(s3.m), 's 0 true', 'the third day is the Seminary’s:');
+    ok(s3.m2 && semIndex.byId.get(s3.m2).ci === semIndex.byId.get(s3.m).ci, 'two lessons of one course, one after the other: ' + s3.m + ', ' + s3.m2);
+    readAll('2026-11-24'); eq(refsOf('2026-11-25'), 'Genesis 1:20–31', 'and the fourth is the Old Testament’s again, at the next passage:');
   });
 
-  t('a day is one New Testament lesson and one or two Old Testament lessons; the second Old Testament one only when the first and the New Testament one come to under nine minutes', () => {
-    reset(); const was = studySaveNow; studySaveNow = () => {};
+  t('a day is 15 to 20 minutes: the three take turns to lead, another reading joins only within 20 minutes, and one reading alone may run longer', () => {
+    reset(); const was = studySaveNow, wasSem = semSaveNow; studySaveNow = () => {}; semSaveNow = () => {};
     try {
-      let three = 0, two = 0;
+      let one = 0, more = 0, prev = 'o';
+      const firstDay = studyAssign('2026-01-01'); eq(firstDay.l, 'o', 'the first day ever is led by the Old Testament:');
       for (const d of daysFrom('2026-01-01', 300)) {
-        const r = studyAssign(d), items = studySlots(r).map(i => studyItem(r, i));
-        const nt = items.filter(x => x.kind === 'New Testament'), ot = items.filter(x => x.kind === 'Old Testament');
-        eq(nt.length, 1, d + ' New Testament lessons:'); ok(ot.length === 1 || ot.length === 2, d + ' Old Testament lessons: ' + ot.length);
-        if (ot.length === 2) { ok(ot[0].m + nt[0].m < 9, d + ': two Old Testament lessons only under nine minutes'); three++; }
-        else { ok(ot[0].m + nt[0].m >= 9, d + ': one Old Testament lesson only from nine minutes'); two++; }
-        r.r = r.a.map(x => x ? 1 : 0);
+        const r = studyAssign(d), items = studySlots(r).map(i => studyItem(r, i)), n = items.length + (r.m ? 1 : 0) + (r.m2 ? 1 : 0);
+        if (d !== '2026-01-01') eq(r.l, STUDY_TRACKS[(STUDY_TRACKS.indexOf(prev) + 1) % 3], d + ' is led by the next track:');
+        const lead = r.l === 's' ? !!r.m : items[0] && items[0].kind === (r.l === 'o' ? 'Old Testament' : 'New Testament');
+        ok(lead, d + ': its first reading is the leading track’s');
+        const real = (items.reduce((a, x) => a + studyEst(x), 0) + [r.m, r.m2].filter(Boolean).reduce((a, id) => a + semIndex.byId.get(id).m, 0)) * STUDY_PACE;
+        if (n > 1) { more++; ok(real <= STUDY_DAY_HI, d + ': more than one reading only within 20 minutes: ' + real); } else one++;
+        prev = r.l; readAll(d);
       }
-      ok(two > 50 && three > 50, 'both kinds of day happen: ' + two + ' of two, ' + three + ' of three');
-    } finally { studySaveNow = was; }
+      ok(one > 50 && more > 5, 'both kinds of day happen: ' + one + ' of one reading, ' + more + ' of more');
+    } finally { studySaveNow = was; semSaveNow = wasSem; }
   });
 
   t('reading one lesson does not change the other lessons of the same day, or itself', () => {
@@ -211,34 +219,39 @@
 
   t('the plan follows what was read: after a finished day the next day is the next of each', () => {
     reset();
-    readAll('2026-11-22');
-    eq(refsOf('2026-11-23'), 'Genesis 1:20–31 | Matthew 1:18–25', 'the next day:');
-    readAll('2026-11-23');
-    eq(refsOf('2026-11-24'), 'Genesis 2:1–17 | Matthew 2:1–15', 'a day of two lessons, when the first and the New Testament lesson already come to nine minutes:');
-    readAll('2026-11-24');
-    eq(refsOf('2026-11-25'), 'Genesis 2:18–25 | Matthew 2:16–23', 'and another:');
+    readAll('2026-11-22'); readAll('2026-11-23'); readAll('2026-11-24');
+    eq(refsOf('2026-11-25'), 'Genesis 1:20–31', 'the next Old Testament day is the next passage:');
+    readAll('2026-11-25');
+    eq(refsOf('2026-11-26'), 'Matthew 1:18–25', 'and the next New Testament day the next one:');
+    readAll('2026-11-26');
+    const s = studyAssign('2026-11-27'), first = study.days['2026-11-24'].m;
+    ok(s.m && s.m !== first && sem.read[first] > 0, 'and the next Seminary day a lesson not yet read: ' + s.m);
   });
 
-  t('a lesson read on its own leaves the rest first in line: tomorrow offers them again, then the next', () => {
+  t('a reading not read comes round again: it is first in line on its track’s next day, and the other tracks move on', () => {
     reset();
-    const r = studyAssign('2026-11-22'); r.r[1] = Date.now();                       // only Matthew 1:1–17
-    eq(refsOf('2026-11-23'), 'Genesis 1:1–19 | Matthew 1:18–25', 'the Old Testament lesson not read is first in line, and Matthew moves on:');
-    reset();
-    const r2 = studyAssign('2026-11-22'); r2.r[0] = Date.now();                     // only Genesis 1:1–19
-    eq(refsOf('2026-11-23'), 'Genesis 1:20–31 | Matthew 1:1–17', 'the New Testament lesson not read waits, and Genesis moves on:');
+    studyAssign('2026-11-22');                                                          // Genesis 1:1–19, not read
+    eq(refsOf('2026-11-23'), 'Matthew 1:1–17', 'the next day is the New Testament’s:'); readAll('2026-11-23'); readAll('2026-11-24');
+    eq(refsOf('2026-11-25'), 'Genesis 1:1–19', 'the Old Testament lesson not read is first in line on its next day:');
+    reset(); readAll('2026-11-22'); studyAssign('2026-11-23'); readAll('2026-11-24');    // Matthew 1:1–17 not read
+    eq(refsOf('2026-11-25'), 'Genesis 1:20–31', 'Genesis moves on:'); readAll('2026-11-25');
+    eq(refsOf('2026-11-26'), 'Matthew 1:1–17', 'and the New Testament lesson waited:');
   });
 
   t('days missed never skip a lesson: five days later it is still the next one', () => {
     reset();
     readAll('2026-11-22');
-    eq(refsOf('2026-11-27'), 'Genesis 1:20–31 | Matthew 1:18–25', 'after four silent days:');
+    eq(refsOf('2026-11-27'), 'Matthew 1:1–17', 'after four silent days, the next turn and its next lesson:');
+    readAll('2026-11-27'); readAll('2026-12-01');
+    eq(refsOf('2026-12-05'), 'Genesis 1:20–31', 'and the Old Testament carries on where it was:');
   });
 
   t('un-marking a lesson puts it back in line', () => {
     reset();
     readAll('2026-11-22');
     study.days['2026-11-22'].r[0] = 0;
-    eq(refsOf('2026-11-23'), 'Genesis 1:1–19 | Matthew 1:18–25', 'un-read (and with Matthew 1:18–25 it is already nine minutes, so no second Old Testament lesson):');
+    readAll('2026-11-23'); readAll('2026-11-24');
+    eq(refsOf('2026-11-25'), 'Genesis 1:1–19', 'un-read, it is offered again on the next Old Testament day:');
   });
 
   t('a lesson already read is never offered again, whatever order days are opened in', () => {
@@ -246,21 +259,22 @@
     const a = studyAssign('2026-11-22'); a.r = a.a.map(x => x ? Date.now() : 0);
     const later = studyAssign('2026-12-30');
     const ids = new Set(a.a.filter(Boolean));
-    ok(later.a.filter(Boolean).length >= 2 && later.a.filter(Boolean).every(id => !ids.has(id)), 'none of the lessons read on 22 November is offered on 30 December');
+    ok((later.a.filter(Boolean).length >= 1 || later.m) && later.a.filter(Boolean).every(id => !ids.has(id)), 'none of the lessons read on 22 November is offered on 30 December');
   });
 
   // ============ Study: the streak ============
-  const markDays = (days, all) => days.forEach(d => { const r = studyAssign(d); r.r = r.a.map((id, i) => id && (all || i === 0) ? Date.now() : 0); });
-  t('a day counts only when EVERY lesson it offers is read: one of three is not a day, and a day of two needs both', () => {
+  const markDays = (days, all) => days.forEach(d => { const r = studyAssign(d); r.r = r.a.map((id, i) => id && (all || i === 0) ? Date.now() : 0); if (all && r.m) { sem.read[r.m] = Date.now(); r.mr = sem.read[r.m]; } if (all && r.m2) { sem.read[r.m2] = Date.now(); r.mr2 = sem.read[r.m2]; } });
+  t('a day counts only when EVERY reading it offers is read: one of two is not a day, and a Seminary day needs its lesson', () => {
     reset();
-    markDays(['2026-12-01'], true); markDays(['2026-12-02'], false);
-    ok(studyDayDone('2026-12-01') && !studyDayDone('2026-12-02'), 'done and not');
-    eq(studyStreaks(new Date(2026, 11, 2, 12)).total, 1, 'total:');
-    reset(); for (const d of daysFrom('2026-01-01', 2)) readAll(d);
-    const two = studyAssign('2026-01-03'); eq(studySlots(two).length, 2, 'the third day has two lessons:');
-    two.r[0] = Date.now(); ok(!studyDayDone('2026-01-03'), 'one of two is not a day');
-    two.r[1] = Date.now(); ok(studyDayDone('2026-01-03'), 'both is');
-    study.days['2026-12-05'] = { a: [null, null, null], r: [0, 0, 0], n: '' }; ok(!studyDayDone('2026-12-05'), 'a day with no lessons on it is not a day');
+    markDays(['2026-12-01'], true); ok(studyDayDone('2026-12-01'), 'a day read is a day');
+    eq(studyStreaks(new Date(2026, 11, 1, 12)).total, 1, 'total:');
+    const L = semIndex.byCourse.find(l => l.length)[0].id;
+    study.days['2026-12-03'] = { a: [STUDY_OT[1].id, STUDY_NT[0].id, null], r: [0, 0, 0], n: '', l: 'o' };
+    const two = study.days['2026-12-03']; two.r[0] = Date.now(); ok(!studyDayDone('2026-12-03'), 'one of two is not a day');
+    two.r[1] = Date.now(); ok(studyDayDone('2026-12-03'), 'both is');
+    study.days['2026-12-04'] = { a: [null, null, null], r: [0, 0, 0], n: '', l: 's', m: L, mr: 0 }; ok(!studyDayDone('2026-12-04'), 'a Seminary day before its lesson is read is not');
+    study.days['2026-12-04'].mr = Date.now(); ok(studyDayDone('2026-12-04'), 'and with it, it is');
+    study.days['2026-12-05'] = { a: [null, null, null], r: [0, 0, 0], n: '' }; ok(!studyDayDone('2026-12-05'), 'a day with nothing on it is not a day');
   });
 
   t('the streak counts consecutive days, stays alive through today until today ends, and a gap breaks it', () => {
@@ -274,19 +288,21 @@
     eq(s.current + '/' + s.longest + '/' + s.total, '2/3/5', 'current / longest / total:');
   });
 
-  t('the widget gets its own streak: current, best, total, today out of three (a day of two is scaled to it), and the days it describes', () => {
+  t('the widget gets its own streak: current, best, total, today out of three (a day of one or two readings is scaled to it), and the days it describes', () => {
     reset(); leadToThree();
-    const day = dayKey(); const r = studyAssign(day); r.r[0] = Date.now(); r.r[1] = Date.now();
-    eq(studySlots(r).length, 3, 'a day of three lessons');
+    const day = dayKey(); const r = studyAssign(day);
+    r.a = [STUDY_OT[40].id, STUDY_OT[41].id, STUDY_NT[40].id]; r.r = [Date.now(), Date.now(), 0]; delete r.m; delete r.mr;      // a day of three
     const f = studyWidgetFields();
     eq(Object.keys(f).sort().join(','), 'studyCurrent,studyDayKey,studyDone,studyLastDoneDay,studyLongest,studyToday,studyTotal', 'fields:');
     eq(f.studyToday, 2, 'today:'); eq(f.studyDone, false, 'not done:'); eq(f.studyDayKey, day, 'the day:'); eq(f.studyLastDoneDay, ago(12), 'last done:');
     r.r[2] = Date.now();
     eq(studyWidgetFields().studyDone, true, 'done with all three:'); eq(studyWidgetFields().studyToday, 3, 'three of three:');
-    r.a = [STUDY_OT[0].id, STUDY_NT[0].id, null]; r.r = [Date.now(), 0, 0];          // a day of two lessons
+    r.a = [STUDY_OT[40].id, STUDY_NT[40].id, null]; r.r = [Date.now(), 0, 0];          // a day of two readings
     eq(studyWidgetFields().studyToday, 1, 'one of two is one of three:'); eq(studyWidgetFields().studyDone, false, 'not done:');
     r.r[1] = Date.now();
     eq(studyWidgetFields().studyToday, 3, 'both is three of three:'); eq(studyWidgetFields().studyDone, true, 'done:');
+    r.a = [null, null, null]; r.r = [0, 0, 0]; r.m = semIndex.byCourse.find(l => l.length)[0].id; r.mr = 0;   // a Seminary day
+    eq(studyWidgetFields().studyToday, 0, 'a Seminary day not read:'); r.mr = Date.now(); eq(studyWidgetFields().studyToday, 3, 'read, it is three of three:');
     syncWidgetData(computeStreaks(), 0.5);
     const payload = window.__stillwaterWidget;
     ok(payload.studyCurrent >= 1 && payload.studyDone === true && payload.current !== undefined, 'the one payload carries both streaks: ' + Object.keys(payload).join(','));
@@ -366,7 +382,7 @@
     studySaveNow();
     eq(JSON.parse(localStorage.getItem(STUDY_KEY)).v, 3, 'the first save is version 3:');
     eq(JSON.parse(localStorage.getItem(STUDY_KEY + '_bak')).v, 1, 'with the version it replaced kept beside it:');
-    eq(refsOf('2026-11-22'), 'Genesis 1:20–31 | Matthew 1:18–25', 'and that day’s unread lesson is offered beside it:');
+    eq(refsOf('2026-11-22'), 'Genesis 1:20–31', 'and that day keeps what was read: nothing is added to a day already begun:');
     eq(localStorage.getItem(KEY), jb, 'the journals, answers and check-ins were not touched:');
   });
 
@@ -458,9 +474,10 @@
     window.fetch = (u, o) => /\/study\//.test(String(u)) ? (calls++, Promise.resolve({ ok: false, status: 404, json: async () => ({}) })) : realFetch(u, o);
     try {
       setMode('study'); await wait(600);
-      eq(document.querySelectorAll('.st-card').length, 3, 'the three lessons still show:');
+      const n = studySlots(study.days[dayKey()]).length; ok(n >= 1, 'today has its lessons: ' + n);
+      eq(document.querySelectorAll('.st-card').length, n, 'the day’s lessons still show:');
       eq([...document.querySelectorAll('.st-ref')].map(x => x.textContent).join(' | '), refsOf(dayKey()), 'from the plan, which needs no connection:');
-      ok(document.querySelectorAll('.st-min').length === 3 && document.querySelector('.st-tot'), 'the minutes are in the page, so they show even now');
+      ok(document.querySelectorAll('.st-min').length === n && document.querySelector('.st-tot'), 'the minutes are in the page, so they show even now');
       tap('[data-st="lesson:0"]'); await wait(500);
       ok(/needs a connection the first time/.test(document.querySelector('#rd-inner').textContent), 'the lesson says so');
       ok(calls >= 3, 'it tried: ' + calls);
@@ -475,13 +492,16 @@
   const captureOpen = () => { openedUrls.length = 0; window.open = (u) => { openedUrls.push(String(u)); return null; }; };
   const releaseOpen = () => { window.open = realOpen; };
   t('the Study tab shows today’s lessons with their stories and minutes, loaded from the site', async () => {
-    reset(); setMode('study'); await wait(900); const m = await requireReady();
+    reset(); setMode('study'); await wait(900); const rec = await planned();
+    const items = studySlots(rec).map(i => studyItem(rec, i));
     eq([...document.querySelectorAll('.st-ref')].map(x => x.textContent).join(' | '), refsOf(dayKey()), 'the lessons:');
-    eq(document.querySelectorAll('.st-card').length, 2, 'day one is two lessons:');
-    eq([...document.querySelectorAll('.st-story')].length, 2, 'a story title under each lesson that begins a chapter (both do on day one): ' + document.querySelectorAll('.st-story').length);
-    eq(document.querySelectorAll('.st-min').length, 2, 'minutes on each:');
+    eq(document.querySelectorAll('.st-card').length, items.length, 'a card for each:'); eq(items.map(x => x.ref).join(), 'Genesis 1:1–19', 'day one is Genesis 1:1–19:');
+    eq([...document.querySelectorAll('.st-story')].length, items.filter(x => x.n === 0).length, 'a story title under each lesson that begins a chapter');
     const mins = [...document.querySelectorAll('.st-min')].map(x => parseInt(x.textContent, 10));
-    eq(document.querySelector('.st-tot').textContent, mins.reduce((a, b) => a + b, 0) + semIndex.byId.get(m).m + ' min', 'and the day’s total, the Seminary lesson included:');
+    eq(mins.join(), items.map(x => stMin(studyEst(x))).join(), 'minutes on each, the notes included, at his pace:');
+    const est = items.reduce((a, x) => a + studyEst(x), 0) + (rec.m ? semIndex.byId.get(rec.m).m : 0);
+    eq(document.querySelector('.st-tot').textContent, stMin(est) + ' min', 'and the day’s total:');
+    ok(stMin(est) >= STUDY_DAY_LO && stMin(est) <= STUDY_DAY_HI, 'which is 15 to 20 minutes: ' + stMin(est));
     eq([...document.querySelectorAll('#workspace > .view.active')].map(v => v.id).join(','), 'study-view', 'only the Study screen shows:');
     setMode('daily');
   });
@@ -491,24 +511,26 @@
     try {
       const at = (sel) => { tap(sel); const s = rdState, r = [s.code, s.ch, s.v1, s.v2, s.tab].join(' '); readerClose(); return r; };
       eq(at('[data-st="lesson:0"]'), 'GEN 1 1 19 lesson', 'the first:');
-      eq(at('[data-st="lesson:1"]'), 'MAT 1 1 17 lesson', 'Matthew, the second on a day of two:');
+      setMode('daily'); reset(); study.days[ago(1)] = { a: [STUDY_OT[0].id, null, null], r: [Date.now(), 0, 0], n: '', l: 'o' }; studySaveNow();
+      setMode('study'); await planned();
+      eq(at('[data-st="lesson:0"]'), 'MAT 1 1 17 lesson', 'Matthew, on the New Testament’s day:');
       eq(openedUrls.length, 0, 'addresses opened outside the app:');
     } finally { releaseOpen(); readerClose(); setMode('daily'); }
   });
 
-  t('Mark as read saves at once, moves the ring, can be undone, and finishing the last lesson of the day completes it', async () => {
-    reset(); leadToThree(); setMode('study'); await wait(700); const m = await requireReady();
+  t('Mark as read saves at once, moves the ring, can be undone, and finishing the last reading of the day completes it', async () => {
+    reset(); await studyReady(); const m = severalToday(); setMode('study'); await wait(700);
     tap('[data-st="done:0"]');
     ok(stored().days[dayKey()].r[0] > 0, 'on disk straight away');
-    eq(document.querySelector('.st-meta b').textContent, '1/4', 'today:');
+    eq(document.querySelector('.st-meta b').textContent, '1/3', 'today:');
     ok(document.querySelector('.st-card[data-t="0"]').classList.contains('done'), 'the card shows it is read');
-    ok(!studyDayDone(dayKey()), 'one lesson of three is not yet a day');
+    ok(!studyDayDone(dayKey()), 'one reading of three is not yet a day');
     tap('[data-st="done:0"]');
-    eq(stored().days[dayKey()].r[0], 0, 'un-marked on disk:'); eq(document.querySelector('.st-meta b').textContent, '0/4', 'today:');
-    [0, 1, 2].forEach(x => tap('[data-st="done:' + x + '"]'));
-    eq(document.querySelector('.st-meta b').textContent, '3/4', 'all three Bible lessons:'); ok(!studyDayDone(dayKey()), 'the Seminary lesson is still to read');
+    eq(stored().days[dayKey()].r[0], 0, 'un-marked on disk:'); eq(document.querySelector('.st-meta b').textContent, '0/3', 'today:');
+    [0, 1].forEach(x => tap('[data-st="done:' + x + '"]'));
+    eq(document.querySelector('.st-meta b').textContent, '2/3', 'both Bible lessons:'); ok(!studyDayDone(dayKey()), 'the Seminary lesson is still to read');
     tap('#study-view [data-sm="done:' + m + '"]');
-    eq(document.querySelector('.st-meta b').textContent, '4/4', 'and the Seminary lesson:');
+    eq(document.querySelector('.st-meta b').textContent, '3/3', 'and the Seminary lesson:');
     ok(studyDayDone(dayKey()) && studyStreaks().current === 1, 'the day counts and the streak is 1');
     eq(document.querySelector('.st-core b').textContent, '1', 'the ring shows the streak:');
     setMode('daily');
@@ -657,7 +679,7 @@
   const BASE = { r: 11, g: 20, b: 31, a: 1 };            // the lightest point of the backdrop
   t('every piece of text on the Study screens, home and a journey, passes the 4.5:1 bar', async () => {
     reset(); setMode('study'); await wait(900);
-    tap('[data-st="done:1"]'); document.querySelector('#st-note').value = 'a note'; await wait(100);
+    await planned(); tap('[data-st="done:0"]'); document.querySelector('#st-note').value = 'a note'; await wait(100);
     const fails = []; let total = 0;
     const run = (label) => { const r = audit(document.querySelector('#study-view'), BASE); total += r.checked; r.bad.forEach(b => fails.push(label + ': ' + b)); };
     run('home'); tap('[data-st="jopen:abraham"]'); run('journey');
@@ -714,6 +736,7 @@
 
   async function runAll17(only) {
     const fail = []; let passed = 0;
+    try { await studyReady(); } catch (e) {}                 // a day is planned once the Seminary and notes indexes are here
     const re = only ? new RegExp(only) : null;
     for (const { name, fn } of T) {
       if (re && !re.test(name)) continue;

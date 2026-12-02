@@ -225,7 +225,7 @@
   t('reading alone writes nothing: opening, switching tabs and closing leave the Study data byte-for-byte as it was', async () => {
     await enterStudy(); studyFlush();
     const before = localStorage.getItem(STUDY_KEY), jb = localStorage.getItem(KEY);
-    tap('[data-st="lesson:1"]'); await wait(700); tap('#reader [data-rd="tab:comm"]'); await wait(700); tap('#rd-back'); await wait(200);
+    tap('[data-st="lesson:0"]'); await wait(700); tap('#reader [data-rd="tab:comm"]'); await wait(700); tap('#rd-back'); await wait(200);   // the day's lesson (a day is often one)
     studyFlush();
     eq(localStorage.getItem(STUDY_KEY), before, 'Study data:'); eq(localStorage.getItem(KEY), jb, 'the journals, answers and check-ins:');
   });

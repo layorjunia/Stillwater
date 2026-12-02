@@ -2941,6 +2941,7 @@
   .lt-keep { flex: none; min-height: 44px; padding: 0 14px; font-size: 15px; font-weight: 750; color: #FFD79A; }
   .lt-h { margin: 8px 4px 0; font-size: 12px; letter-spacing: 1.4px; text-transform: uppercase; font-weight: 700; color: #BFE6F2; }
   .lt-list { border-radius: 18px; padding: 0 6px 0 16px; background: var(--lt-card); border: 1px solid var(--lt-edge); }
+  .lt-peek { align-self: center; min-height: 44px; padding: 0 18px; margin-top: 6px; font-size: 13px; font-weight: 600; color: #A9BFCB; }
   .lt-row { display: flex; align-items: center; gap: 6px; min-height: 60px; }
   .lt-row + .lt-row { border-top: 1px solid var(--lt-edge); }
   .lt-row .lt-main { flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; padding: 10px 0; text-align: left; color: var(--ink); }
@@ -3883,7 +3884,7 @@ const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
 const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
 
 const STORAGE_KEY = 'stillwater_v4';
-const APP_VERSION = "1.25.37";
+const APP_VERSION = "1.25.38";
 const APP_BUILT = "Nov 25";
 const UPDATE_ORIGIN = 'https://stillwater-space.vercel.app';
 
@@ -5627,9 +5628,10 @@ document.addEventListener('input', (e) => {
    STUDY — short lessons, with Henry's commentary to study them.
 
    TWO tracks, each lesson once and never repeated: the Old Testament (the Psalms and wisdom books are part of it, in their
-   place) and the New Testament. A day is ONE New Testament lesson and one or two Old Testament lessons, the fewest that make
-   about ten minutes (a second Old Testament lesson is added only under nine), so the lessons last as long as they can. A lesson is about four minutes (a passage of
-   about 330 words, a brief excerpt of Henry on those verses, a question). The plan follows what has been READ, not the
+   place) and the New Testament, with the Seminary lessons as a third. A day is 15 to 20 minutes of reading: the three take turns
+   to lead a day, and the next reading of the others joins it only while the day stays within 20 minutes (see studyCompose), so
+   everything lasts as long as it can. A lesson is a passage of about 330 words, a brief excerpt of Henry on those verses, its
+   seminary notes and a question. The plan follows what has been READ, not the
    calendar, and remembers lessons by name, so skipping one never loses the place; a lesson not read today is first in line
    tomorrow. Passages are cut by scripts/build-lessons.py; STUDY_SPLITS and STUDY_MINS below are its output.
 
@@ -5824,8 +5826,14 @@ const studyPassages = (codes) => codes.flatMap(c => {
 const STUDY_OT = studyPassages(STUDY_BOOKS.slice(0, 39).map(b => b[0]));      // Genesis to Malachi, the Psalms and wisdom books in their place
 const STUDY_NT = studyPassages(STUDY_BOOKS.slice(39).map(b => b[0]));
 const STUDY_BY_ID = new Map(STUDY_OT.concat(STUDY_NT).map(x => [x.id, x]));
-const STUDY_SLOTS = 3;                 // most lessons in a day: two Old Testament and one New Testament
-const STUDY_DAY_MIN = 9;               // a second Old Testament lesson is added only while the day is under this many minutes
+const STUDY_SLOTS = 3;                 // most Bible lessons in a day
+/* A day is 15 to 20 minutes of reading (Dec 2026: until then a day was a lesson from every track at once, close to an hour).
+   The estimates (STUDY_MINS at 180 words a minute for the Bible and Henry, the notes at 150, the Seminary's own) run about
+   twice as fast as he really reads with the questions and the prayer, so every minute shown is the estimate times STUDY_PACE,
+   and the day is planned in those real minutes. */
+const STUDY_PACE = 2, STUDY_DAY_LO = 15, STUDY_DAY_HI = 20;
+const stMin = (est) => Math.max(1, Math.round(est * STUDY_PACE));
+const STUDY_TRACKS = ['o', 'n', 's'];  // what leads a day, in turn: the Old Testament, the New Testament, the Seminary
 /* What v1.10-v1.12 saved: three tracks (the Old Testament in full, Psalms and Wisdom from Psalm 71 round the list, the New Testament),
    one lesson each a day, positions by count. Kept only to convert what they saved. */
 const studyWisdomOld = studyPassages(['PSA', 'PRO', 'JOB', 'ECC', 'SNG']);
@@ -5876,6 +5884,10 @@ function studyNormalize(raw) {
     out.days[k] = { a: a.some(Boolean) ? a : null, r, n: typeof d.n === 'string' ? d.n : '' };
     // the day's Seminary lesson, when it is part of the day (m: which one; mr: when he read it)
     if (typeof d.m === 'string' && /^[a-z0-9-]{3,40}$/.test(d.m)) { out.days[k].m = d.m; out.days[k].mr = Number(d.mr) > 0 ? Number(d.mr) : 0; }
+    // a day planned as 15 to 20 minutes remembers which track led it (the next day is led by the next track); such a day is never re-planned
+    if (STUDY_TRACKS.includes(d.l)) out.days[k].l = d.l;
+    // a Seminary day may have a second Seminary lesson (m2, read at mr2): kept only beside a first, and never the same one
+    if (out.days[k].m && typeof d.m2 === 'string' && /^[a-z0-9-]{3,40}$/.test(d.m2) && d.m2 !== d.m) { out.days[k].m2 = d.m2; out.days[k].mr2 = Number(d.mr2) > 0 ? Number(d.mr2) : 0; }
   }
   for (const [j, m] of Object.entries(raw.topics || {})) {
     if (!m || typeof m !== 'object') continue;
@@ -5914,37 +5926,103 @@ function studyReadIds(beforeDay) {
   for (const [k, d] of Object.entries(study.days)) if ((!beforeDay || k < beforeDay) && d.a) d.a.forEach((id, i) => { if (id && d.r[i] > 0) ids.add(id); });
   return ids;
 }
-/** A day's lessons: ONE New Testament lesson and one or two Old Testament lessons (the Psalms and wisdom books are part of the Old Testament),
-    the next of each that were not read on an earlier day. The second Old Testament lesson is added only when the first and the New Testament
-    lesson come to under STUDY_DAY_MIN (nine) minutes: a day is the fewest lessons that make about ten minutes, so the lessons last as long as
-    they can. When the New Testament is finished it drops out (and the Old Testament gives two); nothing is ever repeated. */
-function studyPick(done) {
-  const ot = [];
-  for (const it of STUDY_OT) { if (!done.has(it.id)) { ot.push(it); if (ot.length === 2) break; } }
-  const nt = STUDY_NT.find(it => !done.has(it.id)) || null, out = [];
-  if (ot[0]) out.push(ot[0]);
-  if (ot[1] && (!nt || ot[0].m + nt.m < STUDY_DAY_MIN)) out.push(ot[1]);
-  if (nt) out.push(nt);
-  return out;
+/** A Bible lesson's estimate with its seminary notes (3 for the notes while their index cannot be had). */
+const studyEst = (it) => it.m + (semNotesIndex ? semNoteMin(it) : 3);
+/** The track that leads a day: the one after the track that led the last day planned before it. A day planned by the
+    earlier rule always began with the Old Testament, so the New Testament follows it. */
+function studyLeadFor(day) {
+  const keys = Object.keys(study.days).filter(k => k < day).sort();
+  for (let i = keys.length - 1; i >= 0; i--) {
+    const d = study.days[keys[i]];
+    if (d.l) return STUDY_TRACKS[(STUDY_TRACKS.indexOf(d.l) + 1) % STUDY_TRACKS.length];
+    if (d.a && d.a.some(Boolean)) return 'n';
+  }
+  return 'o';
 }
-/** Today's lessons. Fixed the first time the day is opened, so reading one never shifts the others; what was not read waits for tomorrow. */
+/** The next Seminary lesson for a day, once its text is on this device (a requirement that cannot be read would be unfair):
+    the lesson, null when there is none to be had, or 'wait' while its course is being fetched. */
+function studySemNext(day) {
+  if (!semIndex) return null;
+  const L = semPick(day); if (!L) return null;
+  const body = semBodies[L.cid];
+  if (body === undefined) {
+    semLoadBody(L.cid).then(() => { if (state.mode === 'study' && stState.screen === 'home' && !semState.open && !rdState.open) renderStudy(true); });
+    return 'wait';
+  }
+  return body && body[L.id] ? L : null;
+}
+/** A second Seminary lesson for a day that already has `first`: the next unread lesson of the same course (the two read on together),
+    else the first unread of another course; null when there is none, or 'wait' while its course is being fetched. */
+function studySemSecond(first) {
+  const L1 = semIndex && semIndex.byId.get(first); if (!L1) return null;
+  const list = semIndex.byCourse[L1.ci], at = list.indexOf(L1);
+  const L = list.slice(at + 1).find(x => !semRead(x.id)) || semIndex.byCourse.map(l => l.find(x => !semRead(x.id) && x.id !== first)).find(Boolean) || null;
+  if (!L) return null;
+  const body = semBodies[L.cid];
+  if (body === undefined) { semLoadBody(L.cid).then(() => { if (state.mode === 'study' && stState.screen === 'home' && !semState.open && !rdState.open) renderStudy(true); }); return 'wait'; }
+  return body && body[L.id] ? L : null;
+}
+/** A day of 15 to 20 minutes. The track whose turn it is leads with its next reading (Old Testament, New Testament, Seminary, in
+    turn); then the next reading of each other track is added while the day stays within 20 minutes; a day still under 15 takes one
+    more reading if that fits (a Seminary day usually takes the next lesson of the same course). One reading alone may run longer (a passage is never cut). The next reading of a track is the
+    first not read on an earlier day, so nothing is ever repeated and what was not read comes round again. null while the indexes
+    it needs are still on their way (the day is planned as soon as they arrive, or fail). */
+function studyCompose(day) {
+  if (semIndex === null || semIndex === undefined || semNotesIndex === null || semNotesIndex === undefined) return null;
+  const done = studyReadIds(day), lead = studyLeadFor(day), at = STUDY_TRACKS.indexOf(lead);
+  const order = STUDY_TRACKS.map((t, i) => STUDY_TRACKS[(at + i) % STUDY_TRACKS.length]);
+  const a = [], cap = STUDY_DAY_HI / STUDY_PACE;
+  let est = 0, m = null, m2 = null, first = null;
+  const next = (t) => t === 's' ? (!m ? studySemNext(day) : !m2 ? studySemSecond(m) : null) : ((t === 'o' ? STUDY_OT : STUDY_NT).find(it => !done.has(it.id) && !a.includes(it.id)) || null);
+  const cost = (t, x) => t === 's' ? x.m : studyEst(x);
+  const take = (t, x) => { if (t === 's') { if (m) m2 = x.id; else m = x.id; } else a.push(x.id); est += cost(t, x); if (!first) first = t; };
+  for (const t of order) {
+    const x = next(t);
+    if (x === 'wait') return null;
+    if (x && (!first || est + cost(t, x) <= cap)) take(t, x);
+  }
+  if (first && est < STUDY_DAY_LO / STUDY_PACE) {
+    for (const t of order) {
+      if (t !== 's' && a.length >= STUDY_SLOTS) continue;
+      const x = next(t); if (x === 'wait') return null;
+      if (x && est + cost(t, x) <= cap) { take(t, x); break; }
+    }
+  }
+  return { a, m, m2, l: first };
+}
+/** Resolves once a day can be planned without waiting: the Seminary and notes indexes are here (or could not be had), and every
+    Seminary course is on the device. The Study tab does not need it (it draws again as each arrives); it is for planning many days at once. */
+async function studyReady() {
+  semEnsureIndex(); await semEnsureNotesIndex();
+  for (let i = 0; i < 300 && (semIndex === null || semIndex === undefined); i++) await new Promise(r => setTimeout(r, 50));
+  if (semIndex) await Promise.all(semIndex.courses.filter((c, i) => c.id && semIndex.byCourse[i].length).map(c => semLoadBody(c.id)));
+}
+/** Today's readings. Planned once, the first time the day is opened, so reading one never shifts the others; what was not read
+    comes round again on a later day. A day planned by the earlier rule is kept as it was, except today when nothing of it has
+    been read yet: then it is planned again as 15 to 20 minutes (its lessons simply go back in line). */
 function studyAssign(day) {
   const d = study.days[day] || (study.days[day] = { a: null, r: [0, 0, 0], n: '' });
   if (!d.a) d.a = [null, null, null];
-  if (d.a.some(id => !id)) {
-    const have = new Set(d.a.filter(Boolean)), want = studyPick(studyReadIds(day)).filter(it => !have.has(it.id));
-    let changed = false;
-    for (let i = 0; i < STUDY_SLOTS && want.length; i++) if (!d.a[i]) { d.a[i] = want.shift().id; changed = true; }
-    if (changed) studySaveNow();
-  }
+  if (d.l) return d;
+  const planned = d.a.some(Boolean) || !!d.m, read = d.r.some(x => x > 0) || d.mr > 0;
+  if (planned && (read || day !== dayKey())) return d;
+  const p = studyCompose(day);
+  if (!p || !p.l) return d;
+  d.a = Array.from({ length: STUDY_SLOTS }, (_, i) => p.a[i] || null); d.r = [0, 0, 0]; d.l = p.l;
+  if (p.m) { d.m = p.m; d.mr = sem.read[p.m] > 0 ? sem.read[p.m] : 0; semAssign(day); }
+  else { delete d.m; delete d.mr; if (sem.days[day]) { delete sem.days[day]; semSaveNow(); } }   // no Seminary lesson today: its turn does not move
+  if (p.m && p.m2) { d.m2 = p.m2; d.mr2 = sem.read[p.m2] > 0 ? sem.read[p.m2] : 0; } else { delete d.m2; delete d.mr2; }
+  studySaveNow();
   return d;
 }
 const studyItem = (rec, i) => (rec && rec.a && rec.a[i]) ? (STUDY_BY_ID.get(rec.a[i]) || null) : null;
 const studySlots = (rec) => Array.from({ length: STUDY_SLOTS }, (_, i) => i).filter(i => studyItem(rec, i));
-/** A day counts when EVERY lesson it offered was read (there is always at least one Bible lesson), and, from the day the Seminary became part of
-    the day, that day's Seminary lesson too. Days saved before then have no such lesson, so they stay exactly as they were. */
-const studyDayDone = (k) => { const d = study.days[k]; return !!d && !!d.a && d.a.some(Boolean) && d.a.every((id, i) => !id || d.r[i] > 0) && (!d.m || d.mr > 0); };
-const studyNeeded = (d) => (d && d.a ? d.a.filter(Boolean).length : 0) + (d && d.m ? 1 : 0);        // how many readings the day asks for
+/** A day counts when EVERY reading it offered was read: its Bible lessons and its Seminary lesson, if it has one. A day of 15 to 20
+    minutes may be a Seminary lesson alone. Days saved before the Seminary became part of the day have no such lesson, so they stay exactly as they were. */
+const studyDayDone = (k) => { const d = study.days[k]; return !!d && ((!!d.a && d.a.some(Boolean)) || !!d.m) && (!d.a || d.a.every((id, i) => !id || d.r[i] > 0)) && (!d.m || d.mr > 0) && (!d.m2 || d.mr2 > 0); };
+const studyNeeded = (d) => (d && d.a ? d.a.filter(Boolean).length : 0) + (d && d.m ? 1 : 0) + (d && d.m2 ? 1 : 0);        // how many readings the day asks for
+/** Whether anything is left to read: a Bible lesson not yet read, or a Seminary lesson (while its index is not here, assume so). */
+const studyLeft = (day) => { const done = studyReadIds(); return STUDY_OT.some(it => !done.has(it.id)) || STUDY_NT.some(it => !done.has(it.id)) || !semIndex || semIndex.byId.size > Object.keys(sem.read).length; };
 function studyStreaks(now) {
   const base = now ? new Date(now) : new Date();
   const done = new Set(Object.keys(study.days).filter(studyDayDone));
@@ -5958,11 +6036,11 @@ function studyStreaks(now) {
   }
   return { current, longest: Math.max(longest, current), total: done.size };
 }
-const studyToday = (day) => { const d = study.days[day || dayKey()]; return d ? d.r.filter(x => x > 0).length + (d.m && d.mr > 0 ? 1 : 0) : 0; };
+const studyToday = (day) => { const d = study.days[day || dayKey()]; return d ? d.r.filter(x => x > 0).length + (d.m && d.mr > 0 ? 1 : 0) + (d.m2 && d.mr2 > 0 ? 1 : 0) : 0; };
 function studyLastDoneDay() { const k = Object.keys(study.days).filter(studyDayDone).sort(); return k.length ? k[k.length - 1] : ''; }
 /** What the Study widget needs. The widget draws today's progress out of 3, so a day of two lessons is scaled: all read is 3 of 3. */
 function studyWidgetFields() {
-  const s = studyStreaks(), day = dayKey(), n = studyToday(day), d = study.days[day], N = d && d.a && d.a.some(Boolean) ? studyNeeded(d) : 0;
+  const s = studyStreaks(), day = dayKey(), n = studyToday(day), d = study.days[day], N = d ? studyNeeded(d) : 0;
   return { studyCurrent: s.current, studyLongest: s.longest, studyTotal: s.total, studyToday: N ? Math.floor(STUDY_SLOTS * n / N) : 0,
     studyDone: studyDayDone(day), studyDayKey: day, studyLastDoneDay: studyLastDoneDay() };
 }
@@ -5988,6 +6066,7 @@ function studyImport(raw) {
     if (!(mine.n || '').trim() && (d.n || '').trim()) mine.n = d.n;
     // a Seminary reading made elsewhere counts here too; an unread one never adds a requirement to a day (Import only ever adds progress)
     if (d.m && d.mr > 0 && !(mine.mr > 0)) { if (!mine.m) mine.m = d.m; mine.mr = d.mr; added++; }
+    if (d.m2 && d.mr2 > 0 && mine.m && !(mine.mr2 > 0)) { if (!mine.m2 && d.m2 !== mine.m) mine.m2 = d.m2; if (mine.m2) { mine.mr2 = d.mr2; added++; } }
   }
   for (const [j, m] of Object.entries(inc.topics)) {
     const mine = study.topics[j] || (study.topics[j] = {});
@@ -6100,7 +6179,7 @@ function rdLessonHtml(S, chap, lo, hi) {
   if (les === undefined || (S.lesson && studyMem[S.code] === undefined && !studyTried.has(S.code))) return '<p class="rd-msg">Loading…</p>';
   if (!les || !P || !chap) return rdFailed('The lesson');
   const d = studyMem[S.code] && studyMem[S.code][String(S.ch)];
-  let h = '<h4 class="rd-h">Read · ' + P.m + ' min in all</h4>' + rdWeave(chap, lo, hi, P.x);
+  let h = '<h4 class="rd-h">Read · ' + stMin(P.m + semNoteMin(S.lesson)) + ' min in all</h4>' + rdWeave(chap, lo, hi, P.x);
   if (P.x.length) h += '<button class="mm-link rd-more" data-rd="tab:comm">All of Henry on these verses</button>';
   const note = semNoteFor(S.lesson);
   if (note) h += '<h4 class="rd-h">Seminary notes</h4><div class="rd-notes">' + semBlocksHtml(note, 'sm-sub') + '</div>';
@@ -6219,7 +6298,7 @@ function studyWeekHtml() {
 const studyMinutes = (item) => item.m;
 function studyCardHtml(i, rec) {
   const item = studyItem(rec, i); if (!item) return '';
-  const d = studyData(item), done = studyRead(rec, i), m = studyMinutes(item) + semNoteMin(item);
+  const d = studyData(item), done = studyRead(rec, i), m = stMin(studyMinutes(item) + semNoteMin(item));
   return '<section class="mm-card st-card' + (done ? ' done' : '') + '" data-t="' + i + '">' +
     '<div class="st-top"><span class="st-track">' + stEsc(item.kind) + '</span><span class="st-min">' + m + ' min</span></div>' +
     '<h3 class="st-ref">' + stEsc(item.ref) + '</h3>' +
@@ -6232,7 +6311,8 @@ function studyHomeHtml() {
   const day = dayKey(), rec = studyAssign(day); studyRequireSem(day);
   const S = studyStreaks(), n = studyToday(day), slots = studySlots(rec), N = studyNeeded(rec);
   const C = 2 * Math.PI * 52, off = (C * (1 - (N ? Math.min(1, n / N) : 0))).toFixed(1);
-  const tot = slots.reduce((a, i) => a + studyMinutes(studyItem(rec, i)) + semNoteMin(studyItem(rec, i)), 0) + (rec.m && semIndex && semIndex.byId.get(rec.m) ? semIndex.byId.get(rec.m).m : 0);
+  const est = slots.reduce((a, i) => a + studyMinutes(studyItem(rec, i)) + semNoteMin(studyItem(rec, i)), 0) + (rec.m && semIndex && semIndex.byId.get(rec.m) ? semIndex.byId.get(rec.m).m : 0) + (rec.m2 && semIndex && semIndex.byId.get(rec.m2) ? semIndex.byId.get(rec.m2).m : 0);
+  const tot = est ? stMin(est) : 0;
   let h = '<header class="ev-header st-hd"><h2 class="daily-title">Study</h2>' + (tot ? '<span class="st-tot">' + tot + ' min</span>' : '') + '</header>' +
     '<section class="mm-card st-head"><div class="st-ringwrap"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="stGrad" x1="0%" y1="0%" x2="100%" y2="100%">' +
     '<stop offset="0%" stop-color="#7FE3D4"/><stop offset="55%" stop-color="#4FC3DC"/><stop offset="100%" stop-color="#E8B86D"/></linearGradient></defs>' +
@@ -6241,7 +6321,7 @@ function studyHomeHtml() {
     '<div class="st-meta"><div><b>' + n + '/' + N + '</b><span>today</span></div><div><b>' + S.longest + '</b><span>best</span></div><div><b>' + S.total + '</b><span>total</span></div></div></section>' +
     studyWeekHtml();
   for (const i of slots) h += studyCardHtml(i, rec);
-  if (!N) h += '<section class="mm-card"><h3 class="st-ref">Every lesson is read</h3></section>';
+  if (!N) h += studyLeft(day) ? '<section class="mm-card"><p class="st-p">Loading today’s reading…</p></section>' : '<section class="mm-card"><h3 class="st-ref">Every lesson is read</h3></section>';
   h += semHomeHtml();
   h += '<section class="mm-card"><label class="mm-q" for="st-note">Notes</label><textarea id="st-note" class="ci-input mm-ta" rows="4" maxlength="3000">' + stEsc(rec.n || '') + '</textarea></section>';
   h += '<section class="mm-card"><h3 class="mm-h">Journeys</h3>';
@@ -6486,7 +6566,8 @@ function semAssign(day) {
 /** The day's Seminary lesson is part of the day: it is needed for the Study streak. It is added only once its text is on this device (a
     requirement that cannot be read would be unfair), and never to a day that is already finished. */
 function studyRequireSem(day) {
-  const rec = study.days[day]; if (!rec || !rec.a || !semIndex) return;
+  // only a day planned by the earlier rule (and kept because some of it was read): a day of 15 to 20 minutes was planned with or without one
+  const rec = study.days[day]; if (!rec || rec.l || !rec.a || !rec.a.some(Boolean) || !semIndex) return;
   if (rec.m && semIndex.byId.has(rec.m)) return;
   if (!rec.m && studyDayDone(day)) return;
   const L = semAssign(day); if (!L) return;
@@ -6552,13 +6633,17 @@ function semHomeHtml() {
   if (semIndex === null || semIndex === undefined) return '<section class="mm-card"><h3 class="mm-h">Seminary</h3><p class="st-p">Loading…</p></section>';
   if (!semIndex || !semIndex.total) return '<section class="mm-card"><h3 class="mm-h">Seminary</h3><p class="st-p">Needs a connection the first time.</p></section>';
   let h = '';
-  const L = semAssign(dayKey());
-  if (L) {
-    const done = semRead(L.id);
-    h += '<section class="mm-card sm-card' + (done ? ' done' : '') + '"><div class="st-top"><span class="sm-track">Seminary · ' + stEsc(semIndex.courses[L.ci].n) + '</span><span class="sm-min">' + L.m + ' min</span></div>' +
-      '<h3 class="sm-title">' + stEsc(L.t) + '</h3>' + (L.cf ? '<span class="sm-chip">' + SEM_CONF[L.cf] + '</span>' : '') +
-      '<div class="st-actions"><button class="mm-small" data-sm="open:' + L.id + '">Read</button></div>' +
-      '<button class="st-check' + (done ? ' on' : '') + '" data-sm="done:' + L.id + '" aria-pressed="' + done + '"><span class="st-box">✓</span>' + (done ? 'Read' : 'Mark as read') + '</button></section>';
+  // today's Seminary lesson, when today has one: a day of 15 to 20 minutes is planned with or without one; a day planned by the earlier rule always had one
+  const rec = study.days[dayKey()], old = !!rec && !rec.l && !!rec.a && rec.a.some(Boolean);
+  const L = old || (rec && rec.m) ? semAssign(dayKey()) : null;          // semAssign gives the day's own lesson first, and keeps the two records agreeing
+  const L2 = L && rec && rec.l && rec.m2 ? semIndex.byId.get(rec.m2) || null : null;   // a Seminary day's second lesson
+  for (const X of [L, L2]) {
+    if (!X) continue;
+    const done = semRead(X.id);
+    h += '<section class="mm-card sm-card' + (done ? ' done' : '') + '"><div class="st-top"><span class="sm-track">Seminary · ' + stEsc(semIndex.courses[X.ci].n) + '</span><span class="sm-min">' + stMin(X.m) + ' min</span></div>' +
+      '<h3 class="sm-title">' + stEsc(X.t) + '</h3>' + (X.cf ? '<span class="sm-chip">' + SEM_CONF[X.cf] + '</span>' : '') +
+      '<div class="st-actions"><button class="mm-small" data-sm="open:' + X.id + '">Read</button></div>' +
+      '<button class="st-check' + (done ? ' on' : '') + '" data-sm="done:' + X.id + '" aria-pressed="' + done + '"><span class="st-box">✓</span>' + (done ? 'Read' : 'Mark as read') + '</button></section>';
   }
   const got = semIndex.byCourse.reduce((a, l) => a + l.filter(x => semRead(x.id)).length, 0);
   h += '<section class="mm-card sm-rows"><div class="mm-card-head"><h3 class="mm-h">Seminary</h3><b class="mm-count">' + got + ' of ' + semIndex.total + '</b></div>';
@@ -6579,7 +6664,7 @@ function semCourseHtml() {
   for (const L of semIndex.byCourse[i]) {
     const on = semRead(L.id);
     h += '<div class="st-jp' + (on ? ' on' : '') + '"><button class="st-check' + (on ? ' on' : '') + '" data-sm="done:' + L.id + '" aria-pressed="' + on + '" aria-label="Mark ' + stEsc(L.t) + ' as read"><span class="st-box">✓</span></button>' +
-      '<button class="st-jt" data-sm="open:' + L.id + '"><b>' + stEsc(L.t) + '</b><em>' + L.m + ' min' + (L.cf ? ' · ' + SEM_CONF[L.cf] : '') + '</em></button></div>';
+      '<button class="st-jt" data-sm="open:' + L.id + '"><b>' + stEsc(L.t) + '</b><em>' + stMin(L.m) + ' min' + (L.cf ? ' · ' + SEM_CONF[L.cf] : '') + '</em></button></div>';
   }
   return h + '</section>';
 }
@@ -6587,7 +6672,7 @@ function semRender(keepScroll) {
   const L = semIndex && semIndex.byId.get(semState.id); if (!semState.open || !L) return;
   const data = semBodies[L.cid], D = data && data[L.id];
   $('#sm-title').textContent = semIndex.courses[L.ci].n;
-  let h = '<h3 class="sm-h">' + stEsc(L.t) + '</h3><div class="sm-meta"><span class="sm-min">' + L.m + ' min</span>' + (L.cf ? '<span class="sm-chip">' + SEM_CONF[L.cf] + '</span>' : '') + '</div>';
+  let h = '<h3 class="sm-h">' + stEsc(L.t) + '</h3><div class="sm-meta"><span class="sm-min">' + stMin(L.m) + ' min</span>' + (L.cf ? '<span class="sm-chip">' + SEM_CONF[L.cf] + '</span>' : '') + '</div>';
   if (data === undefined) h += '<p class="rd-msg">Loading…</p>';
   else if (!D || !Array.isArray(D.b)) h += '<p class="rd-msg">The lesson needs a connection the first time.</p><button class="mm-small" data-sm="retry">Try again</button>';
   else {
@@ -6640,8 +6725,8 @@ function semToggle(id) {
   if (semRead(id)) delete sem.read[id]; else sem.read[id] = Date.now();
   semSaveNow();
   const day = dayKey(), rec = study.days[day];
-  if (rec && rec.m === id) {                                        // today's lesson is part of today
-    const was = studyDayDone(day); rec.mr = sem.read[id] || 0; studySaveNow(); studyPushWidget();
+  if (rec && (rec.m === id || rec.m2 === id)) {                    // today's lesson is part of today
+    const was = studyDayDone(day); if (rec.m === id) rec.mr = sem.read[id] || 0; else rec.mr2 = sem.read[id] || 0; studySaveNow(); studyPushWidget();
     if (!was && studyDayDone(day)) toast('Study day complete');
   }
   if (semState.open) semRender(true);
@@ -6678,7 +6763,7 @@ const LT_STOPS = [...Object.keys(LT_WINDOWS), 'date'];   // the slider's stops, 
 const LT_FIRST = 10 * 60, LT_LAST = 19 * 60;        // a letter arrives some minute from 10 AM to 7 PM
 const LT_UNDO_MS = 8000;
 const LT_DRAFT_KEY = 'stillwater_wal_letter';
-const lt = { draft: null, signedOut: false, perm: '', booted: false, last: null, lastTimer: null };
+const lt = { draft: null, signedOut: false, perm: '', booted: false, last: null, lastTimer: null, peek: false };   // peek: the sealed letters are shown (only after a tap, and hidden again on leaving)
 const ltGone = new Map();                            // letters just deleted, still undoable: id -> timer
 const ltAll = () => (state.letters = Array.isArray(state.letters) ? state.letters : []);
 const ltFind = (id) => ltAll().find(l => l.id === id) || null;
@@ -6758,15 +6843,20 @@ function ltTopHtml() {
   if (lt.last) h += '<div class="lt-undo" role="status"><span>Sealed</span><button type="button" class="lt-keep" data-lt="unseal">Undo</button></div>';
   return h;
 }
+/** The opened letters, then, out of the way at the bottom, the sealed ones: hidden behind a quiet line until he taps it, and hidden
+    again every time he leaves the screen, so they are not there to look at on every visit. Not even how many there are is shown. */
 function ltListsHtml() {
   const now = Date.now(), all = ltAll();
   // sealed letters are listed by when they were WRITTEN: listing them by arrival would give a random day away
   const sealed = all.filter(l => !l.openedAt && l.at > now).sort((a, b) => b.createdAt - a.createdAt);
   const opened = all.filter(l => l.openedAt).sort((a, b) => b.openedAt - a.openedAt);
   let h = '';
-  if (sealed.length) h += '<h3 class="lt-h">Sealed</h3><div class="lt-list">' + sealed.map(l => ltRow(l, l.pick === 'date' || !LT_WINDOWS[l.pick]
-    ? 'Arrives ' + ltDay(l.at) : 'Arrives ' + LT_WINDOWS[l.pick][2] + ' after writing', false)).join('') + '</div>';
   if (opened.length) h += '<h3 class="lt-h">Opened</h3><div class="lt-list">' + opened.map(l => ltRow(l, 'Opened ' + ltDay(l.openedAt), true)).join('') + '</div>';
+  if (!sealed.length) lt.peek = false;
+  else if (!lt.peek) h += '<button type="button" class="lt-peek" data-lt="peek" aria-expanded="false">Sealed letters</button>';
+  else h += '<h3 class="lt-h">Sealed</h3><div class="lt-list">' + sealed.map(l => ltRow(l, l.pick === 'date' || !LT_WINDOWS[l.pick]
+    ? 'Arrives ' + ltDay(l.at) : 'Arrives ' + LT_WINDOWS[l.pick][2] + ' after writing', false)).join('') + '</div>' +
+    '<button type="button" class="lt-peek" data-lt="peek" aria-expanded="true">Hide sealed letters</button>';
   return h;
 }
 /** The slider, its labels, the line above it and the date field all follow the draft. */
@@ -6874,7 +6964,7 @@ function ltDeleteNow(id) {
 }
 /** Leaving the screen or the app finishes what was deleted. */
 function ltCommit() { [...ltGone.keys()].forEach(ltDeleteNow); }
-function ltLeave() { ltCommit(); ltForgetLast(); ltClose(); }
+function ltLeave() { ltCommit(); ltForgetLast(); ltClose(); lt.peek = false; }
 
 function ltGo(act) {
   const k = act.indexOf(':'), verb = k < 0 ? act : act.slice(0, k), arg = k < 0 ? '' : act.slice(k + 1);
@@ -6884,6 +6974,7 @@ function ltGo(act) {
   else if (verb === 'open') ltOpen(arg);
   else if (verb === 'del') ltDelete(arg);
   else if (verb === 'keep') ltKeep(arg);
+  else if (verb === 'peek') { lt.peek = !lt.peek; renderLetters(); }
   else if (verb === 'close') ltClose();
   else if (verb === 'settings') { const p = ltPlugin(); if (p) p.openSettings().catch(() => {}); }
 }
@@ -6919,7 +7010,7 @@ function lettersChanged() {
   ltBadge();
   ltSyncNotifications();
 }
-function lettersEnter() { renderLetters(true); ltBadge(); ltRefreshPermission(); }
+function lettersEnter() { lt.peek = false; renderLetters(true); ltBadge(); ltRefreshPermission(); }
 
 document.addEventListener('click', (e) => {
   const t = e.target.closest && e.target.closest('#letters-view [data-lt], #ltreader [data-lt]');

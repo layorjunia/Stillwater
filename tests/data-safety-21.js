@@ -48,6 +48,14 @@
     return semIndex;
   }
   async function enterStudy() { reset(); await indexReady(); setMode('study'); await wait(500); }
+  /** Today as a day of a Bible lesson and its Seminary lesson, written as the planner writes one (it plans such a day when both fit in
+      20 minutes; most days are one reading, and every third day is led by the Seminary). */
+  async function seminaryToday() {
+    reset(); await indexReady(); await studyReady();
+    const L = semPick(today());
+    study.days[today()] = { a: [STUDY_OT[0].id, null, null], r: [0, 0, 0], n: '', l: 'o', m: L.id, mr: 0 }; semAssign(today()); studySaveNow();
+    setMode('study'); await wait(500);
+  }
   const stored = () => JSON.parse(localStorage.getItem(SEM_KEY) || 'null');
   const lum = (r, g, b) => { const f = c => { c /= 255; return c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); }; return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b); };
   const rgb = (s) => { const m = /rgba?\(([\d.]+),\s*([\d.]+),\s*([\d.]+)/.exec(s); return m ? [Number(m[1]), Number(m[2]), Number(m[3])] : null; };
@@ -201,8 +209,8 @@
 
   // ============ the screens ============
   t('the Study tab shows the day\'s lesson with its course, minutes and a button, and the courses with how many are read', async () => {
-    await enterStudy(); const L = semAssign(today());
-    const card = $q('#st-inner .sm-card'); ok(card, 'a card'); ok(card.textContent.includes(L.t), 'its title'); ok(card.textContent.includes(semIndex.courses[L.ci].n), 'its course'); ok(card.textContent.includes(L.m + ' min'), 'its minutes'); ok(card.querySelector('.sm-min').textContent === L.m + ' min', 'in the minutes label');
+    await seminaryToday(); const L = semIndex.byId.get(study.days[today()].m);
+    const card = $q('#st-inner .sm-card'); ok(card, 'a card'); ok(card.textContent.includes(L.t), 'its title'); ok(card.textContent.includes(semIndex.courses[L.ci].n), 'its course'); ok(card.textContent.includes(stMin(L.m) + ' min'), 'its minutes, at his pace'); ok(card.querySelector('.sm-min').textContent === stMin(L.m) + ' min', 'in the minutes label');
     ok(card.querySelector('[data-sm="open:' + L.id + '"]'), 'a button to read it'); ok(card.querySelector('[data-sm="done:' + L.id + '"]'), 'and one to mark it');
     const rows = [...document.querySelectorAll('#st-inner .sm-rows .sm-row')]; eq(rows.length, semIndex.courses.filter((c, i) => semIndex.byCourse[i].length).length, 'a row for each course:');
     ok(rows.every(r => /\d+ of \d+/.test(r.textContent)), 'with its count');
@@ -211,7 +219,7 @@
   });
 
   t('a course opens to its lessons, each with a check and a title; marking works from the list; Back returns', async () => {
-    await enterStudy(); const cid = semIndex.courses[0].id; semGo('course:' + cid); await wait(120);
+    await seminaryToday(); const cid = semIndex.courses[0].id; semGo('course:' + cid); await wait(120);
     eq(stState.screen, 'course', 'the course screen:'); const rows = [...document.querySelectorAll('#st-inner .st-jp')]; eq(rows.length, semIndex.byCourse[0].length, 'a row for every lesson:');
     const L = semIndex.byCourse[0][1]; const row = rows[1]; ok(row.textContent.includes(L.t), 'the title'); row.querySelector('.st-check').click(); await wait(80);
     ok(semRead(L.id), 'marked from the list'); ok($q('#st-inner .st-jp:nth-of-type(2)') || true, 'still drawn'); ok(document.querySelectorAll('#st-inner .st-jp.on').length === 1, 'one row shows read');
@@ -269,7 +277,7 @@
   });
 
   t('reading other lessons never touches the Study record: only the day\'s own lesson is part of the day', async () => {
-    await enterStudy(); await requireReady(); const day = today(), want = study.days[day].m; ok(want, 'a lesson is part of today');
+    await seminaryToday(); await requireReady(); const day = today(), want = study.days[day].m; ok(want, 'a lesson is part of today');
     const rec = JSON.stringify(study), streak = JSON.stringify(studyStreaks());
     const others = [...semIndex.byId.keys()].filter(id => id !== want).slice(0, 3); for (const id of others) semToggle(id);
     semOpen(others[0]); await wait(300); semClose();
@@ -286,7 +294,7 @@
   const bibleSlots = () => studySlots(study.days[today()]);
 
   t('the day asks for its Seminary lesson as well as the Bible lessons: the streak needs both', async () => {
-    await enterStudy(); await requireReady(); const rec = study.days[today()], L = semIndex.byId.get(rec.m);
+    await seminaryToday(); await requireReady(); const rec = study.days[today()], L = semIndex.byId.get(rec.m);
     eq(L.id, sem.days[today()], 'the lesson on the card is the one asked for:'); eq(studyNeeded(rec), bibleSlots().length + 1, 'one more reading than the Bible lessons:');
     const head = $q('#st-inner .st-meta b').textContent; eq(head, '0/' + (bibleSlots().length + 1), 'the header counts it:');
     for (const i of bibleSlots()) studyGo('done:' + i);
@@ -298,13 +306,13 @@
   });
 
   t('the card is the lesson the day asks for, even if the Seminary side remembers another one', async () => {
-    await enterStudy(); await requireReady(); const want = study.days[today()].m, other = [...semIndex.byId.keys()].find(id => id !== want);
+    await seminaryToday(); await requireReady(); const want = study.days[today()].m, other = [...semIndex.byId.keys()].find(id => id !== want);
     sem.days[today()] = other; renderStudy(true); await wait(150);
     ok($q('#study-view .sm-card [data-sm="done:' + want + '"]'), 'the card marks the lesson that counts'); eq(sem.days[today()], want, 'and the two agree again:');
   });
 
   t('reading the Seminary lesson first, then the Bible lessons, makes a day the same way; reading it from the course list counts too', async () => {
-    await enterStudy(); await requireReady(); const id = study.days[today()].m;
+    await seminaryToday(); await requireReady(); const id = study.days[today()].m;
     semGo('course:' + semIndex.byId.get(id).cid); await wait(200); const btn = $q('#st-inner [data-sm="done:' + id + '"]'); ok(btn, 'in its course'); btn.click(); await wait(100);
     ok(study.days[today()].mr > 0, 'counted from the course list'); semGo('cback'); await wait(200);
     for (const i of bibleSlots()) studyGo('done:' + i); ok(studyDayDone(today()), 'a day');
@@ -314,14 +322,19 @@
     reset(); await indexReady(); const y = ago(1), old = ago(2);
     study = studyNormalize({ v: 3, days: { [y]: { a: ['GEN:1:1', 'MAT:1:1', null], r: [5, 5, 0], n: '' }, [old]: { a: ['GEN:1:20', 'MAT:1:18', null], r: [5, 5, 0], n: '' } }, topics: {} });
     ok(studyDayDone(y) && studyDayDone(old), 'old days count as before'); eq(studyStreaks().current, 2, 'and the streak is kept:'); ok(!('m' in study.days[y]), 'no requirement was invented');
-    studyAssign(today()); for (const i of bibleSlots()) study.days[today()].r[i] = Date.now(); studySaveNow(); ok(studyDayDone(today()), 'today was finished before the requirement arrived');
+    await studyReady(); const t0 = studyAssign(today()); for (const i of bibleSlots()) t0.r[i] = Date.now(); if (t0.m) t0.mr = Date.now(); studySaveNow(); ok(studyDayDone(today()), 'today was finished');
+    const before = JSON.stringify(study.days[today()]);
     setMode('study'); for (let i = 0; i < 12; i++) { renderStudy(true); await wait(150); }
-    ok(!study.days[today()].m, 'a finished day is not reopened'); ok(studyDayDone(today()), 'and stays done'); eq(studyStreaks().current, 3, 'streak 3:');
+    eq(JSON.stringify(study.days[today()]), before, 'a finished day is not reopened or added to:'); ok(studyDayDone(today()), 'and stays done'); eq(studyStreaks().current, 3, 'streak 3:');
   });
 
   t('stored days keep the requirement only if it is sound, and Import only ever adds a reading, never a new requirement', () => {
     const day = '2026-01-02';
     const n = studyNormalize({ v: 3, days: { [day]: { a: ['GEN:1:1', null, null], r: [5, 0, 0], m: 'book-gen', mr: 'x' }, '2026-01-03': { a: ['GEN:1:1', null, null], r: [5, 0, 0], m: 'BAD ID', mr: 9 }, '2026-01-04': { a: ['GEN:1:1', null, null], r: [5, 0, 0], mr: 9 } } });
+    const n2 = studyNormalize({ v: 3, days: { '2026-01-05': { a: [null, null, null], r: [0, 0, 0], l: 's', m: 'book-gen', mr: 4, m2: 'book-exo', mr2: 'x' }, '2026-01-06': { a: [null, null, null], r: [0, 0, 0], l: 's', m2: 'book-exo', mr2: 3 },
+      '2026-01-07': { a: [null, null, null], r: [0, 0, 0], l: 's', m: 'book-gen', m2: 'book-gen', mr2: 3 } } }).days;
+    eq(n2['2026-01-05'].m2 + ' ' + n2['2026-01-05'].mr2 + ' ' + n2['2026-01-05'].l, 'book-exo 0 s', 'a second lesson is kept, with a bad time unread, and the leading track:');
+    ok(!('m2' in n2['2026-01-06']) && !('m2' in n2['2026-01-07']), 'a second lesson without a first, or the same as the first, is dropped');
     eq(n.days[day].m, 'book-gen', 'kept:'); eq(n.days[day].mr, 0, 'a bad time is unread:'); ok(!('m' in n.days['2026-01-03']), 'a bad id is dropped'); ok(!('mr' in n.days['2026-01-04']), 'a time without a lesson is dropped');
     study = studyNormalize({ v: 3, days: { [day]: { a: ['GEN:1:1', null, null], r: [5, 0, 0] } } });
     ok(studyDayDone(day), 'a day with no requirement is done');
@@ -414,7 +427,7 @@
       setMode('study'); await wait(900); eq(semIndex, false, 'the index could not be fetched:'); ok($q('#st-inner').textContent.includes('Needs a connection the first time'), 'it says so');
       ok(!$q('#st-inner .sm-card'), 'no card from nothing'); ok($q('#st-inner .st-card'), 'the Bible lessons are still there');
     } finally { window.fetch = was; }
-    setMode('daily'); await wait(100); semPrefetched = false; setMode('study'); await wait(1500); ok(semIndex && semIndex.total > 100, 'back, on the next visit: ' + (semIndex && semIndex.total)); ok($q('#st-inner .sm-card'), 'with its card');
+    setMode('daily'); await wait(100); semPrefetched = false; setMode('study'); await wait(1500); ok(semIndex && semIndex.total > 100, 'back, on the next visit: ' + (semIndex && semIndex.total)); ok($q('#st-inner .sm-rows .sm-row'), 'with its courses (today keeps the plan it was given)');
     window.fetch = was;
   });
 
@@ -444,7 +457,7 @@
     semOpen('in-the-beginning-a-world-made-on-purpose'); await wait(500);
     { const el = $q('#sm-inner .sm-ref'); ok(el, 'found a link in the text'); const cs = getComputedStyle(el); const r = ratio(rgb(cs.color), bg); ok(r >= 4.5, 'a link in the text: contrast ' + r.toFixed(2)); }
     const L = semIndex.byCourse.flat().find(x => x.cf); if (L) { semOpen(L.id); await wait(500); const chip = $q('#sm-inner .sm-chip'); ok(chip, 'a label'); const cs = getComputedStyle(chip); ok(ratio(rgb(cs.color), onto(cs.backgroundColor, bg)) >= 4.5, 'the label contrast'); }
-    semClose(); await enterStudy(); semAssign(today()); await wait(100); setMode('study'); await wait(300);
+    semClose(); await seminaryToday(); await wait(300);
     for (const sel of ['.sm-card .sm-track', '.sm-card .sm-title', '.sm-card .sm-min', '.sm-rows .mm-h', '.sm-rows .mm-count', '.sm-rows .sm-row span', '.sm-rows .sm-row em']) {
       const el = $q('#st-inner ' + sel); ok(el, 'found ' + sel); const cs = getComputedStyle(el); const r = ratio(rgb(cs.color), [11, 20, 31]); ok(r >= 4.5, sel + ' contrast ' + r.toFixed(2));
     }
