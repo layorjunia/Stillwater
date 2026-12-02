@@ -2,21 +2,21 @@
 
 # Genesis
 @id book-gen
-@ref GEN 1:1; GEN 12:1-3; GEN 50:20
+@ref GEN 1:1; GEN 3:15; GEN 12:1-3; GEN 49:10; GEN 50:20
 @conf scholars
 
-Genesis, the first book of the Bible, has fifty chapters. The English name comes from the Greek word for "origin," while Jews call it Bereshit, "In the beginning," after its first word. It is a book of beginnings: of the world, of marriage, of sin and death, of nations and languages, and of the family through which God chose to bless them.
+Genesis, the first book of the Bible, has fifty chapters. The English name comes from the Greek word for origin, and the Jews call it Bereshit, "In the beginning," after its first word. It is a book of beginnings: of the world, of marriage, of sin and death, of nations and languages, and of the family through which God chose to bless all of them.
 
-Jewish and Christian tradition has held that Moses wrote Genesis along with the next four books, probably during the wilderness years, which would place it in the fifteenth or thirteenth century BC depending on the date of the exodus. Many modern scholars think the Pentateuch grew over centuries from older sources and was given its final shape around or after the exile. Whichever view you take, the book presents itself as a single story, and the church has read it that way.
+## The author and the date
+Jewish and Christian tradition has held that Moses wrote Genesis, along with the next four books, probably during the wilderness years, which would put the writing in the fifteenth or thirteenth century BC, depending on the date of the exodus. Many modern scholars think that the first five books grew over centuries from older sources and were given their final shape around the time of the exile or after it. Whichever view you take, the book presents itself as a single story, and the church has read it that way.
 
 ## How it is arranged
-- Chapters 1 to 11: the beginnings of the whole human family. Creation, the fall, Cain and Abel, the flood, and Babel.
-- Chapters 12 to 25: Abraham, called to leave his home and trust God's promise of a land, a nation and a blessing.
-- Chapters 25 to 36: Isaac and Jacob, whose family gives the nation its name, Israel.
-- Chapters 37 to 50: Joseph, sold into Egypt, who rises to save the family from famine.
+Chapters 1 to 11 tell about the beginnings of the whole human family: the creation, the fall, Cain and Abel, the flood and the tower of Babel. Chapters 12 to 25 are about Abraham, who is called to leave his home and trust God's promise of a land, a nation and a blessing. Chapters 25 to 36 follow Isaac and Jacob, whose family gives the nation its name, Israel. Chapters 37 to 50 tell of Joseph, who is sold into Egypt and rises to save the family from famine.
 
 ## What to look for
-Watch the promise. God speaks it to Abraham in chapter 12, repeats it to Isaac and Jacob, and keeps it alive through barren wives, family feuds and famine. The book is honest about its heroes, and the credit goes to God. It also plants seeds that the rest of Scripture harvests: the promise of a seed who will crush the serpent, the blessing to all nations, and a ruler from Judah. Genesis ends with Joseph's coffin in Egypt and a hope of going home.
+Watch the promise. God speaks it to Abraham in chapter 12: "Leave your country, your kindred, and your father's household, and go to the land I will show you. I will make you into a great nation, and I will bless you; I will make your name great, so that you will be a blessing" (Genesis 12:1-2). He repeats it to Isaac and Jacob, and he keeps it alive through barren wives, family feuds and famine. The book is honest about its heroes, who lie, favor one child over another and run away, and the credit for what happens goes to God.
+
+It also plants seeds that the rest of the Bible grows. The first is in the garden, where God says to the serpent that the woman's offspring "will crush your head, and you will strike his heel" (Genesis 3:15). The second is the blessing that will reach "all the families of the earth." The third is in Jacob's last words to his son Judah: "The scepter will not depart from Judah, nor the staff from between his feet, until Shiloh comes and the allegiance of the nations is his" (Genesis 49:10), a ruler from Judah who will be obeyed by the nations. And the whole book is summed up in what Joseph says to the brothers who had sold him: "As for you, what you intended against me for evil, God intended for good, in order to accomplish a day like this," and "to preserve the lives of many people" (Genesis 50:20). Genesis ends with Joseph's body placed in a coffin in Egypt, and the promise that God will bring his people out. It is a book that ends looking forward to going home.
 
 # Exodus
 @id book-exo

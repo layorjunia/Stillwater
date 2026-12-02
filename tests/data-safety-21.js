@@ -116,7 +116,7 @@
     eq(semBookIntro('2SA').id, semBookIntro('1SA').id, '2 Samuel shares the note:'); eq(semBookIntro('NEH').id, semBookIntro('EZR').id, 'Nehemiah shares Ezra\'s:');
     eq(semBookIntro('3JN').id, semBookIntro('1JN').id, '3 John shares the note:');
     ok(semBookIntro('GEN').id !== semBookIntro('EXO').id, 'single books have their own');
-    const bodies = await loadBodies(); const D = bodies.books[semBookIntro('ROM').id]; ok(D.b.some(x => x.startsWith('## ')) && D.b.some(x => x.startsWith('- ')), 'a note has its headings and its outline');
+    const bodies = await loadBodies(); const D = bodies.books[semBookIntro('ROM').id]; ok(D.b.some(x => x.startsWith('## ')) && D.b.some(x => !x.startsWith('## ') && !x.startsWith('- ')), 'a note has its headings and its paragraphs');
   });
 
   // ============ storage ============
@@ -223,7 +223,7 @@
     await enterStudy(); const L = semIndex.byCourse[2].find(x => x.id === 'book-gen') || semIndex.byId.get('book-gen'); ok(L, 'Genesis has a note');
     semOpen(L.id); await wait(700);
     ok(!$q('#semreader').hidden, 'open'); eq($q('#sm-title').textContent, semIndex.courses[L.ci].n, 'the course in the bar:'); ok($q('#sm-inner .sm-h').textContent === L.t, 'the title');
-    ok(document.querySelectorAll('#sm-inner .rd-c').length >= 2, 'paragraphs'); ok($q('#sm-inner ul.sm-ul'), 'and the outline'); ok($q('#sm-inner h4.rd-h'), 'and headings');
+    ok(document.querySelectorAll('#sm-inner .rd-c').length >= 2, 'paragraphs'); ok($q('#sm-inner h4.rd-h'), 'and headings'); ok(/<ul class="sm-ul"><li>/.test(semBlocksHtml(['- one\n- two'])), 'a list block still draws a list');
     ok(document.querySelectorAll('#sm-inner .sm-refs button').length >= 2, 'key passages'); ok($q('#sm-inner .sm-next'), 'and the next lesson');
     const next = $q('#sm-inner .sm-next'); const nid = next.dataset.sm.slice(5); next.click(); await wait(500); eq(semState.id, nid, 'the next lesson opens in place:'); ok($q('#sm-inner .sm-h').textContent === semIndex.byId.get(nid).t, 'with its title');
     semClose(); ok($q('#semreader').hidden, 'closes');
@@ -390,12 +390,12 @@
 
   // ============ fetching and keeping ============
   t('the files are kept under their own revision, so a phone never shows an old library, and the Bible text cache is not touched', async () => {
-    eq(SEM_REV, 16, 'revision:'); eq(SEM_CACHE, 'sw-sem-v16', 'cache:'); ok(SEM_CACHE !== STUDY_CACHE, 'apart from the Bible and Henry');
+    eq(SEM_REV, 17, 'revision:'); eq(SEM_CACHE, 'sw-sem-v17', 'cache:'); ok(SEM_CACHE !== STUDY_CACHE, 'apart from the Bible and Henry');
     await caches.delete(SEM_CACHE); semPurged = null; const was = window.fetch, urls = []; window.fetch = (u, o) => { urls.push(String(u)); return was(u, o); };
     try {
-      await semFetchJson('index.json'); ok(urls.some(u => /\/study\/sem\/index\.json\?r=16$/.test(u)), 'the fetch carries the revision: ' + urls.join(' '));
+      await semFetchJson('index.json'); ok(urls.some(u => /\/study\/sem\/index\.json\?r=17$/.test(u)), 'the fetch carries the revision: ' + urls.join(' '));
       urls.length = 0; await semFetchJson('index.json'); eq(urls.length, 0, 'the second time nothing is fetched:');
-      await (await caches.open('sw-sem-v15')).put('/old', new Response('x')); semPurged = null; await semFetchJson('index.json'); ok(!(await caches.keys()).includes('sw-sem-v15'), 'an older revision is deleted');
+      await (await caches.open('sw-sem-v16')).put('/old', new Response('x')); semPurged = null; await semFetchJson('index.json'); ok(!(await caches.keys()).includes('sw-sem-v16'), 'an older revision is deleted');
       ok((await caches.keys()).includes(SEM_CACHE), 'and this one is kept');
     } finally { window.fetch = was; }
   });
@@ -428,11 +428,12 @@
   // ============ every word can be read ============
   t('every word of a lesson can be read: text, links, headings, chips and buttons all clear 4.5:1 on what they sit on', async () => {
     await enterStudy(); semOpen('book-rom'); await wait(800); const bg = rgb(getComputedStyle($q('#semreader')).backgroundColor); ok(bg, 'a background');
-    const probes = ['.sm-h', '.rd-c', '.rd-h', '.sm-ul li', '.sm-min', '.sm-refs button', '.sm-next'];
+    const probes = ['.sm-h', '.rd-c', '.rd-h', '.sm-min', '.sm-refs button', '.sm-next'];
     for (const sel of probes) {
       const el = $q('#sm-inner ' + sel); ok(el, 'found ' + sel); const cs = getComputedStyle(el); const fg = rgb(cs.color), under = onto(cs.backgroundColor, bg);
       const r = ratio(fg, under); ok(r >= 4.5, sel + ' contrast ' + r.toFixed(2) + ' (' + cs.color + ' on ' + cs.backgroundColor + ' over the page)');
     }
+    { const host = $q('#sm-inner'); host.insertAdjacentHTML('beforeend', semBlocksHtml(['- a sample list item'])); const el = host.querySelector('ul.sm-ul li:last-child'); ok(el, 'found a list item'); const cs = getComputedStyle(el); const r = ratio(rgb(cs.color), bg); ok(r >= 4.5, 'a list item: contrast ' + r.toFixed(2)); }
     semOpen('in-the-beginning-a-world-made-on-purpose'); await wait(500);
     { const el = $q('#sm-inner .sm-ref'); ok(el, 'found a link in the text'); const cs = getComputedStyle(el); const r = ratio(rgb(cs.color), bg); ok(r >= 4.5, 'a link in the text: contrast ' + r.toFixed(2)); }
     const L = semIndex.byCourse.flat().find(x => x.cf); if (L) { semOpen(L.id); await wait(500); const chip = $q('#sm-inner .sm-chip'); ok(chip, 'a label'); const cs = getComputedStyle(chip); ok(ratio(rgb(cs.color), onto(cs.backgroundColor, bg)) >= 4.5, 'the label contrast'); }
