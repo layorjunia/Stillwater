@@ -373,9 +373,16 @@
   });
 
   t('a passage without notes simply has none, and nothing breaks', async () => {
-    reset(); await indexReady(); await semEnsureNotesIndex(); const item = STUDY_BY_ID.get('GEN:1:1'); eq(semNoteMin(item), 0, 'no notes:');
-    readerOpen({ code: item.code, name: item.name, ch: item.ch, v1: item.v1, v2: item.v2, tab: 'lesson', lesson: item }); await wait(900);
-    ok(![...document.querySelectorAll('#rd-inner .rd-h')].some(x => x.textContent === 'Seminary notes'), 'no section'); ok($q('#rd-inner .rd-text'), 'the passage is there'); readerClose();
+    reset(); await indexReady(); await semEnsureNotesIndex(); const item = STUDY_BY_ID.get('GEN:1:1');
+    // every passage of the plan has notes now, so for this test the notes of one passage are taken away, and put back at the end
+    const k = semNoteKey(item), savedIdx = semNotesIndex[item.code][k], savedBody = semNotes[item.code] ? semNotes[item.code][k] : undefined;
+    try {
+      delete semNotesIndex[item.code][k]; if (semNotes[item.code]) delete semNotes[item.code][k]; eq(semNoteMin(item), 0, 'no notes:');
+      readerOpen({ code: item.code, name: item.name, ch: item.ch, v1: item.v1, v2: item.v2, tab: 'lesson', lesson: item }); await wait(900);
+      ok(![...document.querySelectorAll('#rd-inner .rd-h')].some(x => x.textContent === 'Seminary notes'), 'no section'); ok($q('#rd-inner .rd-text'), 'the passage is there'); readerClose();
+    } finally {
+      semNotesIndex[item.code][k] = savedIdx; if (savedBody !== undefined && semNotes[item.code]) semNotes[item.code][k] = savedBody;
+    }
   });
 
   t('the Bible lesson card offers the note for a new book, on its first lesson only, and the note opens', async () => {
@@ -390,12 +397,12 @@
 
   // ============ fetching and keeping ============
   t('the files are kept under their own revision, so a phone never shows an old library, and the Bible text cache is not touched', async () => {
-    eq(SEM_REV, 41, 'revision:'); eq(SEM_CACHE, 'sw-sem-v41', 'cache:'); ok(SEM_CACHE !== STUDY_CACHE, 'apart from the Bible and Henry');
+    eq(SEM_REV, 42, 'revision:'); eq(SEM_CACHE, 'sw-sem-v42', 'cache:'); ok(SEM_CACHE !== STUDY_CACHE, 'apart from the Bible and Henry');
     await caches.delete(SEM_CACHE); semPurged = null; const was = window.fetch, urls = []; window.fetch = (u, o) => { urls.push(String(u)); return was(u, o); };
     try {
-      await semFetchJson('index.json'); ok(urls.some(u => /\/study\/sem\/index\.json\?r=41$/.test(u)), 'the fetch carries the revision: ' + urls.join(' '));
+      await semFetchJson('index.json'); ok(urls.some(u => /\/study\/sem\/index\.json\?r=42$/.test(u)), 'the fetch carries the revision: ' + urls.join(' '));
       urls.length = 0; await semFetchJson('index.json'); eq(urls.length, 0, 'the second time nothing is fetched:');
-      await (await caches.open('sw-sem-v40')).put('/old', new Response('x')); semPurged = null; await semFetchJson('index.json'); ok(!(await caches.keys()).includes('sw-sem-v40'), 'an older revision is deleted');
+      await (await caches.open('sw-sem-v41')).put('/old', new Response('x')); semPurged = null; await semFetchJson('index.json'); ok(!(await caches.keys()).includes('sw-sem-v41'), 'an older revision is deleted');
       ok((await caches.keys()).includes(SEM_CACHE), 'and this one is kept');
     } finally { window.fetch = was; }
   });

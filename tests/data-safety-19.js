@@ -297,7 +297,7 @@
     const bible = await getJson('bsb/GEN.json');
     eq(verseNums().join(','), Array.from({ length: P.v[1] - P.v[0] + 1 }, (_, i) => P.v[0] + i).join(','), 'the verses of this passage only:');
     eq(norm([...document.querySelectorAll('#rd-inner .rd-text')].map(x => x.textContent).join(' ')), norm(bible[0].slice(P.v[0] - 1, P.v[1]).map((v, i) => (P.v[0] + i) + v).join(' ')), 'the Bible words, all of them, once, in order:');
-    const shown = [...document.querySelectorAll('#rd-inner .rd-c')].map(x => x.textContent);
+    const shown = [...document.querySelectorAll('#rd-inner .rd-c')].filter(x => !x.closest('.rd-notes')).map(x => x.textContent);   // the seminary notes have their own paragraphs, checked in round 21
     const want = P.x.flatMap(b => b.p).concat(d.p ? [d.p] : []);
     eq(shown.length, want.length, 'Henry’s paragraphs and the prayer, none dropped or added:');
     eq(shown.map(x => norm(x)).join(' || '), want.map(x => norm(x.replace(/<\/?[ib]>/g, ''))).join(' || '), 'every paragraph, word for word:');
@@ -320,7 +320,7 @@
     eq(qs.join(' | '), STUDY_GENERIC[1] + ' | ' + STUDY_GENERIC[2], 'questions:');
     const P = (await getJson('les/GEN/1.json'))[1];
     const strip = (x) => norm(x.replace(/<\/?[ib]>/g, ''));
-    eq([...document.querySelectorAll('#rd-inner .rd-c')].map(x => norm(x.textContent)).join(' || '), P.x.flatMap(b => b.p).map(strip).join(' || '), 'Henry’s paragraphs are this passage’s own, word for word, not the first one’s:');
+    eq([...document.querySelectorAll('#rd-inner .rd-c')].filter(x => !x.closest('.rd-notes')).map(x => norm(x.textContent)).join(' || '), P.x.flatMap(b => b.p).map(strip).join(' || '), 'Henry’s paragraphs are this passage’s own, word for word, not the first one’s:');
     const first = (await getJson('les/GEN/1.json'))[0];
     ok(P.x.flatMap(b => b.p).join() !== first.x.flatMap(b => b.p).join(), 'and the two passages really do differ, so this test can tell them apart');
     readerClose();
