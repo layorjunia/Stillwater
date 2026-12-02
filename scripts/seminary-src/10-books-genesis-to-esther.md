@@ -206,50 +206,57 @@ The books have a pattern. Each king gets a short report, and the writer pronounc
 @ref 1CH 17:11-14; 2CH 7:14; 2CH 36:22-23
 @conf scholars
 
-First and Second Chronicles are another pair that began as one book, with sixty-five chapters in all. They retell the story from Adam to the return from Babylon, but with a different aim from Samuel and Kings. In the Hebrew Bible they come last of all, and the Hebrew title means "the events of the days."
+First and Second Chronicles are another pair of books that began as one, with sixty-five chapters between them. They retell the story from Adam to the return from Babylon, but with a different aim from Samuel and Kings. In the Hebrew Bible they come last of all, and the Hebrew title means the words, or events, of the days.
 
-The author is unnamed, though Jewish tradition says Ezra. The closing verses refer to the decree of Cyrus in 538 BC, so the book was written after the return, probably in the fifth or fourth century BC. It was meant for a small, discouraged community living under Persian rule in a rebuilt Jerusalem.
+The author is not named, though Jewish tradition says it was Ezra. The closing verses refer to the decree of the Persian king Cyrus in 538 BC, so the book was written after the return from exile, probably in the fifth or fourth century BC. It was meant for a small, discouraged community living under Persian rule in a rebuilt Jerusalem, who may have wondered whether the promises of God still applied to them.
 
 ## How it is arranged
-- 1 Chronicles 1 to 9: family trees from Adam to those who returned from exile.
-- 1 Chronicles 10 to 29: the reign of David, with the ark, the temple plans and his last charge to Solomon.
-- 2 Chronicles 1 to 9: Solomon and the temple.
-- 2 Chronicles 10 to 36: the kings of Judah, ending with the fall of Jerusalem and Cyrus's decree.
+The first nine chapters of 1 Chronicles are family trees. They begin with Adam and run through the tribes of Israel down to the people who came back from exile. They look dull, but they have a purpose. They tell a small, uncertain community that they belong to a very long story. Chapters 10 to 29 are about David. They skip most of his troubles and concentrate on his bringing the ark to Jerusalem, his planning for the temple, and his final charge to Solomon. The first nine chapters of 2 Chronicles are about Solomon and the building of the temple. Then chapters 10 to 36 follow the kings of Judah. The kingdom of the north is almost left out, since the writer's interest is the line of David and the temple, and the story ends with the fall of Jerusalem and the proclamation of Cyrus.
 
-## What to look for
-Chronicles focuses on temple worship, the line of David and the people's identity. It leaves out David's sin with Bathsheba and concentrates on the promises. The message to the returned exiles is that they are still the people of the promise, that worship in the temple still matters, and that God answers when his people humble themselves and seek him (2 Chronicles 7:14). The last words of the Hebrew Bible are an invitation to go up to Jerusalem.
+## What the book emphasizes
+Chronicles puts weight on worship in the temple, the line of David and the identity of the people. It leaves out David's sin with Bathsheba, not to hide it, since the story was well known, but to keep the focus on the promise. God had said to David through Nathan, "I will establish his throne forever" (1 Chronicles 17:12), and the book keeps that promise in front of the reader. David's own prayer at the end of his life sounds like a hymn: "Yours, O LORD, is the greatness and the power and the glory and the splendor and the majesty, for everything in heaven and on earth belongs to You. Yours, O LORD, is the kingdom, and You are exalted as head over all" (1 Chronicles 29:11). Many Christians hear in it an ancestor of the closing line of the Lord's Prayer.
+
+Chronicles also includes stories that are not in Kings. One is the story of Manasseh, the worst of the kings of Judah. Kings says nothing about his repenting, but Chronicles tells how the Assyrians took him in chains to Babylon, and "in his distress, Manasseh sought the favor of the LORD his God and earnestly humbled himself" (2 Chronicles 33:12). God heard him and brought him back. The book is full of second chances like this one.
+
+The best known verse is spoken to Solomon after the temple is dedicated: "if My people who are called by My name humble themselves and pray and seek My face and turn from their wicked ways, then I will hear from heaven, forgive their sin, and heal their land" (2 Chronicles 7:14). It was spoken to Israel at a particular time, and it states a pattern that holds throughout the book. The Hebrew Bible ends in the book's last sentence, with Cyrus's decree: "Whoever among you belongs to His people, may the LORD his God be with him, and may he go up" (2 Chronicles 36:23). The last word of the Old Testament in the Jewish order is an invitation to go up and rebuild.
 
 # Ezra and Nehemiah
 @id book-ezr
 @ref EZR 1:1-4; NEH 2:17-18; NEH 8:1-8
 
-Ezra and Nehemiah are two books, with ten and thirteen chapters, that in the Hebrew Bible form one scroll. They tell what happened when the Jews came home from Babylon, and they are the last historical books of the Old Testament in time.
+Ezra and Nehemiah are two books, with ten and thirteen chapters, which in the Hebrew Bible form a single scroll. They tell what happened when the Jews came home from the exile in Babylon, and they are the last historical books of the Old Testament in time.
 
-Tradition credits Ezra with writing the book that bears his name, and Nehemiah's own memoirs are quoted in the second book, in the first person. Together they cover roughly a century, from the decree of Cyrus in 538 BC to Nehemiah's second term as governor after 433 BC.
+Tradition credits Ezra with writing the book that bears his name, and parts of the second book are Nehemiah's own memoirs, written in the first person. Together they cover about a century, from the decree of the Persian king Cyrus in 538 BC to Nehemiah's second term as governor after 433 BC. Parts of Ezra are written in Aramaic, the everyday language of the Persian empire, and not in Hebrew.
 
-## How it is arranged
-- Ezra 1 to 6: the return under Zerubbabel and the rebuilding of the temple, completed in 516 BC.
-- Ezra 7 to 10: Ezra arrives in 458 BC and addresses marriages with foreign women.
-- Nehemiah 1 to 7: Nehemiah, the king's cupbearer, rebuilds the wall of Jerusalem in fifty-two days, despite opposition.
-- Nehemiah 8 to 10: Ezra reads the Law to the people, and they renew the covenant.
-- Nehemiah 11 to 13: the city is repopulated and the wall dedicated, followed by Nehemiah's reforms.
+## The story
+The first six chapters of Ezra tell of the return under a leader named Zerubbabel. Cyrus announces that the LORD "has appointed me to build a house for Him at Jerusalem in Judah," and that anyone among God's people may go up and build it (Ezra 1:2-3). A group of about fifty thousand goes. They set up an altar first and then lay the foundation of the temple. They are opposed by the neighbors and the work stops for years, until the prophets Haggai and Zechariah stir them up. The temple is finished in 516 BC, "in the sixth year of the reign of King Darius" (Ezra 6:15). It is a smaller building than Solomon's, and some of the old people who remembered the first temple wept.
+
+In Ezra 7 to 10, Ezra the scribe comes from Babylon about 458 BC. He is a priest and a teacher of the law, and he is sent to teach it. He is shocked to learn that many of the people, including priests, have married women from the surrounding peoples, and he leads the community in confessing and ending those marriages. It is one of the hardest chapters in the Old Testament, and readers have long discussed what was at stake. The text's concern seems to be that the people were being drawn into the worship of other gods.
+
+## Nehemiah
+Nehemiah was cupbearer to the Persian king Artaxerxes in the capital. He hears that Jerusalem's wall lies in ruins, and he "sat down and wept. I mourned for days, fasting and praying before the God of heaven" (Nehemiah 1:4). The king lets him go as governor, and he organizes the people to rebuild. "You see the trouble we are in. Jerusalem lies in ruins, and its gates have been burned down. Come, let us rebuild the wall of Jerusalem, so that we will no longer be a disgrace" (Nehemiah 2:17). The work faces threats and mockery from neighboring governors, and Nehemiah posts guards while half the men build. The wall is finished "in fifty-two days" (Nehemiah 6:15).
+
+The high point is the public reading of the law. All the people gather in the square, and Ezra brings out the Book of the Law and reads it from daybreak until noon. The Levites "instructed the people in the Law" and read it aloud, "explaining it and giving insight, so that the people could understand what was being read" (Nehemiah 8:8). The people weep as they hear it, and Nehemiah tells them, "Do not grieve, for the joy of the LORD is your strength" (Nehemiah 8:10). Then the people renew the covenant, the city is repopulated, the wall is dedicated, and Nehemiah deals with abuses that crept back.
 
 ## What to look for
-The books show how to rebuild when everything has been lost. They are full of prayer. Nehemiah prays before speaking to the king and again under attack, and Ezra prays over the people's sin. They also stress the Word of God: when the law is read, the people weep, and then Nehemiah tells them that the joy of the LORD is their strength. The final lesson is that reform is never finished, which is why Nehemiah ends with a prayer.
+The books show how to rebuild when everything has been lost. They are full of prayer, and Nehemiah prays before he speaks to the king and again when he is under attack. They also stress the Word of God. The community is rebuilt around reading it and understanding it. And they show that a restored people still faces the old temptations, and that the work of renewal has to be done again and again.
 
 # Esther
 @id book-est
 @ref EST 4:12-16; EST 7:1-6; EST 9:20-22
 
-Esther has ten chapters and is the story of a Jewish orphan who becomes queen of Persia and saves her people. It is set in the capital at Susa during the reign of Ahasuerus, who is identified with Xerxes I, around 483 to 473 BC. It is the book of the Bible in which God is never named, and that is deliberate.
+Esther has ten chapters, and it tells the story of a young Jewish woman who becomes queen of Persia and saves her people. It is set in the capital, Susa, in the reign of Ahasuerus, who is identified with Xerxes I, who ruled from 486 to 465 BC. It is the book of the Bible in which God is never named, and many readers think that the silence is deliberate.
 
-The author is unknown. Jewish tradition has suggested Mordecai or Ezra. The details of Persian court life are accurate and the writer was clearly familiar with the empire, so the book was probably written not long after the events. The Jews still read it aloud each year at the feast of Purim.
+The author is unknown. Jewish tradition suggests Mordecai or Ezra. The writer knows the details of Persian court life, so the book was probably written not long after the events. Jews still read it aloud every year at the festival of Purim.
 
-## How it is arranged
-- Chapters 1 and 2: the queen Vashti is dismissed, and Esther is chosen as queen.
-- Chapters 3 to 5: Haman, the king's chief minister, plots to destroy all the Jews. Esther decides to approach the king uninvited.
-- Chapters 6 to 8: the tables turn. Haman is hanged on the gallows he built for Mordecai, and the Jews are allowed to defend themselves.
-- Chapters 9 and 10: the Jews are saved, and Purim is established.
+## The story
+The king gives a great banquet, and his queen Vashti refuses to appear when he calls for her. She is removed, and a search is held for a new queen. A young Jewish orphan named Esther, who has been raised by her cousin Mordecai, is chosen. She keeps her people secret. Meanwhile Mordecai refuses to bow down to Haman, the king's chief minister, and Haman decides to destroy not only Mordecai but all the Jews in the empire. The writer notes that Haman is an Agagite, a descendant of the king of the Amalekites whom Saul once spared (1 Samuel 15), and that Mordecai is from the family of Saul's father Kish. An old story is being replayed. Haman casts lots, called pur, to choose the day for the killing, and from that word comes the name Purim.
 
-## What to look for
-The hidden hand of God is the point. Coincidences stack up, from the queen's selection to the king's sleepless night, and Mordecai's challenge gives the book its center: "who knows if perhaps you have come to the kingdom for such a time as this?" Esther is a reminder that even when God seems absent, he is at work, and that faith sometimes means taking a risk.
+When Mordecai asks Esther to go to the king, she answers that anyone who goes uninvited to the king may be put to death. Mordecai's reply is the heart of the book: "Do not imagine that because you are in the king's palace you alone will escape the fate of all the Jews. For if you remain silent at this time, relief and deliverance for the Jews will arise from another place, but you and your father's house will perish. And who knows if perhaps you have come to the kingdom for such a time as this?" (Esther 4:13-14). Esther asks all the Jews of Susa to fast for three days, and says, "After that, I will go to the king, even though it is against the law. And if I perish, I perish!" (Esther 4:16).
+
+She invites the king and Haman to two banquets. At the second the king asks, "What is your petition?" She answers, "grant me my life as my petition, and the lives of my people as my request. For my people and I have been sold out to destruction, death, and annihilation" (Esther 7:3-4). The king learns of the plot, Haman is hanged, and a second decree allows the Jews to defend themselves.
+
+## What to notice
+God is never mentioned, yet the book is full of what looks like his hand. Esther is in the right place at the right time, the king cannot sleep on the very night that he has the records read, and the one who plotted to kill is the one who dies. The book asks its readers to see the working of providence even where no one speaks of it. The Hebrew book never names God. The Greek translation, the Septuagint, adds prayers and mentions of God, and some churches include those additions. Most Protestants follow the shorter Hebrew form.
+
+The last chapter establishes the festival. Mordecai wrote that these were to be "days of feasting and joy, of sending gifts to one another and to the poor" (Esther 9:22), a time when their sorrow was turned to joy and their mourning into celebration. To this day Jews read the whole book on Purim and remember a rescue that came through a woman who risked her life.

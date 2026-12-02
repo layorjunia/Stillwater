@@ -3,56 +3,53 @@
 # Job
 @id book-job
 @ref JOB 1:20-22; JOB 19:25-27; JOB 42:1-6
-@conf scholars
 
-Job has forty-two chapters and is one of the great books on suffering. It begins and ends in prose, and in between it is a long poem, a series of speeches. It belongs to the wisdom books, with Proverbs and Ecclesiastes, and it takes on the hardest question those books raise: why do the innocent suffer?
+Job has forty-two chapters and is one of the great books about suffering. It begins and ends in prose, and in between it is a long poem made up of speeches. It belongs with the wisdom books, with Proverbs and Ecclesiastes, and it takes on the hardest question those books raise. Why do innocent people suffer?
 
-The book does not say who wrote it or when. Job himself lives in the land of Uz, and the details of his life, such as his wealth counted in animals and his role as the family priest, resemble the patriarchal world of Genesis. The language of the poetry is rich and difficult. The date of writing is debated, and the book has no connection with the history of Israel as such.
+The book does not say who wrote it or when. Job himself lives in the land of Uz, and the details of his life, such as wealth counted in animals and his role as priest for his family, resemble the world of the patriarchs in Genesis. The prophet Ezekiel speaks of Job along with Noah and Daniel as a man of great righteousness (Ezekiel 14:14), so he was a figure that people knew. The poetry is rich and difficult, and the date of writing is debated. The book has no connection with the history of Israel as such.
 
-## How it is arranged
-- Chapters 1 and 2: a righteous man loses his children, wealth and health, after a challenge from Satan in the court of heaven.
-- Chapters 3 to 31: Job laments and argues with three friends, Eliphaz, Bildad and Zophar, who insist that he must have sinned.
-- Chapters 32 to 37: a young man named Elihu offers a fourth view.
-- Chapters 38 to 42: the LORD answers Job out of the whirlwind, and Job responds. He is restored.
+## The story
+The book opens with a scene in heaven. The LORD says to Satan, "Have you considered My servant Job? For there is no one on earth like him, a man who is blameless and upright, who fears God and shuns evil" (Job 1:8). The word Satan here means the accuser. He asks whether Job is good only because he is rewarded, and he is allowed to test him. In one day Job loses his children, his animals and his wealth. His response is to tear his robe, fall to the ground and worship. "Naked I came from my mother's womb, and naked I will return. The LORD gave, and the LORD has taken away. Blessed be the name of the LORD" (Job 1:21). Then he loses his health. His wife says, "Curse God and die!" and Job answers, "Should we accept from God only good and not adversity?" (Job 2:9-10).
+
+Three friends come, Eliphaz, Bildad and Zophar, and sit with him in silence for seven days. Then the long cycle of speeches begins. The friends insist that suffering is always a punishment for sin, and that Job must have done something wrong. Job insists that he has not, and he demands that God explain himself. A younger man, Elihu, adds a fourth speech, and then the LORD answers Job out of a whirlwind. He does not explain the reason for Job's pain. He asks questions about the world: "Where were you when I laid the foundations of the earth?" (Job 38:4). The chapters that follow describe the sea, the stars, the wild animals, and the great creatures that no human can tame.
+
+Job's reply is humble. "My ears had heard of You, but now my eyes have seen You. Therefore I despise myself, and I repent in dust and ashes" (Job 42:5-6). Then the LORD says to the friends, "you have not spoken about Me accurately, as My servant Job has," and Job prays for them. He is restored to twice what he had before.
 
 ## What to look for
-Watch what the friends get wrong. They are certain that suffering always follows sin, and at the end God says they have not spoken rightly of him, while Job has (42:7). God's answer does not explain the reason for Job's pain. It shows him the scale of creation and asks whether Job understands how the world is run. The answer is a presence, not an argument. Job also glimpses a living Redeemer who will stand on the earth in the end (19:25), a hope Christians read in light of Christ.
+Watch what the friends get wrong. They are certain of a rule, that the good prosper and the wicked suffer, and they apply it as if it were a law of nature. The book says that the rule does not hold, and that the people who use it to explain someone else's pain do harm. God's answer is not an argument. It is a presence. Job does not get an explanation, but he gets to meet God, and that is enough. In the middle of his misery Job also says, "I know that my Redeemer lives, and in the end He will stand upon the earth" (Job 19:25), and many readers have heard a hope there that reaches beyond the book. James holds him up as an example: "You have heard of Job's perseverance and have seen the outcome from the Lord. The Lord is full of compassion and mercy" (James 5:11).
 
 # Psalms
 @id book-psa
 @ref PSA 1:1-3; PSA 23:1-6; PSA 150:1-6
 
-The book of Psalms has 150 poems and is the longest book in the Bible, the hymnbook and prayer book of Israel. The Hebrew title is Tehillim, "Praises," although many of the psalms are laments. Jesus and the apostles quote it often, and Christians have prayed and sung it for two thousand years.
+The book of Psalms has 150 poems and is the longest book in the Bible. It is the hymnbook and prayer book of Israel. The Hebrew title is Tehillim, which means praises, although many of the psalms are laments, cries of trouble. Jesus and the apostles quote it more than any other Old Testament book, and Christians have prayed and sung it for two thousand years.
 
-The psalms were written over perhaps a thousand years. The headings credit David with seventy-three, Asaph with twelve, the sons of Korah with eleven, and Solomon, Moses (Psalm 90), Ethan and Heman with a few. Many are anonymous. They were collected over time into five books, perhaps echoing the five books of Moses, and the whole was in place by the time of the second temple.
+The psalms were written over perhaps a thousand years. The headings credit David with seventy-three of them, Asaph with twelve, the sons of Korah with eleven, and Solomon, Moses (Psalm 90), Ethan and Heman with a few. Many are anonymous. They were collected over time into five books, a division that may echo the five books of Moses, and the whole collection was in place by the time of the second temple.
 
 ## How it is arranged
-- Book 1, Psalms 1 to 41: mostly David's psalms, many of them laments and personal prayers.
-- Book 2, Psalms 42 to 72: more of David, and the psalms of Korah, ending with a prayer for the king.
-- Book 3, Psalms 73 to 89: Asaph and the psalms of national crisis.
-- Book 4, Psalms 90 to 106: the LORD as King, in the wake of exile.
-- Book 5, Psalms 107 to 150: thanksgiving, the Songs of Ascents (120 to 134), Psalm 119, and the closing praise.
+The first book, Psalms 1 to 41, is mostly psalms of David, and many are personal laments and prayers. The second book, Psalms 42 to 72, has more of David and also psalms of the sons of Korah, and it ends with a prayer for the king. The third, Psalms 73 to 89, contains psalms of Asaph and psalms about national crisis. The fourth, Psalms 90 to 106, proclaims the LORD as King in the shadow of exile. The fifth, Psalms 107 to 150, holds songs of thanksgiving, the Songs of Ascents (Psalms 120 to 134) that pilgrims sang on their way up to Jerusalem, the long Psalm 119 on God's word, and the closing hymns of praise. The whole collection is bracketed by two things. It opens with Psalm 1, which describes the blessed man whose "delight is in the Law of the LORD" and who is like "a tree planted by streams of water," and it ends with a psalm that has no other content than praise: "Let everything that has breath praise the LORD! Hallelujah!" (Psalm 150:6).
+
+## The kinds of psalm
+It helps to learn the kinds. Laments cry out of trouble, and most of them turn to trust before they end. Psalm 22 begins with the words that Jesus prayed on the cross, "My God, My God, why have You forsaken me?" Hymns praise God for who he is. Psalm 23, the shepherd's psalm, is a song of trust: "The LORD is my shepherd; I shall not want." Thanksgiving psalms look back on a rescue. Psalm 51 is a prayer of confession, said to have been written after David's sin with Bathsheba: "Against You, You only, have I sinned and done what is evil in Your sight." Royal psalms, such as Psalm 2 and Psalm 110, point to a king whom the New Testament identifies as Christ. Wisdom psalms, such as Psalm 1, contrast the two ways of life. And there are psalms of exile, such as Psalm 137, which begins, "By the rivers of Babylon we sat and wept when we remembered Zion," and goes on to a bitter cry for revenge that readers have found hard to pray.
 
 ## What to look for
-Learn the kinds of psalm. Laments cry out of trouble and usually turn to trust. Hymns praise God for who he is. Thanksgiving psalms look back on rescue. Royal psalms, such as Psalms 2 and 110, point toward a king whom the New Testament identifies as Christ. Wisdom psalms, like Psalm 1, contrast two paths. The Psalms give honest words to every mood, and they teach that bringing a hard feeling to God is itself an act of faith.
+The psalms give words to every human feeling. They teach that it is right to bring complaint, anger and doubt to God and not hide them. They also teach that the right place to end is praise. Many Christians read a psalm each day, since it gives the language for what they feel and for what they do not yet know how to say. Jesus knew the psalms by heart, and the New Testament sees him in them.
 
 # Proverbs
 @id book-pro
 @ref PRO 1:7; PRO 3:5-6; PRO 31:10-12
 
-Proverbs has thirty-one chapters of short, memorable sayings, and it is the Bible's main book of wisdom. A proverb in the Bible is a pointed observation about how life usually works under God's rule. It is not a promise or a guarantee, and reading it that way is a common mistake.
+Proverbs has thirty-one chapters of short, memorable sayings, and it is the Bible's main book of wisdom. A proverb in the Bible is a pointed observation about how life usually goes under God's rule. It is not a promise or a guarantee, and reading it that way is a common mistake.
 
-Solomon is named at the start (1:1) and again at 10:1 and 25:1, where "the men of Hezekiah" are said to have copied more of his sayings about two centuries later. Two other voices appear, Agur in chapter 30 and King Lemuel in chapter 31. The book probably took its final form in the days of Hezekiah or later.
+Solomon is named at the start of the book (Proverbs 1:1) and again at 10:1 and 25:1, where "the men of Hezekiah king of Judah" are said to have copied more of his sayings, about two centuries later (Proverbs 25:1). Two other voices appear, Agur in chapter 30 and King Lemuel in chapter 31, who passes on what "his mother taught him" (Proverbs 31:1). The book probably took its final form in the days of Hezekiah or afterward.
 
 ## How it is arranged
-- Chapters 1 to 9: a father urges his son to seek wisdom and avoid folly, with Wisdom and Folly pictured as two women calling from the street.
-- Chapters 10 to 22: Solomon's sayings, mostly two-line contrasts.
-- Chapters 22 to 24: sayings of the wise, including warnings and advice for rulers.
-- Chapters 25 to 29: more of Solomon's proverbs, gathered under Hezekiah.
-- Chapters 30 and 31: the words of Agur and Lemuel, and a closing poem on the woman of strength.
+The first nine chapters are a long address by a father to his son, urging him to seek wisdom and avoid folly. Wisdom and Folly are pictured as two women who call from the street, one inviting the passerby to life and the other to death. The next large section, from 10:1 to 22:16, is a collection of two-line sayings, mostly about ordinary life, honesty, money, speech and family. A section from 22:17 to 24:34 gathers sayings of the wise, and part of it resembles an Egyptian book of instruction, which shows that Israel shared the wisdom of its world and used it. Chapters 25 to 29 are the additional proverbs copied in Hezekiah's time. Chapter 30 gives the words of Agur, who begins with a confession of weariness. The book ends in chapter 31 with a poem in praise of a woman of strength, written so that each line begins with a successive letter of the Hebrew alphabet. It starts, "A wife of noble character, who can find? She is far more precious than rubies" (Proverbs 31:10).
 
 ## What to look for
-The foundation is in chapter 1: "The fear of the LORD is the beginning of knowledge." Wisdom is skill for living, and it begins in reverence. Look at topics such as speech, money, work, friendship, anger and family. Notice that proverbs often pair up and seem to contradict each other (see 26:4-5), because wisdom is knowing which saying fits which situation. In chapter 8 Wisdom speaks as one present at creation, and Paul says Christ is the wisdom of God (1 Corinthians 1:24).
+The center of the book is stated at the beginning: "The fear of the LORD is the beginning of knowledge, but fools despise wisdom and discipline" (Proverbs 1:7). Wisdom here is not intelligence, which a person might have without goodness. It is a skill for living, and its starting point is a right relationship with God. Another key line is the advice that many have memorized: "Trust in the LORD with all your heart, and lean not on your own understanding; in all your ways acknowledge Him, and He will make your paths straight" (Proverbs 3:5-6).
+
+It is important to read the sayings as general truths, and not as guarantees. Some proverbs pair with others that seem to say the opposite, which shows that wisdom lies in knowing which one fits the moment. The book also needs the company of Job and Ecclesiastes, which deal with cases where the neat rule does not hold. Christians have also seen in the figure of Wisdom, who was with God at creation, a foreshadowing of Christ. The sayings are meant to be learned slowly, one at a time, and to be lived.
 
 # Ecclesiastes
 @id book-ecc
