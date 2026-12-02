@@ -390,12 +390,12 @@
 
   // ============ fetching and keeping ============
   t('the files are kept under their own revision, so a phone never shows an old library, and the Bible text cache is not touched', async () => {
-    eq(SEM_REV, 40, 'revision:'); eq(SEM_CACHE, 'sw-sem-v40', 'cache:'); ok(SEM_CACHE !== STUDY_CACHE, 'apart from the Bible and Henry');
+    eq(SEM_REV, 41, 'revision:'); eq(SEM_CACHE, 'sw-sem-v41', 'cache:'); ok(SEM_CACHE !== STUDY_CACHE, 'apart from the Bible and Henry');
     await caches.delete(SEM_CACHE); semPurged = null; const was = window.fetch, urls = []; window.fetch = (u, o) => { urls.push(String(u)); return was(u, o); };
     try {
-      await semFetchJson('index.json'); ok(urls.some(u => /\/study\/sem\/index\.json\?r=40$/.test(u)), 'the fetch carries the revision: ' + urls.join(' '));
+      await semFetchJson('index.json'); ok(urls.some(u => /\/study\/sem\/index\.json\?r=41$/.test(u)), 'the fetch carries the revision: ' + urls.join(' '));
       urls.length = 0; await semFetchJson('index.json'); eq(urls.length, 0, 'the second time nothing is fetched:');
-      await (await caches.open('sw-sem-v39')).put('/old', new Response('x')); semPurged = null; await semFetchJson('index.json'); ok(!(await caches.keys()).includes('sw-sem-v39'), 'an older revision is deleted');
+      await (await caches.open('sw-sem-v40')).put('/old', new Response('x')); semPurged = null; await semFetchJson('index.json'); ok(!(await caches.keys()).includes('sw-sem-v40'), 'an older revision is deleted');
       ok((await caches.keys()).includes(SEM_CACHE), 'and this one is kept');
     } finally { window.fetch = was; }
   });
