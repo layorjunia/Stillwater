@@ -210,7 +210,7 @@
   // ============ the screens ============
   t('the Study tab shows the day\'s lesson with its course, minutes and a button, and the courses with how many are read', async () => {
     await seminaryToday(); const L = semIndex.byId.get(study.days[today()].m);
-    const card = $q('#st-inner .sm-card'); ok(card, 'a card'); ok(card.textContent.includes(L.t), 'its title'); ok(card.textContent.includes(semIndex.courses[L.ci].n), 'its course'); ok(card.textContent.includes(stMin(L.m) + ' min'), 'its minutes, at his pace'); ok(card.querySelector('.sm-min').textContent === stMin(L.m) + ' min', 'in the minutes label');
+    const card = $q('#st-inner .sm-card'); ok(card, 'a card'); ok(card.textContent.includes(L.t), 'its title'); ok(card.textContent.includes(semIndex.courses[L.ci].n), 'its course'); ok(card.textContent.includes(stMin(L.m) + ' min'), 'its minutes, as estimated'); ok(card.querySelector('.sm-min').textContent === stMin(L.m) + ' min', 'in the minutes label');
     ok(card.querySelector('[data-sm="open:' + L.id + '"]'), 'a button to read it'); ok(card.querySelector('[data-sm="done:' + L.id + '"]'), 'and one to mark it');
     const rows = [...document.querySelectorAll('#st-inner .sm-rows .sm-row')]; eq(rows.length, semIndex.courses.filter((c, i) => semIndex.byCourse[i].length).length, 'a row for each course:');
     ok(rows.every(r => /\d+ of \d+/.test(r.textContent)), 'with its count');

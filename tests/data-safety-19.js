@@ -145,7 +145,7 @@
       eq(leads.slice(0, 9).join(''), 'onsonsons', 'the first days are led in turn (o Old Testament, n New Testament, s Seminary):');
       const sorted = mins.slice().sort((a, b) => a - b), at = (f) => sorted[Math.floor(sorted.length * f)];
       ok(at(0.5) >= 13 && at(0.5) <= 17, 'the middle day, in minutes: ' + at(0.5)); ok(at(0.9) <= 20, 'nine days in ten are 20 minutes or less: ' + at(0.9));
-      ok(n > 2400 && n < 3100, 'days to read it all (it was 1,128 at close to an hour a day): ' + n);
+      ok(n > 1100 && n < 1500, 'days to read it all, the Seminary and the notes included: ' + n);
       const r = studyAssign(dayKey(day)); eq(studySlots(r).length + (r.m ? 1 : 0) + (r.m2 ? 1 : 0), 0, 'and then there is nothing left to offer, not a repeat:');
     } finally { studySaveNow = was; semSaveNow = wasSem; }
   });
@@ -274,13 +274,14 @@
   t('the plan is pinned: both lists and the first days, so a rebuild or an edit cannot move where anyone is', async () => {
     const sum = (s) => { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0; return h.toString(16); };
     eq(sum(STUDY_OT.map(x => x.id).join('|')) + ' ' + sum(STUDY_NT.map(x => x.id).join('|')), PIN, 'checksums of every lesson name in the Old and the New Testament list:');
-    eq([STUDY_PACE, STUDY_DAY_LO, STUDY_DAY_HI, STUDY_SLOTS].join(','), '2,15,20,3', 'the pace, the day’s 15 to 20 minutes and at most three Bible lessons:');
+    eq([STUDY_PACE, STUDY_DAY_LO, STUDY_DAY_HI, STUDY_SLOTS].join(','), '1,15,20,3', 'the minutes as estimated (never doubled), the day’s 15 to 20 minutes and at most three Bible lessons:');
     reset(); await studyReady(); const was = studySaveNow, wasSem = semSaveNow; studySaveNow = () => {}; semSaveNow = () => {};
     try {
       const out = [];
       for (const d of daysFrom('2026-11-22', 6)) { const r = studyAssign(d); out.push(refsOf(d) + (r.m ? ' | ' + r.m : '') + (r.m2 ? ' | ' + r.m2 : '')); r.r = r.a.map(x => x ? 1 : 0); for (const id of [r.m, r.m2]) if (id) sem.read[id] = 1; }
-      eq(out.join(' // '), 'Genesis 1:1–19 // Matthew 1:1–17 //  | one-story-in-sixty-six-books | in-the-beginning-a-world-made-on-purpose // Genesis 1:20–31 // Matthew 1:18–25 //  | what-theology-is-for | how-god-makes-himself-known',
-        'the first six days (a Seminary day reads two lessons of a course, one after the other):');
+      eq(out.join(' // '), 'Genesis 1:1–19 | Matthew 1:1–17 // Matthew 1:18–25 | Genesis 1:20–31 | one-story-in-sixty-six-books // Genesis 2:1–17 | what-theology-is-for | how-god-makes-himself-known // ' +
+        'Genesis 2:18–25 | Matthew 2:1–15 | book-gen // Matthew 2:16–23 | the-church-in-the-first-century | why-christians-were-persecuted // Genesis 3:1–13 | four-portraits-of-one-life',
+        'the first six days (a Seminary day may read two lessons of a course, one after the other):');
     } finally { studySaveNow = was; semSaveNow = wasSem; }
   });
   const PIN = '93e00a4d 3d89ff75';
@@ -293,7 +294,7 @@
     const it = studyItem(todayRecNow(), 0), P = (await getJson('les/GEN/1.json')).find(x => x.v[0] === it.v1), d = (await getJson('GEN.json'))['1'];
     tap('[data-st="lesson:0"]'); await wait(1100);
     eq($q('#reader [data-rd="tab:lesson"]').getAttribute('aria-selected'), 'true', 'the Lesson tab is selected:');
-    eq($q('#rd-inner .rd-h').textContent, 'Read · ' + stMin(P.m + semNoteMin(it)) + ' min in all', 'the time (the passage with its notes, at his pace):');
+    eq($q('#rd-inner .rd-h').textContent, 'Read · ' + stMin(P.m + semNoteMin(it)) + ' min in all', 'the time (the passage with its notes, as estimated):');
     const bible = await getJson('bsb/GEN.json');
     eq(verseNums().join(','), Array.from({ length: P.v[1] - P.v[0] + 1 }, (_, i) => P.v[0] + i).join(','), 'the verses of this passage only:');
     eq(norm([...document.querySelectorAll('#rd-inner .rd-text')].map(x => x.textContent).join(' ')), norm(bible[0].slice(P.v[0] - 1, P.v[1]).map((v, i) => (P.v[0] + i) + v).join(' ')), 'the Bible words, all of them, once, in order:');
@@ -456,21 +457,37 @@
     eq(pay.studyToday, 3, 'the widget is told 3 of 3:');
   });
 
-  t('a Seminary day: when it is the Seminary’s turn, its lesson leads with the next of its course, the minutes add up, and both are needed for the day', async () => {
+  t('a Seminary day: when it is the Seminary’s turn, its lesson leads, what joins it keeps the day within 20 minutes, the minutes add up, and every reading is needed for the day', async () => {
     reset(); await studyReady();
     const y = dayKey(addDays(new Date(), -1)), mt = STUDY_NT[0].id;
     study.days[y] = { a: [mt, null, null], r: [Date.now(), 0, 0], n: '', l: 'n' }; studySaveNow();     // yesterday the New Testament led
     setMode('study'); const rec = await planned();
     eq(rec.l, 's', 'the Seminary leads today:'); ok(rec.m && semIndex.byId.has(rec.m), 'with a lesson: ' + rec.m);
-    ok(rec.m2 && semIndex.byId.get(rec.m2).ci === semIndex.byId.get(rec.m).ci && rec.m2 !== rec.m, 'and the next lesson of its course: ' + rec.m2);
-    ok($q('#study-view [data-sm="done:' + rec.m + '"]') && $q('#study-view [data-sm="done:' + rec.m2 + '"]'), 'both cards are on the Study screen');
-    const est = studySlots(rec).reduce((a, i) => a + studyEst(studyItem(rec, i)), 0) + semIndex.byId.get(rec.m).m + semIndex.byId.get(rec.m2).m;
-    eq($q('#study-view .st-tot').textContent, stMin(est) + ' min', 'the minutes at the top are the whole day, at his pace:');
-    ok(est * STUDY_PACE <= STUDY_DAY_HI, 'within 20 minutes: ' + est * STUDY_PACE); eq(studyNeeded(rec), studySlots(rec).length + 2, 'two readings asked for, besides any Bible lesson:');
+    const sems = [rec.m, rec.m2].filter(Boolean);
+    if (rec.m2) ok(semIndex.byId.get(rec.m2).ci === semIndex.byId.get(rec.m).ci && rec.m2 !== rec.m, 'a second lesson is the next of the same course: ' + rec.m2);
+    ok(sems.every(id => $q('#study-view [data-sm="done:' + id + '"]')), 'a card for each Seminary lesson');
+    const est = studySlots(rec).reduce((a, i) => a + studyEst(studyItem(rec, i)), 0) + sems.reduce((a, id) => a + semIndex.byId.get(id).m, 0);
+    eq($q('#study-view .st-tot').textContent, est + ' min', 'the minutes at the top are the whole day, as estimated:');
+    ok(est <= STUDY_DAY_HI, 'within 20 minutes: ' + est); eq(studyNeeded(rec), studySlots(rec).length + sems.length, 'every reading is asked for:');
     studySlots(rec).forEach(x => tap('[data-st="done:' + x + '"]'));
-    tap('#study-view [data-sm="done:' + rec.m + '"]'); ok(!studyDayDone(dayKey()), 'one of the two is not yet the day');
-    tap('#study-view [data-sm="done:' + rec.m2 + '"]'); ok(studyDayDone(dayKey()), 'both are'); eq((window.__stillwaterWidget || {}).studyToday, 3, 'and the widget says 3 of 3:');
-    const saved = JSON.parse(localStorage.getItem(STUDY_KEY)).days[dayKey()]; ok(saved.m2 === rec.m2 && saved.mr2 > 0, 'saved, with when it was read');
+    ok(!studyDayDone(dayKey()), 'not the day before the Seminary lesson');
+    sems.forEach(id => tap('#study-view [data-sm="done:' + id + '"]')); ok(studyDayDone(dayKey()), 'with it, it is'); eq((window.__stillwaterWidget || {}).studyToday, 3, 'and the widget says 3 of 3:');
+    const saved = JSON.parse(localStorage.getItem(STUDY_KEY)).days[dayKey()]; ok(saved.mr > 0 && (!saved.m2 || saved.mr2 > 0), 'saved, with when each was read');
+  });
+
+  t('today begun under the old rule is cut to fit: what was read stays, the rest goes back in line, and the day is never added to again', async () => {
+    reset(); await studyReady(); const L = semIndex.byCourse.find(l => l.length)[0].id, ot = STUDY_OT.slice(0, 3), nt = STUDY_NT[0];
+    study.days[dayKey()] = { a: [ot[0].id, ot[1].id, nt.id], r: [Date.now(), 0, 0], n: 'my note', m: L, mr: 0 };   // three Bible lessons and a Seminary lesson, one read
+    studySaveNow(); setMode('study'); const rec = await planned();
+    const kept = studySlots(rec).map(i => studyItem(rec, i)), est = kept.reduce((a, x) => a + studyEst(x), 0) + (rec.m ? semIndex.byId.get(rec.m).m : 0);
+    eq(kept[0].id, ot[0].id, 'the lesson read is kept, first:'); ok(rec.r[0] > 0, 'with its mark'); ok(est <= STUDY_DAY_HI, 'the day is now within 20 minutes: ' + est);
+    eq(rec.n, 'my note', 'the note stays:'); ok(kept.length < 3 || !rec.m, 'something unread went back in line');
+    const before = JSON.stringify(study.days[dayKey()]); renderStudy(true); await wait(200); studyRequireSem(dayKey());
+    eq(JSON.stringify(study.days[dayKey()]), before, 'and it is not changed again, nor given a Seminary lesson:');
+    const tomorrow = studyAssign(dayKey(addDays(new Date(), 1))), dropped = [ot[1], nt].filter(x => !kept.some(k => k.id === x.id));
+    ok(dropped.every(x => !studyReadIds().has(x.id)), 'what was dropped is still unread, so it comes round again');
+    ok(dropped.length === 0 || studySlots(tomorrow).some(i => dropped.some(x => x.id === studyItem(tomorrow, i).id)), 'and tomorrow offers it');
+    setMode('daily');
     setMode('daily');
   });
 

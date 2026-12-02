@@ -177,17 +177,18 @@
     ok(STUDY_OT.every(x => x.kind === 'Old Testament') && STUDY_NT.every(x => x.kind === 'New Testament'), 'each is labelled Old or New Testament');
   });
 
-  t('the first days take turns: Genesis 1:1–19, then Matthew 1:1–17, then a Seminary lesson, each 15 to 20 minutes', () => {
+  t('the first days take turns to lead: the Old Testament, the New Testament, the Seminary, each day 15 to 20 minutes', () => {
     reset();
-    eq(refsOf('2026-11-22'), 'Genesis 1:1–19', 'the first day:'); const r = study.days['2026-11-22'];
-    eq(r.l, 'o', 'led by the Old Testament:'); eq(r.m, undefined, 'no Seminary lesson fits beside it:');
-    const real = studySlots(r).reduce((n, i) => n + studyEst(studyItem(r, i)), 0) * STUDY_PACE; ok(real >= 15 && real <= 20, 'its minutes: ' + real);
+    eq(refsOf('2026-11-22'), 'Genesis 1:1–19 | Matthew 1:1–17', 'the first day:'); const r = study.days['2026-11-22'];
+    eq(r.l, 'o', 'led by the Old Testament:');
+    const est = studySlots(r).reduce((n, i) => n + studyEst(studyItem(r, i)), 0); ok(est >= 15 && est <= 20, 'its minutes: ' + est);
     eq(passageFor('2026-11-22'), 'Psalms 71', 'the Daily plan’s chapter on its last day (the Daily tab is unchanged):');
-    readAll('2026-11-22'); eq(refsOf('2026-11-23'), 'Matthew 1:1–17', 'the second day, led by the New Testament:'); eq(study.days['2026-11-23'].l, 'n', 'so marked:');
+    readAll('2026-11-22'); eq(refsOf('2026-11-23'), 'Matthew 1:18–25 | Genesis 1:20–31', 'the second day, led by the New Testament:'); eq(study.days['2026-11-23'].l, 'n', 'so marked:');
+    ok(semIndex.byId.has(study.days['2026-11-23'].m), 'with a Seminary lesson, as it fits');
     readAll('2026-11-23'); const s3 = studyAssign('2026-11-24');
-    eq(s3.l + ' ' + studySlots(s3).length + ' ' + semIndex.byId.has(s3.m), 's 0 true', 'the third day is the Seminary’s:');
+    eq(s3.l + ' ' + refsOf('2026-11-24'), 's Genesis 2:1–17', 'the third day is the Seminary’s, with a passage that fits beside it:');
     ok(s3.m2 && semIndex.byId.get(s3.m2).ci === semIndex.byId.get(s3.m).ci, 'two lessons of one course, one after the other: ' + s3.m + ', ' + s3.m2);
-    readAll('2026-11-24'); eq(refsOf('2026-11-25'), 'Genesis 1:20–31', 'and the fourth is the Old Testament’s again, at the next passage:');
+    readAll('2026-11-24'); eq(refsOf('2026-11-25'), 'Genesis 2:18–25 | Matthew 2:1–15', 'and the fourth is the Old Testament’s again, at the next passage:');
   });
 
   t('a day is 15 to 20 minutes: the three take turns to lead, another reading joins only within 20 minutes, and one reading alone may run longer', () => {
@@ -204,7 +205,7 @@
         if (n > 1) { more++; ok(real <= STUDY_DAY_HI, d + ': more than one reading only within 20 minutes: ' + real); } else one++;
         prev = r.l; readAll(d);
       }
-      ok(one > 50 && more > 5, 'both kinds of day happen: ' + one + ' of one reading, ' + more + ' of more');
+      ok(more > 100, 'readings are put together to fill the day: ' + one + ' of one reading, ' + more + ' of more');
     } finally { studySaveNow = was; semSaveNow = wasSem; }
   });
 
@@ -220,38 +221,37 @@
   t('the plan follows what was read: after a finished day the next day is the next of each', () => {
     reset();
     readAll('2026-11-22'); readAll('2026-11-23'); readAll('2026-11-24');
-    eq(refsOf('2026-11-25'), 'Genesis 1:20–31', 'the next Old Testament day is the next passage:');
+    eq(refsOf('2026-11-25'), 'Genesis 2:18–25 | Matthew 2:1–15', 'the next day is the next passage of each:');
     readAll('2026-11-25');
-    eq(refsOf('2026-11-26'), 'Matthew 1:18–25', 'and the next New Testament day the next one:');
+    eq(refsOf('2026-11-26'), 'Matthew 2:16–23', 'and the next day the next one:');
     readAll('2026-11-26');
     const s = studyAssign('2026-11-27'), first = study.days['2026-11-24'].m;
     ok(s.m && s.m !== first && sem.read[first] > 0, 'and the next Seminary day a lesson not yet read: ' + s.m);
   });
 
-  t('a reading not read comes round again: it is first in line on its track’s next day, and the other tracks move on', () => {
-    reset();
-    studyAssign('2026-11-22');                                                          // Genesis 1:1–19, not read
-    eq(refsOf('2026-11-23'), 'Matthew 1:1–17', 'the next day is the New Testament’s:'); readAll('2026-11-23'); readAll('2026-11-24');
-    eq(refsOf('2026-11-25'), 'Genesis 1:1–19', 'the Old Testament lesson not read is first in line on its next day:');
-    reset(); readAll('2026-11-22'); studyAssign('2026-11-23'); readAll('2026-11-24');    // Matthew 1:1–17 not read
-    eq(refsOf('2026-11-25'), 'Genesis 1:20–31', 'Genesis moves on:'); readAll('2026-11-25');
-    eq(refsOf('2026-11-26'), 'Matthew 1:1–17', 'and the New Testament lesson waited:');
+  t('a reading not read comes round again: it is the next of its track to be offered, before anything after it', () => {
+    const firstOf = (kind, from) => { for (const d of daysFrom(from, 12)) { const r = studyAssign(d), it = studySlots(r).map(i => studyItem(r, i)).find(x => x.kind === kind); readAll(d); if (it) return it.ref; } return ''; };
+    reset(); studyAssign('2026-11-22');                                                  // neither read
+    eq(firstOf('Old Testament', '2026-11-23'), 'Genesis 1:1–19', 'the Old Testament lesson not read is the next one offered:');
+    reset(); studyAssign('2026-11-22');
+    eq(firstOf('New Testament', '2026-11-23'), 'Matthew 1:1–17', 'and so is the New Testament one:');
+    reset(); const r = studyAssign('2026-11-22'); r.r[0] = Date.now();                   // Genesis read, Matthew not
+    eq(refsOf('2026-11-23'), 'Matthew 1:1–17 | Matthew 1:18–25', 'Matthew 1:1–17 leads the next day, and Genesis moves on:');
   });
 
   t('days missed never skip a lesson: five days later it is still the next one', () => {
     reset();
     readAll('2026-11-22');
-    eq(refsOf('2026-11-27'), 'Matthew 1:1–17', 'after four silent days, the next turn and its next lesson:');
+    eq(refsOf('2026-11-27'), 'Matthew 1:18–25 | Genesis 1:20–31', 'after four silent days, the next turn and the next lessons:');
     readAll('2026-11-27'); readAll('2026-12-01');
-    eq(refsOf('2026-12-05'), 'Genesis 1:20–31', 'and the Old Testament carries on where it was:');
+    eq(refsOf('2026-12-05'), 'Genesis 2:18–25 | Matthew 2:1–15', 'and it carries on where it was:');
   });
 
   t('un-marking a lesson puts it back in line', () => {
     reset();
     readAll('2026-11-22');
     study.days['2026-11-22'].r[0] = 0;
-    readAll('2026-11-23'); readAll('2026-11-24');
-    eq(refsOf('2026-11-25'), 'Genesis 1:1–19', 'un-read, it is offered again on the next Old Testament day:');
+    eq(refsOf('2026-11-23'), 'Matthew 1:18–25 | Genesis 1:1–19', 'un-read, Genesis 1:1–19 is offered again, before Genesis 1:20–31:');
   });
 
   t('a lesson already read is never offered again, whatever order days are opened in', () => {
@@ -495,10 +495,10 @@
     reset(); setMode('study'); await wait(900); const rec = await planned();
     const items = studySlots(rec).map(i => studyItem(rec, i));
     eq([...document.querySelectorAll('.st-ref')].map(x => x.textContent).join(' | '), refsOf(dayKey()), 'the lessons:');
-    eq(document.querySelectorAll('.st-card').length, items.length, 'a card for each:'); eq(items.map(x => x.ref).join(), 'Genesis 1:1–19', 'day one is Genesis 1:1–19:');
+    eq(document.querySelectorAll('.st-card').length, items.length, 'a card for each:'); eq(items.map(x => x.ref).join(), 'Genesis 1:1–19,Matthew 1:1–17', 'day one is Genesis 1:1–19 and Matthew 1:1–17:');
     eq([...document.querySelectorAll('.st-story')].length, items.filter(x => x.n === 0).length, 'a story title under each lesson that begins a chapter');
     const mins = [...document.querySelectorAll('.st-min')].map(x => parseInt(x.textContent, 10));
-    eq(mins.join(), items.map(x => stMin(studyEst(x))).join(), 'minutes on each, the notes included, at his pace:');
+    eq(mins.join(), items.map(x => studyEst(x)).join(), 'minutes on each, the notes included, as estimated:');
     const est = items.reduce((a, x) => a + studyEst(x), 0) + (rec.m ? semIndex.byId.get(rec.m).m : 0);
     eq(document.querySelector('.st-tot').textContent, stMin(est) + ' min', 'and the day’s total:');
     ok(stMin(est) >= STUDY_DAY_LO && stMin(est) <= STUDY_DAY_HI, 'which is 15 to 20 minutes: ' + stMin(est));

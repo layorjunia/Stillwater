@@ -3884,7 +3884,7 @@ const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
 const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
 
 const STORAGE_KEY = 'stillwater_v4';
-const APP_VERSION = "1.25.38";
+const APP_VERSION = "1.25.39";
 const APP_BUILT = "Nov 25";
 const UPDATE_ORIGIN = 'https://stillwater-space.vercel.app';
 
@@ -5827,11 +5827,10 @@ const STUDY_OT = studyPassages(STUDY_BOOKS.slice(0, 39).map(b => b[0]));      //
 const STUDY_NT = studyPassages(STUDY_BOOKS.slice(39).map(b => b[0]));
 const STUDY_BY_ID = new Map(STUDY_OT.concat(STUDY_NT).map(x => [x.id, x]));
 const STUDY_SLOTS = 3;                 // most Bible lessons in a day
-/* A day is 15 to 20 minutes of reading (Dec 2026: until then a day was a lesson from every track at once, close to an hour).
-   The estimates (STUDY_MINS at 180 words a minute for the Bible and Henry, the notes at 150, the Seminary's own) run about
-   twice as fast as he really reads with the questions and the prayer, so every minute shown is the estimate times STUDY_PACE,
-   and the day is planned in those real minutes. */
-const STUDY_PACE = 2, STUDY_DAY_LO = 15, STUDY_DAY_HI = 20;
+/* A day is 15 to 20 minutes of reading (Dec 2026: until then a day was a lesson from every track at once, 30 to 40 minutes).
+   The minutes are the estimates as they are (STUDY_MINS at 180 words a minute for the Bible and Henry, the notes at 150, the
+   Seminary's own): he reads at that pace. STUDY_PACE stays 1 (1.25.38 doubled every minute shown; he said it does not take him that long). */
+const STUDY_PACE = 1, STUDY_DAY_LO = 15, STUDY_DAY_HI = 20;
 const stMin = (est) => Math.max(1, Math.round(est * STUDY_PACE));
 const STUDY_TRACKS = ['o', 'n', 's'];  // what leads a day, in turn: the Old Testament, the New Testament, the Seminary
 /* What v1.10-v1.12 saved: three tracks (the Old Testament in full, Psalms and Wisdom from Psalm 71 round the list, the New Testament),
@@ -5997,15 +5996,32 @@ async function studyReady() {
   for (let i = 0; i < 300 && (semIndex === null || semIndex === undefined); i++) await new Promise(r => setTimeout(r, 50));
   if (semIndex) await Promise.all(semIndex.courses.filter((c, i) => c.id && semIndex.byCourse[i].length).map(c => semLoadBody(c.id)));
 }
+/** Today, planned by the earlier rule and partly read: what was read stays, and what was not stays only while the day is within 20
+    minutes (the rest simply goes back in line). Then it is marked as planned, so it is never trimmed again or given a Seminary lesson. */
+function studyTrimToday(day, d) {
+  if (semIndex === null || semIndex === undefined || semNotesIndex === null || semNotesIndex === undefined) return d;   // the minutes are on their way
+  const cap = STUDY_DAY_HI / STUDY_PACE, semMin = (id) => semIndex && semIndex.byId.get(id) ? semIndex.byId.get(id).m : 5;
+  const keep = d.a.map((id, i) => !!id && d.r[i] > 0);
+  let est = d.a.reduce((a, id, i) => a + (keep[i] ? studyEst(STUDY_BY_ID.get(id)) : 0), 0) + (d.m && d.mr > 0 ? semMin(d.m) : 0);
+  d.a.forEach((id, i) => { if (id && !keep[i]) { const c = studyEst(STUDY_BY_ID.get(id)); if (est + c <= cap) { keep[i] = true; est += c; } } });
+  const keepM = !!d.m && (d.mr > 0 || est + semMin(d.m) <= cap);
+  const rows = d.a.map((id, i) => [id, d.r[i]]).filter((x, i) => x[0] && keep[i]);
+  d.a = Array.from({ length: STUDY_SLOTS }, (_, i) => rows[i] ? rows[i][0] : null); d.r = Array.from({ length: STUDY_SLOTS }, (_, i) => rows[i] ? rows[i][1] : 0);
+  if (d.m && !keepM) { delete d.m; delete d.mr; if (sem.days[day]) { delete sem.days[day]; semSaveNow(); } }
+  const first = STUDY_BY_ID.get(d.a.find(Boolean)); d.l = first && first.kind === 'New Testament' ? 'n' : d.a.some(Boolean) ? 'o' : 's';
+  studySaveNow(); studyPushWidget();
+  return d;
+}
 /** Today's readings. Planned once, the first time the day is opened, so reading one never shifts the others; what was not read
-    comes round again on a later day. A day planned by the earlier rule is kept as it was, except today when nothing of it has
-    been read yet: then it is planned again as 15 to 20 minutes (its lessons simply go back in line). */
+    comes round again on a later day. A day planned by the earlier rule is kept as it was, except today: planned again as 15 to 20
+    minutes when nothing of it has been read yet, else trimmed to fit (studyTrimToday). */
 function studyAssign(day) {
   const d = study.days[day] || (study.days[day] = { a: null, r: [0, 0, 0], n: '' });
   if (!d.a) d.a = [null, null, null];
   if (d.l) return d;
   const planned = d.a.some(Boolean) || !!d.m, read = d.r.some(x => x > 0) || d.mr > 0;
-  if (planned && (read || day !== dayKey())) return d;
+  if (planned && day !== dayKey()) return d;
+  if (planned && read) return studyTrimToday(day, d);
   const p = studyCompose(day);
   if (!p || !p.l) return d;
   d.a = Array.from({ length: STUDY_SLOTS }, (_, i) => p.a[i] || null); d.r = [0, 0, 0]; d.l = p.l;
