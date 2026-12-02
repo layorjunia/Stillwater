@@ -2,71 +2,81 @@
 
 # Ezekiel
 @id book-ezk
-@ref EZK 1:26-28; EZK 36:24-28; EZK 37:1-14
+@ref EZK 1:26-28; EZK 36:24-28; EZK 37:1-14; EZK 47:1-9
+@conf scholars
 
-Ezekiel has forty-eight chapters and is the strangest of the major prophets, full of visions, symbolic acts and detailed plans. Its name means "God strengthens." The book is dated with unusual care, by the year of King Jehoiachin's exile, which makes it the easiest of the prophets to place on a timeline.
+Ezekiel has forty-eight chapters and is the strangest of the major prophets, with its visions, symbolic acts and detailed plans. The name means "God strengthens." The book is dated with unusual care, by the years since King Jehoiachin was taken into exile, which makes it one of the easiest of the prophets to place on a timeline.
 
-Ezekiel was a priest who was carried off to Babylon with King Jehoiachin in 597 BC, and he began to prophesy in 593 BC at about the age of thirty, by the Kebar canal. The latest dated passage is from 571 BC. He lived among the exiles, while Jeremiah was warning those who stayed in Jerusalem, and the two messages match.
+## The prophet
+Ezekiel was a priest, "the son of Buzi" (Ezekiel 1:3), who was carried off to Babylon in 597 BC with King Jehoiachin and a group of the leading people of Judah. He lived with the exiles beside the River Kebar, a canal in Babylonia, and his call came in the fifth year of the exile of King Jehoiachin, which is 593 BC. The latest date in the book is 571 BC. While Jeremiah was warning those who stayed in Jerusalem, Ezekiel was speaking to those who had already been taken away, and the two messages agree. What mattered most to the exiles was whether God had abandoned them, and Ezekiel's answer was that God had come to them in Babylon. His first vision shows the glory of the LORD arriving in a storm on a great throne carried by living creatures and wheels. On the throne he sees "a figure like that of a man" and says, "This was the appearance of the likeness of the glory of the LORD. And when I saw it, I fell facedown and heard a voice speaking" (Ezekiel 1:26-28). The voice calls him "son of man," which in Hebrew means simply a human being, and it uses the phrase for him nearly a hundred times. He is made a watchman: "Whenever you hear a word from My mouth, give them a warning from Me" (Ezekiel 3:17).
 
-## How it is arranged
-- Chapters 1 to 3: the vision of the glory of the LORD on a moving throne and Ezekiel's call as a watchman.
-- Chapters 4 to 24: judgment on Jerusalem, with symbolic acts and the departure of the glory from the temple.
-- Chapters 25 to 32: oracles against the surrounding nations.
-- Chapters 33 to 39: news of the fall, then promises of a new shepherd, a new heart, the dry bones and the defeat of Gog.
-- Chapters 40 to 48: a vision of a new temple and a river of life, ending with the name of the city: "The LORD is there."
+## How the book is arranged
+Chapters 1 to 3 are the call. Chapters 4 to 24 announce the coming fall of Jerusalem, often by actions instead of words. Ezekiel draws a map of the besieged city on a brick, lies on his side for 390 days to carry the guilt of Israel, and when his wife dies, he is told not to mourn, as a sign to the people (Ezekiel 4; 24:15-18). In chapters 8 to 11, he is carried in a vision to the temple in Jerusalem and sees idols there, and then the glory of the LORD leaves the temple and goes up from the city (Ezekiel 10:18-19). Chapters 25 to 32 are messages against the nations around Judah. Then in chapter 33 comes the news that Jerusalem has fallen, and the book turns to hope. In chapter 34 God says to the false shepherds of Israel that he will do it himself: "Behold, I Myself will search for My flock and seek them out" (Ezekiel 34:11). Chapter 36 promises a new heart. Chapter 37 is the vision of the dry bones. Chapters 38 and 39 describe a great attack by Gog of the land of Magog, a figure that Revelation later uses as a name for the enemies of God's people. Chapters 40 to 48 describe a new temple, with a river that flows from it, and the book closes with the name of the city: "THE LORD IS THERE" (Ezekiel 48:35).
 
 ## What to look for
-Ezekiel says again and again, "Then they will know that I am the LORD." Judgment and restoration both serve that end. The great promise in chapter 36 is a new heart and God's Spirit within his people, which many readers hear behind Jesus' words to Nicodemus about being born of water and the Spirit. The last chapters, with a river flowing from the temple, feed into the picture of the river of life in Revelation 22.
+Over and over the book says, "Then you will know that I am the LORD," and both judgment and restoration serve that end. Ezekiel is also firm that God does not want anyone to die: "I take no pleasure in the death of the wicked, but rather that the wicked should turn from their ways and live" (Ezekiel 33:11).
+
+The valley of dry bones is the most famous scene. The prophet is set down in a valley full of very dry bones, and God asks him, "Son of man, can these bones come to life?" He answers, "O Lord GOD," and then, "only You know." He is told to prophesy, and the bones come together, and tendons and flesh and skin cover them, but "there was no breath in them." He prophesies again, and breath enters them. God explains that "these bones are the whole house of Israel," who are saying, "Our bones are dried up, and our hope has perished." And God promises, "I will put My Spirit in you and you will live" (Ezekiel 37:1-14). It is a picture of the return from exile, and Christians also hear in it the hope of resurrection.
+
+The great promise in chapter 36 is of cleansing and a new heart: "I will give you a new heart and put a new spirit within you; I will remove your heart of stone and give you a heart of flesh. And I will put My Spirit within you" (Ezekiel 36:26-27). Many readers hear it behind what Jesus tells Nicodemus, that no one can enter the kingdom of God "unless he is born of water and the Spirit" (John 3:5). And the river that flows from the new temple, ankle-deep, then knee-deep, then deep enough to swim in, and bringing life wherever it goes (Ezekiel 47:1-9), is the picture that the last chapters of Revelation return to.
 
 # Daniel
 @id book-dan
-@ref DAN 3:16-18; DAN 7:13-14; DAN 9:24-27
+@ref DAN 3:16-18; DAN 7:13-14; DAN 9:24-27; DAN 12:1-3
 @conf scholars
 
-Daniel has twelve chapters and is a book of two halves. The first six tell stories of Daniel and his friends, who stay faithful in the court of a foreign empire. The last six record visions that Daniel received about the future of the world's kingdoms. It is the model for the later Jewish and Christian writings that scholars call apocalyptic.
+Daniel has twelve chapters, and it is a book of two halves. The first six chapters are stories about Daniel and his friends, who stay faithful to God in the courts of foreign kings. The last six record visions that Daniel receives about the future of the world's kingdoms. It is the model for a kind of writing that scholars call apocalyptic, from a Greek word meaning an unveiling, in which heavenly visions show what is really going on behind the events of history.
 
-The book places Daniel in Babylon from 605 BC, and it ends in the reign of Cyrus. Tradition has held that Daniel wrote it in the sixth century BC. Many critical scholars date it to about 165 BC, during the persecution by Antiochus Epiphanes, because of its detailed accounts of the Seleucid kings and because of certain words in the text. Conservative scholars reply that the language and setting fit the sixth century and that God can reveal the future. This is among the most contested questions in Old Testament studies.
+## The book and its date
+The book sets Daniel in Babylon from 605 BC, when Nebuchadnezzar first took young men of the nobility of Judah away from Jerusalem to train them for the royal service (Daniel 1:1-4), and it carries on into the reign of the Persian king Cyrus. Tradition says that Daniel wrote it in the sixth century BC. Many critical scholars date the book to about 165 BC, during the persecution of the Jews by the Greek-Syrian king Antiochus Epiphanes, because its visions describe the Greek kingdoms in great detail, and because some words in the text look later. Others reply that the language and the setting fit the sixth century, and that God is able to show the future. This is one of the most disputed questions in Old Testament study, and readers who hold either view find the same message in the book. One odd feature is that part of it, from Daniel 2:4 to the end of chapter 7, is written in Aramaic, the everyday language of the Babylonian and Persian empires, and the rest in Hebrew.
 
 ## How it is arranged
-- Chapter 1: Daniel and three friends are trained in Nebuchadnezzar's court.
-- Chapters 2 to 6: the statue dream, the fiery furnace, the king's madness, the writing on the wall and the lions' den. The text from 2:4 to 7:28 is in Aramaic, not Hebrew.
-- Chapters 7 to 12: visions of four beasts and the Son of Man, a ram and a goat, the seventy weeks, and the final conflict and resurrection.
+Chapter 1 tells how Daniel and three friends are trained in the court and refuse to defile themselves with the king's food. Chapter 2 is Nebuchadnezzar's dream of a great statue made of gold, silver, bronze and iron, which a stone strikes and crushes. Chapter 3 is the story of the fiery furnace, chapter 4 of the king's madness and recovery, chapter 5 of the handwriting on the wall, and chapter 6 of the lions' den. Chapters 7 to 12 are Daniel's own visions. In chapter 7 four great beasts come up out of the sea. Chapter 8 shows a ram and a goat. Chapter 9 is a prayer and a prophecy about seventy weeks, and chapters 10 to 12 look to a final conflict and a resurrection.
 
 ## What to look for
-The theme is that God rules the kingdoms of the earth. Empires rise and fall, but "His dominion is an everlasting dominion." Notice how the heroes handle pressure with courage and with respect. In chapter 7 One "like the Son of Man" comes before God and receives an everlasting kingdom, a title Jesus uses for himself more than any other. Chapter 12 holds one of the clearest Old Testament promises of resurrection.
+The theme is that God rules the kingdoms of the earth. When Daniel solves the dream, he praises God, who "changes the times and seasons; He removes kings and establishes them" (Daniel 2:21). When the king himself is humbled, he says of God, "His dominion is an everlasting dominion, and His kingdom endures from generation to generation" (Daniel 4:34). The empires in these visions rise and fall, and in the end "the God of heaven will set up a kingdom that will never be destroyed" (Daniel 2:44).
+
+The heroes show how to live under a power that is not your own. Daniel and his friends serve the king faithfully, but they will not go against God. When the three friends are told to bow to the golden statue, they say that God is able to rescue them, "But even if He does not, let it be known to you, O king, that we will not serve your gods or worship the golden statue you have set up" (Daniel 3:18). Daniel keeps praying three times a day with his window open toward Jerusalem after the law against it is signed (Daniel 6:10), and he is thrown to the lions and comes out unharmed.
+
+In chapter 7, after the beasts, Daniel sees "One like the Son of Man coming with the clouds of heaven," who comes before the Ancient of Days and receives "dominion, glory, and kingship, that the people of every nation and language should serve Him" (Daniel 7:13-14). Jesus took the title Son of Man for himself more than any other, and when the high priest asked him at his trial whether he was the Christ, he answered, "I am," and added that they would see the Son of Man "coming with the clouds of heaven" (Mark 14:62). Chapter 9 describes the seventy weeks, which are generally read as seventy sets of seven years, and it has been interpreted in many ways, so readers should hold their conclusions lightly. And chapter 12 contains the clearest Old Testament promise of resurrection: "many who sleep in the dust of the earth will awake, some to everlasting life, but others to shame and everlasting contempt" (Daniel 12:2).
 
 # Hosea
 @id book-hos
-@ref HOS 1:2-3; HOS 3:1-3; HOS 11:1-4
+@ref HOS 1:2-3; HOS 3:1-3; HOS 6:6; HOS 11:1-4; HOS 11:8-9
+@conf scholars
 
-Hosea has fourteen chapters and is the first of the twelve Minor Prophets. His name means "salvation," and it is the same name as Joshua. Hosea is the story of a prophet whose own broken marriage becomes a picture of God's relationship to Israel.
+Hosea has fourteen chapters and is the first of the twelve Minor Prophets, so called because their books are short and not because they are less important. His name means "salvation," from the same root as Joshua. The book tells of a prophet whose own broken marriage becomes a picture of God's relationship with Israel.
 
-He prophesied in the northern kingdom from about 755 BC until shortly before the fall of Samaria in 722 BC, a time of political chaos in which several kings were assassinated. He was a contemporary of Amos in the north and of Isaiah and Micah in the south. The book is personal and emotional, and the prophet's voice breaks off, turns, and returns.
+Hosea prophesied in the northern kingdom, which is called Israel, probably from about 755 BC until shortly before Assyria destroyed it in 722 BC. The book begins by naming kings of both kingdoms, and the years were years of violence and disorder, with several kings murdered. Hosea's contemporaries were Amos in the north, and Isaiah and Micah in Judah. His writing is the most emotional of the prophets, and his voice breaks off, turns, and comes back.
 
 ## How it is arranged
-- Chapters 1 to 3: Hosea marries Gomer, who proves unfaithful. He buys her back. Their children are given names that carry a message.
-- Chapters 4 to 14: oracles against Israel's idolatry and injustice, alternating between charge, judgment and tender appeals, and closing with a call to return.
+Chapters 1 to 3 tell the story of Hosea and his wife, Gomer. At the start, the LORD tells him to "take a prostitute as your wife" (Hosea 1:2). Readers disagree over whether Gomer was already unfaithful when he married her or became so later, and over whether the story is literal or a vision, but it is told as something that happened to him. Their three children are given names that carry a message. Jezreel points to coming judgment, Lo-ruhamah means "not shown compassion," and Lo-ammi means "not My people." Gomer leaves him for other lovers, and in chapter 3 the LORD tells Hosea to "Go show love to your wife again, though she is loved by another." He buys her back, paying fifteen shekels of silver and some barley. Chapters 4 to 14 are messages to Israel, which move between charge, judgment and tender appeal, and they end with a call to return.
 
 ## What to look for
-The key Hebrew word is chesed, loyal love, the covenant love of God that does not let go. God compares himself to a husband whose wife has gone, and to a father teaching a child to walk (11:3). Judgment is real, but it is never the last word: "How could I give you up, O Ephraim?" (11:8). Matthew applies Hosea 11:1 to Jesus coming out of Egypt, and Paul quotes the book to show how God calls those who were not his people.
+The central Hebrew word is chesed, which the Berean Standard Bible translates as loving devotion, the loyal love of the covenant that does not let go. The LORD's complaint is that "There is no truth, no loving devotion, and no knowledge of God in the land!" (Hosea 4:1). In the middle of the book God says what he wants: "I desire mercy, not sacrifice, and the knowledge of God rather than burnt offerings" (Hosea 6:6). Jesus quotes the verse twice, once to the Pharisees who criticized him for eating with sinners.
+
+God describes himself in two pictures. In chapter 2, he is a husband who will take back his wife. "I will allure her and lead her to the wilderness, and speak to her tenderly." The people had called their false god Baal, a word that also means master, and God says, "you will call Me 'my Husband,' and no longer call Me 'my Master'" (Hosea 2:14, 16). In chapter 11, he is a parent: "When Israel was a child, I loved him, and out of Egypt I called My son. But the more I called Israel, the farther they departed from Me." He says, "It was I who taught Ephraim to walk, taking them by the arms, but they never realized that it was I who healed them" (Hosea 11:1-3).
+
+Judgment is real, but it is never the last word. After describing the rebellion, God asks, "How could I give you up, O Ephraim? How could I surrender you, O Israel?" He says, "My heart is turned within Me; My compassion is stirred!" and, "For I am God and not man, the Holy One among you, and I will not come in wrath" (Hosea 11:8-9). The book closes with an invitation: "Return, O Israel, to the LORD your God, for you have stumbled by your iniquity," and the promise, "I will heal their apostasy; I will freely love them" (Hosea 14:1, 4).
+
+The New Testament takes up the book more than once. Matthew applies the words "Out of Egypt I called My son" to Jesus, whose family came back from Egypt after the death of Herod (Matthew 2:15). And Paul quotes Hosea to show that God calls people who were not his, saying, "I will call them 'My People' who are not My people" (Romans 9:25).
 
 # Joel
 @id book-jol
-@ref JOL 2:12-13; JOL 2:28-32; ACT 2:16-21
+@ref JOL 1:1-4; JOL 2:12-14; JOL 2:28-32; ACT 2:14-21
 @conf scholars
 
-Joel has three chapters in English Bibles, and it is a short prophecy about a plague of locusts and the day of the LORD. Its name means "the LORD is God." It is memorable for its images of an invading swarm and for a promise that Peter picked up on the day of Pentecost.
+Joel is a short book of three chapters in English Bibles, though in the Hebrew Bible it has four, because the verses of the great promise of the Spirit are counted as a separate chapter there. It is a prophecy about a plague of locusts and about the Day of the LORD. The name means "the LORD is God." It is remembered for its pictures of an invading swarm, and for a promise that Peter picked up on the day of Pentecost.
 
-Nothing in the book gives a date. Joel mentions no kings, and scholars have suggested dates ranging from the ninth century BC to the fourth. The book was shaped around a real disaster, a locust plague, and it takes that disaster as a warning of a greater day that is coming.
+Nothing in the book gives a date. Joel names no kings, and scholars have proposed dates from the ninth century BC to the fourth. All we know of the prophet is that his father was Pethuel (Joel 1:1). The book grows out of a real disaster, a plague of locusts so bad that nothing is left of the harvest, and it treats that disaster as a warning of a much greater day to come.
 
 ## How it is arranged
-- Chapter 1: the locusts devastate the land, and the people are told to mourn.
-- Chapter 2:1 to 17: the locusts are a picture of an army, and the prophet calls for a solemn assembly and repentance.
-- Chapter 2:18 to 32: God answers with mercy, restores the harvest and promises to pour out his Spirit.
-- Chapter 3: judgment on the nations and a vision of Judah's blessing.
+The first chapter describes the plague. "What the devouring locust has left, the swarming locust has eaten; what the swarming locust has left, the young locust has eaten; and what the young locust has left, the destroying locust has eaten" (Joel 1:4). The wine, grain and oil have failed, and even the temple offerings have stopped. The priests are told to put on sackcloth and call a fast, "Alas for the day! For the Day of the LORD is near" (Joel 1:15). In chapter 2, the locusts become a picture of an army, and the alarm is sounded: "Blow the ram's horn in Zion" (Joel 2:1). Then the book turns at verse 12. The LORD says, "Yet even now," and then, "return to Me with all your heart," and the people respond, and God answers with mercy, restores the harvest, and promises to pour out his Spirit. Chapter 3 looks ahead to a judgment on the nations and the blessing of God's people.
 
 ## What to look for
-Joel announces a God who is "gracious and compassionate, slow to anger, abounding in loving devotion." The call is to tear hearts and not just clothes. The great promise in 2:28 is that God will pour out his Spirit on all people, so that sons and daughters, old and young, will prophesy. Peter says that this is what was happening on the day of Pentecost, and the book closes with the promise that everyone who calls on the name of the LORD will be saved.
+Joel announces a God who is "gracious and compassionate, slow to anger, abounding in loving devotion. And He relents from sending disaster." These words quote the old description of God's character that is first given to Moses. The call is to be sincere: "rend your hearts and not your garments" (Joel 2:13). The promise of restoration is generous: "I will repay you for the years eaten by locusts" (Joel 2:25), which means that God will give back more than what was lost.
+
+The great promise is in the verse that follows. "And afterward, I will pour out My Spirit on all people. Your sons and daughters will prophesy, your old men will dream dreams, your young men will see visions. Even on My menservants and maidservants, I will pour out My Spirit in those days" (Joel 2:28-29). In the Old Testament, the Spirit came on particular people, such as prophets and kings, for particular tasks. Here the Spirit is promised to everyone, young and old, men and women, slave and free. On the day of Pentecost, when the disciples were speaking in many languages and some in the crowd said they were drunk, Peter stood up and said, "These men are not drunk, as you suppose. It is only the third hour of the day! No, this is what was spoken by the prophet Joel" (Acts 2:15-16). The book ends with a picture of judgment and then restoration, with a spring flowing from the house of the LORD. The promise that holds the whole thing together is in the middle of chapter 2: "everyone who calls on the name of the LORD will be saved" (Joel 2:32), which Paul quotes in Romans 10:13.
 
 # Amos
 @id book-amo
