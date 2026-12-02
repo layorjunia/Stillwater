@@ -101,86 +101,105 @@ Deuteronomy asks for love, not just rule keeping. It stresses remembering, teach
 @id book-jos
 @ref JOS 1:7-9; JOS 6:20; JOS 24:14-15
 
-Joshua has twenty-four chapters. It is named for the man who succeeded Moses and led Israel into Canaan. His name in Hebrew, Yehoshua, means "the LORD saves," and the Greek form of it is Jesus. The book picks up exactly where Deuteronomy leaves off, and together with Judges, Samuel and Kings it forms what Jewish tradition calls the Former Prophets.
+Joshua has twenty-four chapters, and it is named for the man who took over leadership of Israel after the death of Moses. His Hebrew name, Yehoshua, means "the LORD saves." The Greek form of the same name is Jesus. The book picks up where Deuteronomy ends, and together with Judges, Samuel and Kings it makes up what Jewish tradition calls the Former Prophets, the history of Israel in the land told from a prophet's point of view.
 
-The book does not name its author. Jewish tradition says Joshua wrote most of it, and the text itself says he wrote down the covenant renewal at Shechem (Joshua 24:26). The events would date to about 1400 BC on the early chronology or about 1250 to 1200 BC on the later one. The book was probably put into its present form somewhat later.
+The book does not name its author. Jewish tradition holds that Joshua wrote most of it, and the text says that he wrote down the covenant renewal at Shechem in the Book of the Law of God (Joshua 24:26). The events are dated by scholars to about 1400 BC on one reckoning of the evidence, or to about 1250 to 1200 BC on another. Most agree the book took its present form somewhat later.
 
-## How it is arranged
-- Chapters 1 to 5: preparations. Crossing the Jordan, circumcision of the new generation, and the Passover at Gilgal.
-- Chapters 6 to 12: the conquest. Jericho, Ai, the Gibeonite treaty, and campaigns in the south and the north.
-- Chapters 13 to 21: the land divided among the tribes, with cities of refuge and towns for the Levites.
-- Chapters 22 to 24: the eastern tribes go home, and Joshua's farewell speeches and the covenant at Shechem.
+## How it unfolds
+The first five chapters prepare for the entry into the land. God tells Joshua to be strong, to obey the law, and to keep his mind on it: "This Book of the Law must not depart from your mouth; meditate on it day and night," and then comes the promise, "Do not be afraid; do not be discouraged, for the LORD your God is with you wherever you go" (Joshua 1:8-9). The people cross the Jordan River on dry ground, the new generation is circumcised, and they celebrate the Passover.
 
-## What to look for
-The theme is that God keeps his word: "Not one of all the LORD’s good promises to the house of Israel had failed; everything was fulfilled" (Joshua 21:45). The book is also demanding. It requires faith in battle and loyalty in daily life, and the conquest accounts raise hard moral questions that Christians read carefully. Notice Rahab, a Canaanite who is saved by faith, and the "Commander of the LORD’s army" whom Joshua meets before Jericho.
+The next section, chapters 6 to 12, tells of the conquest. At Jericho the walls fall after the people march around the city, "the people gave a great shout, and the wall collapsed" (Joshua 6:20). The hard lesson of Achan follows. A man from Judah took some of the things set apart for God, and Israel was defeated at the next city until the sin was found out (Joshua 7:1). Then comes a trick. Envoys from Gibeon dressed in worn clothes and carried moldy bread to persuade Joshua to make a treaty by claiming to come from a far country, and Israel did not ask God first (Joshua 9). Later, in a battle at Gibeon, the book describes the sun standing still, and it quotes an older poem, the Book of Jashar, for the words (Joshua 10:12-13). Readers differ on whether the words describe a literal pause, a poetic way of saying that the day seemed to last, or something else.
+
+Chapters 13 to 21 describe how the land was divided among the tribes by lot, with towns set aside for the Levites and cities where a person who had killed by accident could be safe. The book's own summary is in chapter 21: "Not one of all the LORD's good promises to the house of Israel had failed; everything was fulfilled" (Joshua 21:45). The last chapters describe the eastern tribes going home and Joshua's farewell, where he gathers the people at Shechem and says, "choose for yourselves this day whom you will serve" and "As for me and my house, we will serve the LORD!" (Joshua 24:15).
+
+## The hard parts
+Joshua is also one of the most difficult books in the Bible to read. It describes a campaign in which whole cities were put under what the Bible calls the ban, which means they were devoted to destruction. The law of Moses had given the reason, that "they cannot teach you to do all the detestable things they do for their gods" (Deuteronomy 20:18). Christians and Jews have wrestled for centuries with how to understand this. Some stress that the book shows God's judgment on a society he had given centuries to change. Others point out that the Bible's own language is sometimes exaggerated, since the book says everything in the land was taken, yet later chapters show Canaanites still living there. Archaeologists also disagree on the evidence. At Jericho, John Garstang in the 1930s and Kathleen Kenyon in the 1950s reached very different conclusions about when the city's walls fell, and the argument has not been settled.
+
+The book also contains mercy. Rahab, a woman of Jericho, hid the Israelite spies because she had heard what the LORD did at the Red Sea, and said, "the LORD your God is God in the heavens above and on the earth below" (Joshua 2:11). She was saved, and the New Testament counts her among those who showed faith (Hebrews 11:31). She appears in the family line of Jesus in Matthew's Gospel (Matthew 1:5).
+
+## What it is about
+The book is about promise kept. God had sworn the land to Abraham, Isaac and Jacob, and now it is given. The letter to the Hebrews adds a further thought. "For if Joshua had given them rest, God would not have spoken later about another day" (Hebrews 4:8). The rest in the land was real, but it pointed to something more, which the New Testament says is found in Jesus, whose name is the same as Joshua's.
 
 # Judges
 @id book-jdg
 @ref JDG 2:16-19; JDG 6:11-16; JDG 21:25
 
-Judges has twenty-one chapters and tells of Israel's life between the death of Joshua and the rise of the monarchy. A judge in this book is less a courtroom official than a military and moral leader raised up by God for a time of crisis. The book is the darkest in the Former Prophets, and it ends on a note of ruin.
+Judges has twenty-one chapters and tells of Israel's life in the land after the death of Joshua and before the first king. A judge in this book is not a courtroom officer. The Hebrew word means a leader, and these were people whom God raised up in times of crisis, usually to lead in war. The book is the darkest of the historical books, and it ends on a note of ruin.
 
-Its author is unknown. Jewish tradition suggests Samuel. The repeated line that "in those days there was no king in Israel" suggests it was written once the monarchy had begun, perhaps in the time of David or later. The events fill the years between the entry into Canaan and about 1050 BC, when Saul became king.
+Its author is not named. Jewish tradition says it was Samuel. The refrain that "In those days there was no king in Israel; everyone did what was right in his own eyes" (Judges 21:25) suggests that the book was written after kings had begun to rule, perhaps in the days of David. The events cover about two centuries, from the settlement in the land to roughly 1050 BC, when Saul became king.
 
 ## How it is arranged
-- Chapters 1 to 2: the incomplete conquest and an explanation of why the people fell into trouble.
-- Chapters 3 to 16: the stories of the judges. Othniel, Ehud, Deborah and Barak, Gideon, Abimelech, Jephthah and Samson.
-- Chapters 17 to 21: two appalling stories of idolatry and violence, which show how far Israel has sunk.
+The book opens with a summary of what went wrong. In the first two chapters Israel fails to drive out the people of the land. The text says Israel "pressed the Canaanites into forced labor, but they never drove them out completely" (Judges 1:28). In the middle, chapters 3 to 16, are the stories of the judges, among them Othniel, Ehud, Deborah and Barak, Gideon, Jephthah and Samson. The last five chapters, 17 to 21, tell two horrifying stories of idolatry and violence, and they show how far Israel has fallen.
 
-## What to look for
-The pattern repeats in cycles of sin, oppression, a cry for help, rescue and rest, and each loop sinks lower. The leaders also decline, from faithful Othniel to flawed Gideon and then to Samson, who lives for himself. The book is meant to make the reader hungry for something better. By the end you are asking for a king who will do right, and then, as the Bible goes on, for a king who will do more than any human king could.
+## The cycle
+The book gives its own summary of how things went. Israel turned to other gods, God allowed enemies to oppress them, they cried out, and God raised up a judge who saved them. The writer says, "Then the LORD raised up judges, who saved them from the hands of those who plundered them" (Judges 2:16). Then the cycle begins again: "when the judge died, the Israelites became even more corrupt than their fathers" (Judges 2:19). The pattern repeats through the book, and each time it sinks lower.
+
+## The judges themselves
+The leaders also decline. Othniel is a faithful man on whom "The Spirit of the LORD came upon him" (Judges 3:10). Deborah, a prophetess, "was judging Israel at that time" from under a palm tree (Judges 4:4-5). Gideon starts out hiding while he threshes wheat in a winepress, and the angel of the LORD calls him "O mighty man of valor" (Judges 6:11-12). He is told to go with fewer men so that Israel will not claim "My own hand has saved me" (Judges 7:2). By the end Samson, who was set apart from birth for God, uses his strength mostly for his own quarrels and desires, though in his death "he killed more than he had killed in his life" (Judges 16:30). Jephthah made a rash vow before a battle, "whatever comes out the door of my house to greet me" would be offered to the LORD (Judges 11:31), and the story of what happened to his daughter troubles readers to this day.
+
+## What it is for
+Judges makes the reader hungry for something better. By the final chapter, with a murder in one story and a civil war in the next, the question is plain: who will bring order, and what kind of leader will it take? The sentence "there was no king in Israel" is a longing as well as a description. The books that follow answer it with a king, and the rest of the Bible goes on to ask for a king who will do what no human king could.
 
 # Ruth
 @id book-rut
 @ref RUT 1:16-17; RUT 3:9-11; RUT 4:13-17
 
-Ruth has four chapters and is a short story, almost a novella, of exceptional beauty. It is set "in the days when the judges ruled," which makes it a gleam of light against the dark background of Judges. In the Christian Old Testament it follows Judges. The Hebrew Bible places it among the Writings and reads it at the feast of Weeks.
+Ruth has four chapters and is a short story of exceptional beauty. It begins "In the days when the judges ruled" (Ruth 1:1), and that makes it a gleam of light against the dark background of the book of Judges, which it follows in the Christian Old Testament. In the Hebrew Bible it is placed among the Writings and is read aloud at the festival of Weeks, which falls at the time of the wheat harvest, the setting of much of the story.
 
-The author is unnamed, though Jewish tradition says Samuel. The setting is the period of the judges, and the genealogy at the end, which reaches David, suggests it was written in or after his time. It was meant to be read as a quiet answer to the question of how God works in ordinary lives during hard years.
+The author is not named, though Jewish tradition says it was Samuel. The setting is the period of the judges. The family tree at the end reaches to David, which suggests that the book was written in his time or later. It is meant as a quiet answer to the question of how God works in ordinary lives during hard years.
 
-## How it is arranged
-- Chapter 1: famine, a move to Moab, three deaths, and the return of Naomi with Ruth.
-- Chapter 2: Ruth gleans in the field of Boaz and finds his kindness.
-- Chapter 3: Naomi's plan, and Ruth's request to Boaz on the threshing floor.
-- Chapter 4: Boaz acts as kinsman-redeemer at the town gate, marries Ruth, and a son is born.
+## The story
+The story begins with a famine. A man named Elimelech takes his wife Naomi and their two sons from Bethlehem to the country of Moab, east of the Dead Sea. There the husband dies, and the two sons marry Moabite women, Orpah and Ruth. Then both sons die, and Naomi is left with two daughters-in-law and no family. She decides to go home. Orpah turns back, and Ruth does not. Her words to Naomi are among the best known in the Bible: "Do not urge me to leave you or to turn from following you. For wherever you go, I will go, and wherever you live, I will live; your people will be my people, and your God will be my God" (Ruth 1:16). When they arrive, Naomi tells the women of the town, "Do not call me Naomi," and then, "Call me Mara, because the Almighty has dealt quite bitterly with me" (Ruth 1:20). Naomi means pleasant, and Mara means bitter.
 
-## What to look for
-Look for the quiet providence in a story where God rarely acts openly. Look for loyalty, shown by Ruth to Naomi and by Boaz to Ruth. Above all, look for the redeemer. Boaz is a relative who buys back what was lost, and the Bible's longer story uses that picture for Christ. The last verses place a foreign woman in the family tree of David, and therefore in the family tree of Jesus (Matthew 1:5).
+Ruth goes into the fields to pick up the grain that the harvesters leave behind. The law of Moses told landowners not to reap to the edges of their fields, and to leave what was missed "for the poor and the foreigner" (Leviticus 19:10). Ruth is both. The text then says, with a quiet smile, "she happened to come to the part of the field belonging to Boaz" (Ruth 2:3). He is a relative of Naomi's husband, and he treats her with unusual kindness. When she asks why a foreigner has found such favor, he answers that he has heard all she has done for her mother-in-law, and he prays that she may be rewarded by the LORD, "under whose wings you have taken refuge" (Ruth 2:12).
+
+## The redeemer
+The key word of the book is kinsman-redeemer. A close relative of a family that had lost its land or its heirs had the duty to buy the land back and carry on the family name (Leviticus 25:25). Naomi sees that Boaz could do this. She sends Ruth to him one night at the threshing floor, where Ruth says, "Spread the corner of your garment over me, for you are a kinsman-redeemer" (Ruth 3:9). Boaz is moved. He praises her kindness and says, "I will do for you whatever you request, since all my fellow townspeople know that you are a woman of noble character."
+
+There is one complication. There is a nearer relative who has the first right, and Boaz goes to the town gate, the place where legal business was done, and puts the matter before him and ten elders. The man is willing to buy the land but not to marry Ruth and carry on the name, and he withdraws. Boaz buys the land and takes Ruth as his wife.
+
+## What it is about
+The book ends with a baby. The women of Bethlehem say to Naomi, "Blessed be the LORD, who has not left you this day without a kinsman-redeemer" (Ruth 4:14). The child is named Obed, and "He became the father of Jesse, the father of David" (Ruth 4:17). The foreign woman from Moab, whom the law had excluded from the assembly of the LORD (Deuteronomy 23:3), becomes the great-grandmother of Israel's greatest king. Matthew counts her among the ancestors of Jesus (Matthew 1:5). The book is about loyal love, the kind that stays when it could leave, and about a God whose purposes are carried out through such ordinary faithfulness.
 
 # 1 and 2 Samuel
 @id book-1sa
 @ref 1SA 16:7; 2SA 7:12-16; 2SA 12:7-13
 
-First and Second Samuel were originally a single scroll, divided in the Greek translation because of its length. Together they have fifty-five chapters. They are named for Samuel, the last judge and the prophet who anointed Israel's first two kings, though he dies in 1 Samuel 25 and is not the author of the later chapters.
+First and Second Samuel were originally a single scroll. The Greek translation, the Septuagint, divided it into two because the scroll was so long, and the Septuagint called them the first and second books of Kingdoms. Together they have fifty-five chapters. They are named for Samuel, the last of the judges and the prophet who anointed Israel's first two kings, though he dies in 1 Samuel 25 and cannot have written the later chapters.
 
-The books do not say who wrote them. The writer used earlier records, and the work seems to have been put together some time after the kingdom split in 931 BC. The story covers about a century, from the birth of Samuel around 1100 BC to the end of David's reign around 970 BC.
+The books do not say who wrote them. The author drew on earlier records, and the work seems to have been put in its present form some time after the kingdom divided about 931 BC. The story covers roughly a century, from the birth of Samuel about 1100 BC to the end of David's reign about 970 BC.
 
-## How it is arranged
-- 1 Samuel 1 to 7: Samuel's birth and ministry, and the loss and return of the ark.
-- 1 Samuel 8 to 15: Israel demands a king, and Saul is anointed, then rejected.
-- 1 Samuel 16 to 31: David is anointed, kills Goliath, serves Saul, flees from him, and Saul dies.
-- 2 Samuel 1 to 10: David becomes king, takes Jerusalem, and receives God's covenant promise.
-- 2 Samuel 11 to 20: David's sin with Bathsheba and the family disasters that follow.
-- 2 Samuel 21 to 24: appendices, including David's last songs and the census.
+## The story in outline
+The first part tells about Samuel. A woman named Hannah, who had no child, prayed for a son at the sanctuary at Shiloh, and when he was born she gave him back to the LORD. Her song of thanks, "My heart rejoices in the LORD" (1 Samuel 2:1), is an ancestor of Mary's song in Luke's Gospel. Samuel grows up in the service of the priest Eli, hears God's voice in the night, and becomes a prophet. In these chapters the Philistines capture the ark of the covenant, which was the sacred chest that stood for God's presence, and then return it.
 
-## What to look for
-These books ask what a king should be. Saul looks the part but will not obey. David is flawed but repentant, and God makes the promise of an eternal throne to him in 2 Samuel 7, which is the hinge of the whole Old Testament. Watch how the LORD judges the heart and not the outward appearance. Hannah's song at the start and David's song near the end are meant to frame the books, and Mary's song in Luke 1 echoes the first.
+The second part is about the people's demand for a king. "Now appoint a king to judge us like all the other nations," the elders say. Samuel is displeased, and the LORD tells him, "it is not you they have rejected, but they have rejected Me as their king" (1 Samuel 8:5-7). Saul is anointed, and he is tall and handsome, but he disobeys God and is rejected. Then the LORD sends Samuel to the house of Jesse in Bethlehem to anoint one of his sons. Samuel looks at the oldest, who is impressive, and God says, "the LORD does not see as man does. For man sees the outward appearance, but the LORD sees the heart" (1 Samuel 16:7). The one chosen is the youngest, a shepherd boy named David.
+
+## David
+The third part follows David from the defeat of Goliath, when he says to the giant, "I come against you in the name of the LORD of Hosts" (1 Samuel 17:45), to years on the run from the jealous Saul, which ends with Saul's death in battle. In 2 Samuel David becomes king of Judah and then of all Israel, captures Jerusalem and makes it his capital, and brings the ark there. The high point comes in 2 Samuel 7. David wants to build a house for God, and God answers that he will build a house for David. The word house means a temple in one sense and a dynasty in the other. God promises, "I will establish the throne of his kingdom forever. I will be his Father, and he will be My son" (2 Samuel 7:13-14). That promise is the root of the Bible's hope for a king from David's family, and the New Testament sees it fulfilled in Jesus.
+
+## David's failure
+The books do not hide David's sins. In 2 Samuel 11 he commits adultery with Bathsheba and arranges for her husband Uriah to be killed in battle. The prophet Nathan tells him a story about a rich man who took a poor man's only lamb, and when David is angry at the man, Nathan says, "You are that man!" and announces judgment (2 Samuel 12:7). The rest of David's reign is shadowed by what he did. His son Amnon rapes his half-sister Tamar, Absalom murders Amnon and then leads a rebellion, and David has to flee from Jerusalem. The last chapters are a collection of poems and stories, including a census that brings a plague.
+
+## What it is for
+The story of Samuel shows what a king is meant to be: a man after God's own heart who rules under God's word. David is the standard against whom later kings are measured, though he is a sinner who needs forgiveness. The books look forward to a king who will be what David was not.
 
 # 1 and 2 Kings
 @id book-1ki
 @ref 1KI 8:27-30; 1KI 18:36-39; 2KI 25:27-30
 
-First and Second Kings were also a single scroll, and they have forty-seven chapters between them. They carry the story of Israel from David's death to the fall of Jerusalem, about four centuries from about 970 BC to 586 BC. They pass judgment on each king by one measure: did he lead the people to worship the LORD alone?
+First and Second Kings were also a single scroll, and together they have forty-seven chapters. They carry the story of Israel from the death of David to the fall of Jerusalem, about four centuries, from about 970 BC to 586 BC. The books judge each king by one measure. Did he lead the people in worshiping the LORD alone, or did he lead them to other gods?
 
-The author is unnamed. Jewish tradition says Jeremiah, which is possible because his ministry overlaps the last events. The last event mentioned, the release of King Jehoiachin from prison in Babylon, took place about 561 BC (2 Kings 25:27-30), so the final form dates to the exile or soon after.
+The author is not named. Jewish tradition says it was Jeremiah, which is possible since his ministry overlaps the last events. The last event mentioned is the release of King Jehoiachin from prison in Babylon about 561 BC (2 Kings 25:27-30), so the final form of the books dates to the exile or soon after.
 
-## How it is arranged
-- 1 Kings 1 to 11: Solomon's reign, the building of the temple, and his decline.
-- 1 Kings 12 to 2 Kings 17: the divided kingdom. The north falls to Assyria in 722 BC. The prophets Elijah and Elisha appear.
-- 2 Kings 18 to 25: Judah alone. The reforms of Hezekiah and Josiah, then the Babylonian invasion and the destruction of Jerusalem.
+## The story in outline
+The first part is the reign of Solomon, which begins with great wisdom and ends in failure. He builds the temple in Jerusalem. At its dedication he prays a remarkable prayer: "But will God indeed dwell upon the earth? The heavens, even the highest heavens, cannot contain You, much less this temple I have built" (1 Kings 8:27). Yet in old age "his heart had turned away from the LORD," and the LORD tells him that the kingdom will be torn away (1 Kings 11:9-11). After Solomon's death his son Rehoboam answers the northern tribes harshly when they ask for lighter burdens, and the people cry, "What portion do we have in David," and go home (1 Kings 12:16). The kingdom splits in two, Israel in the north and Judah in the south.
+
+The second part follows both kingdoms side by side. The northern kings are all judged evil, one after another, because Jeroboam, the first of them, set up golden calves at two sanctuaries to keep his people from going to Jerusalem. This is the age of Elijah and Elisha, two prophets who call the north back to the LORD. At Mount Carmel, Elijah prays, "let it be known this day that You are God in Israel," and fire falls on the altar (1 Kings 18:36-38). But the north did not turn back for good. In 722 BC the Assyrians captured Samaria, its capital, and carried the people away, and the writer says that it happened because "the people of Israel had sinned against the LORD their God" (2 Kings 17:7).
+
+The third part is the story of Judah alone. There are a few good kings, Hezekiah and Josiah above all. In Josiah's reign the high priest found the Book of the Law in the temple, and when the king heard it read, he tore his clothes and led a great reform (2 Kings 22). But the reforms were not enough. In 586 BC the Babylonians burned the temple and Jerusalem and took most of the people into exile.
 
 ## What to look for
-Kings explains why the exile happened, in the language of the covenant at Sinai and the warnings in Deuteronomy. It is not a neutral chronicle. It selects what matters for faith, which is why Omri, an important king politically, gets only a few verses. Yet the last scene is a flicker of hope. The line of David is not extinguished. A descendant is alive and honored in Babylon, which is the Bible's way of saying that God has not finished.
+The books have a pattern. Each king gets a short report, and the writer pronounces a verdict on whether he did what was right in the eyes of the LORD. Prophets stand in the story as the voice of God, and their words come true. The long history is told as a warning. The people were told what would happen if they left the covenant, and it did. But the book does not end there. The last paragraph describes how a Babylonian king released Jehoiachin from prison and "set his throne above the thrones of the other kings who were with him in Babylon" (2 Kings 25:28). The line of David was still alive, and a small light is left burning.
 
 # 1 and 2 Chronicles
 @id book-1ch
