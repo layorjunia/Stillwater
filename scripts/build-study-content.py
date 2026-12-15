@@ -116,6 +116,9 @@ def henry_chapters():
     return out, problems
 
 
+QOVER = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'study-questions.json'), encoding='utf-8'))
+
+
 def stories():
     """{(code, chapter): story fields}, taking the story that starts earliest in the chapter."""
     best = {}
@@ -158,6 +161,9 @@ def main():
                 for k in ('s', 'i', 'p', 'l'):
                     if st[k]: rec[k] = st[k]
                 if st['q']: rec['q'] = st['q']
+                ov = QOVER.get(code + ':' + str(n), 0)           # scripts/study-questions.json: a question he asked to be fixed, or None to drop one that does not fit
+                if ov is None: rec.pop('q', None)
+                elif ov: rec['q'] = [ov]
             if rec:
                 book[str(n)] = rec
         path = os.path.join(OUT, code + '.json')

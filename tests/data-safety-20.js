@@ -552,7 +552,7 @@
       const ps = body.split('\n'), w = wordsOf(body); words += w;
       if (!(h.length >= 2 && h.length <= 56)) bad.push(id + ' title length');
       if (!(ps.length >= 2 && ps.length <= 5 && ps.every(x => wordsOf(x) >= 18))) bad.push(id + ' paragraphs: ' + ps.length);
-      if (!(w >= 105 && w <= 360)) bad.push(id + ' words: ' + w);
+      if (!(w >= 105 && w <= 640)) bad.push(id + ' words: ' + w);
       if (!qd.s[si] || qd.s[si].length > 110) bad.push(id + ' has no usable source');
       if (![0, 1, 2].includes(ci)) bad.push(id + ' confidence');
       if (ps.some(x => !/[.?!"]$/.test(x))) bad.push(id + ' has a paragraph that ends without a full stop');
@@ -672,10 +672,10 @@
   });
 
   t('the library is kept under a new cache name, so a phone never shows the old one, and the lessons file is cached like the first', async () => {
-    eq(LEARN_REV, 15, 'revision:'); eq(LEARN_CACHE, 'sw-learn-v15', 'cache:');
+    eq(LEARN_REV, 16, 'revision:'); eq(LEARN_CACHE, 'sw-learn-v16', 'cache:');
     await caches.delete(LEARN_CACHE); learnPurged = null; const was = window.fetch, urls = []; window.fetch = (u, o) => { urls.push(String(u)); return was(u, o); };
     try {
-      await learnFetchJson('decks.json'); ok(urls.some(u => /\/learn\/decks\.json\?r=15$/.test(u)), 'the fetch carries the revision: ' + urls.join(' '));
+      await learnFetchJson('decks.json'); ok(urls.some(u => /\/learn\/decks\.json\?r=16$/.test(u)), 'the fetch carries the revision: ' + urls.join(' '));
       urls.length = 0; await learnFetchJson('decks.json'); eq(urls.length, 0, 'the second time nothing is fetched:');
     } finally { window.fetch = was; }
   });

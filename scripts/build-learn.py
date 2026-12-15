@@ -34,7 +34,7 @@ LESSONS (the bulk of the library) live in scripts/learn-src/lessons/*.md, one le
 
     Second paragraph. (Blank lines separate paragraphs; no lists, no headings, no markup.)
 
-A lesson is 2 to 5 paragraphs, about 110 to 340 words, one flowing piece with no separate one-line summary and no big number. It comes back later as a recall
+A lesson is 2 to 7 paragraphs, about 110 to 640 words (Dec 2026: he wants them fuller, and to say what the thing IS), one flowing piece with no separate one-line summary and no big number. It comes back later as a recall
 (the title, then "Show the idea"). Dates are written BC and AD (never BCE or CE); spelling is American. The id comes from the title, so renaming a
 title starts that lesson afresh for him. A claim goes in only if it is well established or is shown for what it is (mixed / contested). Built into learn/decks.json.
 """
@@ -220,8 +220,8 @@ def parse_lessons(path, problems):
         bad, W_ = [], sum(len(x.split()) for x in c.get('p', []))
         if not c['t']: bad.append('no @series')
         if not 2 <= len(c['h']) <= 56: bad.append('title %d chars' % len(c['h']))
-        if not 2 <= len(c['p']) <= 5: bad.append('%d paragraphs' % len(c['p']))
-        if not 105 <= W_ <= 360: bad.append('%d words' % W_)
+        if not 2 <= len(c['p']) <= 7: bad.append('%d paragraphs' % len(c['p']))
+        if not 105 <= W_ <= 640: bad.append('%d words' % W_)
         if any(len(x.split()) < 18 for x in c['p']): bad.append('a paragraph under 18 words')
         if any(not re.search(r'[.?!"]$', x) for x in c['p']): bad.append('a paragraph that ends without a full stop')
         if not c['src'] or len(c['src']) > 110: bad.append('source missing or long')
