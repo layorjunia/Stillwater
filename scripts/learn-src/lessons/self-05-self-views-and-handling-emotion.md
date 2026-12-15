@@ -1,0 +1,63 @@
+@series self
+@src Social and personality psychology research
+@conf solid
+
+# Many selves, one bad day
+@src Linville (1985, 1987); Koch & Shepperd, Journal of Personality (2004)
+@conf mixed
+
+In 1985 the psychologist Patricia Linville proposed that people differ in how many separate parts they use to think about themselves. One person sees herself as a student, a friend, a runner, a sister and a volunteer, and those parts feel fairly independent of one another. Another person's sense of self rests on one or two overlapping parts, such as a career and a title. Linville called the first pattern high self-complexity. Her idea was that when something goes wrong in one part of a complex self, the damage stays local, because other parts are still standing. In a simple self, one failure spreads everywhere.
+
+Her early studies supported the idea. In 1985 she reported that people lower in self-complexity had larger swings in mood over a two-week period. In 1987 she found that among people under high stress, those with higher self-complexity were less prone to depression, perceived stress, physical symptoms, and illnesses such as flu.
+
+Later work has been less tidy. One two-week study replicated the buffering effect but also found null or even negative links between complexity and well-being. Another found that the stress interaction was explained entirely by how many personality traits people ticked on the checklist, not by how separate their self-aspects were. A 2004 review by Koch and Shepperd concluded that the results are inconsistent, apparently because researchers measure self-complexity in different ways.
+
+The cautious conclusion is not that you should collect roles for their own sake. It is that a life with several separate sources of meaning, such as work, friends, family, a craft, and a place you belong, gives you somewhere else to stand when one of them goes badly. Whether that works as a measurable buffer, and for whom, is still being sorted out.
+
+# Wanting to be seen as you see yourself
+@src Swann & Read (1981); Swann, Pelham & Krull (1989); Swann, Stein-Seroussi & Giesler (1992)
+@conf solid
+
+Most people assume that everyone wants praise. William Swann's self-verification theory says people want something slightly different: they want others to see them as they see themselves. For someone who holds a positive view of an ability, that means wanting admiration. For someone who holds a negative view, such as "I am bad with money" or "I am not a good leader," a compliment in that area can feel like being mistaken for somebody else.
+
+The research points the same way. In a 1989 paper, Swann, Pelham and Krull reported that the very people who sought favorable feedback about their positive self-views sought unfavorable feedback about their negative self-views, whatever their overall level of self-esteem. Earlier, in 1981, Swann and Read had found that people sought feedback that confirmed what they already believed about themselves, even when they had to spend their own money to get it.
+
+A 1992 study by Swann, Stein-Seroussi and Giesler looked at whom people want to spend time with. People with positive self-views preferred evaluators who thought well of them, and people with negative self-views preferred evaluators who did not. The effect was strongest when people had the mental resources to compare each partner with their self-view. When researchers loaded their minds by making them rehearse a phone number during the choice, people with negative self-views switched to the favorable partner.
+
+That last result suggests the pull toward being verified takes some effort to follow, and that comfort alone can pull the other way. It also explains why kind words do not always land, and why people sometimes stay where they are treated as they expect. If you notice yourself discounting praise, ask whether it is inaccurate or only unfamiliar, and try holding it as one more piece of evidence.
+
+# Setting up your own excuse
+@src Berglas & Jones, Journal of Personality and Social Psychology (1978); Schwinger et al. (2014)
+@conf mixed
+
+Before an important test, a student stays out late and barely studies. If the grade is poor, there is an excuse ready. If the grade is good, the student looks even more talented. Psychologists call this self-handicapping: creating an obstacle in advance so that failure can be blamed on it and not on ability. Steven Berglas and Edward Jones introduced the idea in 1978.
+
+Their experiment gave college students a choice between a drug said to impair performance and one said to improve it, after problem-solving work and before a promised retest. The students in one group had received success they could not account for, because it did not depend on anything they had done, so they could not be sure of repeating it. The men in that group were alone in preferring the performance-inhibiting drug. The effect did not appear for women. A second experiment repeated the men's preference and showed that the success feedback was critical. Later studies with alcohol gave mixed results: one found no significant effect of this kind of success, and another found similar results among heavy drinkers.
+
+The cost shows up in later research. In a meta-analysis by Schwinger and colleagues in 2014, academic self-handicapping had a moderate negative association with achievement, with a correlation of about negative 0.23. Longitudinal work suggests the cost builds over time, and self-handicapping goes along with lower well-being and lower self-esteem.
+
+The trade is plain. The excuse protects how you look at the price of how you do. If you catch yourself leaving the real preparation to the last minute, try the opposite. Prepare early, and treat a poor result as information about what to practice, not as a verdict on you.
+
+# Words for what you feel
+@src Sifneos (1973); Toronto Alexithymia Scale (TAS-20); population surveys in Finland and Germany
+@conf solid
+
+Some people find it truly hard to say what they feel. Asked how they feel, they describe what happened, mention a physical sensation, or draw a blank. The word for this is alexithymia, built from Greek roots meaning "no words for feelings." Peter Sifneos introduced it in 1973 while describing patients who had trouble expressing emotion in words, and some sources credit John Case Nemiah as well.
+
+The standard questionnaire, the 20-item Toronto Alexithymia Scale, measures three parts. The first is difficulty identifying feelings. The second is difficulty describing them to others. The third is an externally oriented thinking style, which means attention that goes to events and facts in the outside world and less to inner experience.
+
+Surveys give rough numbers that depend on the cutoff. A Finnish general-population study found alexithymia in 13 percent of people, with men at about twice the rate of women. A representative German sample found that 10 percent scored above the usual cutoff of 61. A review of this literature puts the typical figure at 10 to 15 percent, while studies that use other measures report less than 10 percent.
+
+Alexithymia is a trait that runs along a scale. It is not a diagnosis, and it does not mean a person has no feelings. They are there, but they are hard to sort into names. If this sounds familiar, a gentle starting point is to notice the physical sensation first, such as a tight chest or a heavy stomach, and look for a word afterward. Reading lists of feeling words can also widen the choices.
+
+# Five places to step in on a feeling
+@src Gross, Journal of Personality and Social Psychology (1998); Gross & John (2003)
+@conf solid
+
+The psychologist James Gross pointed out that an emotion unfolds over time, so you can step in at different moments. His process model lists five. You can pick the situation you walk into, which is called situation selection. You can change the situation once you are in it, called situation modification. You can steer your attention, for example toward a detail or away from one. You can change how you interpret what is happening, which is cognitive change or reappraisal. And you can act on the response once the feeling is under way, for example by hiding it, which is response modulation. The first four come before the feeling is fully formed, so Gross calls them antecedent-focused. The fifth comes after.
+
+A 1998 experiment compared two of these. People watched an emotional film while either reappraising it, suppressing any sign of emotion, or just watching. Both strategies reduced outward expression. Reappraisal also reduced how much emotion people reported feeling, and suppression did not, while suppression changed physiological responses. A 2003 paper by Gross and John predicted the same pattern: that reappraisal reduces both the feeling and the behavior, and that suppression mainly changes behavior.
+
+The picture is not completely settled. A review found the evidence on suppression somewhat mixed, and some within-person studies found suppression improved how people felt compared with doing nothing. The most tested comparison remains reappraisal against suppression, and it favors reappraisal.
+
+The practical point is about timing. If you wait until you are furious to begin managing it, the only tools left are the late ones. Earlier you have more choices. You can decide whether to open the message tonight, change where you sit in the meeting, look at something else for a moment, or ask yourself what else could be true.

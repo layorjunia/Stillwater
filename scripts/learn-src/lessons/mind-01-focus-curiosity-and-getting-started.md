@@ -1,0 +1,49 @@
+@series mind
+@src Psychology and decision research
+@conf solid
+
+# The focusing illusion
+@src Schkade & Kahneman, Psychological Science (1998); Kahneman et al., Science (2006)
+@conf solid
+
+Would you be happier living in Southern California? In 1998 David Schkade and Daniel Kahneman asked large samples of students in the Midwest and in Southern California to rate their satisfaction with life overall and with different parts of it, such as climate and culture. Some rated their own lives and some rated the life of someone like themselves in the other region.
+
+The students' own satisfaction came out about the same in both places. But the students who imagined someone else's life expected Californians to be more satisfied, and the reason was climate and cultural opportunities. The people who actually lived there did not rate their lives higher.
+
+The authors called this a focusing illusion. When you judge a whole while your attention is on one part, that part counts for far more than it will in real life. Ask about California and the sunshine comes to mind. But most of an actual week is work, family, errands and sleep, which look much the same anywhere, and residents are not thinking about the weather most of the time.
+
+Kahneman and colleagues extended the idea in a 2006 Science paper, "Would you be happier if you were richer? A focusing illusion." The same pattern applies when you imagine a new job, a move, a car or a raise. The change is vivid, and the unchanged remainder of your days is not. A useful test is to ask what an ordinary Tuesday would look like after the change, and how many of the hours would be the same as now.
+
+# Dream, then meet the obstacle
+@src Oettingen & Gollwitzer (2019), goal attainment research on mental contrasting and WOOP
+@conf mixed
+
+Most people think about a goal by picturing it coming true. The psychologist Gabriele Oettingen has spent years studying what that does. Her research group argues that one-sided positive fantasies are less effective for getting people to act than a different habit called mental contrasting. You imagine the wish coming true, and then you turn your attention to what in your present life stands in the way.
+
+According to Oettingen and Gollwitzer, only mental contrasting, and not a one-sided picture of the future or a one-sided look at reality, adjusts how committed people are to the level of their actual expectations. If you believe the goal is within reach, the contrast firms up your commitment. If you do not, it helps you ease off and let the goal go, which is also useful.
+
+A practical version has four steps, abbreviated WOOP. You name a Wish, picture the best Outcome, name the main Obstacle inside you, and make a Plan in the form of an if-then sentence for when the obstacle shows up. Adding that last step is called mental contrasting with implementation intentions. In one trial, adults trained in the method were twice as physically active over four months as adults who only received information.
+
+Much of the research comes from the group that developed the method, so independent tests matter. Still, it is a sound exercise to try. Write the wish in one line, the best result you can imagine, the single thing in you most likely to get in the way, and an if-then plan.
+
+# The itch of curiosity
+@src Loewenstein, Psychological Bulletin (1994); Gruber, Gelman & Ranganath, Neuron (2014)
+@conf solid
+
+Why does a question you cannot answer nag at you? In 1994 the economist George Loewenstein proposed that curiosity comes from a perceived gap between what you know and what you want to know. Later work by Golman and Loewenstein sharpened this. The gap is a specific question you are aware of not being able to answer, and how strongly it pulls on you depends partly on how sure you are that the information would close it.
+
+In 2014 Matthias Gruber, Bernard Gelman and Charan Ranganath tested what curiosity does to memory. People rated their curiosity about trivia questions, and then waited for the answers while their brains were scanned. High-curiosity states engaged a circuit that links dopamine-producing regions of the midbrain with the hippocampus, an area important for forming memories. People remembered the answers to questions they were curious about better than the others. They also remembered unrelated material that was shown to them during a state of high curiosity, both right afterward and a day later.
+
+The studies were run with adults in a lab, answering trivia, so they do not show what a lifetime of curiosity does. But they suggest a simple way to use the finding. Before reading a chapter or watching a lecture, write down one specific question you want it to answer. A real question creates a gap, and the gap prepares you to remember what comes near it, including things you did not ask about.
+
+# A card that starts with a head start
+@src Nunes & Drèze, Journal of Consumer Research (2006)
+@conf solid
+
+At a car wash, two kinds of loyalty cards were handed out. One card had eight spaces for stamps, and a free wash came after eight purchases. The other had ten spaces, with two already stamped, so it also took eight purchases to earn the free wash. In the 2006 study by Joseph Nunes and Xavier Drèze, about 300 customers received one or the other.
+
+Over the next nine months, 19 percent of the people with the plain eight-space card completed it. For the people whose ten-space card began with two stamps, the figure was 34 percent. The job to be done was identical. Only the sense of having already started was different.
+
+The authors call this the endowed progress effect. People who feel they are already on the way are more likely to keep going than people who feel they are at zero. In their further studies the effect depended on a stated reason for the head start, even a weak one, which suggests that people need the progress to feel earned or explained and not arbitrary.
+
+The idea works on a big task of your own, as long as it is honest. If you have to write a report, look for what you have already done: the reading, the outline, the notes, the data you collected. Write those down as completed steps. Then the work in front of you is the remaining steps, not the whole mountain, and you can see that you started days ago.

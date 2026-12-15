@@ -3884,7 +3884,7 @@ const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
 const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
 
 const STORAGE_KEY = 'stillwater_v4';
-const APP_VERSION = "1.25.46";
+const APP_VERSION = "1.25.47";
 const APP_BUILT = "Nov 25";
 const UPDATE_ORIGIN = 'https://stillwater-space.vercel.app';
 
@@ -6458,7 +6458,7 @@ studyLoad();
    The files under study/sem/ are kept on the device (Cache API); SEM_REV goes up whenever they change, and names the cache.
    --------------------------------------------------------------------------- */
 const SEM_KEY = 'stillwater_seminary_v1';
-const SEM_REV = 48;
+const SEM_REV = 49;
 const SEM_CACHE = 'sw-sem-v' + SEM_REV;
 const SEM_ID = /^[a-z0-9-]{3,40}$/;
 const SEM_DAY = /^\d{4}-\d{2}-\d{2}$/;
@@ -7067,7 +7067,7 @@ setInterval(ltBadge, 60000);
    BUMP LEARN_REV whenever that file changes (it names the cache and rides on the fetch, so a device never keeps an old library).
    --------------------------------------------------------------------------- */
 const LEARN_KEY = 'stillwater_learn_v1';
-const LEARN_REV = 21;
+const LEARN_REV = 22;
 const LEARN_CACHE = 'sw-learn-v' + LEARN_REV;
 const LEARN_GOAL = 300;                       // seconds of active learning that make a day
 const LEARN_IDLE_MS = 75000;                  // no touch for this long and the clock stops
