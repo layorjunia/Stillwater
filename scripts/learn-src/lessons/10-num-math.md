@@ -39,9 +39,13 @@ There is also a lighter side. People memorize digits for contests, and the recor
 # The number e
 @src Bernoulli, 1683
 
-The number e, about 2.71828, appears wherever things grow or decay continuously. Jacob Bernoulli found it in 1683 while asking a question about money. If a bank pays 100 percent interest, what happens if it's compounded more and more often, every month, every day, every second?
+The number e, about 2.71828, turns up wherever things grow or fade in a smooth, continuous way. It was found in 1683 by Jacob Bernoulli, a mathematician in Basel, who was thinking about money. Suppose a bank pays 100 percent interest a year. If it pays once, at the end of the year, one dollar becomes two. If it pays half the interest after six months and then pays interest on the new total, you end with $2.25. Monthly, you end with about $2.61, and daily about $2.71. Every second does not give you much more. However often you compound, the total never goes beyond about $2.72, and it gets closer to a limit. The limit is e.
 
-The amount doesn't grow forever. It approaches e. If you start with one dollar and compound continuously for a year at 100 percent, you end up with about $2.72. The number turns up in population growth, radioactive decay and the bell curve. It's as basic as pi, but it's less well known, perhaps because its story starts with a puzzle about interest.
+The number is useful because of one special property. The function that raises e to a power, e to the x, grows at a rate equal to its own size. The bigger it gets, the faster it grows, by exactly the same proportion. Anything that grows or shrinks in proportion to its current size follows this pattern, and there are many of them. A population with plenty of food grows like this, and so does money in an account that compounds continuously. In the opposite direction, radioactive atoms decay this way, with the number remaining shrinking in proportion to what is left, and a cup of coffee cools this way, with the temperature gap falling at a rate proportional to the gap.
+
+It also lets us do some mental arithmetic. The time to double an amount that grows at a rate of r percent a year is about 70 divided by r. At 7 percent, money doubles in about ten years. The number 70 comes from the natural logarithm of 2, which is about 0.69. Logarithms to the base e are called natural logarithms, and they are everywhere in science.
+
+The letter e was introduced by Leonhard Euler in the 1720s, and the number is sometimes called Euler's number. It is irrational, like pi, so its decimals never end or repeat, and in 1873 Charles Hermite proved that it is also transcendental, meaning that it is not the solution of any ordinary polynomial equation. It appears in the formula for the bell curve. It is as basic as pi, but it is less well known, perhaps because its story starts with a puzzle about interest.
 
 # Euler's identity
 @src Euler, 1748

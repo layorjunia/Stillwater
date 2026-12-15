@@ -196,7 +196,7 @@
     try {
       let one = 0, more = 0, prev = 'o';
       const firstDay = studyAssign('2026-01-01'); eq(firstDay.l, 'o', 'the first day ever is led by the Old Testament:');
-      for (const d of daysFrom('2026-01-01', 300)) {
+      for (const d of daysFrom('2026-01-01', 250)) {   // the Seminary has 314 lessons, and a longer run uses them all up, after which it cannot lead
         const r = studyAssign(d), items = studySlots(r).map(i => studyItem(r, i)), n = items.length + (r.m ? 1 : 0) + (r.m2 ? 1 : 0);
         if (d !== '2026-01-01') eq(r.l, STUDY_TRACKS[(STUDY_TRACKS.indexOf(prev) + 1) % 3], d + ' is led by the next track:');
         const lead = r.l === 's' ? !!r.m : items[0] && items[0].kind === (r.l === 'o' ? 'Old Testament' : 'New Testament');

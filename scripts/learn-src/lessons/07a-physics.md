@@ -40,9 +40,13 @@ In 2014 the physicist Brian Cox repeated the test for the BBC in the largest vac
 # Conservation of energy
 @src Helmholtz, 1847
 
-Energy can't be created or destroyed, only changed from one form to another. A pendulum swaps motion for height and back. A battery turns chemical energy into electricity and then into light or motion. A candle turns the energy stored in wax into heat and light.
+Energy cannot be created or destroyed. It can only be changed from one form to another. A pendulum swaps the energy of motion for the energy of height and back. A battery turns chemical energy into electricity and then into light or motion. A candle turns the energy stored in wax into heat and light. If you add up all the forms before and after, the total is the same. This is the law of conservation of energy, and no experiment has ever found an exception to it.
 
-Several scientists reached the idea in the 1840s, and Hermann von Helmholtz set out the law in its general form in 1847. It's one of the most reliable rules in physics, and no machine that gets energy from nothing has ever worked. That's why the patent offices turn away perpetual motion machines. Energy can seem to disappear, as it does when a ball stops bouncing, but it has only been turned into heat, in tiny amounts, spread everywhere.
+The idea took shape in the 1840s, and several people reached it at about the same time. Julius Robert Mayer, a German doctor, noticed on a voyage to the East Indies that the blood of sailors was a brighter red in the tropics, and he reasoned that the body needed less fuel to keep warm in the heat. The English brewer James Joule measured the link between work and heat. In his best known experiment, a falling weight turned a paddle in a tub of water, and he found that a fixed amount of falling always raised the water's temperature by the same amount. In 1847, Hermann von Helmholtz set out the law in its general form, as a principle that applies to everything. It is said that Joule, on his honeymoon in the Alps, took a thermometer to the foot of a waterfall to see whether the falling water was warmer at the bottom.
+
+The law explains why a perpetual motion machine, which runs forever or gives out more energy than goes in, cannot work. The Paris Academy of Sciences announced in 1775 that it would no longer examine such proposals, and patent offices still turn them down. When a ball stops bouncing, the energy has not gone. It has turned into a very small amount of heat in the ball and the floor and the air, spread so thin that it cannot be used.
+
+The deepest explanation was found by the mathematician Emmy Noether in 1915. She proved that every conservation law in physics is the result of a symmetry. The conservation of energy follows from the fact that the laws of physics do not change with time. An experiment done today and one done tomorrow have the same rules, and so energy is conserved. Einstein later showed that mass is a form of energy, so the quantity that is conserved is the total of both.
 
 # Absolute zero
 @src Kelvin scale; NIST
