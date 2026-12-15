@@ -272,7 +272,7 @@
     await enter();
     const seen = new Set([...document.querySelectorAll('#ln-inner .ln-card')].map(x => x.dataset.id)); eq(seen.size, 5, 'first five:');
     learnMore(); const after = [...document.querySelectorAll('#ln-inner .ln-card')].map(x => x.dataset.id); eq(after.length, 10, 'ten:'); eq(new Set(after).size, 10, 'all different:');
-    let guard = 0; while ($q('#ln-inner .ln-sentinel') && guard++ < 600) learnMore();
+    let guard = 0; while ($q('#ln-inner .ln-sentinel') && guard++ < 1200) learnMore();
     eq(document.querySelectorAll('#ln-inner .ln-card').length, learnData.cards.length, 'every idea in the end:'); ok($q('#ln-end'), 'with an ending, not a blank');
   });
 
@@ -673,10 +673,10 @@
   });
 
   t('the library is kept under a new cache name, so a phone never shows the old one, and the lessons file is cached like the first', async () => {
-    eq(LEARN_REV, 19, 'revision:'); eq(LEARN_CACHE, 'sw-learn-v19', 'cache:');
+    eq(LEARN_REV, 20, 'revision:'); eq(LEARN_CACHE, 'sw-learn-v20', 'cache:');
     await caches.delete(LEARN_CACHE); learnPurged = null; const was = window.fetch, urls = []; window.fetch = (u, o) => { urls.push(String(u)); return was(u, o); };
     try {
-      await learnFetchJson('decks.json'); ok(urls.some(u => /\/learn\/decks\.json\?r=19$/.test(u)), 'the fetch carries the revision: ' + urls.join(' '));
+      await learnFetchJson('decks.json'); ok(urls.some(u => /\/learn\/decks\.json\?r=20$/.test(u)), 'the fetch carries the revision: ' + urls.join(' '));
       urls.length = 0; await learnFetchJson('decks.json'); eq(urls.length, 0, 'the second time nothing is fetched:');
     } finally { window.fetch = was; }
   });

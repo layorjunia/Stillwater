@@ -223,7 +223,7 @@
     readAll('2026-11-22'); readAll('2026-11-23'); readAll('2026-11-24');
     eq(refsOf('2026-11-25'), 'Genesis 2:18–25 | Matthew 2:1–15', 'the next day is the next passage of each:');
     readAll('2026-11-25');
-    eq(refsOf('2026-11-26'), 'Matthew 2:16–23', 'and the next day the next one:');
+    eq(refsOf('2026-11-26'), 'Matthew 2:16–23 | Genesis 3:1–13', 'and the next day the next one:');
     readAll('2026-11-26');
     const s = studyAssign('2026-11-27'), first = study.days['2026-11-24'].m;
     ok(s.m && s.m !== first && sem.read[first] > 0, 'and the next Seminary day a lesson not yet read: ' + s.m);
@@ -236,7 +236,7 @@
     reset(); studyAssign('2026-11-22');
     eq(firstOf('New Testament', '2026-11-23'), 'Matthew 1:1–17', 'and so is the New Testament one:');
     reset(); const r = studyAssign('2026-11-22'); r.r[0] = Date.now();                   // Genesis read, Matthew not
-    eq(refsOf('2026-11-23'), 'Matthew 1:1–17 | Matthew 1:18–25', 'Matthew 1:1–17 leads the next day, and Genesis moves on:');
+    eq(refsOf('2026-11-23'), 'Matthew 1:1–17 | Genesis 1:20–31', 'Matthew 1:1–17 leads the next day, and Genesis moves on:');
   });
 
   t('days missed never skip a lesson: five days later it is still the next one', () => {
