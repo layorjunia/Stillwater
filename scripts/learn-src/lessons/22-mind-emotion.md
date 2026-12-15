@@ -83,9 +83,13 @@ In their studies, thinking about a nostalgic memory increased people's sense of 
 # Why hope helps
 @src Snyder et al., 1991
 
-In the 1990s the psychologist Charles Snyder proposed that hope isn't just a vague feeling that things will get better. He argued that it has two parts: agency, the belief that you can act to reach a goal, and pathways, the ability to think of ways to do it. A hopeful person has a goal, a plan and a belief that they can carry it out, and when one route is blocked, can find another.
+In the 1990s the psychologist Charles Snyder argued that hope is not just a mood or a wish that things will get better. He defined it as a way of thinking with two parts, which he called agency and pathways. Agency is the goal-directed energy, the belief that you can act to reach a goal. Pathways is the planning part, the ability to think of ways to get there. A hopeful person has a goal, a plan, and belief in the plan, and when one route is blocked, can find another. In 1991 Snyder and his colleagues published a Hope Scale to measure it.
 
-Students who scored high on his hope scale tended to get better grades, and people with high hope often coped better with illness and injury. Hope can be learned, by breaking big goals into steps, thinking of backup plans, and noticing evidence of progress. It's a more practical idea than wishing. Hope is something you do, as well as something you feel.
+The research links hope to achievement. Reviews report that scores on the Hope Scale are related to grades in college students and also to performance in sports. One study found that hope, but not optimism or self-efficacy, was linked to coming up with more pathways to reach a set of standard goals, which supports the idea that the pathways part of hope is distinct.
+
+There is a real criticism, though. Hope looks a lot like optimism and like self-efficacy, which is the belief that you can do a specific task. Some reviewers say that the confidence part of hope is similar to optimism with a stronger sense of personal control. Other research has found that the overlap is more limited than critics say, and that studies of hope and optimism scales find them to be separate though related factors. The question is not settled, and the label matters less than the practical idea.
+
+The practical idea is a good one. If you feel hopeless about something, ask two questions separately. Is there any route that could get me closer to this, and can I think of a second one in case the first fails? And do I believe I can take the first step? A vague feeling that nothing will work often hides one missing piece, and it is easier to work on a missing piece than on a mood.
 
 # Being kind to yourself
 @src Neff, 2003; Breines & Chen, 2012
@@ -134,9 +138,13 @@ The two researchers, who disagreed, then worked together, with a third scientist
 # Buying time
 @src Whillans et al., PNAS, 2017
 
-In 2017 Ashley Whillans and her colleagues surveyed more than 6,000 people in four countries and found that those who spent money to save time, such as paying for a cleaner, a delivery or a shorter commute, were more satisfied with life. The effect held for rich and poor alike. Yet few people said they did it.
+When people have a little spare money, they usually buy things. In 2017 Ashley Whillans, Elizabeth Dunn, Paul Smeets, Rene Bekkers and Michael Norton asked whether it might be better to buy time, by paying someone else to do a chore that you dislike, such as cleaning, cooking or shopping. They published the results in the Proceedings of the National Academy of Sciences. The team surveyed more than six thousand adults in the United States, Canada, Denmark and the Netherlands about how they spent their money and how satisfied they were with their lives.
 
-In a follow-up, working adults were given $40 one weekend to spend on a purchase that would save them time, and $40 another weekend to spend on something material. They reported feeling happier after the time-saving purchase, since it reduced the stress of not having enough hours. The finding suggests that, if you've the spare money, getting rid of a tedious task might do more for you than buying another thing.
+The people who spent money to save time reported greater life satisfaction, and this was true at different income levels. That is not enough to show cause and effect, because happier people may simply be the ones who spend this way. So the researchers also ran an experiment. Working adults were given forty dollars on each of two weekends, to spend on a time-saving purchase on one weekend and on a material purchase on the other. They reported feeling better after the weekend of the time-saving purchase than after the weekend of the material purchase.
+
+Their explanation is what they called the time famine of modern life. Many people feel that there are too few hours in the day, and that feeling is linked to stress and to lower well-being. Paying to remove a task that you do not enjoy gives some of the hours back. It is not a luxury only for the wealthy. The finding held across the income range, and the experiment's forty dollars was a small amount.
+
+The finding does not mean that everyone should pay for everything. Some chores give people satisfaction, and many people cannot spare the money. But if you have a little to spare, ask what task you dislike the most and what it would cost to hand it off. The best purchase may be an hour you did not have.
 
 # Emotional intelligence in perspective
 @src Mayer & Salovey, 1990; Joseph & Newman, 2010

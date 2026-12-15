@@ -82,9 +82,13 @@ By the usual logic of supply and demand, the price should rise when demand rises
 # Experiences versus things
 @src Van Boven & Gilovich, JPSP, 2003
 
-When you have money to spend, should you buy something to have, or something to do? In 2003 Leaf Van Boven and Thomas Gilovich asked people about recent purchases of each kind. Purchases made to gain an experience, such as a trip or a concert, tended to make people happier than purchases made to own something, such as a gadget or a piece of clothing.
+When you have money to spend, is it better to buy something to have, or something to do? In 2003 Leaf Van Boven and Thomas Gilovich published a paper titled "To Do or to Have? That Is the Question." They asked people about recent purchases of each kind. Purchases made to gain an experience, such as a trip or a concert, tended to make people happier, looking back, than purchases made to own something, such as a gadget or a piece of clothing. Gilovich and his colleagues found the same kind of result in later studies, that people get more enjoyment and satisfaction in hindsight from experiences than from things.
 
-They suggested several reasons. Experiences are more a part of who we are, they're often shared with other people, and they are harder to compare unfavorably with other options. Things lose their novelty as we get used to them. The finding comes with caveats, since the line between the two kinds is blurry, and a thing you use to do something can be an experience. But it's a handy guide when you're deciding where to spend.
+In 2014 Amit Kumar, Matthew Killingsworth and Gilovich asked about the time before the purchase. In one study, 97 students were asked to think about an upcoming experience, such as a ski pass or concert tickets, or an upcoming material purchase, such as clothing or a laptop. Those thinking about an experience reported that the anticipation was more pleasant. This did not depend on how much the purchase cost. In another study, a large-scale one that sampled the moods of 2,266 adults at random moments, people were happier when they were thinking about a future experiential purchase than at other times. The researchers titled their paper "Waiting for Merlot."
+
+Why would experiences do better? Gilovich and colleagues have suggested several reasons. Experiences become a part of the story people tell about themselves, they are often shared with other people, and they are harder to compare with the alternatives. A thing loses its novelty as we get used to it, while a memory can stay vivid and improve with the telling.
+
+The finding comes with caveats. The line between a thing and an experience is blurry, since a bicycle is a thing and also the means of many rides. A tight budget can change what is wise. But as a guide, it is worth taking. If you are choosing between two ways to spend, ask which one you will be glad to remember in a year and which one you will have stopped noticing.
 
 # Scarcity takes up mental room
 @src Mani, Mullainathan, Shafir & Zhao, Science, 2013

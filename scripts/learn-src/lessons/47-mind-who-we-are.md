@@ -4,9 +4,13 @@
 # What personality predicts
 @src Roberts, Kuncel, Shiner, Caspi & Goldberg, Perspectives on Psychological Science, 2007
 
-Do personality traits matter for how a life turns out? In 2007 Brent Roberts and his colleagues gathered the results of many long-running studies. They compared how well personality traits, family income and social class, and cognitive ability predicted three outcomes: how long people lived, whether they stayed married, and how well they did in their work.
+Do personality traits matter for how a life turns out? In 2007 Brent Roberts, Nathan Kuncel, Rebecca Shiner, Avshalom Caspi and Lewis Goldberg set out to answer that. Their paper, in Perspectives on Psychological Science, compared the power of personality traits with two predictors that people take more seriously, socioeconomic status and cognitive ability. They looked at outcomes that count: how long people live, how stable their marriages are, and how far they get in education and work.
 
-Personality was a good predictor. For some outcomes, it was as good as socioeconomic status and mental ability, and in some cases better. Conscientiousness, the tendency to be organized, careful and persistent, was linked to a longer life and to success at work. Emotional stability and agreeableness were linked to lasting marriages. The effects of any one trait are modest. But they add up over a lifetime, and they suggest that how we tend to act has consequences.
+For longevity, they found that personality traits predicted death about as well as socioeconomic status, and for several traits better. Later reviews of the paper report that agreeableness, emotional stability and conscientiousness each predicted a lower chance of divorce. Conscientiousness, the tendency to be organized, careful and persistent, is one of those three traits.
+
+The size of the effects needs to be kept in perspective. Any one trait explains only a modest share of the differences between people. A person with low conscientiousness can still have a long, satisfying life, and a highly conscientious person can be unlucky. The reason the findings matter is that small effects can add up when they act every day over decades. Showing up on time, finishing what you start and keeping calm in a quarrel produce a slightly different path at each choice, and the paths end in different places.
+
+It also points to something practical. Traits are not fixed. Research on personality change shows that people tend to become more conscientious and emotionally stable through adult life, and a theory called the social investment principle links this to taking on roles such as a job or a family. If you want to change one of your own habits of character, you can start by acting the part in small ways, such as keeping one promise to yourself each day, and let the habit follow.
 
 # Conscientious children live longer
 @src Friedman et al., JPSP, 1993

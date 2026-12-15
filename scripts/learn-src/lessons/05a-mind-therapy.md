@@ -144,9 +144,13 @@ The thought may not vanish, but it loosens its grip, because you're now watching
 # Values versus goals
 @src Hayes, Strosahl & Wilson, 1999
 
-In acceptance and commitment therapy, a goal is something you can finish, like attending your child's recital. A value is a direction you keep moving in and never complete, like being a loving parent. You can tick off a goal, but you can't be finished with a value.
+In acceptance and commitment therapy, usually called ACT, which Steven Hayes, Kirk Strosahl and Kelly Wilson described in their 1999 book, a distinction is drawn between goals and values. A goal is something you can finish, such as attending your child's recital or writing a chapter. A value is a direction you keep moving in and never complete, such as being a loving parent or being a good writer. You can tick off a goal, but you cannot be done with a value, just as you cannot arrive at north.
 
-Goals can be missed, and then it can feel like failure. Values can always be lived, in some small way, today. When life has been knocked off course, as it can be by a divorce or a loss, asking what you value and what one small step fits it can show you where to go. Even on a bad day, there's usually some way to move in the direction you care about, even if it's only a kind word.
+The distinction is useful because goals can be missed, and then it can feel like failure. A value can always be lived, in some small way, today. When life has been knocked off course by a divorce, a loss or an illness, asking "what do I want my life to stand for?" can give you a direction when the old goals no longer make sense. Then you can ask what one small step fits it. Even on a bad day, there is usually some way to act in the direction you care about, even if it is only a kind word.
+
+Is ACT effective? The research is generally positive, with some limits. A 2022 meta-analysis of group ACT, covering 48 randomized trials with 3,292 participants, found a medium effect on anxiety symptoms (an effect size of about 0.5). A 2015 review of 39 trials concluded that ACT was more effective than treatment as usual or a placebo and might be as effective as other established psychological treatments for anxiety, depression, addiction and some physical-health problems. Earlier reviews were less enthusiastic. A 2009 analysis did not find it better than control conditions for anxiety and depression, and whether it beats other therapies such as cognitive behavioral therapy remains unclear.
+
+You do not need to be in therapy to try the distinction. Write down two or three areas of life that matter to you, such as family, work, friendship, health or learning. For each, write a direction in a few words, like "be someone my sister can rely on." Then choose one small action for this week that would count as a step in that direction. The point is not to reach the end, since there is none. It is to make today's choices point the right way.
 
 # Mindfulness-based stress reduction
 @src Kabat-Zinn, 1982; Goyal et al., 2014
@@ -195,9 +199,13 @@ Relapse is common, and it counts as part of the cycle, not as failure. Many peop
 # Self-determination theory
 @src Deci & Ryan, 2000
 
-Edward Deci and Richard Ryan studied what keeps people motivated and found three basic needs. Autonomy is the sense that you're making your own choices. Competence is feeling capable at what you do. Relatedness is feeling connected to other people.
+In 1971 Edward Deci, then a young psychologist, ran an experiment with a puzzle called Soma, made of seven blocks that can be put together into many shapes. College students came for three sessions and worked on the puzzles. In the second session, some were paid a dollar for each puzzle they solved, and others were not. In the third session, the students were left alone in the room for a while, with the puzzles and some magazines, and told they could do whatever they liked. Those who had been paid spent less of that free time on the puzzles than those who had not. Deci's conclusion was that the money had turned something they enjoyed into something they did for pay.
 
-When these needs are met, people are more motivated, more creative and happier. The pattern holds across many cultures. It helps explain why pressure works poorly for long. It takes away autonomy, so even good activities start to feel like chores. If you want to keep up a habit, ask whether you've chosen it yourself, whether you're getting any better at it, and whether anyone shares it with you.
+The result became one of the most argued over in psychology. In 1999 Deci, Richard Koestner and Richard Ryan combined many studies and concluded that for interesting activities, rewards that depend on doing a task, finishing it or doing it well lowered later interest in it. Another meta-analysis, published in 2001, concluded that rewards can raise interest in tasks that people did not enjoy to begin with. The best reading is that it depends on the task, and on whether the reward feels like a controlling push or a sign of a job well done.
+
+Deci and Ryan built a wider theory from this work, set out in a 2000 paper called "The 'What' and 'Why' of Goal Pursuits." It is called self-determination theory. They argue that people have three basic psychological needs: autonomy, the sense that you are choosing what you do; competence, the sense that you are getting good at it; and relatedness, the sense of being connected to other people. They hold that these needs are universal, and that when a setting meets them people tend to be more self-motivated, and when it blocks them people feel pressured.
+
+You do not have to accept every claim to use the idea. If you are trying to keep up a habit, such as exercise, study or a creative project, ask three questions. Have I chosen this, or am I doing it to please someone else? Can I see myself getting better at it? Is anyone doing it with me, or at least knowing about it? If the answers are no, the problem may not be your willpower. The activity may have lost its connection to the things that keep people going.
 
 # Locus of control
 @src Rotter, 1966

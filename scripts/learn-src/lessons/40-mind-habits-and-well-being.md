@@ -11,9 +11,13 @@ People who weren't dieting ate less ice cream after the milkshakes, as you'd exp
 # Optimism and a longer life
 @src Lee et al., PNAS, 2019
 
-In 2019 Lewina Lee and her colleagues looked at two large studies of older adults. One followed nearly 70,000 women, and the other about 1,400 men, for years. Everyone had answered a questionnaire about how optimistic they were. The researchers asked whether optimism went along with how long people lived.
+In 2019 Lewina Lee, at Boston University, and her colleagues published a study in the Proceedings of the National Academy of Sciences that asked whether optimistic people live longer. They used two large long-running studies of health. One was the Nurses' Health Study, which provided 69,744 women. The other was the Veterans Affairs Normative Aging Study, which provided 1,429 men. Each person had answered a questionnaire about how they expected the future to go, the women on the Life Orientation Test and the men on a similar scale.
 
-The most optimistic people lived about eleven to fifteen percent longer, on average, and had much better odds of living to eighty-five. The result held after the researchers adjusted for things like age, education, health conditions and depression. It's an observational study, so it can't prove that optimism causes longer life. Optimists may exercise more or cope better with stress. But the link is consistent and fairly large, and it fits other work on mindset and health.
+The most optimistic people had a lifespan that was 11 to 15 percent longer, on average, than the least optimistic. They also had better odds of living to 85 or beyond, which the researchers called exceptional longevity. One summary reported odds of reaching 85 that were 50 to 70 percent higher. The relationship was dose-dependent, meaning that each step up in optimism went with a step up in longevity. It also held after accounting for other factors, including depression.
+
+This was an observational study, so it does not show that optimism itself lengthens life. The researchers suggested that part of the connection may come through health habits, since optimistic people were more likely to be active and less likely to smoke. Other possibilities include better coping with stress and more social support. Reverse causation is another possibility, since people who are in better health to begin with may find it easier to be optimistic.
+
+A reasonable conclusion is that optimism is a marker for something worth having, and that it can be nurtured, though no one has shown that a particular exercise will add years. In the meantime, it is useful to notice how you talk about the future. If you expect the worst by habit, try one concrete step that would make a good outcome more likely, such as a walk, a phone call or an appointment. The steps are where optimism and health meet.
 
 # A reason to get up
 @src Hill & Turiano, Psychological Science, 2014
@@ -55,9 +59,13 @@ But by the end of the term, the picture had reversed. The procrastinators report
 @src Hershfield et al., Journal of Marketing Research, 2011
 @conf mixed
 
-Why is it hard to save for old age? One idea is that we think of our future self as a stranger. In 2011 Hal Hershfield and his colleagues tested a way to change that. People used a computer to create a digital avatar of themselves, and some were shown a version aged to what they would look like at retirement. Then they were asked how they would spend a sum of money.
+Why do so many people fail to save for retirement? One suggestion, from the psychologist Hal Hershfield, is that we think of our older selves almost as strangers, so putting money aside for them feels like giving it away. In 2011 Hershfield and his colleagues published four studies in the Journal of Marketing Research that tested whether making the future self more vivid would change this.
 
-The people who had met their older selves put more of the money into a retirement account than those who saw only their present selves. The study was small and the effect was on a pretend choice. Later work has found that the effect is not always repeated, so it should be treated with care. But the idea is worth keeping. It's easier to take care of someone you can picture.
+In the studies, people were shown realistic computer renderings of themselves, some of them aged to look as they might at retirement age, and some of them in immersive virtual reality. They were then asked how they would divide a sum of money between spending now and putting aside for retirement. The people who had met their older selves chose to set aside a higher share for retirement than those who had seen only their present selves. The paper reports that the difference was significant.
+
+There are limits worth knowing. A review by the US Department of Labor's clearinghouse noted that the studies measured hypothetical choices, not real savings accounts. The first study used adults between 18 and 35, and the other three used undergraduate students, so the findings may not reflect what people of other ages would do. The idea of a link between how connected you feel to your future self and how well you plan for it has been studied since, under the name future self-continuity, but you should not expect a picture to change a bank balance on its own.
+
+The idea itself is easy to use. If you are putting something off that helps only your future self, such as saving, exercise or a health check, try writing a short letter to yourself at 70 and then one from that older person to you. Or look at a photograph of an older relative and ask what you would want them to say to you. It is easier to take care of someone you can picture.
 
 # Introverts and acting outgoing
 @src Zelenski, Santoro & Whelan, Emotion, 2012; Zelenski et al., JPSP, 2013

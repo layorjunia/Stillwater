@@ -54,7 +54,7 @@
   t('the deep ideas are complete: 100+ of them, each with a picture, an example, a takeaway, a recall check with ONE right answer, and a source', async () => {
     const d = await getJson('/learn/ideas.json'), qd = await getJson('/learn/decks.json');
     ok(d.cards.length >= 100, 'ideas: ' + d.cards.length);
-    eq(d.tracks.length, 12, 'series:');
+    eq(d.tracks.length, 14, 'series:');
     eq(new Set(d.cards.map(c => c.id)).size, d.cards.length, 'every idea has its own id:');
     const all = d.cards.length + qd.c.length;
     eq(d.order.length, all, 'the order covers every idea, deep and quick:'); eq(new Set(d.order).size, all, 'once each:');
@@ -253,7 +253,8 @@
   t('the Learn tab shows five ideas first: series, how settled it is, headline, hook, picture, the idea, an example, a recall check and the source', async () => {
     await enter();
     const cards = [...document.querySelectorAll('#ln-inner .ln-card')]; eq(cards.length, 5, 'the first batch:');
-    const c = cards[0];
+    ok(cards.some(x => x.querySelector('.ln-hook')), 'at least one of the first five is a full idea');
+    const c = cards.find(x => x.querySelector('.ln-hook')) || cards[0];
     for (const sel of ['.ln-chip', '.ln-conf', '.ln-h', '.ln-hook', '.ln-viz', '.ln-p', '.ln-ex', '.ln-q', '.ln-opt', '.ln-src', '.ln-save']) ok(c.querySelector(sel), 'a card has ' + sel);
     eq(c.querySelectorAll('.ln-opt').length, 3, 'three options:');
     const idea = learnById.get(c.dataset.id); eq(c.querySelector('.ln-h').textContent, idea.h, 'the headline:'); eq(c.querySelector('.ln-src').textContent, idea.src, 'the source:');
@@ -261,7 +262,7 @@
     const shownSeries = [...document.querySelectorAll('#ln-inner .ln-card')].map(x => learnById.get(x.dataset.id).t);
     eq(shownSeries.join(), learnData.order.slice(0, 5).map(id => learnById.get(id).t).join(), 'the feed follows the library order:');
     ok(new Set(shownSeries).size === 5, 'five different series in the first five:');
-    const first21 = learnData.order.slice(0, 21).map(id => learnById.get(id).t), focus = ['learn', 'think', 'mind', 'brain', 'talk', 'sell'];
+    const first21 = learnData.order.slice(0, 21).map(id => learnById.get(id).t), focus = ['learn', 'think', 'mind', 'brain', 'talk', 'sell', 'self', 'bond'];
     ok(first21.filter(t => focus.includes(t)).length >= 12, 'the series he reads for come up most: ' + first21.join());
     ok($q('#ln-inner .ln-sentinel'), 'and more are waiting');
     ok(!document.querySelector('#learn-view a[href]'), 'no links');
@@ -286,7 +287,7 @@
 
   t('answering marks the right one green and a wrong pick red, shows why and the takeaway, locks the buttons, and counts it', async () => {
     await enter();
-    const card = $q('#ln-inner .ln-card'), id = card.dataset.id, c = learnById.get(id);
+    const card = [...document.querySelectorAll('#ln-inner .ln-card')].find(x => x.querySelector('.ln-opt')), id = card.dataset.id, c = learnById.get(id);
     const wrong = [...card.querySelectorAll('.ln-opt')].find(b => Number(b.dataset.i) !== c.q.a); wrong.click();
     ok(card.classList.contains('answered'), 'answered'); ok(card.querySelector('.ln-opt.right') && card.querySelector('.ln-opt.wrong'), 'one green, one red');
     eq(Number(card.querySelector('.ln-opt.right').dataset.i), c.q.a, 'the green one is the right one:'); ok([...card.querySelectorAll('.ln-opt')].every(b => b.disabled), 'locked');
@@ -672,10 +673,10 @@
   });
 
   t('the library is kept under a new cache name, so a phone never shows the old one, and the lessons file is cached like the first', async () => {
-    eq(LEARN_REV, 17, 'revision:'); eq(LEARN_CACHE, 'sw-learn-v17', 'cache:');
+    eq(LEARN_REV, 18, 'revision:'); eq(LEARN_CACHE, 'sw-learn-v18', 'cache:');
     await caches.delete(LEARN_CACHE); learnPurged = null; const was = window.fetch, urls = []; window.fetch = (u, o) => { urls.push(String(u)); return was(u, o); };
     try {
-      await learnFetchJson('decks.json'); ok(urls.some(u => /\/learn\/decks\.json\?r=17$/.test(u)), 'the fetch carries the revision: ' + urls.join(' '));
+      await learnFetchJson('decks.json'); ok(urls.some(u => /\/learn\/decks\.json\?r=18$/.test(u)), 'the fetch carries the revision: ' + urls.join(' '));
       urls.length = 0; await learnFetchJson('decks.json'); eq(urls.length, 0, 'the second time nothing is fetched:');
     } finally { window.fetch = was; }
   });

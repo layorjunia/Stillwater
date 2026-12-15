@@ -61,10 +61,12 @@ TRACKS = [
     ('history', 'History and ideas', '#D9B38C'),
     ('talk', 'Conversation', '#FFC2A1'),
     ('sell', 'Persuasion and sales', '#85E0A3'),
+    ('self', 'Know yourself', '#A9C7FF'),
+    ('bond', 'Relationships', '#E9A8F2'),
 ]
 # How often each series comes up in the feed. The ones he reads for (how people think, feel, learn and talk) come up two or three times as
 # often as the rest; a smooth weighted round-robin spreads them out, so no series is ever shown twice in a row.
-WEIGHT = {'learn': 3, 'think': 2, 'mind': 3, 'brain': 2, 'talk': 3, 'sell': 2}
+WEIGHT = {'learn': 3, 'think': 2, 'mind': 3, 'brain': 2, 'talk': 3, 'sell': 2, 'self': 4, 'bond': 4}
 CONF = ('solid', 'mixed', 'contested')
 
 

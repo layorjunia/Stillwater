@@ -15,14 +15,6 @@ In 2008 New York City began to enforce a rule that chain restaurants must post t
 
 In New York the average calories per purchase fell by about 6 percent, from 247 to 232. Almost all of the drop came from food, as people bought fewer items or lower-calorie ones, and not from drinks. The effect was larger among the customers who usually bought the most, who cut about a quarter. The authors cautioned that a drop of 6 percent is too small to make a big difference to the nation's health on its own.
 
-# Buying time
-@series mind
-@src Whillans, Dunn, Smeets, Bekkers & Norton, PNAS, 2017
-
-When people have a little spare money, they usually buy things. In 2017 Ashley Whillans, Elizabeth Dunn and their colleagues asked whether it is better to buy time, by paying someone to do the chores that we dislike. They surveyed more than six thousand adults in the United States, Canada, Denmark and the Netherlands about how they spent their money, and how satisfied they were with life.
-
-People who spent money to save time, for example on cleaning or delivery, reported greater satisfaction, and this was so at different income levels. In an experiment with sixty working adults in Vancouver, each person was given forty dollars on two weekends, to spend on a time-saving purchase on one weekend and on a material purchase on the other. They felt happier after the time purchase. The effects were modest, but they suggest that for many people a chore is worth paying to avoid.
-
 # The white wine that was dyed red
 @conf mixed
 @src Morrot, Brochet & Dubourdieu, Brain and Language, 2001
