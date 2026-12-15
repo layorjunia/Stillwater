@@ -18,9 +18,13 @@ It usually grows out of chronic stress at work, including overload, little contr
 # The impostor phenomenon
 @src Clance & Imes, 1978
 
-In 1978 Pauline Clance and Suzanne Imes described high-achieving women who felt like frauds. They believed they had fooled everyone, and they expected to be found out at any moment. Later work showed that it happens to men too, and that it's very common.
+In 1978 two psychologists, Pauline Clance and Suzanne Imes, described a pattern they had seen in their therapy work with high-achieving women. Their paper drew on about five years of contact with more than 150 such women. These were people with degrees, awards and strong records who still felt like frauds. They believed that they had fooled everyone, and they expected to be found out. Clance and Imes called it the impostor phenomenon. It began as a clinical observation and not as a tested theory, and they used the word phenomenon, not syndrome.
 
-It isn't a diagnosis, but it is a familiar feeling. People who feel it often attribute their success to luck and discount their abilities, while treating their failures as proof of the truth. One of the best remedies is talking about it with others. You'll often discover that people you admire feel exactly the same, which is a relief. It also helps to keep a record of what you've actually done, since the feeling tends to ignore it.
+People who feel this way often explain success by luck, charm or hard work that others could match, and they treat failures as proof of what they secretly believe. Later work found that it happens to men as well as women. How common it is depends greatly on how it is measured. In 2020 Dyani Bravata and her colleagues reviewed 62 studies in the Journal of General Internal Medicine, and found prevalence estimates ranging from 9 percent to 82 percent, depending mostly on the questionnaire and the cutoff score used. The review found that the rates were particularly high among ethnic-minority groups.
+
+It is not a diagnosis, and it should not be treated as a disease. But the feeling is real and it is common, and it can lead people to turn down chances or to overwork to stay ahead of being found out. A frank point from that review is that none of the 62 studies had tested whether any treatment works. So the usual suggestions are reasonable ideas but not proven cures.
+
+The ones with the most going for them are simple. Tell someone. You may find that people you admire feel the same, which takes away some of the shame. Keep a record of what you have actually done, since the feeling tends to ignore it. And ask what evidence you are using. If a colleague had your record, would you call them a fraud? Having a feeling is not the same as having a fact, and it is possible to feel like an impostor and still do the work well.
 
 # Cyclic sighing
 @src Balban et al., 2023
@@ -128,17 +132,25 @@ But researchers haven't found good evidence that the types are independent. Peop
 @src Mischel et al., 1972; Watts, Duncan & Quan, 2018
 @conf mixed
 
-In the 1960s and 70s Walter Mischel offered young children a choice: one marshmallow now, or two if they could wait. Follow-up studies suggested that the children who waited did better in life, with better test scores and fewer troubles. It became a famous story about willpower.
+In the 1960s and early 1970s the psychologist Walter Mischel and his colleagues at Stanford offered young children a choice in a small room: one treat now, such as a marshmallow, or two if they could wait for the researcher to come back. Later follow-ups suggested that the children who waited longest went on to do better in school and in life. The test became a famous story about willpower, and about the idea that the habit of resisting temptation is set early.
 
-In 2018 Tyler Watts, Greg Duncan and Haonan Quan repeated the study with a larger and more varied group. After they took family background into account, the link was about half as strong, and mostly disappeared. Waiting seems to reflect circumstances as much as willpower. A child who has learned that adults keep their promises has good reason to wait, and one who has learned otherwise has good reason to eat the marshmallow.
+In 2018 Tyler Watts, Greg Duncan and Haonan Quan tried to replicate the idea with a larger and more varied group. They used data on more than nine hundred children in a long-running study by the National Institute of Child Health and Human Development, and compared how long the children waited at age four with how they were doing at fifteen. The link between waiting and later achievement was only about half as large as the one in the original studies. After the researchers took account of family background, early thinking ability and the home environment, it shrank by two thirds.
+
+Why would the waiting depend on circumstances? One explanation comes from a 2013 study by Celeste Kidd, Holly Palmeri and Richard Aslin, titled "Rational Snacking." They found that how long young children were willing to wait was moderated by what they believed about how reliable the environment was. A child who has learned that adults keep their promises has good reason to wait, and one who has learned the opposite has good reason to take the marshmallow in hand.
+
+The story is not finished. A 2020 reanalysis of the same data made different choices about how to measure and analyze it, and found significant links between early waiting and three of five later outcomes. So the fair summary is that waiting is somewhat related to later outcomes, the relationship is smaller than the legend says, and much of it is explained by the child's circumstances. For a parent or teacher, the useful lesson is the second part. Self-control grows in settings where promises are kept.
 
 # Grit
 @src Duckworth et al., 2007; Credé et al., 2017
 @conf mixed
 
-In 2007 Angela Duckworth and her colleagues defined grit as passion and perseverance for long-term goals. They found that it predicted who stayed at West Point and who won the national spelling bee, and the idea quickly became popular.
+In 2007 Angela Duckworth and her colleagues defined grit as perseverance and passion for long-term goals, and published a questionnaire to measure it. They reported that grittier people did better on several real-world tests. Grittier cadets were more likely to make it through the first arduous summer at West Point, and grit predicted how far spellers went in the National Spelling Bee even after taking self-control into account. The idea spread widely, and it appealed to people who felt that effort deserves more credit than talent.
 
-Later reviews found that grit overlaps a lot with conscientiousness, a long-known trait, and predicts success only modestly. Perseverance does matter, but the idea that grit is a separate and powerful predictor has been oversold. It's still a useful thing to value in yourself. Just don't expect it to explain everything, and remember that sticking with something isn't always wise. Sometimes the grittiest thing to do is to stop and try something else.
+Later research was more cautious. In 2017 Marcus Credé, Michael Tynan and Peter Harms published a meta-analysis in the Journal of Personality and Social Psychology that combined 88 independent studies with nearly 67,000 people. They concluded that grit overlaps very heavily with conscientiousness, a trait that psychologists had measured for decades. The overall link between grit and academic success was about 0.18, which is modest. They also looked at the two parts of grit, perseverance of effort and consistency of interests, which means not changing your goals. The consistency part, taken alone, is not predictive of very much. Duckworth's own early work had found that grit accounted for an average of about 4 percent of the variation in the outcomes it was tested on.
+
+What does this mean? It does not mean that perseverance is unimportant. Sticking with hard things matters in school, sport and work. The claim that is hard to support is that grit is a new and distinct quality that predicts success much better than the well-known traits. It may be better to think of it as a useful name for something conscientious people do.
+
+Consistency of interests is also worth thinking about for your own life. The finding that it adds little suggests that changing a goal is not always a failure of character. Sometimes the best thing a person can do is to look honestly at a project that is not working and to try something else, after a fair try. The skill is in telling the difference between a hard stretch and a wrong road.
 
 # Maslow's hierarchy
 @src Maslow, 1943; Tay & Diener, 2011
@@ -152,9 +164,13 @@ The idea that needs matter is useful. The strict order isn't supported. A survey
 @src Baumeister et al., 2003
 @conf mixed
 
-In the 1980s and 90s it was widely believed that raising children's self-esteem would improve their grades and behavior. Schools introduced programs and praise on that basis. In 2003 Roy Baumeister and his colleagues reviewed the research and found little to support it.
+In the 1980s and 1990s many people, including educators and lawmakers, believed that raising young people's self-esteem would lead to better school results, better behavior and a healthier life. Programs were built on that idea. In 2003 Roy Baumeister, Jennifer Campbell, Joachim Krueger and Kathleen Vohs reviewed the research in the journal Psychological Science in the Public Interest, in a paper titled "Does High Self-Esteem Cause Better Performance, Interpersonal Success, Happiness, or Healthier Lifestyles?"
 
-They found that self-esteem tends to follow success more than cause it, and that boosting it directly did little for performance. Praise for effort and strategy works better than praise for being smart, because it teaches that the outcome depends on what you do. That doesn't mean being harsh. It means that real accomplishments and honest feedback are a better foundation than hollow compliments. Self-respect that's earned lasts longer than self-esteem that's handed out.
+Their answer was, mostly, no. The modest link between self-esteem and school performance did not show that self-esteem produces good grades. They argued that it was partly the other way around, since good school results help produce high self-esteem. For adults, the link to job performance varied widely, and the direction of cause had not been established. People with high self-esteem said they were more likable and had better relationships, but objective measures mostly did not confirm it. High self-esteem did not keep young people from smoking, drinking, drugs or early sex, and if anything it seemed to encourage experimentation. In laboratory studies, the one clear benefit was persistence after failure. The authors summed up the benefits as enhanced initiative and pleasant feelings.
+
+The story did not end there. In 2018 Baumeister and Vohs wrote that all of the authors of the 2003 review had changed their views in some ways, and a later review by Ulrich Orth and Richard Robins, in 2022, reported benefits across several areas of life. Krueger and colleagues replied that those benefits were found mainly for subjective outcomes and that the evidence for objective ones was still thin. The debate is a good example of how a conclusion in psychology can move as more data come in.
+
+For a parent or teacher the practical message holds in either case. Praising children for being wonderful, without anything behind it, is not a reliable way of building self-respect. Honest feedback and real accomplishments, with credit for effort and good strategy, give a person something solid to stand on. Self-esteem is better treated as something that follows from doing worthwhile things and being treated well, and not as the thing to be pumped up first.
 
 # The Milgram experiments
 @src Milgram, 1963; Haslam et al., 2014
@@ -242,9 +258,13 @@ About 65 percent were securely attached, upset when the parent left and quickly 
 @src Hazan & Shaver, 1987
 @conf mixed
 
-In 1987 Cindy Hazan and Phillip Shaver proposed that adult romantic relationships follow the same patterns as the bond between a baby and a caregiver. People are described as secure, anxious or avoidant in how they handle closeness.
+In the 1970s Mary Ainsworth had described three patterns in how babies react when their caregiver leaves the room and comes back: secure, avoidant and anxious-ambivalent. In 1987 Cindy Hazan and Phillip Shaver asked whether adult romantic love follows the same pattern. They published a "love quiz" in a newspaper and received answers from readers, who picked which of three short descriptions best fit their feelings in romantic relationships. The three descriptions were drawn from Ainsworth's infant categories, and their paper appeared in the Journal of Personality and Social Psychology.
 
-An anxious person worries about being left, and an avoidant person feels uneasy when things get close. Attachment styles are partly stable but not fixed, and they can change with new relationships or therapy. Researchers now measure them on spectrums and not as fixed types. The idea is useful as a way of understanding your own patterns. But it's best used gently, since it's a tendency and not a destiny, and it says more about how you respond than about who you are.
+A little over half of the people chose the secure description, which was comfortable with closeness and with depending on others. The rest were divided between avoidant, who felt uneasy when others got too close, and anxious-ambivalent, who worried that their partners did not love them enough. The exact percentages differ a little between accounts, and the numbers in one newspaper's readers should not be taken as a picture of everyone.
+
+Researchers who came after them found that it works better to measure attachment on two scales, how anxious a person is about being left and how much they avoid closeness, than to sort people into three boxes. Most people are somewhere in the middle. Attachment patterns are partly stable, but they are not fixed. They can shift with new relationships, such as a steady, warm partner, and with therapy.
+
+The idea is a helpful way to understand your own habits. If you tend to cling when you feel unsure, or to pull away when someone gets close, it can help to know that these are common patterns, and that they come from learned expectations about whether people will be there. But it is best used gently. It describes a tendency in how you respond, not what you are, and it works better as a question to ask yourself in a hard moment than as a label for yourself or a partner.
 
 # Romanian orphans
 @src Rutter et al., 2007

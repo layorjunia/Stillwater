@@ -19,9 +19,13 @@ The effect was small but consistent, and it matches what many therapists observe
 @src Ekman & Friesen, 1971; Barrett et al., Psychological Science in the Public Interest, 2019
 @conf mixed
 
-In the 1960s and 70s Paul Ekman and Wallace Friesen showed photographs of faces to people in several countries, including the Fore people of Papua New Guinea who had little contact with the outside world, and found that people recognized expressions of happiness, sadness, anger, fear, disgust and surprise. They argued that these basic emotions and their faces are universal and built into us.
+In the 1960s and early 1970s Paul Ekman and Wallace Friesen showed photographs of posed faces to people in different countries, and asked them to pick which emotion each one showed. One of the groups they tested was the Fore people of Papua New Guinea, who had had little contact with the outside world. In their 1971 report, people usually matched the faces to descriptions of happiness, sadness, anger, fear, disgust and surprise. Accuracy was around 80 to 90 percent, where chance guessing would give about 33 percent. They concluded that basic emotions and their facial expressions are universal and built into us.
 
-The idea shaped decades of research, and it's still much debated. In 2019 a team led by Lisa Feldman Barrett reviewed the evidence and concluded that facial expressions are less reliable than the theory says. People smile when they're happy, but they also smile when they're polite or nervous, and how well people judge a face depends on the context and on the culture. The face is a clue, but not a window.
+The idea shaped decades of research. It has been criticized on several grounds. One is the method. People were asked to choose from a short list of emotion words, which makes the task easier than recognizing feelings in ordinary life, and the photographs were posed. In 2014 Maria Gendron, Debi Roberson, Jacoba van der Vyver and Lisa Feldman Barrett asked people of the Himba, in northwestern Namibia, to sort pictures of posed faces by emotion. The Himba did not sort them the way Americans did.
+
+In 2019 a team led by Barrett, with Ralph Adolphs, Stacy Marsella, Aleix Martinez and Seth Pollak, reviewed a large body of evidence in Psychological Science in the Public Interest. Their conclusion was that inferring emotion from facial movements is much less reliable than is commonly assumed, and that the meaning of an expression depends heavily on the context and the culture. People do smile when they are happy, but they also smile when they are being polite, nervous or hiding something.
+
+Not everyone agrees. Defenders of the universal view argue that the critics ignore other kinds of data, including spontaneous expressions, and the debate is still active. What both sides would accept is a practical caution. A face is a clue, not a window. If you are trying to understand someone, a single expression is a weaker guide than what they say, what has just happened and what you know about them. When in doubt, ask.
 
 # Do blind people smile?
 @src Matsumoto & Willingham, JPSP, 2009
@@ -116,9 +120,13 @@ Observers also judged those who showed no embarrassment, or acted smug, more har
 @src Bylsma, Vingerhoets & Rottenberg, 2008; Gračanin et al., 2014
 @conf mixed
 
-Most people believe that crying makes you feel better. The research is more complicated. In laboratory studies, people who watched a sad film and cried often felt worse straight afterward and returned to their earlier mood after about 20 minutes, and in some studies felt better after an hour or two. Whether it helps seems to depend on the situation.
+Most people believe that having a good cry makes you feel better. Researchers have tested that, and the answer is, sometimes. In 2008 Lauren Bylsma, Ad Vingerhoets and Jonathan Rottenberg published an international study of crying in 35 countries, titled "When Is Crying Cathartic?" People were asked about their most recent episode. The surveys gave mixed results. About a third of the people said that crying did not change their mood at all, and about a tenth said they felt worse afterward.
 
-Lauren Bylsma and her colleagues found in 2008 that crying helped more when the person was in the presence of someone who was supportive, when it led to a resolution of the problem, and when the person had a sense of relief. It helped less when they felt embarrassed or were alone. Crying has a clear social function, which is to call for help, and it seems to work best when somebody answers.
+What did separate the better outcomes from the worse? Crying was more likely to help when other people were there to support the person, when the cause of the crying got resolved, and when the person felt a sense of relief afterward. It was less likely to help when the person was trying to hold the tears back or felt shame about crying. In other words, the setting and the response mattered more than the tears.
+
+A follow-up in 2011 used a different method. Bylsma and her colleagues asked people to keep a daily diary, and collected records of 1,004 crying episodes. Most often, mood was reported as unchanged straight afterward, and about one third of the episodes were followed by an improvement. In 2014 Asmir Gračanin, Bylsma and Vingerhoets described how mood tends to change around crying. It gets worse as the crying begins, and then returns toward the earlier level, and sometimes above it. That pattern of a dip and then a recovery fits with the mixed reports of how crying feels in the moment.
+
+Crying also has a social function. The sight of tears tends to bring help, and in many cases it is a signal that says, "I need support." That may be why its effect depends on who is there. If you are crying and want it to help, you may do well to let yourself cry without judgment, and, if it feels right, let someone stay with you. If you are with someone who is crying, you do not have to fix anything. Being there is often what helps.
 
 # We get used to good things
 @src Brickman, Coates & Janoff-Bulman, JPSP, 1978
@@ -150,9 +158,13 @@ The finding does not mean that everyone should pay for everything. Some chores g
 @src Mayer & Salovey, 1990; Joseph & Newman, 2010
 @conf mixed
 
-The term emotional intelligence was introduced in 1990 by John Mayer and Peter Salovey, who defined it as the ability to perceive, understand and manage emotions. It was popularized in 1995 by Daniel Goleman's best-selling book, which claimed that it matters more than IQ for success in life, a claim that wasn't supported by the evidence.
+The term emotional intelligence was introduced in 1990 by Peter Salovey and John Mayer. They described it as a set of abilities to perceive emotions, to use them to help thinking, to understand them and to manage them, and they treated it as a kind of intelligence, comparable to the ability to reason. Their original paper was candid that the skills might not turn out to hang together as one thing. The idea reached the public in 1995, when Daniel Goleman wrote a best-selling book about it, in which he made large claims about its importance for success in life.
 
-Research since then has been mixed. Tests that measure real ability, like identifying the emotion in a face or story, show modest links to job performance and social skills. Questionnaires that ask people to rate themselves mostly overlap with personality traits such as agreeableness. So emotional skill is real and valuable, but it's less of a distinct superpower than the early claims suggested, and it doesn't replace other abilities.
+Mayer, Salovey and David Caruso built a test to measure it as an ability, the MSCEIT, in which people judge the emotions in faces and designs, understand how feelings change and combine, and choose the best way to handle imagined situations. Early studies reported good reliability, with a full-scale figure of about 0.91, and found that scores were related to cognitive ability. Scores also predicted social deviance after personality and verbal intelligence were held constant.
+
+The ability model has been criticized. Critics argue that it has a weak ability to predict how people do at work. A deeper objection is that the test items do not have objectively correct answers in the way an IQ question does, so the scoring relied on what experts or a group agreed was best. Mayer, Salovey and Caruso answered, in a 2008 paper, that emotional intelligence is a real intelligence that adds something to what is known about socially important outcomes, and they said that they had themselves criticized the exaggerated claims made in popular writing. They have since revised the test.
+
+There is another family of measures, questionnaires in which people rate themselves on things like empathy and managing mood. These tend to overlap a lot with personality traits such as agreeableness and emotional stability. What follows is a modest conclusion. Skills with feelings, such as noticing them, naming them and responding well, are real, and they can be learned. But they are better seen as a group of abilities than as a hidden superpower, and the strong early claims should be treated with caution. They are worth practicing because they help in daily life, not because a score predicts success.
 
 # Feeling with, or feeling for
 @src Singer & Klimecki, Current Biology, 2014

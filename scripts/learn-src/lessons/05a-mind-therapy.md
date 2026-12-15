@@ -288,25 +288,37 @@ What matters most is the sense that if you needed help, someone would be there. 
 # Loneliness and health
 @src Holt-Lunstad et al., 2010
 
-In 2010 Julianne Holt-Lunstad and her colleagues combined 148 studies covering more than 300,000 people. They found that people with strong social relationships had a 50 percent greater likelihood of survival over the follow-up periods than those with weak ones.
+In 2010 Julianne Holt-Lunstad, Timothy Smith and Bradley Layton published a large review in the journal PLoS Medicine. They combined 148 studies that covered 308,849 people, followed over time. Each study had looked at some measure of a person's social relationships and then at who was still alive later. Across the studies, people with stronger social relationships had a 50 percent greater likelihood of survival, an odds ratio of 1.50, than those with weaker ones. The authors said that the size of this effect is comparable with that of well-established risk factors for death, such as smoking and alcohol use.
 
-The size of the effect was comparable with quitting smoking, and larger than that of obesity or inactivity. It's not just that the lonely are sicker to begin with. Connection seems to matter for staying well, though the research can't prove cause and effect. Still, it's a good reason to treat friendships as a part of your health and not as a luxury. A regular call or meal is worth planning, especially when life is hard.
+How relationships were measured made a difference. The association was strongest for complex measures of social integration, in which researchers looked at things like how many roles a person has, how many people they see and how connected they feel. The odds ratio there was 1.91. It was lowest for simple measures, such as whether a person lives alone.
+
+The finding comes with the usual caution. These are observational studies, and the review cannot prove that having relationships protects health. People who are ill may have fewer visitors, and the pattern may also reflect things such as income or health habits. Yet the effect appeared across many studies and many kinds of people, and it is hard to explain it all away. Researchers have proposed several ways in which connection might help, including practical help, encouragement to look after oneself, and a calmer stress response.
+
+There is a plain use for the finding. If you take care of your diet and sleep, you can take care of your friendships in the same way. Put a regular call or a meal into the calendar, and do not wait until you have time. Reach out when life is hard, since that is when it tends to slip. It is also worth knowing that how many people you know matters less than whether you feel connected to a few of them.
 
 # Gratitude practices
 @src Emmons & McCullough, 2003; Davis et al., 2016
 @conf mixed
 
-Robert Emmons and Michael McCullough asked people to write weekly about things they were grateful for. In 2003 they reported that, compared with people who wrote about hassles, the gratitude group felt better about their lives and were more optimistic.
+Gratitude is one of the most popular ideas in positive psychology, and one of the better tested. In 2003 Robert Emmons and Michael McCullough reported three studies in the Journal of Personality and Social Psychology under the title "Counting Blessings Versus Burdens." In the first two, people were randomly assigned to keep a record in one of three ways. One group listed things they were grateful for, one listed hassles, and a third listed neutral events or made comparisons with others. The first study used weekly records and the second used daily ones. In the third study, people with neuromuscular disease were assigned either to the gratitude condition or to a control.
 
-A later review found the average benefit is modest. So it's a helpful habit that costs nothing, though it isn't a cure for depression and shouldn't be used to push down real pain. It seems to work best if you write about specific things and about people, and not generalities. "My neighbor shoveled my walk" does more than "I'm grateful for kindness." Ten minutes once a week may be all it takes.
+The people who kept gratitude lists did better on several of the measures of well-being, though not all of them. The clearest effect was on positive mood. A press account of the study reported that the grateful groups felt better about their lives and were more positive about their personal problems than the groups who counted hassles. The study is a good reminder that an effect can be real and still not be across the board. Gratitude is not a cure-all.
+
+The effects of such exercises have been looked at many times since. The honest summary is that they tend to help a little, and that the size of the benefit depends on how the exercise is done and who does it. It is wise to treat the reports of big changes with caution. One more caution is about use. If someone is in real pain, being told to be grateful can feel like being told their pain does not count. Gratitude is meant to add to what you see, and it should not be used to push the hard things down.
+
+If you want to try it, a few details seem to matter. Be specific. "My neighbor shoveled my walk without being asked" is more vivid than "I am grateful for kindness." Think about people, and not only things. Write for a few minutes once or twice a week, not every day, so that it does not become a chore. And occasionally tell the person. A short thank-you note is the one practice that helps two people at once.
 
 # Three good things
 @src Seligman et al., 2005
 @conf mixed
 
-Martin Seligman and his colleagues asked people to write down three things that went well each day, and why they went well, for one week. In a 2005 study, those who did so were happier and less depressed for up to six months afterward.
+In 2005 Martin Seligman, Tracy Steen, Nansook Park and Christopher Peterson tested five simple exercises, delivered over the internet, to see whether they could make people happier. One of them was called three good things. Every night for a week, people wrote down three things that had gone well that day and why each one had happened. The study found that people who did this showed gains in happiness and declines in depressive symptoms that were measured over the next six months.
 
-Later studies have found smaller or shorter-lived effects, so the results are mixed. It takes only a few minutes a night, and many people find that it shifts their attention toward what's good, which can be hard to see on a rough day. The "why" part matters. Asking why a good thing happened reminds you of what you did, or what others did for you. It's a small thing, and worth trying for a week to see if it helps you.
+The "why" is the central part of the exercise. A good thing that you notice is pleasant. A good thing for which you ask the reason makes you think about what you did, what other people did for you, or what happened to go your way. An example might be "my sister called, because she remembered I had a hard week." It leaves you with a sense of connection and some control.
+
+The result has been tested again. A replication in 2012, published in the Journal of Clinical Psychology, found that the long-lasting effect on happiness held up, and that the effect on depression was more modest than the first study suggested. A larger meta-analysis in 2009 by Nancy Sin and Sonja Lyubomirsky, covering 51 such interventions, found average effects of about r = .29 on well-being and .31 on depressive symptoms. But critics have challenged those figures. A reanalysis by White, Uttl and Holder argued that the real effects are much smaller, around 0.1 for well-being. So the best reading is that these exercises help a little for some people, and that the headline numbers are likely too high.
+
+The cost is a few minutes a night, and there is no harm in trying it for a week. Keep it honest. If one day is hard and you can only think of small things, such as a warm shower or a kind text, write those. Look back at your list at the end of the week. If it shifts what you notice, keep it. If you find it a chore, stop. Nothing about it is magic, and it is meant to be a way of seeing, not a duty.
 
 # Savoring
 @src Bryant & Veroff, 2007
@@ -318,16 +330,24 @@ They suggest sharing it with someone, taking mental snapshots, and thinking abou
 # Awe
 @src Keltner & Haidt, 2003; Piff et al., 2015
 
-The psychologist Dacher Keltner studies awe, the feeling you get before something vast that changes how you see the world. It could be a mountain range, a piece of music or a big idea. It is a mixture of wonder and a sense of being small.
+Awe is what you feel when you meet something so vast that your usual way of seeing the world no longer quite fits. It might be a mountain range, a great piece of music, a birth, or a brilliant idea. In their 2003 paper "Approaching Awe," Dacher Keltner and Jonathan Haidt described it as arising from two ingredients: a sense of vastness, and a need to update your understanding to take it in. It is a mix of wonder and a sense of being small.
 
-In his research, awe makes people feel smaller in a good way, more connected to others and more generous. It also seems to quiet self-focused worry. You don't need a trip to the Grand Canyon to feel it. Walks in nature and looking at the night sky can do it, and so can a great piece of music or a story of someone's courage. When your own problems feel huge, a dose of something larger can put them in a different light.
+In 2015 Paul Piff, Pia Dietze, Matthew Feinberg, Daniel Stancato and Keltner published five studies on what awe does to people, in the Journal of Personality and Social Psychology. Awe was linked to more prosocial behavior in every experiment. In one, people who stood among towering trees, in a grove of eucalyptus according to one report, showed more helping and a lower sense of entitlement than people in a control setting. Awe also increased generosity, ethical decision making and prosocial values. The researchers' explanation was the small self. Awe makes you feel like a small part of something much larger, and that shift seemed to account for part of the effect.
+
+The findings fit an everyday observation. When your own problems seem huge, standing under a wide night sky can make them seem more like what they are, one part of a larger picture. It does not require a trip to a famous place. Awe can come from a walk through old trees, a choir, a story of someone's courage, or a scientific fact, such as the age of the light from a star.
+
+There are limits. The laboratory inductions were short, and the experiments measured what people did within minutes. Whether regular doses of awe change a person's character over years is a separate question. But the practical suggestion is cheap. If you feel stuck inside your own head, go and find something bigger than your worries: look up, go outside, or listen to music that moves you. Give it a few minutes and see what happens to the size of the problem.
 
 # Emotional granularity
 @src Barrett et al., 2001
 
-Lisa Feldman Barrett found that some people describe their feelings with precision, telling "anxious" from "disappointed" from "ashamed," and others lump everything together as "bad" or "awful." She called the first skill emotional granularity.
+Two people can have the same bad day and describe it very differently. One says, "I feel awful." The other says, "I feel anxious about the meeting, a little ashamed about what I said, and disappointed that the project slipped." Lisa Feldman Barrett, a psychologist who studies emotion, calls the difference emotional granularity, or emotion differentiation: how finely a person can tell their feelings apart and put names to them.
 
-The people with finer distinctions cope with stress more flexibly. They seem to have more options, since a precise label points to a particular response. Disappointment calls for adjusting your plans, while shame calls for self-compassion, and a vague "bad" calls for nothing in particular. Building your emotional vocabulary can be as simple as pausing to ask what exactly you're feeling. Often a better word is the first step to knowing what to do.
+In 2001 Barrett, James Gross, Tamlin Christensen and Michael Benvenuto published a paper titled "Knowing what you're feeling and knowing what to do about it" in the journal Cognition and Emotion. They found that people who labeled their feelings more precisely also tended to say that they used more adaptive ways of managing them. The same research group, in earlier work, had reported that people who distinguish their negative emotions in detail recover faster from a bad mood that is stirred up in the laboratory. In 2015 Todd Kashdan, Barrett and Patrick McKnight reviewed the field in Current Directions in Psychological Science. Later research has pointed out that it is mainly the ability to tell apart negative feelings that goes with better well-being.
+
+Why might it help? One way to think about it is that a precise word points to a particular kind of response. Disappointment suggests you adjust your plans. Anxiety suggests you prepare. Shame suggests you look for forgiveness and perspective. A vague "bad" suggests nothing in particular, so you may be left with only the general urges to withdraw or to distract yourself. This is a reasoned explanation. The studies show that the skill goes with better coping, and they do not by themselves show that training it will improve your life.
+
+Building the skill is simple. When you notice you feel bad, pause and ask what exactly you are feeling, and try for two or three words before you settle on one. Compare near neighbors, such as irritated or hurt, worried or overwhelmed, lonely or bored. A feelings list from a book or a website can give you words you do not use. You can also ask what happened just before the feeling started. A more precise label often tells you what the feeling is about, and that is the first step to deciding what to do.
 
 # The stress response
 @src Cannon, 1915
