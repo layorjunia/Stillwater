@@ -503,7 +503,7 @@
     window.fetch = (u, o) => { urls.push(String(u)); return /\/learn\/ideas\.json/.test(String(u)) ? Promise.resolve(new Response('{"nothing":true}')) : was(u, o); };
     try { await learnFetchData(); eq(learnData, false, 'junk is refused:'); } finally { window.fetch = was; try { await caches.delete(LEARN_CACHE); } catch (e) {} }
     learnData = null; const spy = []; window.fetch = (u, o) => { spy.push(String(u)); return was(u, o); };
-    try { setMode('learn'); await wait(900); clearInterval(lnState.timer); eq(spy.filter(u => /\/study\//.test(u)).length, 0, 'Study files fetched by opening Learn:'); } finally { window.fetch = was; setMode('daily'); }
+    try { setMode('learn'); await wait(900); clearInterval(lnState.timer); eq(spy.filter(u => /\/study\/(?!sem\/)/.test(u)).length, 0, 'Bible lesson files fetched by opening Learn (the Seminary prefetches by itself in the background, whatever tab is open):'); } finally { window.fetch = was; setMode('daily'); }
   });
 
   // ============ the widget ============
@@ -606,9 +606,27 @@
     await enter(); renderLearn(); await wait(150);
     const cards = [...document.querySelectorAll('#ln-inner .ln-card')], first = cards[0], id = first.dataset.id;
     quiet(); for (let i = 0; i < 90; i++) { quiet(); learnTick(); } ok(!learn.cards[id], 'ninety seconds looking at it does not mark it: he has not left it');
-    await scrollPast(first); ok(learn.cards[id] && learn.cards[id].b === 1 && learn.cards[id].d === ago(-1), 'left behind: seen, and due tomorrow');
+    await scrollPast(first); ok(learn.cards[id] && learn.cards[id].b === 1 && learn.cards[id].d === ago(-LEARN_READ_GAP), 'left behind: seen, and due once, four days on (not tomorrow: ideas only scrolled past must not pile up)');
     ok(!learn.cards[cards[1].dataset.id], 'the one he is on now is still new');
     ok(JSON.parse(localStorage.getItem(LEARN_KEY)).cards[id], 'and it is saved at once, in case the app is closed');
+  });
+
+  t('recalls never pile up: at most four ride in a feed; one scrolled past without rating goes away for 21 days, and the second time for good; rating one starts it fresh', async () => {
+    await enter(); const ids = learnData.cards.slice(0, 12).map(c => c.id);
+    ids.forEach((id, i) => { learn.cards[id] = { t: 1, b: 1, d: ago(12 - i), k: 0, w: 0, ts: 1, sk: 0 }; });      // twelve due, the oldest first
+    lnState.filter = 'all'; const q = learnBuildQueue();
+    eq(q.filter(x => x.kind === 'review').length, LEARN_REVIEW_MAX, 'four recalls in a feed, not all twelve:');
+    eq(q.filter(x => x.kind === 'review').map(x => x.c.id).join(), ids.slice(0, 4).join(), 'the four that have waited longest:');
+    lnState.filter = 'review'; eq(learnBuildQueue().length, new Set(ids).size, 'the Review chip still has them all:');
+    // scrolling past a recall without rating it
+    renderLearn(); await wait(150); const first = $q('#ln-inner .ln-card.review'), id = first.dataset.id;
+    await scrollPast(first); ok(learn.cards[id].sk === 1 && learn.cards[id].d === ago(-LEARN_SKIP_GAP), 'put off 21 days: ' + learn.cards[id].d);
+    ok(!learnDue(today()).includes(id), 'and it is no longer due');
+    learn.cards[id].d = ago(1); learnSkip(id); eq(learn.cards[id].sk + ':' + learn.cards[id].d, '2:', 'the second time it is let go for good:');
+    ok(!learnDue(ago(-400)).includes(id) && learn.cards[id].t > 0, 'never due again, and still in his record');
+    learn.cards[ids[5]].sk = 1; learnRate(ids[5], true); eq(learn.cards[ids[5]].sk, 0, 'rating a recall clears the skips:');
+    eq(learnNormalize({ cards: { 'ok-id': { b: 1, d: '', sk: 7 } } }).cards['ok-id'].sk, 7, 'the count is kept when it is read back:');
+    lnState.filter = 'all';
   });
 
   t('a lesson comes back as a recall: the title first, then "Show the idea", then the whole lesson, then Remembered or Not yet, on the same schedule as the others', async () => {

@@ -505,7 +505,7 @@
     setMode('daily'); await wait(100); setMode('learn'); await wait(400); ok(feed()[0].dataset.id !== 'how-many-neurons', 'next time something else leads: ' + feed()[0].dataset.id);
     learnLoad(); ok(learn.cards['how-many-neurons'], 'and after a restart (read back from storage)');
     ok(!learnBuildQueue().some(q => q.c.id === 'how-many-neurons' && q.kind === 'new'), 'it is never offered as new again');
-    ok(learnDue(dayKey(addDays(new Date(), 1))).includes('how-many-neurons'), 'it comes back tomorrow as a recall');
+    ok(learnDue(dayKey(addDays(new Date(), LEARN_READ_GAP))).includes('how-many-neurons') && !learnDue(dayKey(addDays(new Date(), 1))).includes('how-many-neurons'), 'it comes back once, four days on, as a recall');
   });
 
   t('scrolling back shows what he passed: nothing is taken off the screen, and an idea he is still on stays new', async () => {

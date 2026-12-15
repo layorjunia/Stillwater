@@ -3884,7 +3884,7 @@ const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
 const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
 
 const STORAGE_KEY = 'stillwater_v4';
-const APP_VERSION = "1.25.39";
+const APP_VERSION = "1.25.40";
 const APP_BUILT = "Nov 25";
 const UPDATE_ORIGIN = 'https://stillwater-space.vercel.app';
 
@@ -7072,13 +7072,17 @@ const LEARN_CACHE = 'sw-learn-v' + LEARN_REV;
 const LEARN_GOAL = 300;                       // seconds of active learning that make a day
 const LEARN_IDLE_MS = 75000;                  // no touch for this long and the clock stops
 const LEARN_GAPS = [1, 3, 7, 16, 35];         // days to the next review after 1, 2, ... successes
+/* Recalls must never pile up (Dec 2026: 80 of the 94 ideas he had seen were due, every day, oldest first, the same ones again and again).
+   An idea he only scrolled past comes back once, 4 days later; one he answered comes back tomorrow. A recall he scrolls past without
+   rating is put off 21 days, and a second time it is let go for good. And a feed offers at most LEARN_REVIEW_MAX recalls. */
+const LEARN_READ_GAP = 4, LEARN_SKIP_GAP = 21, LEARN_SKIP_MAX = 2, LEARN_REVIEW_MAX = 4;
 const LEARN_BATCH = 5;
 const LEARN_CONF = { solid: 'Well established', mixed: 'Evidence is mixed', contested: 'Popular but contested' };
 const LEARN_DAY = /^\d{4}-\d{2}-\d{2}$/;
 let learn = { v: 1, days: {}, cards: {}, saved: {} };
 let learnData = null;                         // null = not fetched, false = could not be, else { tracks, cards, order }
 const learnById = new Map();
-const lnState = { screen: 'feed', filter: 'all', queue: [], next: 0, last: 0, kinds: {}, answered: {}, obs: null,
+const lnState = { screen: 'feed', filter: 'all', queue: [], next: 0, last: 0, kinds: {}, answered: {}, skipped: {}, obs: null,
                   timer: null, saveTimer: null, dirty: false, ticks: 0, goalDay: '', clockOpen: false };
 const lnE = (s) => stEsc(s);
 
@@ -7093,7 +7097,7 @@ function learnNormalize(raw) {
   }
   for (const [id, c] of Object.entries(raw.cards || {})) {
     if (!/^[a-z0-9-]{3,30}$/.test(id) || !c || typeof c !== 'object') continue;
-    out.cards[id] = { t: n(c.t, 1e15), b: Math.max(1, Math.min(LEARN_GAPS.length, n(c.b, 9))), d: LEARN_DAY.test(c.d) ? c.d : '', k: n(c.k, 9999), w: n(c.w, 9999), ts: n(c.ts, 1e15) };
+    out.cards[id] = { t: n(c.t, 1e15), b: Math.max(1, Math.min(LEARN_GAPS.length, n(c.b, 9))), d: LEARN_DAY.test(c.d) ? c.d : '', k: n(c.k, 9999), w: n(c.w, 9999), ts: n(c.ts, 1e15), sk: n(c.sk, 99) };
   }
   for (const [id, ts] of Object.entries(raw.saved || {})) if (/^[a-z0-9-]{3,30}$/.test(id) && Number(ts) > 0) out.saved[id] = Number(ts);
   return out;
@@ -7161,13 +7165,20 @@ function learnDue(day) {
 function learnMarkSeen(id, right) {
   if (learn.cards[id]) return;
   const now = Date.now();
-  learn.cards[id] = { t: now, b: 1, d: dayKey(addDays(new Date(), learnGap(1))), k: right === true ? 1 : 0, w: right === false ? 1 : 0, ts: now };
+  learn.cards[id] = { t: now, b: 1, d: dayKey(addDays(new Date(), right === null ? LEARN_READ_GAP : learnGap(1))), k: right === true ? 1 : 0, w: right === false ? 1 : 0, ts: now, sk: 0 };
   learnDayEdit().n++;
   learnSaveSoon();
+}
+/** A recall he scrolled past without rating: it goes away. Put off 21 days; the second time, let go for good (the idea stays in his record). */
+function learnSkip(id) {
+  const c = learn.cards[id]; if (!c) return;
+  c.sk = (c.sk || 0) + 1; c.ts = Date.now();
+  c.d = c.sk >= LEARN_SKIP_MAX ? '' : dayKey(addDays(new Date(), LEARN_SKIP_GAP));
 }
 /** A recall: remembered moves it further out, not yet starts it again from tomorrow. */
 function learnRate(id, knew) {
   const c = learn.cards[id]; if (!c) return;
+  c.sk = 0;
   if (knew) { c.k++; c.b = Math.min(LEARN_GAPS.length, c.b + 1); } else { c.w++; c.b = 1; }
   c.d = dayKey(addDays(new Date(), learnGap(c.b))); c.ts = Date.now();
   const d = learnDayEdit(); d.a++; if (knew) d.r++;
@@ -7189,7 +7200,7 @@ function learnImport(raw) {
     const m = learn.cards[id];
     if (!m) { learn.cards[id] = c; added++; continue; }
     if (c.ts > m.ts) { m.b = c.b; m.d = c.d; m.ts = c.ts; }
-    m.k = Math.max(m.k, c.k); m.w = Math.max(m.w, c.w); m.t = m.t && c.t ? Math.min(m.t, c.t) : (m.t || c.t);
+    m.k = Math.max(m.k, c.k); m.w = Math.max(m.w, c.w); m.t = m.t && c.t ? Math.min(m.t, c.t) : (m.t || c.t); m.sk = Math.max(m.sk || 0, c.sk || 0);
   }
   for (const [id, ts] of Object.entries(inc.saved)) if (!learn.saved[id]) { learn.saved[id] = ts; added++; }
   if (added) learnSaveNow();
@@ -7335,8 +7346,9 @@ function learnCardHtml(c, kind) {
 }
 /** The queue for the feed: ideas not seen yet, in the library's order (series taken in turn), with a recall of something due after every third. */
 function learnBuildQueue() {
-  const today = dayKey(), f = lnState.filter, due = learnDue(today), out = [];
-  if (f === 'review') return due.map(id => ({ c: learnById.get(id), kind: 'review' }));
+  const today = dayKey(), f = lnState.filter, all = learnDue(today), out = [];
+  if (f === 'review') return all.map(id => ({ c: learnById.get(id), kind: 'review' }));
+  const due = all.slice(0, LEARN_REVIEW_MAX);                       // a few a visit; the rest wait, and are not piled on top of the new ideas
   const fresh = learnData.order.map(id => learnById.get(id)).filter(c => c && !learn.cards[c.id] && (f === 'all' || c.t === f));
   let di = 0;
   fresh.forEach((c, i) => { if (f === 'all' && i > 0 && i % 3 === 0 && di < due.length) out.push({ c: learnById.get(due[di++]), kind: 'review' }); out.push({ c, kind: 'new' }); });
@@ -7383,7 +7395,7 @@ function renderLearn() {
   else if (learnData === false) h += '<div class="mm-card ln-empty">The ideas need a connection the first time.<br><button class="mm-small" data-ln="retry" style="margin-top:12px">Try again</button></div>';
   else if (lnState.screen === 'stats') h += learnStatsHtml();
   else if (lnState.screen === 'saved') h += learnSavedHtml();
-  else { lnState.queue = learnBuildQueue(); lnState.next = 0; h += learnBatchHtml(); }
+  else { lnState.queue = learnBuildQueue(); lnState.next = 0; lnState.skipped = {}; h += learnBatchHtml(); }
   root.innerHTML = h;
   learnAfterRender(root);
 }
@@ -7438,6 +7450,7 @@ function learnPassed() {
     if (el.getBoundingClientRect().bottom > line + 24) break;           // cards run in order: this one and all below it have not been left
     const id = el.dataset.id;
     if (lnState.kinds[id] === 'new' && !learn.cards[id]) { learnMarkSeen(id, null); marked++; }
+    else if (lnState.kinds[id] === 'review' && learn.cards[id] && !el.classList.contains('rated') && !lnState.skipped[id]) { lnState.skipped[id] = true; learnSkip(id); marked++; }
   }
   if (marked) { learnSaveNow(); learnPushWidget(); }                   // saved at once: the app may be closed right after
 }
