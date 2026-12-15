@@ -251,7 +251,10 @@
     reset();
     readAll('2026-11-22');
     study.days['2026-11-22'].r[0] = 0;
-    eq(refsOf('2026-11-23'), 'Matthew 1:18–25 | Genesis 1:1–19', 'un-read, Genesis 1:1–19 is offered again, before Genesis 1:20–31:');
+    // the Matthew notes are longer now, so Genesis 1:1–19 no longer fits beside Matthew 1:18–25 and its Seminary lesson on the second day; it comes round on the next day, still before Genesis 1:20–31
+    eq(refsOf('2026-11-23'), 'Matthew 1:18–25', 'un-read, Genesis 1:1–19 does not fit the second day’s 20 minutes:');
+    readAll('2026-11-23');
+    ok(/Genesis 1:1–19/.test(refsOf('2026-11-24')) && !/Genesis 1:20–31/.test(refsOf('2026-11-24')), 'and is offered again on the next day, before Genesis 1:20–31: ' + refsOf('2026-11-24'));
   });
 
   t('a lesson already read is never offered again, whatever order days are opened in', () => {
