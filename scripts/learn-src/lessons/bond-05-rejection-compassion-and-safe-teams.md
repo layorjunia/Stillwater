@@ -26,18 +26,6 @@ Then the same participants took compassion training. It reversed the rise in neg
 
 This was a training study with volunteers, measured soon after the course, so it shows what can shift in the short term and not what lasts for years. Still, it suggests something practical for nurses, caregivers and anyone close to someone who is hurting. If you feel drained by another person's pain, you can move from "feel what they feel" to "wish them well and ask what would help." That keeps you in contact without being swallowed by it.
 
-# Is it safe to say "I made a mistake"?
-@src Edmondson, Administrative Science Quarterly (1999); Google's Project Aristotle
-@conf solid
-
-Amy Edmondson defines psychological safety as a shared belief within a team that it is safe to take interpersonal risks: to ask a question, admit a mistake, or disagree with someone senior. Her 1999 paper in Administrative Science Quarterly, "Psychological Safety and Learning Behavior in Work Teams," linked it to how much teams actually learn from their own work, for example by asking for help, seeking feedback and talking openly about errors.
-
-Her studies of hospital nursing units in the 1990s are reported to have shown a surprising result. The units that reported the most medication errors were often the better-performing ones. Good teams were not making more mistakes. They were more willing to say so, which is what allows anyone to learn from them. Where mistakes bring blame, they get hidden, and hidden mistakes are repeated.
-
-The idea reached a wider audience through Google. In its Project Aristotle study, the company analyzed about 250 attributes of roughly 180 teams. It reported that how team members worked together mattered more than who was on the team, and that psychological safety was the most important factor behind successful teams. This was an internal company study, so the details are not the same as a peer-reviewed trial.
-
-The idea is practical because small acts by a leader shape it quickly. Admitting your own mistake first, asking a real question, and thanking the person who brings bad news make speaking up cheaper. The reverse is just as fast. One sarcastic reply to a mistake teaches everyone in the room to stay quiet next time.
-
 # The clumsy expert
 @src Aronson, Willerman & Floyd, Psychonomic Science (1966); Helmreich, Aronson & LeFan (1970)
 @conf mixed
