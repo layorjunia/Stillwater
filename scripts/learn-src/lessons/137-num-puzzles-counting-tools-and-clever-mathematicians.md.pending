@@ -1,0 +1,72 @@
+@series num
+@conf solid
+
+# The cube with forty-three quintillion positions
+@series num
+@src Ernő Rubik, 1974; Rokicki, Kociemba, Davidson & Dethridge, 2010
+
+In 1974 a Hungarian sculptor and professor of architecture, Ernő Rubik, built a puzzle to teach his students about three-dimensional space. It was a cube made of smaller cubes, with a mechanism inside that let each layer turn on its own. He called it the Magic Cube. It was licensed for sale in Britain in 1978, and released worldwide in 1980, as the Rubik's Cube.
+
+It became one of the most recognized objects in the world. Some 500 million have been sold, which makes it the best-selling puzzle and the best-selling toy of all time. It was put in the American National Toy Hall of Fame in 2014. Since 1988 the colors have been standardized, with white opposite yellow, blue opposite green, and orange opposite red.
+
+The standard cube can be set in 43,252,003,274,489,856,000 different positions, about 43 quintillion. Yet in 2010 a team of researchers, using computer time donated by Google, showed that any position can be solved in no more than 20 moves. That number is called God's number. The puzzle is a good example of how a simple object can hide an enormous number of possibilities, and of how mathematics can show that a short solution always exists.
+
+# The calculator made of beads
+@series tech
+@src History of the abacus; bi-quinary systems
+
+An abacus is a hand-operated tool for calculating. It was used from ancient times in the Near East, Europe, China and Russia, until it was largely replaced by electronic pocket calculators in the 1980s. It is a frame with beads that slide on rods. In the oldest forms, the beads were loose on a flat surface, or moved in grooves.
+
+Each rod stands for one digit of a number, in a place-value system such as base ten. The Roman and East Asian abacuses use a system a little like a mix of fives and ones. A top deck, with one or two beads, stands for fives, and a lower deck, with four or five beads, for ones. A user first sets the beads to show a number, and then moves them to add, subtract, multiply or divide, and even to find square roots and cube roots. The final positions are the answer.
+
+Skilled users can calculate very quickly, and the abacus is still taught in schools in some countries, partly because it trains a student to see numbers as pictures in the mind. Some people make a mental abacus, and can do sums by picturing the beads moving. A tool that is thousands of years old reminds us that calculation is a skill of the hands and eyes as well as of the head.
+
+# The mathematician who counted the vowels in a poem
+@series people
+@src Andrey Markov, 1856 to 1922; Eugene Onegin
+
+Andrey Markov was a Russian mathematician, born in 1856 in Ryazan. At school some of his teachers thought him rebellious, and he did poorly in everything except mathematics. He went on to the University of St. Petersburg, where one of his teachers was the great Pafnuty Chebyshev. He was also a strong chess player.
+
+His main work was on chance. Probability theory had been built on sequences of events that do not affect each other, like coin tosses. Markov extended it to sequences in which each event depends on the one before. To show how this worked, he did something unusual. He took Pushkin's famous poem, Eugene Onegin, and counted the vowels and consonants, treating the letters as nothing but categories, and ignoring all meaning.
+
+He found that the chance that a letter was a vowel depended on whether the one before it was a vowel or a consonant. A system of this kind is now called a Markov chain. Markov chains are used today in the study of language, in weather models, in the way that search engines rank pages, and in many parts of science. The idea came from looking at a poem as a string of symbols.
+
+# The stammerer who solved the cubic
+@series people
+@src Niccolò Fontana Tartaglia, 1499 to 1557; Nova Scientia, 1537
+
+Niccolò Fontana was born in Brescia, in Italy, about 1499. His father, a postal rider, was murdered by robbers in 1506, and the family were left poor. In 1512 French troops took Brescia and massacred many of its people. A soldier cut the boy's jaw and palate with a sword and left him for dead. His mother nursed him back to health, but the wound left him with a speech impediment. He was known afterward as Tartaglia, which means the stammerer.
+
+He taught himself mathematics, and became a famous teacher, engineer and surveyor in Venice. He published the first Italian translations of Euclid and Archimedes. In his book Nova Scientia, in 1537, he was the first to apply mathematics to the paths of cannonballs, a study called ballistics, which Galileo later partly confirmed and partly replaced.
+
+He is best remembered for a dispute. In 1535 he found a way to solve a type of cubic equation, and won a public contest by doing so. Another mathematician, Gerolamo Cardano, persuaded him to share his method, on a promise of secrecy, and then published it in 1545. Tartaglia felt betrayed. The solution is now often called Cardano's formula. The story shows how secrecy and credit were fought over in the days before scientific journals.
+
+# The circle constant that might have been half as big
+@series num
+@src Palais, Mathematical Intelligencer, 2001; Hartl, The Tau Manifesto, 2010
+
+Pi, the ratio of the circumference of a circle to its diameter, is about 3.14159. It is one of the most famous numbers. But some mathematicians have argued that it is the wrong choice. A circle is defined by its radius, they say, and the natural constant is the ratio of the circumference to the radius, which is 2 times pi, or 6.28318.
+
+The idea is to give that number its own letter, the Greek letter tau. It was proposed by the mathematician Bob Palais in 2001, in an article titled Pi Is Wrong, and promoted by Michael Hartl in a 2010 essay, The Tau Manifesto. One full turn around a circle is then tau radians, and a quarter turn is a quarter of tau, with no need for a mysterious factor of two.
+
+The unit of a full circle, the turn, is already used in some fields. It equals 2 pi radians, or 360 degrees. Supporters of tau celebrate Tau Day on June 28, which is 6.28 in the American way of writing dates. Most mathematicians go on using pi, and say that either is fine. The debate is a cheerful reminder that even the best known numbers are matters of convention.
+
+# The ruler that took astronauts to the Moon
+@series tech
+@src Slide rule; William Oughtred; John Napier; HP-35, 1972
+
+A slide rule is a hand-held calculator, made of rulers that slide against each other. It can multiply, divide, find powers and roots, and do logarithms and trigonometry. It is one of the simplest analog computers. It looks like a ruler, but it is not meant to measure length. The scales on it are marked in a special way, based on logarithms.
+
+The Scottish mathematician John Napier published his work on logarithms in 1614. Soon afterward the English clergyman and mathematician William Oughtred and others turned it into the slide rule. Multiplication is turned into addition, by sliding one scale along another. A standard slide rule is accurate to about three significant digits, and the user has to keep track of the position of the decimal point.
+
+For three centuries, until the pocket calculator, it was the most common calculating tool in science and engineering. Its use even grew in the 1950s and 1960s, as it was cheap, handy and quick, and engineers designed bridges, aircraft and spacecraft with it. Hewlett-Packard's HP-35, a handheld scientific calculator, which appeared in 1972, ended its reign within a few years. It was a tool that required you to understand roughly what the answer should be.
+
+# The merchant's son who brought numbers to Europe
+@series history
+@src Fibonacci, Liber Abaci, 1202
+
+Leonardo of Pisa, who is now known as Fibonacci, was born about 1170. His name is a short form of the Latin for son of Bonacci, and was first used in modern times in 1838. His father was an Italian merchant and customs official who ran a trading post in Bugia, now Béjaïa in Algeria, and the boy went with him. There he learned the Hindu-Arabic system of numerals, the digits from 0 to 9 that we use.
+
+He traveled around the Mediterranean and met merchants, and studied how they did arithmetic. He saw that the Hindu-Arabic system had great advantages over the Roman numerals then in use in Europe, because its place value made calculation easy. In 1202 he finished a book, Liber Abaci, the Book of Calculation, which taught the system to Europeans, with examples for trade, such as converting weights and currencies.
+
+He also introduced to the West the sequence now called the Fibonacci numbers, 1, 1, 2, 3, 5, 8, 13, and so on, in which each number is the sum of the two before. He used it in a problem about the growth of a population of rabbits. He was a guest of the emperor Frederick II, who liked mathematics. He has been called the most talented Western mathematician of the Middle Ages, and the numbers on every page that we read are partly his gift.
