@@ -199,7 +199,7 @@
     ok(semIndex.byCourse[again.ci].find(x => !semRead(x.id)).id === again.id, 'always the first unread of its course');
     ok(sameCourse.id === L.id, 'the unread one stays first in its course');
     for (const id of semIndex.byId.keys()) sem.read[id] = 1;
-    eq(semPick(ago(-50)), null, 'all read: nothing:'); setMode('study'); await wait(300); ok($q('#st-inner').textContent.includes('Seminary'), 'the tab still draws');
+    eq(semPick(ago(-50)), null, 'all read: nothing:'); setMode('study'); await wait(300); ok($q('#st-inner .st-head'), 'the tab still draws');
     ok(!$q('#st-inner .sm-card'), 'and offers no card');
   });
 
@@ -212,10 +212,8 @@
     await seminaryToday(); const L = semIndex.byId.get(study.days[today()].m);
     const card = $q('#st-inner .sm-card'); ok(card, 'a card'); ok(card.textContent.includes(L.t), 'its title'); ok(card.textContent.includes(semIndex.courses[L.ci].n), 'its course'); ok(card.textContent.includes(stMin(L.m) + ' min'), 'its minutes, as estimated'); ok(card.querySelector('.sm-min').textContent === stMin(L.m) + ' min', 'in the minutes label');
     ok(card.querySelector('[data-sm="open:' + L.id + '"]'), 'a button to read it'); ok(card.querySelector('[data-sm="done:' + L.id + '"]'), 'and one to mark it');
-    const rows = [...document.querySelectorAll('#st-inner .sm-rows .sm-row')]; eq(rows.length, semIndex.courses.filter((c, i) => semIndex.byCourse[i].length).length, 'a row for each course:');
-    ok(rows.every(r => /\d+ of \d+/.test(r.textContent)), 'with its count');
-    const head = $q('#st-inner .sm-rows .mm-count').textContent; eq(head, '0 of ' + semIndex.total, 'the total:');
-    semToggle(L.id); await wait(80); ok($q('#st-inner .sm-card').classList.contains('done'), 'marked: the card says so'); eq($q('#st-inner .sm-rows .mm-count').textContent, '1 of ' + semIndex.total, 'and the total moves:');
+    ok(!$q('#st-inner .sm-rows') && !$q('#st-inner .sm-row'), 'no list of courses on the Study home');
+    semToggle(L.id); await wait(80); ok($q('#st-inner .sm-card').classList.contains('done'), 'marked: the card says so');
   });
 
   t('a course opens to its lessons, each with a check and a title; marking works from the list; Back returns', async () => {
@@ -424,10 +422,9 @@
     reset(); const was = window.fetch, keepIdx = semIndex; await caches.delete(SEM_CACHE); semPurged = null; semIndex = null; semPrefetched = true;
     window.fetch = (u, o) => String(u).includes('/study/sem/') ? Promise.reject(new Error('offline')) : was(u, o);
     try {
-      setMode('study'); await wait(900); eq(semIndex, false, 'the index could not be fetched:'); ok($q('#st-inner').textContent.includes('Needs a connection the first time'), 'it says so');
-      ok(!$q('#st-inner .sm-card'), 'no card from nothing'); ok($q('#st-inner .st-card'), 'the Bible lessons are still there');
+      setMode('study'); await wait(900); eq(semIndex, false, 'the index could not be fetched:'); ok(!$q('#st-inner .sm-card') && !$q('#st-inner').textContent.includes('Seminary'), 'no card from nothing, and no empty Seminary box'); ok($q('#st-inner .st-card'), 'the Bible lessons are still there');
     } finally { window.fetch = was; }
-    setMode('daily'); await wait(100); semPrefetched = false; setMode('study'); await wait(1500); ok(semIndex && semIndex.total > 100, 'back, on the next visit: ' + (semIndex && semIndex.total)); ok($q('#st-inner .sm-rows .sm-row'), 'with its courses (today keeps the plan it was given)');
+    setMode('daily'); await wait(100); semPrefetched = false; setMode('study'); await wait(1500); ok(semIndex && semIndex.total > 100, 'back, on the next visit: ' + (semIndex && semIndex.total)); ok(document.querySelector('#st-inner .st-card'), 'the Study tab draws (today keeps the plan it was given)');
     window.fetch = was;
   });
 
@@ -456,9 +453,9 @@
     { const host = $q('#sm-inner'); host.insertAdjacentHTML('beforeend', semBlocksHtml(['- a sample list item'])); const el = host.querySelector('ul.sm-ul li:last-child'); ok(el, 'found a list item'); const cs = getComputedStyle(el); const r = ratio(rgb(cs.color), bg); ok(r >= 4.5, 'a list item: contrast ' + r.toFixed(2)); }
     semOpen('in-the-beginning-a-world-made-on-purpose'); await wait(500);
     { const el = $q('#sm-inner .sm-ref'); ok(el, 'found a link in the text'); const cs = getComputedStyle(el); const r = ratio(rgb(cs.color), bg); ok(r >= 4.5, 'a link in the text: contrast ' + r.toFixed(2)); }
-    const L = semIndex.byCourse.flat().find(x => x.cf); if (L) { semOpen(L.id); await wait(500); const chip = $q('#sm-inner .sm-chip'); ok(chip, 'a label'); const cs = getComputedStyle(chip); ok(ratio(rgb(cs.color), onto(cs.backgroundColor, bg)) >= 4.5, 'the label contrast'); }
+    { const L = semIndex.byCourse.flat().find(x => x.cf); if (L) { semOpen(L.id); await wait(500); ok(!$q('#sm-inner .sm-chip'), 'no "scholars differ" label on a lesson'); } }
     semClose(); await seminaryToday(); await wait(300);
-    for (const sel of ['.sm-card .sm-track', '.sm-card .sm-title', '.sm-card .sm-min', '.sm-rows .mm-h', '.sm-rows .mm-count', '.sm-rows .sm-row span', '.sm-rows .sm-row em']) {
+    for (const sel of ['.sm-card .sm-track', '.sm-card .sm-title', '.sm-card .sm-min']) {
       const el = $q('#st-inner ' + sel); ok(el, 'found ' + sel); const cs = getComputedStyle(el); const r = ratio(rgb(cs.color), [11, 20, 31]); ok(r >= 4.5, sel + ' contrast ' + r.toFixed(2));
     }
   });

@@ -3884,7 +3884,7 @@ const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
 const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
 
 const STORAGE_KEY = 'stillwater_v4';
-const APP_VERSION = "1.25.60";
+const APP_VERSION = "1.25.61";
 const APP_BUILT = "Nov 25";
 const UPDATE_ORIGIN = 'https://stillwater-space.vercel.app';
 
@@ -6340,14 +6340,7 @@ function studyHomeHtml() {
   if (!N) h += studyLeft(day) ? '<section class="mm-card"><p class="st-p">Loading today’s reading…</p></section>' : '<section class="mm-card"><h3 class="st-ref">Every lesson is read</h3></section>';
   h += semHomeHtml();
   h += '<section class="mm-card"><label class="mm-q" for="st-note">Notes</label><textarea id="st-note" class="ci-input mm-ta" rows="4" maxlength="3000">' + stEsc(rec.n || '') + '</textarea></section>';
-  h += '<section class="mm-card"><h3 class="mm-h">Journeys</h3>';
-  if (studyJourneys === null) h += '<p class="st-p">Loading…</p>';
-  else if (!studyJourneys) h += '<p class="st-p">Needs a connection the first time.</p>';
-  else h += studyJourneys.map(j => {
-    const m = study.topics[j.id] || {}, got = j.i.filter(x => m[x.r] > 0).length;
-    return '<button class="mm-entry st-jrow" data-st="jopen:' + j.id + '"><span>' + stEsc(j.n) + '</span><em>' + got + ' of ' + j.i.length + '</em></button>';
-  }).join('');
-  return h + '</section>';
+  return h;
 }
 function studyJourneyHtml() {
   const j = (studyJourneys || []).find(x => x.id === stState.jid);
@@ -6462,7 +6455,6 @@ const SEM_REV = 62;
 const SEM_CACHE = 'sw-sem-v' + SEM_REV;
 const SEM_ID = /^[a-z0-9-]{3,40}$/;
 const SEM_DAY = /^\d{4}-\d{2}-\d{2}$/;
-const SEM_CONF = ['', 'Christians differ here', 'Scholars differ'];
 let sem = { v: 1, read: {}, days: {} };
 let semIndex = null;             // null = not fetched, undefined = on its way, false = could not be, else { courses, byId, byCourse, total }
 const semBodies = {};            // course id -> { lesson id: { b: blocks, r: key passages, q: question } }, or false when it could not be fetched
@@ -6646,8 +6638,7 @@ function semBlocksHtml(blocks, headCls) {
 
 /* ---- screens ---- */
 function semHomeHtml() {
-  if (semIndex === null || semIndex === undefined) return '<section class="mm-card"><h3 class="mm-h">Seminary</h3><p class="st-p">Loading…</p></section>';
-  if (!semIndex || !semIndex.total) return '<section class="mm-card"><h3 class="mm-h">Seminary</h3><p class="st-p">Needs a connection the first time.</p></section>';
+  if (!semIndex || !semIndex.total) return '';   // not fetched yet, or no connection: nothing is drawn, and the Bible lessons above stand on their own
   let h = '';
   // today's Seminary lesson, when today has one: a day of 15 to 20 minutes is planned with or without one; a day planned by the earlier rule always had one
   const rec = study.days[dayKey()], old = !!rec && !rec.l && !!rec.a && rec.a.some(Boolean);
@@ -6657,18 +6648,11 @@ function semHomeHtml() {
     if (!X) continue;
     const done = semRead(X.id);
     h += '<section class="mm-card sm-card' + (done ? ' done' : '') + '"><div class="st-top"><span class="sm-track">Seminary · ' + stEsc(semIndex.courses[X.ci].n) + '</span><span class="sm-min">' + stMin(X.m) + ' min</span></div>' +
-      '<h3 class="sm-title">' + stEsc(X.t) + '</h3>' + (X.cf ? '<span class="sm-chip">' + SEM_CONF[X.cf] + '</span>' : '') +
+      '<h3 class="sm-title">' + stEsc(X.t) + '</h3>' +
       '<div class="st-actions"><button class="mm-small" data-sm="open:' + X.id + '">Read</button></div>' +
       '<button class="st-check' + (done ? ' on' : '') + '" data-sm="done:' + X.id + '" aria-pressed="' + done + '"><span class="st-box">✓</span>' + (done ? 'Read' : 'Mark as read') + '</button></section>';
   }
-  const got = semIndex.byCourse.reduce((a, l) => a + l.filter(x => semRead(x.id)).length, 0);
-  h += '<section class="mm-card sm-rows"><div class="mm-card-head"><h3 class="mm-h">Seminary</h3><b class="mm-count">' + got + ' of ' + semIndex.total + '</b></div>';
-  semIndex.courses.forEach((c, i) => {
-    if (!c.id || !semIndex.byCourse[i].length) return;
-    const [g, t] = semCount(i);
-    h += '<button class="mm-entry sm-row" data-sm="course:' + c.id + '"><span>' + stEsc(c.n) + '</span><em>' + g + ' of ' + t + '</em></button>';
-  });
-  return h + '</section>';
+  return h;
 }
 function semCourseHtml() {
   const i = semIndex ? semIndex.courses.findIndex(c => c.id === stState.cid) : -1;
@@ -6680,7 +6664,7 @@ function semCourseHtml() {
   for (const L of semIndex.byCourse[i]) {
     const on = semRead(L.id);
     h += '<div class="st-jp' + (on ? ' on' : '') + '"><button class="st-check' + (on ? ' on' : '') + '" data-sm="done:' + L.id + '" aria-pressed="' + on + '" aria-label="Mark ' + stEsc(L.t) + ' as read"><span class="st-box">✓</span></button>' +
-      '<button class="st-jt" data-sm="open:' + L.id + '"><b>' + stEsc(L.t) + '</b><em>' + stMin(L.m) + ' min' + (L.cf ? ' · ' + SEM_CONF[L.cf] : '') + '</em></button></div>';
+      '<button class="st-jt" data-sm="open:' + L.id + '"><b>' + stEsc(L.t) + '</b><em>' + stMin(L.m) + ' min</em></button></div>';
   }
   return h + '</section>';
 }
@@ -6688,7 +6672,7 @@ function semRender(keepScroll) {
   const L = semIndex && semIndex.byId.get(semState.id); if (!semState.open || !L) return;
   const data = semBodies[L.cid], D = data && data[L.id];
   $('#sm-title').textContent = semIndex.courses[L.ci].n;
-  let h = '<h3 class="sm-h">' + stEsc(L.t) + '</h3><div class="sm-meta"><span class="sm-min">' + stMin(L.m) + ' min</span>' + (L.cf ? '<span class="sm-chip">' + SEM_CONF[L.cf] + '</span>' : '') + '</div>';
+  let h = '<h3 class="sm-h">' + stEsc(L.t) + '</h3><div class="sm-meta"><span class="sm-min">' + stMin(L.m) + ' min</span></div>';
   if (data === undefined) h += '<p class="rd-msg">Loading…</p>';
   else if (!D || !Array.isArray(D.b)) h += '<p class="rd-msg">The lesson needs a connection the first time.</p><button class="mm-small" data-sm="retry">Try again</button>';
   else {
@@ -7067,7 +7051,7 @@ setInterval(ltBadge, 60000);
    BUMP LEARN_REV whenever that file changes (it names the cache and rides on the fetch, so a device never keeps an old library).
    --------------------------------------------------------------------------- */
 const LEARN_KEY = 'stillwater_learn_v1';
-const LEARN_REV = 25;
+const LEARN_REV = 26;
 const LEARN_CACHE = 'sw-learn-v' + LEARN_REV;
 const LEARN_GOAL = 300;                       // seconds of active learning that make a day
 const LEARN_IDLE_MS = 75000;                  // no touch for this long and the clock stops

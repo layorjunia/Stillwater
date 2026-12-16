@@ -560,14 +560,14 @@
 
   t('the journeys list shows, a journey opens to its passages, and passages can be ticked off and opened', async () => {
     reset(); setMode('study'); await wait(900);
-    const rows = document.querySelectorAll('.st-jrow'); eq(rows.length, 13, 'journeys:');
-    tap('[data-st="jopen:abraham"]');
+    ok(!document.querySelector('.st-jrow') && !document.querySelector('.sm-rows'), 'the home no longer lists the journeys or the Seminary courses');
+    studyGo('jopen:abraham');
     const passages = document.querySelectorAll('.st-jp'); ok(passages.length >= 10, 'passages: ' + passages.length);
     tap('.st-jp .st-check');
     ok(Object.keys(study.topics.abraham).length === 1 && stored().topics.abraham, 'ticked and saved');
     eq(document.querySelector('.mm-count').textContent, '1 of ' + passages.length, 'progress:');
     captureOpen(); try { tap('.st-jp .st-jt'); eq(rdState.open && rdState.code + ' ' + rdState.ch + ':' + rdState.v1 + '-' + rdState.v2, 'GEN 11:27-32', 'opens the passage in the reader:'); eq(openedUrls.length, 0, 'and nothing outside the app:'); } finally { releaseOpen(); readerClose(); }
-    tap('[data-st="jback"]'); ok(document.querySelector('.st-jrow em').textContent.startsWith('1 of '), 'back on the list, with the count');
+    tap('[data-st="jback"]'); eq(stState.screen, 'home', 'back on the home:'); ok(!document.querySelector('.st-jrow'), 'with no journeys list');
     setMode('daily');
   });
 
@@ -685,7 +685,7 @@
     await planned(); tap('[data-st="done:0"]'); document.querySelector('#st-note').value = 'a note'; await wait(100);
     const fails = []; let total = 0;
     const run = (label) => { const r = audit(document.querySelector('#study-view'), BASE); total += r.checked; r.bad.forEach(b => fails.push(label + ': ' + b)); };
-    run('home'); tap('[data-st="jopen:abraham"]'); run('journey');
+    run('home'); studyGo('jopen:abraham'); run('journey');
     ok(total > 60, 'enough text checked: ' + total);
     eq(fails.join(' | '), '', `text under 4.5:1 (${total} checked):`);
     setMode('daily');

@@ -233,7 +233,7 @@
   // ============ a passage from a journey ============
   t('a journey passage shows only its verses, with the whole chapter one tap away', async () => {
     await enterStudy();
-    tap('[data-st="jopen:abraham"]'); await wait(500);
+    studyGo('jopen:abraham'); await wait(500);
     const j = studyJourneys.find(x => x.id === 'abraham'), ix = j.i.findIndex(x => x.r === 'GEN 12:1-5');
     ok(ix >= 0, 'the journey has Genesis 12:1-5');
     tap('[data-st="jread:abraham:' + ix + '"]'); await wait(900);
@@ -260,7 +260,7 @@
   });
 
   t('marking a journey passage read from the reader ticks it in the journey, and the Study streak is untouched', async () => {
-    await enterStudy(); tap('[data-st="jopen:abraham"]'); await wait(500);
+    await enterStudy(); studyGo('jopen:abraham'); await wait(500);
     const j = studyJourneys.find(x => x.id === 'abraham'), x = j.i[0];
     tap('[data-st="jread:abraham:0"]'); await wait(800);
     ok(!$q('#rd-mark').hidden, 'the reader offers it');
