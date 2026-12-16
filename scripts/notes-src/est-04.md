@@ -1,17 +1,26 @@
 @book EST
 
 # 4:1-17
-## Mordecai's grief
-"When Mordecai learned of all that had happened, he tore his clothes, put on sackcloth and ashes, and went out into the middle of the city, wailing loudly and bitterly." Sackcloth is a rough cloth worn as a sign of grief. "But he went only as far as the king's gate, because the law prohibited anyone wearing sackcloth from entering that gate." The same grief spread everywhere the edict had gone. "In every province to which the king's command and edict came, there was great mourning among the Jews. They fasted, wept, and lamented, and many lay in sackcloth and ashes."
+## Mordecai in the street
+"When Mordecai learned of all that had happened, he tore his clothes, put on sackcloth and ashes, and went out into the middle of the city, wailing loudly and bitterly." Tearing clothes and wearing sackcloth is how Jacob mourned Joseph (Genesis 37:34), how David ordered mourning for Abner (2 Samuel 3:31), and how Hezekiah went into the house of the LORD when he heard the Assyrian threat (2 Kings 19:1). "But he went only as far as the king's gate, because the law prohibited anyone wearing sackcloth from entering that gate." Mordecai is at the same gate where he sat in 2:19 and refused to bow in 3:2.
 
-## Esther sends Hathach
-When Esther's maids and eunuchs told her, "the queen was overcome with distress." She sent clothes to Mordecai so that he could change out of his sackcloth, "but he would not accept them." Then she sent Hathach, one of the eunuchs who served her, "to learn what was troubling him and why." Mordecai told him everything, "including the exact amount of money that Haman had promised to pay into the royal treasury in order to destroy the Jews." He also gave a copy of the written decree and asked Hathach to show it to Esther, "urging her to approach the king, implore his favor, and plead before him for her people."
+## Mourning in every province
+"In every province to which the king's command and edict came, there was great mourning among the Jews. They fasted, wept, and lamented, and many lay in sackcloth and ashes." The edict of 3:13 had gone to all the provinces, and so does the mourning. The text says "fasted" and does not say that they prayed.
 
-## Esther's difficulty
-Esther sent back an answer that explained the danger. "All the royal officials and the people of the king's provinces know that one law applies to every man or woman who approaches the king in the inner court without being summoned." The penalty was death. "Only if the king extends the gold scepter may that person live." Then she added a personal reason. "I have not been summoned to appear before the king for the past thirty days." It may mean that she could not count on the king's favor.
+## Esther hears
+"When Esther's maidens and eunuchs came and told her about Mordecai, the queen was overcome with distress." She "sent clothes for Mordecai to wear instead of his sackcloth, but he would not accept them." Then she sent Hathach, one of the king's eunuchs appointed to her, "to learn what was troubling him and why."
 
-## Mordecai's answer
-Mordecai replied with a warning and a question. "Do not imagine that because you are in the king's palace you alone will escape the fate of all the Jews." The edict did not exempt a queen who had hidden her people. He then said, "If you remain silent at this time, relief and deliverance for the Jews will arise from another place, but you and your father's house will perish." He does not say where the help would come from, and he does not name God. He says only that deliverance would come, with or without Esther. Then he asked the question that the story hangs on. "Who knows if perhaps you have come to the kingdom for such a time as this?" It is a question and not a statement, and he leaves the answer to her.
+## Everything Mordecai knew
+Mordecai met Hathach in the city square in front of the king's gate. He "told him all that had happened to him, including the exact amount of money that Haman had promised to pay into the royal treasury in order to destroy the Jews." The text does not say how Mordecai knew the sum. He also gave Hathach "a copy of the written decree issued in Susa for the destruction of the Jews, to show and explain to Esther, urging her to approach the king, implore his favor, and plead before him for her people."
+
+## Esther's answer
+Esther answered through Hathach: "All the royal officials and the people of the king's provinces know that one law applies to every man or woman who approaches the king in the inner court without being summoned" and the penalty is death. "Only if the king extends the gold scepter may that person live. But I have not been summoned to appear before the king for the past thirty days." The scepter is extended in 5:2.
+
+## Mordecai's reply
+"Do not imagine that because you are in the king's palace you alone will escape the fate of all the Jews. For if you remain silent at this time, relief and deliverance for the Jews will arise from another place, but you and your father's house will perish." The text does not say what the other place is, and the book never names God. Then comes the question: "And who knows if perhaps you have come to the kingdom for such a time as this?" Until now Esther had done what Mordecai told her (2:10, 2:20).
+
+## The fast
+"Go and assemble all the Jews who can be found in Susa, and fast for me. Do not eat or drink for three days, night or day, and I and my maidens will fast as you do." Fasts before a danger appear elsewhere in Scripture, as in 2 Chronicles 20:3-4, Ezra 8:21-23 and Joel 2:12-15. In Esther's request the text says fast, and does not mention prayer. Chapter 5 begins "On the third day," and the text does not say whether the three days were complete.
 
 ## "If I perish, I perish"
-Esther's answer was a decision. "Go and assemble all the Jews who can be found in Susa, and fast for me. Do not eat or drink for three days, night or day, and I and my maidens will fast as you do." The text speaks of fasting, though it does not say that they prayed. She also named what she would do. "After that, I will go to the king, even though it is against the law." She knew the cost. "And if I perish, I perish!" The chapter closes in a single sentence. "So Mordecai went and did all that Esther had instructed him." The man who had been giving her orders now took hers.
+"After that, I will go to the king, even though it is against the law. And if I perish, I perish!" She states that it is against the law and that she may die. "So Mordecai went and did all that Esther had instructed him." In 2:20 Esther obeyed Mordecai, and here Mordecai does what Esther instructs.
