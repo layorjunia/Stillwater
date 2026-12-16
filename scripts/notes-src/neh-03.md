@@ -10,7 +10,7 @@ This chapter names who built each stretch of the wall. The list circles the wall
 ## Jericho, the Fish Gate, Tekoa
 "The men of Jericho built next to Eliashib." The Fish Gate "was rebuilt by the sons of Hassenaah. They laid its beams and installed its doors, bolts, and bars." Meremoth son of Uriah, the son of Hakkoz, made repairs, and his name returns in 3:21. Hakkoz is one of the priestly families of Ezra 2:61, and a priest named Meremoth son of Uriah weighed the temple treasure in Ezra 8:33. Next came Meshullam son of Berechiah and Zadok son of Baana. "The Tekoites made repairs, but their nobles did not put their shoulders to the work under their supervisors." The text does not say why. The Tekoites themselves take a second section in 3:27.
 
-## The Jeshanah Gate and the governor's region
+## The Jeshanah Gate and the governor
 "The Jeshanah Gate was repaired by Joiada son of Paseah and Meshullam son of Besodeiah." Melatiah the Gibeonite, Jadon the Meronothite, and the men of Gibeon and Mizpah worked next, "who were under the authority of the governor of the region west of the Euphrates." That governor is the Persian official over the region west of the Euphrates (Ezra 5:3; 6:6).
 
 ## Goldsmiths and perfumers
