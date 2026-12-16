@@ -3884,7 +3884,7 @@ const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
 const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
 
 const STORAGE_KEY = 'stillwater_v4';
-const APP_VERSION = "1.25.57";
+const APP_VERSION = "1.25.58";
 const APP_BUILT = "Nov 25";
 const UPDATE_ORIGIN = 'https://stillwater-space.vercel.app';
 
@@ -6152,7 +6152,7 @@ function readerParseRef(ref) {
   const m = /^\s*(.+?)\s+(\d+)(?::(\d+)(?:\s*[-–]\s*(\d+))?)?\s*$/.exec(ref || '');
   if (!m) return null;
   const nm = m[1].toLowerCase();
-  const b = STUDY_BOOKS.find(x => x[0].toLowerCase() === nm || x[1].toLowerCase() === nm) || (nm === 'psalm' ? STUDY_BOOKS.find(x => x[0] === 'PSA') : null);
+  const b = STUDY_BOOKS.find(x => x[0].toLowerCase() === nm || x[1].toLowerCase() === nm) || (nm === 'psalm' ? STUDY_BOOKS.find(x => x[0] === 'PSA') : nm === 'song of songs' ? STUDY_BOOKS.find(x => x[0] === 'SNG') : null);
   const ch = Number(m[2]);
   if (!b || ch < 1 || ch > b[2]) return null;
   const v1 = m[3] ? Number(m[3]) : 0, v2 = m[4] ? Number(m[4]) : v1;
@@ -6458,7 +6458,7 @@ studyLoad();
    The files under study/sem/ are kept on the device (Cache API); SEM_REV goes up whenever they change, and names the cache.
    --------------------------------------------------------------------------- */
 const SEM_KEY = 'stillwater_seminary_v1';
-const SEM_REV = 59;
+const SEM_REV = 60;
 const SEM_CACHE = 'sw-sem-v' + SEM_REV;
 const SEM_ID = /^[a-z0-9-]{3,40}$/;
 const SEM_DAY = /^\d{4}-\d{2}-\d{2}$/;
