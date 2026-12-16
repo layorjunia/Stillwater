@@ -1,67 +1,54 @@
 @book GEN
+@clean
 
 # 41:1-16
+## Pharaoh's dreams
+After two full years Pharaoh dreams. Seven sleek, fat cows come up out of the Nile and graze among the reeds, and seven ugly, thin cows come up after them and eat them. He dreams again, and seven plump heads of grain are swallowed by seven thin heads scorched by the east wind. Cows were symbols of fertility in Egypt, and the Nile and its grain were the source of Egypt's life. Pharaoh sends for the magicians and wise men, who are the court's own experts, and none of them can interpret the dreams.
+
 ## The cupbearer remembers
-
-"After two full years had passed," Pharaoh has two dreams. Seven fat cows come up from the Nile and are eaten by seven thin ones, and seven full heads of grain are swallowed by seven thin ones. Pharaoh wakes, "his spirit was troubled," and he summons "all the magicians and wise men of Egypt," and "no one could interpret them for him." These are the court's own experts, and none of them can interpret the dreams.
-
-The cupbearer speaks: "Today I recall my failures." He may mean his old offense against Pharaoh or his failure to remember Joseph, and the text does not say. He does not use Joseph's name. He describes him with three labels: "a young Hebrew," "a servant of the captain of the guard." That is how the man who asked to be remembered is finally remembered, and the cupbearer's account of the earlier dreams ends with the plain fact that they were fulfilled exactly.
+The cupbearer finally speaks, and he begins with a confession. The text says he remembers his offenses today, which may mean his old offense against Pharaoh or his failure to remember Joseph, and it does not say which. He does not use Joseph's name but calls him a young Hebrew, a servant of the captain of the guard. His account of the earlier dreams ends with the plain fact that they were fulfilled exactly. That is how the man who asked to be remembered is finally remembered.
 
 ## Out of the dungeon
-
-Joseph "was quickly brought out of the dungeon. After he had shaved and changed his clothes, he went in before Pharaoh." Egyptians were normally clean-shaven, unlike most men of the ancient Near East, so Joseph is making himself presentable by Egyptian standards before he appears before the king.
+Pharaoh's servants bring Joseph quickly out of the pit, which is again the word for the pit his brothers threw him in. He shaves and changes his clothes before he appears before the king. Egyptians were normally clean-shaven, unlike most men of the ancient Near East, so Joseph is making himself presentable by Egyptian standards.
 
 ## Not me
-
-Pharaoh says, "I have heard it said of you that when you hear a dream you can interpret it." Joseph's reply is short: "I myself cannot do it," he says, "but God will give Pharaoh a sound answer." In chapter 37 Joseph told his dreams and credited no one. Here he refuses credit in front of the one man who could give him freedom.
+Pharaoh says he has heard that Joseph can interpret a dream, and Joseph answers that it is not in him, but God will give Pharaoh a favorable answer. In chapter 37 Joseph told his dreams and credited no one. Here he refuses credit in front of the one man who could give him freedom.
 
 # 41:17-32
 ## What Pharaoh adds
-
-When Pharaoh retells the dreams, the order is the same, but he adds two details. The first is how bad the thin cows were: "I have never seen such ugly cows in all the land of Egypt!" The second is that eating did not change them: "no one could tell that they had done so; their appearance was as ugly as it had been before." The second detail fits Joseph's reading: the plenty will leave no trace in the famine.
+When Pharaoh retells the dreams, the order is the same, but he adds two details. The thin cows were uglier than any he had seen in Egypt, and after they ate the fat ones nobody could tell they had eaten, since they were as ugly as before. The second detail fits Joseph's reading, that the plenty will leave no trace in the famine.
 
 ## One dream, twice
+Joseph gives the key in one line. The two dreams are one, and God has shown Pharaoh what He is about to do. The cows and the heads of grain each stand for seven years, seven years of great abundance and then seven of famine. The east wind that scorched the grain was the hot wind off the desert, and the famine will be so heavy that the plenty will be forgotten in Egypt.
 
-Joseph begins with the claim that matters most: "The dreams of Pharaoh are one and the same. God has revealed to Pharaoh what He is about to do." He gives the key in one line: the cows and the heads of grain are each seven years, "seven years of great abundance" and "seven years of famine." He reads the doubling as a sign of certainty: "because the dream was given to Pharaoh in two versions, the matter has been decreed by God, and He will carry it out shortly."
-
-## Forgotten
-
-Joseph describes the famine in terms of memory: "Then all the abundance in the land of Egypt will be forgotten." And again: "The abundance in the land will not be remembered, since the famine that follows it will be so severe." The cupbearer forgot Joseph (40:23), and Joseph's own son Manasseh will be named for forgetting (41:51).
+## Why twice
+Joseph says the dream was doubled because the matter is fixed by God and God will bring it about soon. The cupbearer forgot Joseph (40:23), and Joseph's own son Manasseh will be named for forgetting (41:51).
 
 ## An old Egyptian story
-
-Egypt's food supply depended on the Nile's yearly flood, and food crises followed years of low floods. A text carved on Sehel Island near Aswan, called the Famine Stela, tells of a seven-year famine under King Djoser, who dreams that the god Khnum, master of the flood, will let the Nile rise. The stela was inscribed in the Ptolemaic period, between 332 and 31 BC, long after any date proposed for Joseph. Early readers compared it with Genesis 41. It shows that a seven-year famine tied to the Nile and a king's dream were a story Egyptians told, at least by that period.
+Egypt's food supply depended on the Nile's yearly flood, and food crises followed years of low floods. A text carved on Sehel Island near Aswan, called the Famine Stela, tells of a seven-year famine under King Djoser, who dreams that the god Khnum, master of the flood, will let the Nile rise. The stela was inscribed in the Ptolemaic period, between 332 and 31 BC, long after any date proposed for Joseph. It shows that a seven-year famine tied to the Nile and a king's dream were a story Egyptians told, at least by that period.
 
 # 41:33-45
 ## The plan nobody asked for
-
-Pharaoh asked for an interpretation, and Joseph gives a policy. "Pharaoh should look for a discerning and wise man and set him over the land of Egypt." Commissioners are to take "a fifth of the harvest" during the seven good years and store the grain "in the cities," so that "the country will not perish in the famine." Joseph does not suggest himself. Pharaoh draws the conclusion: "Can we find anyone like this man, in whom the Spirit of God abides?"
+Pharaoh asked for an interpretation, and Joseph gives a policy. Pharaoh should find a discerning and wise man and put him over Egypt, appoint overseers, take a fifth of the produce during the seven good years, and store the grain in the cities under Pharaoh's authority, so that Egypt has food for the famine. Joseph does not suggest himself.
 
 ## Made vizier
-
-The appointment is complete in four moves. Pharaoh puts Joseph "in charge of my house," above "all the land of Egypt," so that "only with regard to the throne" is Pharaoh greater. He gives him "the signet ring" from his own finger, "garments of fine linen" and "a gold chain around his neck." He has him ride in "his second chariot," with men calling before him, and he declares that "without your permission, no one in all the land of Egypt shall lift his hand or foot." A signet ring was a seal, and wearing Pharaoh's meant the power to act in his name. Judah's seal in chapter 38 stood for one man's identity, and this one stands for Pharaoh's authority.
+Pharaoh asks whether anyone could be found like Joseph, a man in whom is the Spirit of God, and makes him second only to the throne. The appointment is complete in four moves. Pharaoh gives him his signet ring, garments of fine linen, a gold chain, and a chariot, with a herald crying out ahead of him. A signet ring was a seal, and wearing Pharaoh's meant the power to act in his name. Judah's seal in chapter 38 stood for one man's identity, and this one stands for Pharaoh's authority.
 
 ## A new name and a wife
+Pharaoh gives Joseph an Egyptian name, Zaphenath-paneah, usually explained as meaning something like God speaks and he lives, and gives him Asenath as a wife. She is the daughter of Potiphera, priest of On. On is Heliopolis, the center of the worship of the sun god Ra, and her name is usually read as belonging to the goddess Neith. The priesthood at On was one of the most prominent in Egypt, so Joseph marries into a leading family.
 
-"Pharaoh gave Joseph the name Zaphenath-paneah." Its meaning is disputed, and a commonly proposed reading is God speaks and he lives. His wife is Asenath, "daughter of Potiphera, priest of On." On is Heliopolis, the center of the worship of the sun god Ra, and her name is usually read as belonging to the goddess Neith. The priesthood at On was one of the most prominent in Egypt, so Joseph marries into a leading family.
-
-## When did this happen?
-
-Scholars disagree on when a man like Joseph could have held this office. Some place him in the Hyksos period, when kings of Asiatic origin ruled part of Egypt. Others, such as Charles Aling, place him in the Middle Kingdom, around 1991 to 1783 BC. Nothing outside the Bible names him, so the question stays open.
+## When did this happen
+The Bible gives no Pharaoh's name for this story, and nothing outside the Bible names Joseph. What the text gives is the setting, an Egyptian court with a vizier, a signet ring, stored grain and Asiatic servants (39:1), and the setting fits what Egypt's records show of the Middle Kingdom and the years that followed.
 
 # 41:46-57
 ## Thirty years old
-
-"Now Joseph was thirty years old when he entered the service of Pharaoh king of Egypt." He was seventeen when his brothers sold him (37:2), so thirteen years have passed. He leaves Pharaoh's presence and travels "throughout the land of Egypt."
+Joseph is thirty when he enters Pharaoh's service. He was seventeen when his brothers sold him (37:2), so thirteen years have passed. He goes out through all the land of Egypt.
 
 ## Grain beyond counting
-
-During the seven good years Joseph "collected all the excess food in the land of Egypt and stored it in the cities," keeping the grain of each city's own fields in that city. He "stored up grain in such abundance, like the sand of the sea, that he stopped keeping track of it; for it was beyond measure." It is the plan he proposed in 41:34, a fifth of the harvest set aside.
+During the seven good years the land produces abundantly, and Joseph gathers the food of those years into the cities, with the grain from the fields around each city stored in it. It is the plan he proposed in 41:34, a fifth of the harvest set aside. The grain is like the sand of the sea until he stops counting, because it is beyond measure.
 
 ## Two names
-
-Two sons are born before the famine. "Joseph named the firstborn Manasseh, saying, 'God has made me forget all my hardship and all my father's household.'" The name is built on the Hebrew word for forget. The second, Ephraim, is named for being fruitful: "God has made me fruitful in the land of my affliction." The first name says something he cannot fully mean. He did not forget his father's household. When his brothers arrive, "Joseph remembered his dreams about them" (42:9). The second name is a statement of fact about where he stands. His family's future is now being built in Egypt.
+Two sons are born to Joseph before the famine. The first is Manasseh, which sounds like making to forget, because God has made him forget his hardship and all his father's house. The name says something he cannot fully mean, since he did not forget his father's household. The second is Ephraim, which sounds like fruitful, because God has made him fruitful in the land of his affliction. The second name is a statement of fact about where he stands. His family's future is now being built in Egypt.
 
 ## The famine
-
-"The seven years of famine began, just as Joseph had said." Egypt has food, and "every nation came to Joseph in Egypt to buy grain." Pharaoh sends the people to him with an order that reads almost like a title: "Go to Joseph and do whatever he tells you." Joseph "opened up all the storehouses and sold grain to the Egyptians." The grain is sold, not given, and chapter 47 shows what the sales cost the Egyptians.
+The famine comes as Joseph said, over all the earth, and Egypt alone has bread. When the people cry to Pharaoh for bread, he tells them to go to Joseph and do what he says. Joseph opens the storehouses and sells grain to the Egyptians, and people from every country come to Egypt to buy. The grain is sold and not given, and chapter 47 shows what the sales cost the Egyptians.

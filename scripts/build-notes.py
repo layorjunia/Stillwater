@@ -14,7 +14,10 @@ Sources: scripts/notes-src/*.md, written by hand.
 A note is study notes, not a retelling: the text's own language, manuscript differences, background with its source, how it has been read and by
 whom, and the arguments on each side. Check every outside claim against a source before writing it.
 
-Checks, each fatal: the passage is one the plan really has; 110 to 1100 words; American spelling; BC and AD; no em or en dashes; no markup;
+A note marked with a line `@clean` under its @book is also held to the rule that it never quotes or retells the passage (a quotation may
+not carry more than a quarter of a paragraph), never names what scholars or churches disagree about, and never opens a section on a bare pronoun.
+
+Checks, each fatal: the passage is one the plan really has; 30 to 1100 words; American spelling; BC and AD; no em or en dashes; no markup;
 every Bible reference is a real verse. Quotations of four words or more that are not word for word in the Bible text are listed.
 A passage whose note shipped may not disappear (unless run with --allow-drop). Output: study/sem/notes/<BOOK>.json
 {"chapter:first": [blocks]} and study/sem/notes/index.json {book: {"chapter:first": minutes}}. These are fetched like the Seminary lessons,
@@ -43,7 +46,7 @@ def plan(code, ch):
 
 
 def parse(path):
-    code, notes, cur = None, [], None
+    code, notes, cur, clean = None, [], None, False
     with open(path, encoding='utf-8') as f:
         lines = f.read().split('\n')
     for n, raw in enumerate(lines, 1):
@@ -52,10 +55,12 @@ def parse(path):
             m = re.fullmatch(r'# (\d+):(\d+)-(\d+)', line)
             if not m:
                 raise SystemExit('%s:%d a passage title is "# chapter:first-last", got %r' % (path, n, line))
-            cur = {'ch': int(m.group(1)), 'v1': int(m.group(2)), 'v2': int(m.group(3)), 'body': [], 'line': n, 'file': os.path.basename(path)}
+            cur = {'ch': int(m.group(1)), 'v1': int(m.group(2)), 'v2': int(m.group(3)), 'body': [], 'line': n, 'clean': clean, 'file': os.path.basename(path)}
             notes.append(cur)
         elif line.startswith('@book') and cur is None:
             code = line.split()[1]
+        elif line.startswith('@clean') and cur is None:
+            clean = True
         elif cur is not None:
             cur['body'].append(line)
         elif line.strip():
@@ -91,13 +96,23 @@ def lint(code, N):
     if (N['v1'], N['v2']) not in plan(code, N['ch']):
         bad.append('not a passage of the plan: %s %d has %s' % (code, N['ch'], ', '.join('%d-%d' % p for p in plan(code, N['ch'])) or 'nothing'))
     words = sum(len(b.split()) for b in N['blocks'] if not b.startswith('## '))
-    if not 110 <= words <= 1100:
-        bad.append('%d words (110 to 1100)' % words)
+    if not 30 <= words <= 1100:   # no padding floor: a short note that says something beats a long one that quotes the verses back
+        bad.append('%d words (30 to 1100)' % words)
     for b in N['blocks']:
         if not b.startswith(('## ', '- ')) and not b.rstrip().endswith(('.', '?', '!', '"', ':')):
             bad.append('paragraph does not end a sentence: ...%s' % b[-30:])
         if b.startswith('## ') and not 2 <= len(b) - 3 <= 40:
             bad.append('heading length: %s' % b)
+    if N['clean']:
+        for b in N['blocks']:
+            if b.startswith('## '): continue
+            w = len(b.split()); q = sum(len(x.split()) for x in re.findall(r'"([^"]*)"', b))
+            if q > max(6, 0.25 * w):
+                bad.append('quotes the verses back (%d of %d words in quotation marks): %s...' % (q, w, b[:50]))
+            if re.search(r'\b(scholars?|commentators?|interpreters?|critics|Christians (?:differ|disagree))\b', b, re.I):
+                bad.append('names what scholars or churches disagree about: %s...' % b[:50])
+            if re.match(r'(?:He|She|They|It|This|That|These|Those|His|Her|Their|Its)\b', b) and N['blocks'].index(b) > 0 and N['blocks'][N['blocks'].index(b) - 1].startswith('## '):
+                bad.append('a section opens with a pronoun that has nothing before it: %s...' % b[:50])
     text = ' '.join(N['blocks'])
     if re.search(r'\b(?:BCE|CE|B\.C\.E\.|C\.E\.)\b', text): bad.append('BCE/CE: write BC and AD')
     m = sem.BRITISH.search(re.sub(r'\bTyre\b', '', re.sub(r'burnt offerings?', '', text, flags=re.I)))
