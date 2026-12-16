@@ -1,0 +1,87 @@
+@series self
+@src Social and personality psychology research
+@conf solid
+
+# Seizing and freezing
+@src Kruglanski & Webster, Psychological Review (1996)
+@conf mixed
+
+In 1996 Arie Kruglanski and Donna Webster described a motive they called the need for cognitive closure: the wish for a definite answer on some question, any answer, as against living with ambiguity. They argued that it works both as a stable trait and as a state that situations can raise. Someone who is always impatient with open questions has a high trait level, and almost anyone can be pushed up by pressure to decide fast.
+
+Their theory says the need shows up as two tendencies. Urgency is the push to reach closure as soon as possible, which they called seizing. Permanence is the push to keep closure for as long as possible, which they called freezing. Together they predict a pattern: a person with a high need grabs the first workable answer, and then stops taking in information that might overturn it. The authors reported evidence of effects on impression formation, stereotyping, attribution, persuasion, group decision making, and the language people use about other groups.
+
+For anyone watching their own thinking, the useful point is that wanting an answer feels exactly like having reasoned to one. When a deadline or some other cost of waiting makes uncertainty harder to bear, the relief of settling can be mistaken for confidence. A good question to ask is whether you are after the right answer or after the end of not knowing.
+
+One small habit follows from the theory. Before you decide, write down the one piece of evidence that would change your mind, and check for it. If you cannot name any, you may already be frozen. Researchers still argue about how the need-for-closure scale should be scored, since some versions treat it as one dimension and others as two, decisiveness and a need for structure.
+
+# The thought before the feeling
+@src Beck, cognitive therapy (1963, 1976); thought records in CBT
+@conf mixed
+
+In the early 1960s the psychiatrist Aaron Beck noticed that his depressed patients reported brief, almost unnoticed thoughts that came between an event and the feeling that followed it. A friend does not return a call, a thought like "she doesn't care about me" arrives in a flash, and all the person registers is the sinking feeling. Beck called these automatic thoughts: immediate, unplanned interpretations of what an event means. The idea he built on them is that the feeling follows the interpretation, so changing the interpretation can change the feeling.
+
+In 1963 he described patterns of illogical thinking in people with emotional disorders, beginning with a short list. Arbitrary inference is drawing a conclusion with no evidence for it. Selective abstraction is fixing on one detail while ignoring the rest. Overgeneralization is treating one event as a rule, and magnification is blowing a problem up. Popular books later stretched the list into a dozen or so named "distortions," and the lists differ from one source to the next, so the exact labels matter less than the habit of spotting the pattern.
+
+The working tool is the thought record. You write down the situation, the feeling and how strong it is, and the automatic thought. Then you ask what the evidence is for the thought, what the evidence is against it, what else the event could mean, and what would follow if it were true. Last, you write a more balanced version and rate the feeling again.
+
+Cognitive therapy has been tested in many trials. How much of the benefit comes from this restructuring step itself, as opposed to other parts of the treatment, is still being studied. As a plain self-help move it costs little: treat the thought as a thought, not as a fact, and check it against evidence before you act on it.
+
+# Climbing the ladder of inference
+@src Argyris; Senge et al., The Fifth Discipline Fieldbook (1994)
+@conf mixed
+
+The ladder of inference is a picture of how a mind gets from what happened to what it does about it. The organizational psychologist Chris Argyris is credited with the idea, and it reached a wide audience through The Fifth Discipline Fieldbook (1994) by Peter Senge and colleagues. Sources give different dates for its first appearance, so treat any single date with care.
+
+The rungs run like this. At the bottom is the pool of observable data, everything a camera would have recorded. You select some of it. You add meaning to what you selected, make assumptions on top of that meaning, draw conclusions, form beliefs about the people and the situation, and then act. The climb takes a second or less, and the trap is that the top rung feels like plain fact instead of a stack of choices.
+
+Here is how it can go. A colleague sits silent while you present. You noticed the silence (selected data), took it as disapproval (meaning), assumed she thinks the plan is weak, concluded she will block it, came to believe she is against you, and began lining up allies behind her back. Everything above the first rung could be wrong. She may have been thinking about her own deadline.
+
+Argyris used the ladder as a tool for what he called double-loop learning: learning that changes the assumptions behind an action and not only the action. The usual practice is to walk down the ladder. Ask what the data actually was, what meaning you added, and what you assumed, and then ask the other person how they see the same data. The ladder is a teaching device from consulting practice and not a result from controlled experiments, so it works best as a checklist for slowing down.
+
+# Immunity to change
+@src Kegan & Lahey, Harvard Business Review (2001); Immunity to Change (2009)
+@conf mixed
+
+Many people know exactly what they want to change and still do not change it. Robert Kegan and Lisa Lahey argued, in a 2001 Harvard Business Review article and their 2009 book Immunity to Change, that this is not simply a shortage of willpower. Their explanation is that the person is also committed, out of sight, to something the change would threaten, so part of them works against the goal all the time. They called this an immune system for change.
+
+Their method is a four-column map. Column one is the goal, such as "I want to speak up in meetings." Column two lists what you do or avoid doing that works against it, such as staying quiet and letting others decide. Column three names the hidden competing commitment, which is usually a commitment to avoid something feared, such as looking foolish. Column four states the big assumption underneath, such as "if I say something wrong, people will lose respect for me and it will stick." They call it big because the person treats it as settled truth rather than as an assumption.
+
+The next step is to test the assumption with small, safe experiments. You speak up once in a low-stakes meeting and note what actually happens, instead of trying to overpower the fear. The logic is that an assumption that gets checked can be revised, while one that is only resisted keeps steering behavior from the background.
+
+This is a practitioner method. Its support comes mostly from case studies and reports from leaders who used it, and controlled studies comparing it with other approaches are not part of the record. As a set of questions for why a sincere goal keeps stalling, it is a useful one. The competing commitment is often a perfectly sensible attempt to stay safe.
+
+# Actual, ideal and ought selves
+@src Higgins, Psychological Review (1987); Strauman & Higgins, JPSP (1987)
+@conf mixed
+
+In 1987 E. Tory Higgins proposed that you carry several pictures of yourself. The actual self is the set of traits you believe you have. The ideal self is the set you, or someone important to you, would like you to have: your hopes and wishes. The ought self is the set you believe you should have: your duties and obligations. Each can be held from your own standpoint or from the standpoint of a significant other, such as a parent. Self-discrepancy theory says a gap between the actual self and one of these guides produces a particular kind of discomfort.
+
+The central prediction is a split. A gap between actual and ideal, the sense of not having become what you hoped, should bring dejection: sadness, disappointment and low energy. A gap between actual and ought, the sense of failing a duty or letting someone down, should bring agitation: nervousness, anxiety and fear of punishment. In 1987 Strauman and Higgins tested this by activating the mismatches. People with ideal discrepancies became more dejected, with sadness and lower arousal, while people with ought discrepancies became more agitated, with nervousness and higher arousal.
+
+Later work has not kept the split clean. A meta-analysis that tested the specificity claim found that actual-ideal discrepancy had stronger effects than actual-ought discrepancy for both depression and anxiety, so the idea that each gap maps onto its own emotion was not supported. What does survive is the broader point that the distance between how you see yourself and a standard you hold goes along with distress.
+
+You can use that without the full theory. When you feel low and cannot say why, ask which comparison you are making. Is it a hope or a duty, and whose voice holds the standard, yours or someone else's? Naming a standard and its owner is often the first step to deciding whether to keep it.
+
+# Gain-seeking and loss-guarding
+@src Higgins, American Psychologist (1997); Crowe & Higgins (1997)
+@conf mixed
+
+Regulatory focus theory, from E. Tory Higgins, says people pursue goals through two motivational systems. In a promotion focus you are oriented toward hopes, accomplishments and gains, so success means advancing and failure means a missed chance. In a prevention focus you are oriented toward safety, duties and responsibilities, so success means keeping things secure and failure means a loss. One goal can be held either way. Doing well in a class can be a chance to earn top grades or a duty not to fail.
+
+Each focus goes with a style of pursuit. A promotion focus fits eagerness: moving toward what you want and making sure not to miss opportunities. A prevention focus fits vigilance: being careful and making sure to avoid mistakes. Higgins's later idea of regulatory fit holds that people feel right about what they are doing, and value it more, when the means match the focus. Crowe and Higgins (1997) is the paper usually cited for the link between promotion and eager means and between prevention and vigilant means.
+
+Focus is partly a lasting tendency of the person and partly set by the situation, so the same person can shift. That makes the theory a handy question to ask about a plan you are struggling with. Are you treating it as something to gain or something to protect? If you are chasing an upside, a plan that lists what you will go after may suit you. If you are guarding against a loss, a checklist of what to avoid may feel more natural.
+
+This is a broad theory with a large literature, and the effects vary across tasks and measures. It is best taken as a vocabulary for asking what kind of goal you are holding, not as a personality test that sorts people into two types.
+
+# Riding out an urge
+@src Bowen & Marlatt, Psychology of Addictive Behaviors (2009); later studies
+@conf mixed
+
+Urge surfing is a technique from Alan Marlatt's work on relapse prevention. The idea is to treat a craving as a wave that rises, peaks and falls, and to watch it with attention instead of fighting it or giving in. You notice where in the body the urge is felt, describe the sensations, stay with each change in them, and breathe, until the wave passes.
+
+In 2009 Sarah Bowen and Marlatt tested a brief version with college student smokers who had been deprived of nicotine. Participants were randomly assigned to receive brief mindfulness instructions based on urge surfing or to a no-instruction control group. The groups did not differ significantly in their reported urges, but the mindfulness group smoked significantly fewer cigarettes over the following seven days. The authors concluded that the drop was not explained by lower urges or by changes in negative mood, and they called the findings preliminary.
+
+Later studies point the same direction on behavior and not clearly on feeling. A later experiment found that a mindfulness audio clip helped smokers surf their urge when they were exposed to cigarette cues, and they smoked less over the next seven days. A 2023 study found that urges were not lower afterward in the mindfulness group than in controls. Together these suggest that the technique may change what a person does with an urge without making the urge smaller.
+
+That is the practical point. The aim is not to make the craving vanish but to stay present while it is there, so that it becomes something you observe and not something you obey. If you are trying to break a habit, you can test it on yourself: when the pull comes, set a few minutes aside, pay attention to the sensation as it changes, and notice whether you still act on it afterward.
