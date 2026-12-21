@@ -17,6 +17,10 @@ whom, and the arguments on each side. Check every outside claim against a source
 A note marked with a line `@clean` under its @book is also held to the rule that it never quotes or retells the passage (a quotation may
 not carry more than a quarter of a paragraph), never names what scholars or churches disagree about, and never opens a section on a bare pronoun.
 
+A note marked `@v2` is also held to the 2026-12-20 standard: it is topic notes and not a walk through the verses. At most three bare
+verse tags like (6:1-3) per passage, and at least 60 percent of its content words must be words the passage itself does not contain (names,
+places, customs, word meanings, dates and ties to other Scripture are new; the passage's own plot is not).
+
 Checks, each fatal: the passage is one the plan really has; 30 to 1100 words; American spelling; BC and AD; no em or en dashes; no markup;
 every Bible reference is a real verse. Quotations of four words or more that are not word for word in the Bible text are listed.
 A passage whose note shipped may not disappear (unless run with --allow-drop). Output: study/sem/notes/<BOOK>.json
@@ -45,8 +49,21 @@ def plan(code, ch):
         return [(x['v'][0], x['v'][1]) for x in json.load(f)]
 
 
+STOP = set('''about above after again against also although always among another because been before being between both but called came cannot come could does done down each even every from gave give given goes going have having here himself into itself just keep kept know known later less like made make many might more most much must never next once only other over said same since some still such than that their them then there these they this those though through thus under until upon very was were what when where whether which while whom whose will with within without would your yours you the and for are not his her has had him its our out who how all any can did get got one two three four five six seven ten second first third may let see says say saying tell told took take taken went makes'''.split())
+
+
+def content_words(s):
+    return [w for w in re.findall(r'[a-z]+', s.lower()) if len(w) >= 4 and w not in STOP]
+
+
+def passage_text(code, ch, v1, v2):
+    with open(os.path.join(ROOT, 'study', 'bsb', code + '.json'), encoding='utf-8') as f:
+        d = json.load(f)
+    return ' '.join(d[ch - 1][v - 1] for v in range(v1, v2 + 1) if v - 1 < len(d[ch - 1]))
+
+
 def parse(path):
-    code, notes, cur, clean = None, [], None, False
+    code, notes, cur, clean, strict = None, [], None, False, False
     with open(path, encoding='utf-8') as f:
         lines = f.read().split('\n')
     for n, raw in enumerate(lines, 1):
@@ -55,12 +72,14 @@ def parse(path):
             m = re.fullmatch(r'# (\d+):(\d+)-(\d+)', line)
             if not m:
                 raise SystemExit('%s:%d a passage title is "# chapter:first-last", got %r' % (path, n, line))
-            cur = {'ch': int(m.group(1)), 'v1': int(m.group(2)), 'v2': int(m.group(3)), 'body': [], 'line': n, 'clean': clean, 'file': os.path.basename(path)}
+            cur = {'ch': int(m.group(1)), 'v1': int(m.group(2)), 'v2': int(m.group(3)), 'body': [], 'line': n, 'clean': clean, 'strict': strict, 'file': os.path.basename(path)}
             notes.append(cur)
         elif line.startswith('@book') and cur is None:
             code = line.split()[1]
         elif line.startswith('@clean') and cur is None:
             clean = True
+        elif line.startswith('@v2') and cur is None:
+            clean = strict = True
         elif cur is not None:
             cur['body'].append(line)
         elif line.strip():
@@ -114,6 +133,14 @@ def lint(code, N):
             if re.match(r'(?:He|She|They|It|This|That|These|Those|His|Her|Their|Its)\b', b) and N['blocks'].index(b) > 0 and N['blocks'][N['blocks'].index(b) - 1].startswith('## '):
                 bad.append('a section opens with a pronoun that has nothing before it: %s...' % b[:50])
     text = ' '.join(N['blocks'])
+    if N['strict']:
+        tags = re.findall(r'\((?:\d+:\d+|verses? \d+)', text)
+        if len(tags) > 3:
+            bad.append('walks through the verses: %d bare verse tags (3 at most); give topics, not the passage in order' % len(tags))
+        mine = content_words(text)
+        theirs = set(content_words(passage_text(code, N['ch'], N['v1'], N['v2'])))
+        if mine and sum(1 for w in mine if w not in theirs) / len(mine) < 0.60:
+            bad.append('retells the passage: only %d%% of its content words are new (60%% needed)' % (100 * sum(1 for w in mine if w not in theirs) / len(mine)))
     if re.search(r'\b(?:BCE|CE|B\.C\.E\.|C\.E\.)\b', text): bad.append('BCE/CE: write BC and AD')
     m = sem.BRITISH.search(re.sub(r'\bTyre\b', '', re.sub(r'burnt offerings?', '', text, flags=re.I)))
     if m: bad.append('British spelling: %s' % m.group(0))
