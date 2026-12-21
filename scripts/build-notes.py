@@ -20,6 +20,8 @@ not carry more than a quarter of a paragraph), never names what scholars or chur
 A note marked `@v2` is also held to the 2026-12-20 standard: it is topic notes and not a walk through the verses. At most three bare
 verse tags like (6:1-3) per passage, and at least 60 percent of its content words must be words the passage itself does not contain (names,
 places, customs, word meanings, dates and ties to other Scripture are new; the passage's own plot is not).
+No single sentence may give the passage back either: a sentence with four or more content words of which fewer than 40 percent are new fails,
+and so does a sentence with nothing new in it, and so does a 'Jesus said / David went' summary under 75 percent new (added 2026-12-20 after Jacob found retold verses in Matthew and Genesis).
 
 Checks, each fatal: the passage is one the plan really has; 30 to 1100 words; American spelling; BC and AD; no em or en dashes; no markup;
 every Bible reference is a real verse. Quotations of four words or more that are not word for word in the Bible text are listed.
@@ -54,6 +56,27 @@ STOP = set('''about above after again against also although always among another
 
 def content_words(s):
     return [w for w in re.findall(r'[a-z]+', s.lower()) if len(w) >= 4 and w not in STOP]
+
+
+SENT_SPLIT = re.compile(r'(?<=[.!?])\s+(?=[A-Z])')
+SAYS = re.compile(r'^(?:Jesus|David|Matthew|Luke|Mark|John|Moses|Joshua|Samuel|Saul|Paul|Peter|Joab|Absalom|God|The LORD|The narrator|The text|The passage|The story|The writer|The Gospel|The book|The chapter|The verse|The account)\s+(?:says|said|tells|told|asks|asked|answers|answered|replies|replied|reports|records|describes|goes|went|sends|sent|calls|called|takes|took|gives|gave|sees|saw|hears|heard|comes|came|ran|rose|arose|stood|sat|turned|looked|wrote|writes)\b|\b(?:the text|the passage|the verse|the narrator)\s+(?:says|tells|reports|records|states|describes)\b')
+
+
+def restating_sentences(code, ch, v1, v2, blocks):
+    """Sentences that give the passage back: nothing new in them, under 40 percent new content words, or a 'Jesus said / David went' summary under 75 percent new."""
+    theirs = set(content_words(passage_text(code, ch, v1, v2)))
+    out = []
+    for b in blocks:
+        if b.startswith('## '):
+            continue
+        for sen in SENT_SPLIT.split(b):
+            w = content_words(sen)
+            if len(w) < 2:
+                continue
+            new = sum(1 for x in w if x not in theirs) / len(w)
+            if new == 0 or (len(w) >= 4 and new < 0.40) or (SAYS.search(sen.strip()) and new < 0.75):
+                out.append(sen.strip())
+    return out
 
 
 def passage_text(code, ch, v1, v2):
@@ -141,6 +164,8 @@ def lint(code, N):
         theirs = set(content_words(passage_text(code, N['ch'], N['v1'], N['v2'])))
         if mine and sum(1 for w in mine if w not in theirs) / len(mine) < 0.60:
             bad.append('retells the passage: only %d%% of its content words are new (60%% needed)' % (100 * sum(1 for w in mine if w not in theirs) / len(mine)))
+        for sen in restating_sentences(code, N['ch'], N['v1'], N['v2'], N['blocks']):
+            bad.append('a sentence gives the passage back (under 40%% new words, or an "X says that" summary): %s...' % sen[:70])
     if re.search(r'\b(?:BCE|CE|B\.C\.E\.|C\.E\.)\b', text): bad.append('BCE/CE: write BC and AD')
     m = sem.BRITISH.search(re.sub(r'\bTyre\b', '', re.sub(r'burnt offerings?', '', text, flags=re.I)))
     if m: bad.append('British spelling: %s' % m.group(0))
