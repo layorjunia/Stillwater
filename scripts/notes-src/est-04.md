@@ -1,26 +1,18 @@
 @book EST
+@v2
 
 # 4:1-17
-## Mordecai in the street
-"When Mordecai learned of all that had happened, he tore his clothes, put on sackcloth and ashes, and went out into the middle of the city, wailing loudly and bitterly." Tearing clothes and wearing sackcloth is how Jacob mourned Joseph (Genesis 37:34), how David ordered mourning for Abner (2 Samuel 3:31), and how Hezekiah went into the house of the LORD when he heard the Assyrian threat (2 Kings 19:1). "But he went only as far as the king's gate, because the law prohibited anyone wearing sackcloth from entering that gate." Mordecai is at the same gate where he sat in 2:19 and refused to bow in 3:2.
+## No grief at court
+The rule that kept anyone in sackcloth out of the king's gate fits what Nehemiah says in Nehemiah 2:1-2, that he had never before been sad in the king's presence and that his sad face made the king ask what was wrong. A Persian court expected cheerful servants, and mourning dress in the palace precinct would have been a public protest. Sackcloth and ashes were the ordinary signs of grief and repentance in Israel, as in Genesis 37:34 and Jonah 3:5-8, where the whole city of Nineveh fasts and puts on sackcloth, but they had no place in the palace.
 
-## Mourning in every province
-"In every province to which the king's command and edict came, there was great mourning among the Jews. They fasted, wept, and lamented, and many lay in sackcloth and ashes." The edict of 3:13 had gone to all the provinces, and so does the mourning. The text says "fasted" and does not say that they prayed.
+## Seeing the king
+The law that Esther cites, that anyone who approached the king uninvited was to be put to death, is not described in Greek sources in so many words, but Herodotus 3.84 and 3.118 say that the seven nobles who had put Darius on the throne kept the privilege of entering the king's presence without being announced, which implies that others had to be admitted. The reliefs from the Treasury at Persepolis show an audience in which the seated king holds a long staff in one hand and a lotus flower in the other, while an official comes forward with his hand raised to his mouth. The golden scepter in the story belongs to the same ceremony.
 
-## Esther hears
-"When Esther's maidens and eunuchs came and told her about Mordecai, the queen was overcome with distress." She "sent clothes for Mordecai to wear instead of his sackcloth, but he would not accept them." Then she sent Hathach, one of the king's eunuchs appointed to her, "to learn what was troubling him and why."
-
-## Everything Mordecai knew
-Mordecai met Hathach in the city square in front of the king's gate. He "told him all that had happened to him, including the exact amount of money that Haman had promised to pay into the royal treasury in order to destroy the Jews." The text does not say how Mordecai knew the sum. He also gave Hathach "a copy of the written decree issued in Susa for the destruction of the Jews, to show and explain to Esther, urging her to approach the king, implore his favor, and plead before him for her people."
-
-## Esther's answer
-Esther answered through Hathach: "All the royal officials and the people of the king's provinces know that one law applies to every man or woman who approaches the king in the inner court without being summoned" and the penalty is death. "Only if the king extends the gold scepter may that person live. But I have not been summoned to appear before the king for the past thirty days." The scepter is extended in 5:2.
-
-## Mordecai's reply
-"Do not imagine that because you are in the king's palace you alone will escape the fate of all the Jews. For if you remain silent at this time, relief and deliverance for the Jews will arise from another place, but you and your father's house will perish." The text does not say what the other place is, and the book never names God. Then comes the question: "And who knows if perhaps you have come to the kingdom for such a time as this?" Until now Esther had done what Mordecai told her (2:10, 2:20).
+## Another place
+Mordecai's warning that relief would come from another place uses the Hebrew word maqom, which in rabbinic Hebrew became a name for God, ha-Maqom, the Place. Some later readers took the phrase as a veiled reference to him. The book of Esther never names God in the Hebrew text, and the Greek translation added prayers of Mordecai and Esther, in the section called Addition C, to supply what the original does not say. The words who knows are the same kind of hope that the king of Nineveh expresses in Jonah 3:9, in a situation where only mercy can help.
 
 ## The fast
-"Go and assemble all the Jews who can be found in Susa, and fast for me. Do not eat or drink for three days, night or day, and I and my maidens will fast as you do." Fasts before a danger appear elsewhere in Scripture, as in 2 Chronicles 20:3-4, Ezra 8:21-23 and Joel 2:12-15. In Esther's request the text says fast, and does not mention prayer. Chapter 5 begins "On the third day," and the text does not say whether the three days were complete.
+A fast of three days, night and day, without eating or drinking, was a heavy thing, and the story does not mention prayer. Communal fasts were declared in times of danger, as in 2 Chronicles 20:3 under Jehoshaphat and Joel 2:12-17, and the book places Esther among those who respond that way. The decree had been dated the thirteenth of Nisan, the day before the Passover sacrifice in Leviticus 23:5, and later Jewish tradition remembered the three days of fasting as falling across the festival.
 
-## "If I perish, I perish"
-"After that, I will go to the king, even though it is against the law. And if I perish, I perish!" She states that it is against the law and that she may die. "So Mordecai went and did all that Esther had instructed him." In 2:20 Esther obeyed Mordecai, and here Mordecai does what Esther instructs.
+## If I perish, I perish
+Esther's words, if I perish, I perish, have the same Hebrew form as Jacob's words in Genesis 43:14, when he sends Benjamin to Egypt, if I am bereaved, I am bereaved. Both are statements of resignation that accept a risk in order to save others. The turning point in the story is not a miracle but a decision, and it is made by a woman who has been hiding her people and now speaks for them.

@@ -1,29 +1,21 @@
 @book JOB
+@v2
 
 # 42:1-17
-## Job's answer
-"Then Job replied to the LORD: 'I know that You can do all things and that no plan of Yours can be thwarted.'" Job then repeats two things the LORD said to him. "You asked, 'Who is this who conceals My counsel without knowledge?'" is the question of 38:2. "You said, 'Listen now, and I will speak. I will question you, and you shall inform Me,'" ends with the sentence the LORD spoke in 38:3 and 40:7. Job answers the first one himself: "Surely I spoke of things I did not understand, things too wonderful for me to know." He does not mention the questions about Behemoth and Leviathan or say that his suffering was explained. The book does not say that the LORD told him of the scenes in chapters 1 and 2.
+## Comforted in dust
+The two verbs of 42:6 are less clear than the English suggests. The first, em'as, has no object in Hebrew and can mean I reject, I despise, or I retract. The second, nichamti, comes from nacham, the root that gives the words for comfort and for repenting, and the same root runs through the book in the comforters of 2:11 and 16:2 and the mourners Job comforted in 29:25. The line can therefore be heard as a statement that Job takes back his words and is comforted, or relents, on dust and ashes, where he sat among the ashes in 2:8.
 
-## Ears and eyes
-"My ears had heard of You, but now my eyes have seen You." In 19:26-27 Job had said that in his flesh he would see God, and that his own eyes would behold him and not as a stranger. The LORD answered him out of the whirlwind, and the text does not describe what Job saw. Before this he knew God by what he had heard, and now he says that he sees him.
+## To me, not about me
+The Hebrew of 42:7 says that the friends have not spoken to me what is right, using the preposition elai, to me, where the BSB reads about me. The contrast then is between the friends, who discussed God in the third person throughout the dialogue, and Job, who turned and addressed him directly in 7:20, 10:2 and 31:35. The word nekhonah, right, can also mean firm or sincere, so that what God approves in Job is honest speech toward God.
 
-## The last line of his speech
-"Therefore I despise myself, and I repent in dust and ashes." The Hebrew verb for "despise" has no stated object, and the word "myself" is supplied by many translators. Some versions read it as "I despise it" or as a retraction of Job's words, and the second verb can also mean to be sorry or to be comforted. Versions therefore differ in how they take this verse. In 30:19 Job said that he had become like dust and ashes, and in Genesis 18:27 Abraham called himself dust and ashes. The text of 42:6 does not name a sin, and in 1:22 and 2:10 the narrator says that Job did not sin in what he said.
+## Seven and seven
+The offering of seven bulls and seven rams in 42:8 is the exact number that Balaam arranges in Numbers 23:1-2 and 23:29-30, in a non-Israelite setting and with the burnt offering, olah, that Job himself offered for his children in 1:5. Genesis 20:7 has a parallel in God's word to Abimelech that Abraham will pray for him and he will live. Ezekiel 14:14 names Job with Noah and Daniel as righteous men whose own righteousness could save only themselves.
 
-## The LORD turns to the friends
-"After the LORD had spoken these words to Job, He said to Eliphaz the Temanite, 'My wrath is kindled against you and your two friends. For you have not spoken about Me accurately, as My servant Job has.'" Elihu is not named, and the LORD does not mention him in either speech or here. "My servant Job" is how the LORD spoke of Job in 1:8 and 2:3. The verse does not list which of Job's statements were accurate, and Job himself had said in 42:3 that he spoke without understanding. Both statements stand in the text.
+## Silver and a ring
+The gift of a piece of silver in 42:11 is a qesitah, a unit that appears elsewhere only in Genesis 33:19 and Joshua 24:32, where Jacob buys a plot at Shechem for a hundred of them. The word belongs to the age before coined money, and its use in Job fits the patriarchal feel of the setting. The gold ring, nezem, is the nose ring or earring of Genesis 24:22, which Abraham's servant gives to Rebekah, and of Genesis 35:4.
 
-## Job prays for them
-"So now, take seven bulls and seven rams, go to My servant Job, and sacrifice a burnt offering for yourselves. Then My servant Job will pray for you, for I will accept his prayer and not deal with you according to your folly." The friends bring the offering, and Job prays for them. Job had offered burnt offerings for his children in 1:5, and now he prays for the three men who had accused him. In Ezekiel 14:14, Job is named with Noah and Daniel as men whose righteousness could save only themselves. "So Eliphaz the Temanite, Bildad the Shuhite, and Zophar the Naamathite went and did as the LORD had told them; and the LORD accepted Job's prayer."
+## Doubled and not doubled
+The animals of 42:12 are twice those of 1:3, so that 7,000 sheep become 14,000, 3,000 camels become 6,000, and 500 pairs of oxen and 500 donkeys become 1,000 of each. The children are not doubled, since seven sons and three daughters is the number of 1:2, and Zechariah 9:12 uses the same word for double that Job's animals illustrate. The daughters' names in 42:14 are Jemimah, which may mean dove or day, Keziah, the spice cassia of Psalm 45:8, and Keren-happuch, a horn of eye paint, the box for the cosmetic kohl. The Testament of Job, a Jewish writing of about the first century, reads them as Day, Cassia and Horn of Plenty.
 
-## The restoration
-"After Job had prayed for his friends, the LORD restored his prosperity and doubled his former possessions." The order is stated: the restoration comes after the prayer. In 19:13-15 Job said that his brothers, acquaintances and kinsmen had abandoned him, and now "all his brothers and sisters and prior acquaintances came and dined with him in his house." They consoled him over the adversity "that the LORD had brought upon him." Each gave him a piece of silver and a gold ring.
-
-## The numbers
-"So the LORD blessed Job's latter days more than his first. He owned 14,000 sheep, 6,000 camels, 1,000 yoke of oxen, and 1,000 female donkeys." In 1:3 he owned 7,000 sheep, 3,000 camels, 500 yoke of oxen and 500 female donkeys, so each number is double. The children are given as the same number as in 1:2: "And he also had seven sons and three daughters." The text does not comment on why the children were not doubled.
-
-## His daughters
-"He named his first daughter Jemimah, his second Keziah, and his third Keren-happuch." The sons are not named, and the daughters are. "No women as beautiful as Job's daughters could be found in all the land, and their father granted them an inheritance among their brothers." In Numbers 27:7-8 the LORD told Moses that when a man dies without a son his inheritance passes to his daughter. Job had sons, and he gave his daughters a share along with them.
-
-## His death
-"After this, Job lived 140 years and saw his children and their children to the fourth generation. And so Job died, old and full of years." The phrase "old and full of years" is also used of Isaac in Genesis 35:29. James 5:11 says to remember Job's perseverance and "the outcome from the Lord," and calls the Lord full of compassion and mercy.
+## An inheritance for daughters
+The grant of an inheritance to the daughters among their brothers in 42:15 departs from the law of Numbers 27:8, where daughters inherit only when there is no son, as in the case of Zelophehad's daughters. Job's age of 140 years and the closing words old and full of days correspond to the patriarchs, as in Genesis 25:8 and 35:29. The Greek translation adds an ending identifying Job with Jobab, king of Edom in Genesis 36:33, which fits the Edomite setting of Uz and Teman. James 5:11 later holds up the endurance of Job and the compassion of the Lord seen in the outcome.

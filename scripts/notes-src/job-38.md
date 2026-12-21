@@ -1,48 +1,31 @@
 @book JOB
+@v2
 
 # 38:1-24
-## Out of the whirlwind
-"Then the LORD answered Job out of the whirlwind and said." Job had asked in 31:35 that the Almighty answer him, and in 13:22 he had said, "Then call me, and I will answer, or let me speak, and You can reply." Now the LORD speaks, and the order is reversed. Job had wanted God to answer his questions, and in 38:3 the LORD says, "I will question you, and you shall inform Me." Job had said in 9:17 that God "would crush me with a tempest," and God comes to him out of a storm wind.
+## The name in the frame
+The divine name YHWH, which appears only rarely in the poetry of Job, stands in the narrative frame at 38:1, 40:1 and 42:1, where the narrator says that the LORD answered. The speakers inside the dialogue use El, Eloah, Elohim and Shaddai. The whirlwind, se'arah, is the storm wind of Ezekiel 1:4 and of Elijah's departure in 2 Kings 2:11, and Nahum 1:3 says that the LORD's way is in whirlwind and storm. The first words of the speech, brace yourself, gird up your loins, call for a man to tighten his belt as for a fight.
 
-## What the LORD does not say
-The LORD does not mention the wager of chapters 1 and 2, he does not say why Job suffered, and he does not say whether Job sinned. The chapter has more than thirty question marks in the BSB text, and most of it is questions about the world.
+## Laying a foundation
+The language of 38:4-6, with its foundations, its measuring line and its cornerstone, is that of building a temple. In Mesopotamia the founding of a temple was a ritual event, and the Babylonian epic Enuma Elish ends the work of creation with the gods building Babylon and its temple Esagila. Psalm 104:5, Proverbs 8:29 and Isaiah 48:13 also describe the earth as a building with foundations. The line about the morning stars singing and the sons of God shouting in 38:7 uses the title that opened the prologue in 1:6 and 2:1, so that the heavenly beings who came before the LORD in the story of Job are shown here as spectators of creation.
 
-## The first question
-"Who is this who obscures My counsel by words without knowledge?" Elihu had said that Job speaks "without knowledge" in 34:35 and 35:16, and the LORD uses the same words. The LORD does not name the one he is asking about. Job repeats the question back to him in 42:3. "Now brace yourself like a man; I will question you, and you shall inform Me." The same line opens the second speech in 40:7, and Job quotes the last part of it in 42:4.
+## The sea as a newborn
+In 38:8-11 the sea comes out of the womb and God wraps it in cloud as a garment and in thick darkness as swaddling bands, with a bar and doors for its boundary. The word for swaddling, chatullah, is related to the verb of Ezekiel 16:4, where a newborn is not swaddled. The picture is of a child that bursts out too strongly and has to be bound. Psalm 104:9 and Jeremiah 5:22 speak of the boundary that God set for the water, and in the Ugaritic texts and Enuma Elish the sea is a rival to be defeated, whereas here it is a baby that God handles.
 
-## The foundations
-"Where were you when I laid the foundations of the earth? Tell Me, if you have understanding. Who fixed its measurements? Surely you know! Or who stretched a measuring line across it? On what were its foundations set, or who laid its cornerstone?" The earth is pictured as a building with a plan, a measuring line and a cornerstone. Psalm 104:5 says that God "set the earth on its foundations," and Proverbs 8:29 speaks of him marking out the foundations of the earth.
+## Dawn shakes the earth
+The dawn that takes hold of the earth by its edges and shakes the wicked out of it in 38:13 answers Job's complaint in 24:13-17, where the murderer, adulterer and thief wait for the dark. The Hebrew in 38:14 says that the earth is changed like clay under a seal, which refers to the cylinder seal, rolled over wet clay to leave a raised pattern. The light brings out the shape of the land as a seal brings out its picture.
 
-## Morning stars and sons of God
-"While the morning stars sang together and all the sons of God shouted for joy?" The two halves of the verse run in parallel, and the text does not say whether the morning stars and the sons of God are the same group. The sons of God also appear in 1:6 and 2:1, where they come to present themselves before the LORD. Here they were present when the earth was laid down, and Job was not.
-
-## The sea
-"Who enclosed the sea behind doors when it burst forth from the womb, when I made the clouds its garment and thick darkness its blanket, when I fixed its boundaries and set in place its bars and doors, and I declared: 'You may come this far, but no farther; here your proud waves must stop'?" The sea is shown as a newborn that is wrapped and kept behind doors. In 7:12 Job had asked, "Am I the sea, or the monster of the deep, that You must keep me under guard?" Jeremiah 5:22 says that the LORD set the sand as the boundary for the sea, and Psalm 104:9 says that he set a boundary the waters cannot cross.
-
-## The dawn
-"In your days, have you commanded the morning or assigned the dawn its place, that it might spread to the ends of the earth and shake the wicked out of it?" The dawn reaches the ends of the earth and shakes the wicked out of it. In 24:13-17 Job had described the murderer, the thief and the adulterer, who all depend on the dark. "The earth takes shape like clay under a seal; its hills stand out like the folds of a garment. Light is withheld from the wicked, and their upraised arm is broken." The picture is of the land taking shape as the light comes, like clay stamped with a seal.
-
-## Depths, death and light
-"Have you journeyed to the vents of the sea or walked in the trenches of the deep? Have the gates of death been revealed to you? Have you seen the gates of the shadow of death? Have you surveyed the extent of the earth? Tell Me, if you know all this." Job had called death "a land of darkness and gloom" in 10:21-22. "Where is the way to the home of light? Do you know where darkness resides, so you can lead it back to its border? Do you know the paths to its home? Surely you know, for you were already born! And the number of your days is great!" Job was not alive when the earth was made, so the last two lines are ironic.
-
-## Snow and hail
-"Have you entered the storehouses of snow or observed the storehouses of hail, which I hold in reserve for times of trouble, for the day of war and battle?" The hail is kept for war. In Joshua 10:11 the LORD threw large hailstones on the enemies of Israel, and more died from the hail than by the sword. Exodus 9:23-24 describes hail and lightning in Egypt. "In which direction is the lightning dispersed, or the east wind scattered over the earth?"
+## Storehouses of hail
+In Joshua 10:11 the LORD threw hailstones on the Amorites at Gibeon, and more of them died from the hail than from the swords of Israel. Exodus 9:18-26 records the hail among the plagues, and Isaiah 28:2 and 28:17 use it as a figure for judgment.
 
 # 38:25-41
-## Rain where no one lives
-"Who cuts a channel for the flood or clears a path for the thunderbolt, to bring rain on a barren land, on a desert where no man lives, to satisfy the parched wasteland and make it sprout with tender grass?" The rain falls on land with no one in it. God waters a place where no person sees the grass grow. In 28:26 Job had spoken of God setting "a limit for the rain" and a path for the thunderbolt.
+## Rain on empty land
+The rain that falls on a land with no one in it, to satisfy the waste and desolate ground, in 38:26-27 is a statement that creation is not arranged around human use. Psalm 104:10-18 pictures the same watering of the wild trees and the habitats of the animals. The speech belongs to a wider tradition of lists of natural phenomena, and Egyptian scribes copied such lists of sky, water, earth and animals, as in the Onomasticon of Amenope from about 1100 BC, which has often been compared with the form of chapters 38-39.
 
-## Born of the sky
-"Does the rain have a father? Who has begotten the drops of dew? From whose womb does the ice emerge? Who gives birth to the frost from heaven, when the waters become hard as stone and the surface of the deep is frozen?" Elihu had said in 37:10 that the ice is formed by the breath of God. The LORD describes rain, dew, ice and frost in the language of fathers, begetting and birth.
+## Chains of the Pleiades
+The stars of 38:31-32 are the same as in 9:9 and Amos 5:8, the Pleiades, Orion and the Bear, together with the Mazzaroth, a rare word that may be related to the mazzalot of 2 Kings 23:5, where Josiah removes the priests who burned incense to the sun, moon and constellations. In Babylonian astronomy the Pleiades stand first in the star list MUL.APIN, a compilation that is about three thousand years old. The question of 38:33, whether Job knows the laws of the heavens, has the same word chuqqot, decrees, that Jeremiah 31:35 uses for the fixed order of the sun, moon and stars.
 
-## The constellations
-"Can you bind the chains of the Pleiades or loosen the belt of Orion? Can you bring forth the constellations in their seasons or lead out the Bear and her cubs?" Job had named the Bear, Orion and the Pleiades in 9:9 as the work of God. The Hebrew names are uncertain, and versions render them differently, so the chapter does not settle which stars are meant. "Do you know the laws of the heavens? Can you set their dominion over the earth?"
+## The rooster and the ibis
+The words tuchot and sekhvi in 38:36 are rare, and the BSB translates them as the heart and the mind. The Jewish tradition took sekhvi to be the rooster, and the first of the morning blessings in the Talmud, in Berakhot 60b, thanks God who has given the sekhvi understanding to tell day from night. Some modern readers think tuchot may be the ibis, the bird of the Egyptian god Thoth, which was linked with wisdom. Either way the question asks who gave the creatures their instinct.
 
-## Clouds and lightning
-"Can you command the clouds so that a flood of water covers you? Can you send the lightning bolts on their way? Do they report to you, 'Here we are'?" The lightning is pictured as a servant that answers when it is called. Elihu also spoke of the lightning in 37:3 and 37:11.
-
-## Wisdom in the heart
-"Who has put wisdom in the heart or given understanding to the mind? Who has the wisdom to count the clouds? Or who can tilt the water jars of the heavens when the dust hardens into a mass and the clods of earth stick together?" The Hebrew words rendered "heart" and "mind" in verse 36 are uncertain, and some versions read them as the names of two birds. The next verse asks who has the wisdom to count the clouds.
-
-## The lioness and the raven
-"Can you hunt the prey for a lioness or satisfy the hunger of young lions when they crouch in their dens and lie in wait in the thicket? Who provides food for the raven when its young cry out to God as they wander about for lack of food?" Psalm 104:21 says that young lions seek their food from God, and Psalm 147:9 says that he provides food for the animals and for the young ravens when they call. Jesus says in Luke 12:24, "Consider the ravens: They do not sow or reap, they have no storehouse or barn; yet God feeds them." The chapter ends with animals, and chapter 39 goes on with them.
+## Lions and ravens
+Psalm 104:21 says that the young lions roar for prey and seek their food from God, and Psalm 147:9 says that he gives the young ravens what they cry for. Jesus takes the raven as his example in Luke 12:24 when he tells his hearers to consider the ravens, which neither sow nor reap and yet are fed.

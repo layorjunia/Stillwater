@@ -1,33 +1,31 @@
 @book EST
+@v2
 
 # 3:1-6
-## Haman the Agagite
-"After these events, King Xerxes honored Haman son of Hammedatha, the Agagite, elevating him to a position above all the princes who were with him." The title Agagite recalls Agag, the king of the Amalekites whom Saul captured alive and spared (1 Samuel 15:8-9). The text does not trace Haman's line.
+## An Agagite
+Agag was the king of the Amalekites whom Saul spared against God's command in 1 Samuel 15:8-9 and whom Samuel killed at Gilgal in 15:32-33. The title Agagite therefore marks Haman as a descendant of that people, and the quarrel with Mordecai the Benjamite, from Saul's own clan, continues the old conflict. The Amalekites had attacked Israel at Rephidim in Exodus 17:8-16, and Deuteronomy 25:17-19 commands Israel to blot out their memory. The Mishnah in Megillah 3:4 sets a special sabbath reading from that passage, called Zachor, just before Purim.
 
-## Amalek
-The Amalekites attacked Israel at Rephidim (Exodus 17:8-16). There the LORD said he would "utterly blot out the memory of Amalek from under heaven," and added that he would war against Amalek from generation to generation. Deuteronomy 25:17-19 tells Israel to remember what the Amalekites did to the stragglers on the way from Egypt and to blot out their memory when the LORD gives rest from their enemies. In 1 Samuel 15:3 Saul is told to devote the Amalekites to destruction, and in 15:9 Saul and his troops spared Agag and the best of the livestock. The book of Esther does not quote any of these passages.
+## The king's right hand
+Haman's promotion above all the princes was a promotion to the chief place beside the king. The Persians had an officer called the hazarapatish, commander of a thousand, whom Greek writers called the chiliarch, and Cornelius Nepos says in Conon 3 that he held the second place in the kingdom. Nepos adds that visitors reached the king through this officer, and the rank explains why the royal servants at the gate bowed to him.
 
-## Mordecai will not bow
-"All the royal servants at the king's gate bowed down and paid homage to Haman, because the king had commanded that this be done for him. But Mordecai would not bow down or pay homage." The text gives no reason for the refusal. Verse 4 says only that Mordecai "had told them he was a Jew." The servants asked, "Why do you disobey the command of the king?" "Day after day they warned him, but he would not comply," and they reported it to Haman to see whether Mordecai's behavior would be tolerated.
+## Bowing to a man
+Herodotus describes in 1.134 how Persians greeted one another. Equals kissed on the mouth, a man somewhat lower kissed the cheek, and a person of much lower rank fell down and did homage. The Greeks found the practice of prostration offensive, and in 7.136 Herodotus tells that two Spartans, Sperthias and Bulis, refused to bow to Xerxes even when the guards forced them toward the ground, saying that it was not their custom to worship a man. Jews were not forbidden to bow before a king, as 2 Samuel 14:4 and 1 Kings 1:16 show, so Mordecai's refusal rested on something about Haman himself, which fits his Amalekite descent.
 
-## Haman's rage
-"When Haman saw that Mordecai would not bow down or pay him homage, he was filled with rage." Then "he scorned the notion of laying hands on Mordecai alone. Instead, he sought to destroy all of Mordecai's people, the Jews, throughout the kingdom of Xerxes." What began as one man's refusal at the gate becomes a plan against a whole people.
+## A whole people
+Haman's decision to destroy the whole Jewish people instead of a single man followed a Persian habit of collective punishment. Herodotus 3.119 says that when Darius condemned Intaphernes for his offense, he also put the man's sons and household to death. The extension of the penalty to an entire community is a larger scale of the same reasoning. Haman, who now knew Mordecai's people, treated the group as a single guilty party.
 
 # 3:7-15
 ## The lot
-"In the twelfth year of King Xerxes, in the first month, the month of Nisan, the Pur (that is, the lot) was cast before Haman to determine a day and month. And the lot fell on the twelfth month, the month of Adar." The twelfth year is about 474 BC, five years after Esther became queen (2:16). Proverbs 16:33 says, "The lot is cast into the lap, but its every decision is from the LORD." Esther 9:24-26 gives the festival its name, Purim, from the word Pur.
+The word pur is the Akkadian puru, which also means lot, and it entered Hebrew from Mesopotamian divination. Ezekiel 21:21 pictures the king of Babylon shaking arrows, consulting household gods and examining the liver to decide which road to take, and the casting of lots to choose a day belongs to the same world of omens. The year was 474 BC. In years when the calendar added a thirteenth month, the extra month was a second Adar, and for that reason Purim is kept in the second Adar in a leap year, according to Mishnah Megillah 1:4.
 
-## What Haman told the king
-"There is a certain people scattered and dispersed among the peoples of every province of your kingdom. Their laws are different from everyone else's, and they do not obey the king's laws. So it is not in the king's best interest to tolerate them." Haman never names the Jews to the king. A similar charge is made against Jews in Daniel 3:12. He offers to "deposit ten thousand talents of silver into the royal treasury to pay those who carry it out." Herodotus gives the yearly revenue of Darius as 14,560 talents, so 10,000 talents would be about two-thirds of that, if the same talent is meant. The text of Esther does not say which talent.
+## Different laws
+Haman's accusation that the Jews kept different laws and did not obey the king's laws made use of a feature of Persian rule, since the empire allowed each people to follow its own law. Darius I ordered a codification of the laws of Egypt, according to a Demotic papyrus known as the Demotic Chronicle, and Artaxerxes' letter in Ezra 7:25-26 allowed Ezra to appoint judges who knew the law of his God. Haman turned that tolerance into a charge of disloyalty, by claiming that the Jews' separate customs placed them outside the king's authority.
 
-## The ring
-"The king removed the signet ring from his finger and gave it to Haman son of Hammedatha, the Agagite, the enemy of the Jews." The king says, "Keep your money," and "These people are given to you to do with them as you please." The text does not say that the king asked who the people were.
+## Ten thousand talents
+Herodotus 3.95 reckons the empire's annual tribute under Darius at about fourteen thousand five hundred Euboic talents of silver. Haman's offer of ten thousand talents was therefore nearly two-thirds of a year's imperial revenue, although the differences between weights and standards make an exact comparison unsafe. The sum implies that Haman expected the plunder allowed in 3:13 to repay it, and the king's answer that he could keep the money shows that the king did not need persuading.
 
-## The decree
-"On the thirteenth day of the first month, the royal scribes were summoned and the order was written exactly as Haman commanded the royal satraps, the governors of each province, and the officials of each people, in the script of each province and the language of every people. It was written in the name of King Xerxes and sealed with the royal signet ring." That is the form of law that cannot be revoked (8:8). Passover falls on the fourteenth day of the first month (Leviticus 23:5), and the book does not mention it.
+## The signet ring
+A signet ring authorized documents in the king's name, and Herodotus 3.128 shows the king's letters carrying the royal seal, and the Persepolis Fortification tablets, thousands of which bear seal impressions, are stamped with the seals of officials. Pharaoh gave Joseph his ring in Genesis 41:42, and Jezebel sealed letters with Ahab's seal in 1 Kings 21:8. To give the ring to Haman was to hand him the power to issue orders in the king's own name.
 
-## The day
-"The letters were sent by couriers to each of the royal provinces with the order to destroy, kill, and annihilate all the Jews," and to plunder their possessions "on a single day, the thirteenth day of Adar, the twelfth month." The order covers "young and old, women and children." The decree was written on the thirteenth of the first month and the day was the thirteenth of the twelfth, so the Jews had eleven months of notice. A copy of the text was to be published in every province "so that they would be ready on that day."
-
-## Susa
-"The couriers left, spurred on by the king's command, and the edict was issued in the citadel of Susa. Then the king and Haman sat down to drink, but the city of Susa was in confusion."
+## Letters in every script
+The royal scribes wrote to the satraps in their own scripts and languages. The word satrap is the Old Persian khshathrapavan, protector of the realm, and pechah, governor, is the Akkadian pahatu. The imperial language for correspondence was Aramaic, as the letters of Arsames, the satrap of Egypt, show, and the Persepolis tablets show that a traveler on the royal road carried a sealed paper called a halmi entitling him to rations at the way stations. The empire's communications system was organized enough to deliver the decree to every province within the eleven months before the appointed day.
