@@ -1,33 +1,31 @@
 @book NEH
+@v2
 
 # 6:1-9
-## The wall is done but the doors are not
-"When Sanballat, Tobiah, Geshem the Arab, and the rest of our enemies heard that I had rebuilt the wall and not a gap was left," the text adds that "to that time I had not yet installed the doors in the gates." The wall is closed and the gates are still open. The doors are set in place in 7:1.
+## The plain of Ono
+Ono lay near Lod, on the western edge of the hill country, and it appears in the lists of returned exiles in Ezra 2:33 and Nehemiah 7:37. The place sat near the borders of the provinces of Yehud, Samaria and Ashdod, and a meeting there would have taken Nehemiah far from his supporters. Each invitation would have meant a journey of about a day away from the wall.
 
-## Four invitations
-"Sanballat and Geshem sent me this message: 'Come, let us meet together in one of the villages on the plain of Ono.'" The text states their purpose: "they were planning to harm me." Ono is named with Lod among the places of the returned exiles (Nehemiah 7:37; 11:35), and 1 Chronicles 8:12 says Shemed built Ono and Lod. Nehemiah's reply: "I am doing a great work and cannot come down. Why should the work stop while I leave it to go down to you?" The invitation asks him to leave Jerusalem. "Four times they sent me the same message, and each time I gave the same reply."
+## An open letter
+A letter on papyrus or leather was normally rolled, tied with string and sealed with a lump of clay stamped with the sender's seal, and the Wadi Daliyeh cave in the Jordan Valley held many such clay seal impressions from the governors of Samaria. An open letter was sent so that the carrier and anyone he met could read it, which made it a way of spreading a rumor. The accusation was designed to reach the Persian court.
 
-## The fifth message
-"The fifth time, Sanballat sent me this same message by his young servant, who had in his hand an unsealed letter." The text says the letter was unsealed and does not say why. It said it was reported among the nations, and Geshem agreed, "that you and the Jews are plotting to revolt, and this is why you are building the wall." That is the charge of 2:19 again. The letter adds, "you are to become their king," and that Nehemiah had "appointed prophets in Jerusalem to proclaim on your behalf: 'There is a king in Judah.'" "Soon these rumors will reach the ears of the king. So come, let us confer together."
+## Why the rumor had force
+The charge that Nehemiah meant to be king and had appointed prophets to proclaim a king in Judah played on real memories. The prophets Haggai and Zechariah had raised hopes for Zerubbabel, a descendant of David, in 520 BC. Haggai 2:23 calls him the LORD's signet ring, and Zechariah 6:11-13 describes a crown made for Joshua and the coming of the Branch who would build the temple. Zerubbabel then disappears from the record, and a governor of Judah who was repairing the walls could be suspected of the same ambitions.
 
-## His answer
-"There is nothing to these rumors you are spreading; you are inventing them in your own mind." He answers the letter in one sentence. He does not argue the point or go to Ono. Verse 9 gives his reading of the whole campaign: "they were all trying to frighten us, saying, 'Their hands will be weakened in the work, and it will never be finished.'" Then comes his prayer, which is short: "But now, my God, strengthen my hands." The word "hands" answers the enemies' word "hands" in the same verse.
+## Strengthen my hands
+Nehemiah's short prayer, now strengthen my hands, uses a common Hebrew phrase, since to strengthen the hands means to give courage and ability for a task, as in Judges 9:24 and Ezra 6:22. The prayer shows that the writer thought of the pressure as an attack on morale and not only on the wall. Nehemiah's reply to the accusation was to deny it and to say that it came from the accusers' own heads.
 
 # 6:10-19
-## Shemaiah's advice
-"Later, I went to the house of Shemaiah son of Delaiah, the son of Mehetabel, who was confined to his house." The text does not say why he was confined. He said: "Let us meet at the house of God inside the temple. Let us shut the temple doors because they are coming to kill you," and then he repeats, "by night they are coming to kill you!" He presents it as a prophecy (6:12).
+## A prophet who locked himself in
+Shemaiah is described as shut up in his house, a state that may be a sign of a ritual restriction or a symbolic act like those of the prophets. In Jeremiah 36:5 the prophet says that he is restricted and cannot go to the house of the LORD, and in Ezekiel 3:24-25 the prophet is told to shut himself in his house. The prophet's confinement lent weight to his advice that Nehemiah should meet him in the temple and shut the doors.
 
-## "Should a man like me run away?"
-"Should a man like me run away? Should one like me go into the temple to save his own life? I will not go!" He asks two questions: whether a man like him should run, and whether one like him should go into the temple to save his own life. His reply does not say what was wrong with entering the temple. Numbers 18:7 reserves the work at the altar and inside the veil to Aaron's sons and says any outsider who comes near the sanctuary must be put to death, and the text does not say he had that law in mind.
+## Who may enter the sanctuary
+Nehemiah refused to enter the temple, saying that a man like him would not go there to save his life. The sanctuary building was open only to priests, and Numbers 18:7 says that an outsider who came near would be put to death. King Uzziah was struck with disease for entering the temple to burn incense in 2 Chronicles 26:16-21. The offer of shelter in the sanctuary would have tempted a man to break the law, and Nehemiah was not a priest. Altar asylum did not always protect, as Joab learned when he seized the horns of the altar in 1 Kings 2:28-34.
 
-## He realized God had not sent him
-"I realized that God had not sent him, but that he had uttered this prophecy against me because Tobiah and Sanballat had hired him." The text states the aim: "He had been hired to intimidate me so that I would sin by doing as he suggested, so they could give me a bad name in order to discredit me." The plan was to make Nehemiah afraid enough to do something that would discredit him. Jeremiah 29:8-9 had warned about prophets who prophesy falsely in the LORD's name and whom the LORD had not sent. Nehemiah prays: "O my God, remember Tobiah and Sanballat for what they have done, and also Noadiah the prophetess and the other prophets who tried to intimidate me." The prophetess Noadiah is named only here.
+## Hired prophets
+Prophecy was used as a political tool in the ancient East, and the Bible shows it on both sides. Four hundred prophets told Ahab to go to battle in 1 Kings 22, and Jeremiah 28 shows Hananiah contradicting Jeremiah in the name of the LORD. Noadiah, named in 6:14, is the only prophetess named in the books of the return. The test that Nehemiah applied was whether the message would lead him to sin, in the way that Deuteronomy 13:1-5 says that a prophet who leads away from the LORD is not to be heeded.
 
-## The wall
-"So the wall was completed in fifty-two days, on the twenty-fifth of Elul." Elul is the sixth month of the year. The text counts fifty-two days and does not say from which day they were counted. His commission is dated to Nisan of the twentieth year (2:1), and the text gives no year for the completion.
+## Fifty-two days
+The wall was finished on the twenty-fifth of Elul, the sixth month, fifty-two days after the work began. The month name Elul is Babylonian, from ululu, and it appears again in the Hebrew Bible only here. Josephus, in Antiquities 11.5.8, says that the building took two years and four months, which is a different figure, and the two may refer to different stages, since the first covered the main wall and the second included the gates and other works. A wall that followed an old line and reused fallen stone could be raised quickly.
 
-## What the nations saw
-"When all our enemies heard about this, all the surrounding nations were afraid and disheartened, for they realized that this task had been accomplished by our God." The enemies draw the conclusion Nehemiah drew in 2:20, "The God of heaven is the One who will grant us success." Compare Psalm 138:3, "On the day I called, You answered me; You emboldened me and strengthened my soul."
-
-## Letters between Judah and Tobiah
-"In those days, the nobles of Judah sent many letters to Tobiah, and Tobiah's letters kept coming to them." The reason is given: "many in Judah were bound by oath to him, since he was a son-in-law of Shecaniah son of Arah, and his son Jehohanan had married the daughter of Meshullam son of Berechiah." Tobiah had married into one family and his son into another. Meshullam son of Berechiah repaired two sections of the wall (3:4, 3:30). The nobles "kept reporting to me Tobiah's good deeds, and they relayed my words to him. And Tobiah sent letters to intimidate me." In Nehemiah 13:4-7 Eliashib the priest, a relative of Tobiah, gives Tobiah a large room in the courts of the house of God. Nehemiah calls this "the evil that Eliashib had done on behalf of Tobiah."
+## Tobiah's network
+Tobiah's father-in-law Shecaniah son of Arah belonged to a family listed in Ezra 2:5, and the Meshullam son of Berechiah whose daughter married Tobiah's son repaired two sections of the wall in 3:4 and 3:30. The names of Tobiah and his son both contain the name of the LORD, Yahweh is good, and Yehohanan, Yahweh is gracious. An Ammonite official whose family bore such names was close to the Jewish nobility by marriage, and the title the Bible gives him, the servant, may be an official rank, as on the seals that read servant of the king.

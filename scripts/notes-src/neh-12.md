@@ -1,52 +1,38 @@
 @book NEH
+@v2
 
 # 12:1-26
-## Priests who went up with Zerubbabel
-"Now these are the priests and Levites who went up with Zerubbabel son of Shealtiel and with Jeshua." Twenty-two priestly leaders are named: Seraiah, Jeremiah, Ezra, Amariah, Malluch, Hattush, Shecaniah, Rehum, Meremoth, Iddo, Ginnethon, Abijah, Mijamin, Maadiah, Bilgah, Shemaiah, Joiarib, Jedaiah, Sallu, Amok, Hilkiah and Jedaiah. They "were the leaders of the priests and their associates in the days of Jeshua." Ten of these names are also among the priests who sealed the agreement in chapter 10. The Ezra in this list is not called the scribe.
+## Priestly courses
+David's priests were divided into twenty-four courses, each serving at the temple for a week at a time, according to 1 Chronicles 24:7-18, and several of the names in that list, such as Joiarib, Jedaiah, Mijamin, Abijah and Bilgah, occur again here. The Dead Sea Scrolls contain calendars that name all twenty-four courses in order, and the Mishnah speaks of the same watches in Taanit 4:2. Luke 1:5 places Zechariah, the father of John the Baptist, in the course of Abijah, which shows that the system was still operating in the first century.
 
-## The Levites
-The Levites are Jeshua, Binnui, Kadmiel, Sherebiah, Judah and Mattaniah, who, "with his associates, led the songs of thanksgiving." Bakbukiah and Unni, their associates, "stood across from them in the services."
+## The high priests
+The list of high priests spans six generations from the return. Eliashib is the high priest of 3:1, a son of Joiada is the man who married Sanballat's daughter in 13:28, and Jonathan of 12:11 is most likely the Johanan of 12:22. A letter from the Jewish community at Elephantine in Egypt, dated 407 BC, addresses Yehohanan the high priest at Jerusalem, so the Johanan of this list was in office in that year. Josephus places Jaddua in the time of Alexander the Great in Antiquities 11.8.4, which is consistent with the Darius of 12:22 being Darius III, the last Persian king, although Darius II, who ruled until 404 BC, is also possible.
 
-## The line of high priests
-Jeshua was the father of Joiakim, Joiakim of Eliashib, Eliashib of Joiada, Joiada of Jonathan, and Jonathan of Jaddua. That is six names, from the time of Zerubbabel to Jaddua. Jeshua is the son of Jozadak (12:26; Ezra 3:2), and Haggai 1:1 calls him Joshua son of Jehozadak, the high priest. First Chronicles 6:14-15 says Jehozadak went into captivity when the LORD sent Judah and Jerusalem into exile by the hand of Nebuchadnezzar. Eliashib is the high priest who began rebuilding the Sheep Gate (3:1), and 13:28 says one of the sons of Jehoiada son of Eliashib the high priest became a son-in-law to Sanballat the Horonite.
+## The book of the chronicles
+The families of the Levites were recorded in the Book of the Chronicles, a phrase that translates the Hebrew divrei hayamim, the same title that the Jews give to 1 and 2 Chronicles. Here it refers to an official record of events, like the royal annals of Persia that Esther 2:23 and 6:1 mention. The Persians kept archives in which the daily affairs of the court were written down, and Ezra 6:1-2 reports that a search at Ecbatana turned up a scroll with Cyrus's decree. Ezra 2:62 shows priests searching for their own records, so the temple kept genealogies as well.
 
-## Heads of the priestly families
-In the days of Joiakim the heads are listed family by family: Seraiah, Meraiah; Jeremiah, Hananiah; Ezra, Meshullam; Amariah, Jehohanan; and so on through twenty families. The families come in the same order as the priests in 12:1-7, and some names are spelled differently in the same position: Malluch and Malluchi, Shecaniah and Shebaniah, Rehum and Harim, Meremoth and Meraioth, Mijamin and Miniamin, Maadiah and Moadiah, Sallu and Sallai. Hattush has no entry in the second list.
-
-## The record of the families
-"In the days of Eliashib, Joiada, Johanan, and Jaddua, during the reign of Darius the Persian, the heads of the families of the Levites and priests were recorded." The text does not say which Darius. Most readers take Darius II (about 423 to 404 BC), and others take Darius III (336 to 330 BC), who would fit a later Jaddua. A letter from the Jewish community at Elephantine in Egypt, dated to 407 BC, names Johanan as high priest. Verse 23 says the family heads "up to the days of Johanan son of Eliashib" were recorded "in the Book of the Chronicles." In 12:11 Jonathan is the son of Joiada, who is the son of Eliashib. Here Johanan is called the son of Eliashib. The text does not say whether Jonathan and Johanan are the same man or how "son" is used.
-
-## Singers and gatekeepers
-The leaders of the Levites were Hashabiah, Sherebiah and Jeshua son of Kadmiel. Their associates "stood across from them to give praise and thanksgiving as one section alternated with the other, as prescribed by David the man of God." The gatekeepers Mattaniah, Bakbukiah, Obadiah, Meshullam, Talmon and Akkub are the ones "who guarded the storerooms at the gates." They served "in the days of Joiakim son of Jeshua, the son of Jozadak, and in the days of Nehemiah the governor and Ezra the priest and scribe." Second Chronicles 8:14 also calls David "the man of God" when it says Solomon appointed the priests, Levites and gatekeepers according to his command.
+## Standing across from one another
+Antiphonal singing, in which one section answers the other, is attested in Ezra 3:11, where the singers sang responsively, and in Psalm 136, whose repeated refrain suggests a response. The phrase the man of God is a title given to Moses in Deuteronomy 33:1 and to prophets such as Elijah, and its use for David shows that the singers' order was traced to him. Amos 6:5 speaks of those who invent musical instruments like David.
 
 # 12:27-43
-## Gathering the singers
-"At the dedication of the wall of Jerusalem, the Levites were sought out from all their homes and brought to Jerusalem to celebrate the joyous dedication with thanksgiving and singing, accompanied by cymbals, harps, and lyres." The singers also came from the villages of the Netophathites, from Beth-gilgal, and from the fields of Geba and Azmaveth, "for they had built villages for themselves around Jerusalem." The text gives no date for the dedication.
+## The word for dedication
+The Hebrew word for dedication is hanukkah, which is used of the altar in Numbers 7 and in the title of Psalm 30, and it later became the name of the festival that remembers the rededication of the temple under Judas Maccabeus in 164 BC. The same word describes the event here. The instruments named, cymbals, harps and lyres, are the ones that 1 Chronicles 15:16 assigns to David's Levites, and the Levites had to be summoned from the villages where they lived.
 
-## Purification
-"After the priests and Levites had purified themselves, they purified the people, the gates, and the wall." The text does not say how the wall was purified. The priests and Levites purified themselves first.
+## Purifying the gates
+In 2 Chronicles 29:15-18 Hezekiah's Levites cleansed the temple in an order that began with themselves, and the same sequence of self, people and place appears here. A wall that was to mark the boundary of a holy city needed to be set apart, and the Mishnah in Shevuot 2:2 describes the enlargement of Jerusalem as requiring a court of seventy-one, two thanksgiving offerings and a procession, which shows that later Jewish law took this scene as a precedent.
 
-## Two choirs on the wall
-"Then I brought the leaders of Judah up on the wall, and I appointed two great thanksgiving choirs." Nehemiah speaks in the first person again. "One was to proceed along the top of the wall to the right, toward the Dung Gate." Hoshaiah and half the leaders of Judah followed, with Azariah, Ezra, Meshullam, Judah, Benjamin, Shemaiah and Jeremiah. Some priests with trumpets followed, and so did Zechariah son of Jonathan, a descendant of Asaph, with his associates and the musical instruments "prescribed by David the man of God." "Ezra the scribe led the procession." Numbers 10:8 gives the trumpets to the sons of Aaron, and 1 Chronicles 16:5-6 has Asaph sounding the cymbals and the priests blowing trumpets before the ark.
+## Two thanksgiving processions
+The Hebrew word for the two choirs is todot, which is the plural of the word for a thanksgiving offering in Leviticus 7:12, so the two processions may be named for the offerings that they carried. Going in opposite directions meant that the two circles together covered the whole wall. Zephaniah 1:10 names the Fish Gate as a place of outcry, and Jeremiah 31:38 and Zechariah 14:10 name the Tower of Hananel as a corner of the city.
 
-## The first route
-"At the Fountain Gate they went directly up the steps of the City of David on the ascent to the wall and passed above the house of David to the Water Gate on the east." The Dung Gate, the Fountain Gate and the stairs from the City of David are the places in 3:13-15, and the Water Gate is in 3:26.
-
-## The second route
-"The second thanksgiving choir proceeded to the left, and I followed it with half the people along the top of the wall, past the Tower of the Ovens to the Broad Wall, over the Gate of Ephraim, the Jeshanah Gate, the Fish Gate, the Tower of Hananel, and the Tower of the Hundred, as far as the Sheep Gate." Most of these places are in chapter 3: the Broad Wall in 3:8, the Tower of the Ovens in 3:11, the Jeshanah Gate in 3:6, the Fish Gate in 3:3, and the Tower of the Hundred, the Tower of Hananel and the Sheep Gate in 3:1. Within Nehemiah the Gate of Ephraim is mentioned only here and in 8:16, and the Gate of the Guard only here. "And they stopped at the Gate of the Guard." One choir went to the right and the other to the left.
-
-## In the house of God
-"The two thanksgiving choirs then stood in the house of God," with Nehemiah and half the officials, and the priests with their trumpets. "Then the choirs sang out under the direction of Jezrahiah." Seven priests with trumpets are named in verse 41, and eight more men in verse 42.
-
-## Joy heard far away
-"On that day they offered great sacrifices, rejoicing because God had given them great joy. The women and children also rejoiced, so that the joy of Jerusalem was heard from afar." In 8:10 Nehemiah had told the people that the joy of the LORD is their strength.
+## Joy heard from afar
+The ending of the procession in the temple, where the two groups met and sang, completed a circle of the whole city. The sound of the rejoicing carried a long way, and the phrase is nearly the same as in Ezra 3:13, where the shouts and weeping at the foundation of the second temple were heard from afar. The two events bracket the story of the return, since both mark a moment when the community gathered around the work of God.
 
 # 12:44-47
-## Storerooms on the same day
-"On that same day men were appointed over the rooms that housed the supplies, contributions, firstfruits, and tithes." The portions "specified by the Law for the priests and Levites were gathered into these storerooms from the fields of the villages, because Judah rejoiced over the priests and Levites who were serving." These are the offerings promised in 10:35-39.
+## The storerooms
+The storerooms in 12:44 were rooms in the temple complex, and 1 Chronicles 9:26 says that four chief gatekeepers were in charge of the chambers and the treasuries. The same rooms are where Nehemiah later found that Tobiah had been given a large room in 13:5, so the appointment of men over them on the day of the dedication was an arrangement that broke down while Nehemiah was away, as 13:6-7 shows.
 
-## As David and Solomon prescribed
-"They performed the service of their God and the service of purification, along with the singers and gatekeepers, as David and his son Solomon had prescribed." The singers have a long history: "For long ago, in the days of David and Asaph, there were directors for the singers and for the songs of praise and thanksgiving to God." First Chronicles 16:4-7 has David appointing Levites with Asaph as chief.
+## David and Asaph
+The chapter traces the order of the singers to the days of David and Asaph, whom 1 Chronicles 16:4-5 names as the chief of the Levites appointed to give thanks before the ark. The reference to David and Solomon in 12:45 matches the summary of Solomon's reforms in 2 Chronicles 8:14, where he assigned the priests and Levites to their duties according to David's order. The community of the return thus presented its temple as a continuation of the first one, with the old arrangements recovered.
 
-## Daily portions
-"So in the days of Zerubbabel and Nehemiah, all Israel contributed the daily portions for the singers and gatekeepers." The verse puts the two men in one sentence, and the text does not say how many years separated them. "They also set aside daily portions for the Levites, and the Levites set aside daily portions for the descendants of Aaron." This matches the tithe of the tithe in Numbers 18:26-28. In 13:10-13 the Levites' portions had not been given, and the Levites and singers had gone back to their fields.
+## Day by day
+The daily portions are the allowance for the temple staff, and the Persian government supplied a similar ration in Ezra 6:9, where Darius ordered that the priests be given what they required day by day. A priest or singer who did not own land needed a dependable supply, and the chapter closes with a three-step chain, in which all Israel gave to the Levites and singers, and the Levites gave to the priests. The sentence places the whole period from Zerubbabel to Nehemiah, about seventy-five years, under the same arrangement.

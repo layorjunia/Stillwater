@@ -1,36 +1,34 @@
 @book NEH
+@v2
 
 # 8:1-12
-## The people ask for the Book
-"At that time all the people gathered together in the square before the Water Gate, and they asked Ezra the scribe to bring out the Book of the Law of Moses." The request comes from the people. The Water Gate was on the east side of the wall (3:26). The date is "the first day of the seventh month," which Leviticus 23:24 sets apart as a day of rest and a sacred assembly announced by trumpet blasts. Ezra 7:10 says Ezra "had set his heart to study the Law of the LORD, to practice it, and to teach its statutes and ordinances in Israel."
+## The Water Gate
+The Water Gate lay on the east side of the city, toward the Gihon spring, which was the town's main water supply. Gathering there put the assembly in an open space outside the temple courts. Leviticus 23:24 had set the first day of the seventh month as a day of trumpet blasts, and Deuteronomy 31:10-13 had told Israel to read the whole law aloud at the Feast of Booths in the seventh year, so the month already had a pattern of reading and renewal.
 
-## Daybreak to noon
-"Ezra read it aloud from daybreak until noon as he faced the square before the Water Gate, in front of the men and women and those who could understand." The audience is the men and women and, as in verse 2, "all who could listen and understand." Deuteronomy 31:12 names the people to assemble: men, women, children and the foreigners within the gates. Ezra stood "on a high wooden platform built for this occasion," and he "opened the book in full view of all the people," and "all the people stood up."
+## The wooden stand
+The raised platform is called a migdal, a word that usually means a tower, here applied to a stand built of wood for the occasion. A reading from a scroll needed height, since a scroll of the five books would have been large and heavy and had to be opened where all could see it. The reading ran about six hours, and the standing of the whole crowd when the scroll was opened is a gesture that Jewish congregations still repeat when the Torah is read.
 
 ## Amen, Amen
-"Ezra blessed the LORD, the great God, and with their hands uplifted, all the people said, 'Amen, Amen!'" Then "they bowed down and worshiped the LORD with their faces to the ground." The people respond with their voices, hands and bodies before the explanation begins.
+The double Amen has a long history in Israel's worship. It marks the ends of the first three books of the Psalms in 41:13, 72:19 and 89:52, and it is the response that the accused woman gives in Numbers 5:22. The word comes from the root aman, to be firm or reliable, and it is the same root that gives the word for faith. Lifting hands is the posture of Psalm 134:2, and bowing to the ground is the gesture of Genesis 24:26, so the people combined two traditional forms of reverence.
 
-## Thirteen beside Ezra
-Six men stood at his right, Mattithiah, Shema, Anaiah, Uriah, Hilkiah and Maaseiah, and seven at his left, Pedaiah, Mishael, Malchijah, Hashum, Hash-baddanah, Zechariah and Meshullam. That is thirteen men. The Levites who instructed the people are also thirteen men by name: Jeshua, Bani, Sherebiah, Jamin, Akkub, Shabbethai, Hodiah, Maaseiah, Kelita, Azariah, Jozabad, Hanan and Pelaiah. Only Maaseiah appears in both lists, and the text does not say who the men on the platform were.
+## Giving the sense
+The Hebrew word meforash, usually rendered clearly, is read in the Talmud, at Megillah 3a and Nedarim 37b, as translation, targum, and the phrase giving the sense is read there as the division of the text into verses. Aramaic had become the common language of many Jews after the exile, so the Hebrew text needed to be put into speech that listeners could follow. The practice of reading in Hebrew and then giving an Aramaic rendering is attested in the synagogue services of later centuries, and rabbinic tradition traced it back to this scene.
 
-## Reading with understanding
-"So they read from the Book of the Law of God, explaining it and giving insight, so that the people could understand what was being read." The Levites instructed "the people in the Law as they stood in their places." The Hebrew word behind "explaining" can mean made distinct, divided, interpreted or translated. Jewish tradition reads it as translation into Aramaic, and others read it as reading distinctly or clearly. The verse says the aim: that the people could understand. Verse 12 says the same at the end of the day, "because they understood the words that had been made known to them." Second Chronicles 17:7-9 had earlier sent officials, Levites and priests through the towns of Judah teaching from the Book of the Law.
-
-## Weeping, then a feast
-"All the people were weeping as they heard the words of the Law." The text does not say which words moved them. Nehemiah the governor, Ezra the priest and scribe, and the Levites said: "This day is holy to the LORD your God. Do not mourn or weep." Ezra and Nehemiah are named together here and again in 12:26. Nehemiah told them, "Go and eat what is rich, drink what is sweet, and send out portions to those who have nothing prepared, since today is holy to our Lord. Do not grieve, for the joy of the LORD is your strength." The Levites calmed them: "Be still, since today is holy. Do not grieve." Verse 2 dates the day to the first of the seventh month, which Leviticus 23:24 makes a day of rest. The meal is to be shared with those who have nothing prepared.
+## A day for feasting
+Josiah tore his clothes when the law was read to him in 2 Chronicles 34:19, and the grief in Nehemiah's day was a similar response to hearing the demands of the covenant. The instruction to share food with those who had nothing ready reflects Deuteronomy 16:11-14, where a festival meal includes the Levite, the stranger, the orphan and the widow. Joy was the right response to the reading, since the reading was meant to rebuild a community and not to condemn it.
 
 # 8:13-18
-## The second day
-"On the second day of the month, the heads of all the families, along with the priests and Levites, gathered around Ezra the scribe to study the words of the Law." The heads of families, priests and Levites come to Ezra to study. They found written in the Law "that the Israelites were to dwell in booths during the feast of the seventh month." Leviticus 23:34 says the feast begins on the fifteenth day of the seventh month and lasts seven days, and 23:42 says all the native-born of Israel must dwell in booths. Deuteronomy 31:10-13 commands that the law be read to all Israel at the Feast of Tabernacles every seven years, in the year of remission of debt. Nehemiah does not give that as the reason, and the text does not say whether this was a seventh year.
+## Finding the law of booths
+The command that the people live in booths is in Leviticus 23:39-43, which gives its purpose: that the generations may know that the LORD made Israel live in booths when he brought them out of Egypt. The leaders found it by study on the second day, and the move from hearing to doing is the pattern of the whole chapter. A law that had been known for centuries in the text was now to be put into practice in the middle of the city.
 
-## What to bring
-They were to "proclaim this message and spread it throughout their towns and in Jerusalem": "Go out to the hill country and bring back branches of olive, wild olive, myrtle, palm, and other leafy trees, to make booths, as it is written." Leviticus 23:40 names the fruit of majestic trees, the branches of palm trees, and the boughs of leafy trees and of willows of the brook. Palm and leafy trees appear in both lists. Olive, wild olive and myrtle appear only in Nehemiah, and the text does not say how the two lists relate.
+## The branches
+The list of branches in Nehemiah 8:15, olive, wild olive, myrtle, palm and leafy trees, differs from the list in Leviticus 23:40, which names the fruit of a beautiful tree, palm branches, boughs of leafy trees and willows of the brook. Nehemiah's text uses the branches to build the booths, while Leviticus describes branches to be held and waved. In later Jewish practice the two lists were joined. The Mishnah in Sukkah 3 describes the lulav, a bundle of palm, myrtle and willow, held together with the etrog, or citron, and the myrtle, hadas, is one of the species that appears in Nehemiah.
 
-## Booths everywhere
-The people "made booths on their own rooftops, in their courtyards, in the courts of the house of God, and in the squares by the Water Gate and by the Gate of Ephraim." The booths went up in private homes and in public places, including the temple courts.
+## Roofs, courts and squares
+A flat roof in a crowded town was a ready place to put a hut of branches. The Hebrew word for booth, sukkah, gave its name to the place Succoth east of the Jordan, where Jacob built booths for his livestock in Genesis 33:17, so the word carried the sense of a temporary shelter for animals as well as for people. The Ephraim Gate was on the north side of the city and the Water Gate on the east, so the booths spread across the town.
 
-## Not like this since Joshua
-"The whole assembly that had returned from exile made booths and lived in them. From the days of Joshua son of Nun until that day, the Israelites had not celebrated like this." Solomon kept the feast with all Israel (2 Chronicles 7:8-10), and Ezra 3:4 says the first returned exiles "celebrated the Feast of Tabernacles in accordance with what is written." The text does not say what "like this" refers to. It adds, "And there was great rejoicing."
+## Not since Joshua
+The claim that Israel had not kept the festival this way since Joshua's day sits beside the accounts of earlier celebrations, such as Solomon's dedication in 2 Chronicles 7:8-10 and the festival of the first returnees in Ezra 3:4. The statement is best read as speaking of the manner and scale, with the whole community living in booths together, since the earlier accounts do not describe it. The same festival is the setting of John 7:2, where Jesus goes up to Jerusalem for the Feast of Tabernacles, and in later centuries it became one of the three pilgrimage feasts.
 
-## Seven days and an eighth
-"Day after day, from the first day to the last, Ezra read from the Book of the Law of God." The feast lasted seven days, "and on the eighth day they held an assembly, according to the ordinance." Leviticus 23:36 appoints the eighth day as a solemn assembly. On the twenty-fourth day of the same month, the Israelites gathered again, this time fasting in sackcloth, and read from the Law for a quarter of the day and spent another quarter in confession and worship (9:1-3).
+## The eighth day
+Leviticus 23:36 requires a solemn assembly on the eighth day, and Numbers 29:35 sets the sacrifices for it. The daily reading throughout the week fits the pattern of Deuteronomy 31:10-13, which prescribes the reading of the whole law at this festival. The seven days of booths therefore served as a week of instruction, and the eighth day closed the festival with an assembly set apart.
