@@ -133,147 +133,218 @@ Once the DNA is cut, the cell repairs the break, often sloppily, which disables 
 The limits are real. Cas9 can cut at near matches in the wrong place, and delivering the editor to the right cells is hard for most tissues. Newer tools such as base editing, developed by David Liu's lab in 2016, change single letters without cutting both strands. Editing a body's cells affects one person, but editing embryos is heritable. In 2018 the Chinese researcher He Jiankui announced that twin girls had been born from edited embryos, and in 2019 a Chinese court sentenced him to three years in prison.
 
 # Epigenetics
-@src Standard genetics text
+@src Heijmans et al., PNAS, 2008; Horvath, Genome Biology, 2013; Waterland and Jirtle, 2003
 @conf mixed
 
-Your cells all carry the same DNA, yet a liver cell is very different from a neuron. The difference lies in which genes are switched on, and chemical tags on the DNA and its packaging help control that. These tags are called epigenetic marks.
+Almost every cell in your body carries the same DNA, yet a liver cell, a neuron and a skin cell behave completely differently. The difference is which genes are switched on. Epigenetics studies the chemical marks that help control this without changing the DNA letters themselves. The best known are methyl tags attached to DNA, which usually quiet a gene, and chemical changes to the histone proteins that DNA winds around, which loosen or tighten the packaging. When a cell divides, many of these marks are copied, so a liver cell begets liver cells. The marks are the reason one inactive X chromosome in each cell of a female mammal stays silent, and they decide which copy of some genes, the mother's or the father's, is used.
 
-Diet, stress and age can alter them. Some people claim these changes can be inherited by grandchildren, such as the effect of famine on later generations. Evidence for that in humans is limited and debated, though a few animal studies support it. So the idea is real in a narrow sense, since marks do shape how genes work, and uncertain in the broad sense that is often claimed. It's an exciting field, and one where headlines tend to run ahead of the evidence.
+The marks respond to experience. Identical twins, who start with the same DNA, have similar marks in early life, but older twins show more differences, especially if they have lived apart. People who were conceived during the Dutch famine of the winter of 1944 to 1945 had, six decades later, a different methylation pattern on a growth gene, and as a group they had more obesity and heart disease. In mice, a mother's diet rich in methyl donors changed the coat color of her young by altering one gene's marks. Scientists have also built epigenetic clocks, which estimate a person's biological age from the methylation at a few hundred places in the DNA.
+
+Popular claims go further than the evidence. In mammals most marks are wiped clean when eggs and sperm form, so inheritance of acquired marks across generations is rare. A few studies in worms and plants show it clearly, and a few human studies, such as one of food supplies in a Swedish village, hint at effects on grandchildren, but they are debated. The idea is real in a narrow sense, since marks shape how genes work, and uncertain in the broad sense, such as that trauma passes down. It is an exciting field in which headlines often run ahead of the evidence.
 
 # Convergent evolution
-@src Standard evolution text
+@src Salvini-Plawen and Mayr, 1977; Conway Morris, Life's Solution, 2003; Li et al., Current Biology, 2010
+@conf solid
 
-Sometimes unrelated species end up with similar features because they face similar challenges. Eyes have evolved independently dozens of times. Dolphins, which are mammals, and sharks, which are fish, have similar streamlined bodies. Birds, bats and insects all developed wings separately.
+Sometimes unrelated species end up with similar features because they face similar problems. This is called convergent evolution. Eyes that form images have arisen independently dozens of times, with an estimate of 40 or more origins. The camera eye of an octopus and the camera eye of a human look alike in design, but they began separately, and the octopus eye, whose light-sensing cells face the light, has no blind spot. Wings evolved separately in insects, pterosaurs, birds and bats. Dolphins, which are mammals, sharks, which are fish, and ichthyosaurs, reptiles that lived in the age of dinosaurs, all took on a similar streamlined torpedo shape for fast swimming.
 
-It's strong evidence that natural selection is a powerful force, and that certain solutions work again and again. If you gave the same problem to evolution many times, it would often come up with similar answers. At the same time, the details usually differ. A bat's wing is made of stretched skin over long fingers, a bird's of feathers, an insect's of thin membranes. They fly in the same way for the same reasons, but they were each built in their own way.
+Convergence can reach down to the molecules. Bats and toothed whales such as dolphins both use echolocation, and the same gene for hearing high sounds, called prestin, has changed in the same way in both groups. Antarctic notothenioid fish and Arctic cod have separately evolved antifreeze proteins that keep ice from growing in their blood. In Australia, marsupials filled many of the roles filled elsewhere by other mammals. The thylacine, a marsupial, looked remarkably like a wolf, and the sugar glider glides like a flying squirrel.
+
+What does it mean? It supports the view that natural selection is a powerful, shaping force, and that some solutions work again and again. The paleontologist Simon Conway Morris argues that if the tape of life were played back, many outcomes would be similar. Stephen Jay Gould argued the opposite, that history is full of chance and the result would be very different. Both can be partly right. The details almost always differ: a bat's wing is stretched skin over long finger bones, a bird's is feathers on an arm, and an insect's is a membrane supported by veins. Convergence tells us the problem, not the path.
 
 # Homology
-@src Darwin, On the Origin of Species (1859)
+@src Darwin, On the Origin of Species, 1859; Owen, 1843; Shubin, Your Inner Fish, 2008
+@conf solid
 
-Look at the skeleton inside a human arm, a bat's wing and a whale's flipper. The same bones, a single upper bone, two lower bones, wrist bones and fingers, appear in all three, though used for very different purposes. A person can lift a cup, a bat can fly and a whale can steer.
+Look at the skeleton of a human arm, a bat's wing, a whale's flipper and a horse's foreleg. The same pattern of bones appears in each, one upper bone, two lower bones, a cluster of wrist bones, and then the hand bones and fingers, though they are used for lifting, flying, swimming and running. Features that share the same origin in a common ancestor, whatever their present use, are called homologous. The English anatomist Richard Owen coined the term in 1843, and he thought it reflected a common plan in the mind of the Creator.
 
-Charles Darwin saw this as strong evidence of common descent: different jobs, same blueprint, modified over time. It's a bit like the same recipe adapted for different meals. If each had been designed from scratch, there would be no reason for a whale to have finger bones. The pattern makes sense if all three came from a shared ancestor that had a limb with those bones, and each descendant modified it in its own way.
+Charles Darwin, in the Origin of Species in 1859, saw it as strong evidence of descent with modification. If each animal had been designed separately for its job, there would be little reason for a whale to carry finger bones inside a flipper, or for a bat's wing to be built from the same parts as a hand. The pattern makes sense if all of them descend from an ancestor with a limb of that form, which each descendant adapted. Compare features that look alike but have separate origins, such as the wings of a bird and a butterfly. Those are analogous, not homologous, and they are the product of convergence.
+
+Modern biology has made the case stronger. Embryos of whales start growing hind limb buds that later stop, and some whales carry tiny leftover pelvic bones. A fossil called Tiktaalik, found in Arctic Canada and dated to about 375 million years ago, has fins with the wrist and arm bones that foreshadow a limb. And the genes that build limbs, including Hox genes and one called sonic hedgehog, are shared with the fins of fish. Homology can be read from the bones and also from the DNA.
 
 # Evolution is not progress
-@src Gould, Full House (1996)
+@src Gould, Full House, 1996; Bar-On, Phillips and Milo, PNAS, 2018
+@conf solid
 
-It's common to imagine evolution as a ladder, with humans at the top. But natural selection only fits creatures to their local conditions. It has no goal, and it doesn't plan ahead. What works in one place and time may be a disadvantage somewhere else.
+A popular picture shows an ape slowly straightening up into a modern man, as if evolution climbed a ladder toward us. The illustration, often traced to a 1965 book, is misleading. Natural selection fits creatures to their local conditions at a given time. It has no goal and no foresight. What works well in one place or period may be a disadvantage in another, and a change that makes an animal simpler can be a success.
 
-Cave fish living in total darkness have lost their eyes, and tapeworms have lost their guts, and both are perfectly suited to their lives. The biologist Stephen Jay Gould argued that life is better pictured as a bush with many branches. Bacteria, which are the oldest life, are still the most common form of it, and by many measures they're the most successful. Humans aren't the end of the story. We're one twig on a huge tree.
+Cave fish in lightless caves, such as the Mexican tetra, have lost their eyes and their color, probably because tissue that is not used is costly to maintain. Tapeworms, which live in the gut of another animal, have lost their own digestive system and absorb food through the skin. Flightless birds on islands, including the dodo, the kakapo and the flightless cormorant of the Galápagos, lost the ability to fly when there were no predators, since flight uses a lot of energy. Each is perfectly suited to its life. Losing a feature is as much an evolutionary success as gaining one.
+
+The biologist Stephen Jay Gould argued in his 1996 book Full House that life is better pictured as a bush than as a ladder. Complexity has increased, he said, only because life started at the lowest possible level, as simple bacteria, and so it had nowhere to go but up. Bacteria remain the most common form of life by number, and by many measures the most successful. A 2018 survey of the planet's living matter estimated that humans make up only about 0.01 percent of its biomass. We are one twig on a huge tree, and not its crown.
 
 # Antibiotic resistance
-@src Murray et al., Lancet, 2022
+@src Murray et al., Lancet, 2022; Fleming, Nobel lecture, 1945; Llewelyn et al., BMJ, 2017
+@conf solid
 
-Bacteria reproduce so fast that they can evolve resistance to drugs within years. Each time antibiotics are used, they kill the vulnerable bacteria and leave the resistant ones to multiply. It's natural selection at work in a very short time, and in a very practical setting.
+Bacteria reproduce so fast that they can evolve resistance to a drug within years. When antibiotics are used, they kill the vulnerable bacteria and leave behind any rare mutants that happen to resist them, which then multiply into the space that is freed. The resistance genes can also move between species, because bacteria pass small rings of DNA called plasmids to one another. It is natural selection at work in a very short time, and in a very practical setting. Alexander Fleming, who discovered penicillin in 1928, warned in his 1945 Nobel lecture that careless use would produce resistant microbes. Resistant staph infections appeared within a few years of penicillin's use, and MRSA, resistant to methicillin, was found in 1961.
 
-A 2022 study estimated that drug-resistant bacterial infections directly caused 1.27 million deaths worldwide in 2019. Using antibiotics only when needed, and completing the course, slows the process. Antibiotics don't work against colds or the flu, which are caused by viruses, so taking them for those only adds to the problem. New antibiotics are hard to develop, and the old ones are precious. Preserving them is a shared responsibility, and each of us has a part in it.
+The scale of the problem is large. A major study published in the Lancet in 2022 estimated that bacterial infections that resisted antibiotics directly caused 1.27 million deaths worldwide in 2019, and were linked to nearly 5 million. Medicines are also given widely to livestock, which adds to the pressure.
+
+Using antibiotics only when they are truly needed slows the process. They do nothing against colds and flu, which are caused by viruses, so taking them for those only adds to the problem. For years people were told always to finish the course. More recently some researchers have argued that for many infections shorter courses work as well, and that the real rule is to follow the doctor's instructions and never to save leftover pills. Hospitals fight resistance with hand washing and by isolating carriers.
+
+New antibiotics are hard to develop, and for decades few new classes reached the market, though research is picking up, and computer methods have lately helped find promising molecules. The old drugs are precious, and keeping them effective is a shared responsibility.
 
 # Darwin's finches
-@src Grant & Grant, 2002
+@src Grant and Grant, 2002; Lamichhaney et al., Science, 2018; Lack, 1947
+@conf solid
 
-On the Galápagos Islands, Peter and Rosemary Grant spent four decades measuring finches. They caught, measured and banded thousands of birds on a small island called Daphne Major. In 1977 a severe drought killed most of the small, soft seeds, leaving mainly big, hard ones.
+On the Galápagos Islands, off Ecuador, Peter and Rosemary Grant began studying finches on a tiny island named Daphne Major in 1973. For more than four decades they caught, measured and banded nearly every bird on it, with their students, so they knew each one's family and beak size. The birds are called Darwin's finches, though Darwin did not make much of them at the time. It was the ornithologist David Lack, in a 1947 book, who made them famous as an example of evolution.
 
-Birds with larger beaks could crack them and survived better. The next generation had measurably larger beaks. It showed natural selection at work within a single human lifetime, not just over millions of years. When the rains returned, and the seeds changed again, the trend later reversed. The Grants' work is some of the clearest evidence of evolution in action, and it shows that the process is continuing around us today.
+In 1977 a severe drought hit the island. There was little rain, and the small, soft seeds that many finches eat were quickly used up, leaving mainly large, hard seeds that only birds with deep, strong beaks could crack. Most of the medium ground finches died, and the population fell from about 1,200 to about 180. The survivors were on average larger, with beaks about half a millimeter deeper, and their young inherited the trait. In a single generation the whole population shifted. When wetter years came and small seeds returned, the trend later reversed.
+
+The Grants went on to find more. In 2004 and 2005 a drought hit again, but this time a larger species was competing for big seeds, and so beaks of the medium finch became smaller. In 2018 a team reported on a new lineage called Big Bird, which began in 1981 when a male immigrant from another island mated with a local female, and whose descendants bred only among themselves, forming a new kind of finch within two generations.
+
+It showed that natural selection can be measured within a human lifetime and not only over millions of years, and that the process is continuing around us today.
 
 # Lenski's long experiment
-@src Blount, Borland & Lenski, 2008
+@src Lenski et al., 1991; Blount, Borland and Lenski, PNAS, 2008; Blount et al., Nature, 2012
+@conf solid
 
-In 1988 the biologist Richard Lenski started twelve separate populations of E. coli bacteria in flasks in his lab. Every day since, a sample has been moved to fresh food. The flasks have been going for more than three decades, through tens of thousands of generations, which, if they were human generations, would stretch back about three quarters of a million years.
+On 24 February 1988 the biologist Richard Lenski began growing twelve separate populations of the gut bacterium E. coli in flasks, all started from one ancestor, at the University of California, Irvine, and later at Michigan State University. Every day a small sample of each flask is moved to fresh food, and the bacteria multiply about 6.6 times, or generations, before the next move. Every few months, samples are frozen, which makes a living fossil record that can be restarted later. The experiment has run for nearly four decades and has passed 75,000 generations. If those were human generations of 25 years each, they would reach back nearly two million years.
 
-After more than 30,000 generations, one population suddenly evolved the ability to feed on citrate, which E. coli normally can't do. The experiment, still running, shows evolution as it happens, and it can be replayed with frozen samples to see whether it would happen again. It is a patient, simple and beautiful piece of science, and it has answered questions about how chance and necessity shape evolution.
+The bacteria have kept improving. The populations grew faster in the flask year after year, with gains that slow down but have not stopped. Many changes are parallel, with the same genes mutating in several flasks. The best known event came in one flask, called Ara-3, at about 31,500 generations. The bacteria suddenly evolved the ability to feed on citrate, which is in the flask as a chemical helper, but which E. coli normally cannot use when oxygen is present. Birth of this new trait took a rare, odd combination of changes, including a copy of a gene that moved under the control of a switch that works in oxygen.
+
+The frozen samples allowed a replay. In 2012 Zachary Blount and Lenski restarted evolution from earlier points and found that earlier ancestors were far less likely to repeat it, which means that an earlier chance mutation had made the later change possible. This is the question of chance and necessity answered by experiment. Lenski has arranged for the project to be carried on by Jeffrey Barrick at the University of Texas at Austin. It is a patient, simple and beautiful piece of science.
 
 # Our common ancestor
-@src Theobald, Nature, 2010
-
-All the life on Earth that we know of, from bacteria to blue whales, shares DNA, the same genetic code and similar basic cell machinery. That points to descent from a single ancestral population that lived somewhere between 3.5 and 4 billion years ago.
-
-A formal statistical test in 2010, by the biologist Douglas Theobald, found that this common-ancestry idea fits the data better than the alternatives. The differences between species are just branches of one tree. It's a humbling and beautiful thought that you share a distant ancestor with every oak, mushroom and fish. If you went back far enough, you would find a single population of microbes that is the great-great-grandparent of everything alive today.
-
-# Humans and chimps
-@src Chimpanzee Genome Consortium, 2005
-
-When scientists compared our genome with the chimpanzee's in 2005, they found that, where the sequences line up, about 98.8 percent of the letters are the same. That figure counts single-letter differences, and you might see it quoted as "we're 99 percent chimp."
-
-When you include stretches that are inserted or missing, the difference is larger, about 4 to 5 percent. Either way, our closest living relatives are chimpanzees and bonobos, and our lines split roughly six to seven million years ago. Small changes in how genes are turned on, early in development, seem to matter more than the number of differences. A tiny difference in the plan can produce a very large difference in the animal.
-
-# Neanderthal DNA
-@src Green et al., 2010
-
-In 2010 the Swedish geneticist Svante Pääbo and his team published a draft of the Neanderthal genome, pieced together from tiny fragments of ancient bone. It was an astonishing technical feat, since the DNA was thousands of years old and badly broken.
-
-It showed that people whose ancestors lived outside Africa carry about 1 to 2 percent Neanderthal DNA. That means our ancestors met Neanderthals and had children with them. Some of the inherited genes affect things like the immune system and skin. Pääbo won the 2022 Nobel Prize in Medicine for this work. It overturned the old picture of Neanderthals as a separate and vanished branch. In a small way, they're still with us.
-
-# Where our species began
-@src Hublin et al., 2017
-
-For a long time, we thought that modern humans emerged about 200,000 years ago. In 2017 researchers reported fossils from Jebel Irhoud in Morocco, which they dated to roughly 300,000 years ago, with features of both modern humans and earlier forms.
-
-The finding suggests that our species didn't appear in a single place and time. It evolved across the whole of Africa, in pieces, over a long period. Our species spread through Africa and left in waves, and the main migration out was about 60,000 years ago. The picture is still changing as new fossils and DNA come in. We know much more than we did a generation ago, and there are probably more surprises to come.
-
-# Viruses and bacteria
-@src Standard microbiology text
-
-Bacteria are living single-celled organisms, and many are harmless or helpful, while a few cause disease. Viruses are much smaller and aren't cells at all. They're packets of genetic material that can only reproduce by hijacking a host's cells.
-
-Antibiotics target bacteria, so they do nothing against colds or the flu, which are caused by viruses. For viruses, we use vaccines and, in some cases, antiviral drugs. It's a distinction that matters in daily life, since many people expect an antibiotic every time they're sick. Most of the bacteria in and on your body do you no harm, and some, such as those in your gut, are valuable. You carry roughly as many bacterial cells as human ones.
-
-# Penicillin
-@src Fleming, 1929; Florey & Chain
-
-In 1928 the Scottish doctor Alexander Fleming came back from vacation to find that a mold had contaminated one of his bacteria dishes, and the bacteria around it had died. He noticed something that many people would have thrown in the trash.
-
-He'd noticed the effect, but turning it into a drug took a decade of work by Howard Florey, Ernst Chain and their team at Oxford, who made it in the early 1940s. The three shared the 1945 Nobel Prize in Medicine. Penicillin saved many thousands of lives in the Second World War, and it has been one of the most important medical advances in history. It's a lasting lesson that discoveries need both the lucky observation and the hard work.
-
-# Keystone species
-@src Paine, 1966
-
-In 1966 the ecologist Robert Paine experimented on the rocky coast of Washington state by removing all the starfish from a patch of shore. Without them, mussels took over and crowded out other species, and the variety of life dropped sharply.
-
-A single predator turned out to be holding the whole community in balance. He called such species keystone species, like the stone at the top of an arch, which holds all the others in place. Sea otters, which keep sea urchins from destroying kelp forests, are another example. It's a way of seeing that not all species matter equally to an ecosystem, and that the loss of one may have effects far beyond what we'd expect.
-
-# Wolves in Yellowstone
-@src Ripple & Beschta, 2012
+@src Theobald, Nature, 2010; Weiss et al., Nature Microbiology, 2016; Kachroo et al., Science, 2015
 @conf mixed
 
-Wolves were removed from Yellowstone National Park by the 1920s and brought back in 1995. Some of the effects are well documented, such as fewer elk in some areas, and the elk behaving more warily. They avoid places where they are easy to ambush.
+All known life on Earth, from bacteria to blue whales and oak trees, shares the same basic machinery. Its genetic information is stored in DNA, written in the same four letters, and read in three-letter words according to nearly the same code. Cells build proteins on similar molecular factories called ribosomes, and run on the same energy-carrying molecule, ATP. If life had arisen several times independently, we would expect different codes and different parts. The simpler explanation is that every living thing today descends from a single ancestral population, often called the last universal common ancestor.
 
-A popular story says that the wolves also changed the courses of the rivers, by letting trees grow back along the banks. That part is debated, since the effects on plants vary and other factors matter. Scientists have found that willows grew back in some places, but not in all, and the connection to the rivers is less clear. So the wolves are a real success story with a more modest effect than the legend suggests.
+In 2010 the biologist Douglas Theobald put this to a formal statistical test, comparing the idea of one common ancestor with models in which life began more than once. Using the sequences of many proteins in all three domains of life, he found that the single-origin model was favored by an enormous margin, a number with thousands of digits. The evidence is also practical. In 2015 researchers replaced essential genes in baker's yeast with the human versions of the same genes, and in nearly half the cases the yeast still lived, though the two lineages parted more than a billion years ago.
 
-# The ten percent rule
-@src Lindeman, 1942
+When did this ancestor live? Estimates differ, in a range from about 3.5 to 4.2 billion years ago, shortly after the Earth became habitable. A 2016 study reconstructed a set of 355 genes from it, suggesting a microbe that lived without oxygen near hot vents, though other scientists dispute that picture. It was probably not alone, but a population mixing genes with relatives, and the lineages that left no descendants are lost. The differences between species are branches of one tree. You share a distant ancestor with every oak, mushroom and fish.
 
-Energy is lost at each step up a food chain. A plant captures sunlight, a rabbit eats the plant, and a fox eats the rabbit. At each step only about a tenth of the energy gets passed on, since most is used for living and moving, and given off as heat.
+# Humans and chimps
+@src Chimpanzee Sequencing and Analysis Consortium, Nature, 2005; King and Wilson, Science, 1975
+@conf solid
 
-That's why there are far fewer lions than zebras, and why food chains rarely have more than four or five links. The real figure varies between about 5 and 20 percent. The rule also explains why eating plants directly is a more efficient use of land than eating animals that have eaten plants. It's a simple idea from the ecologist Raymond Lindeman, and it explains a good deal about how nature is arranged.
+In 2005 an international team sequenced the genome of a chimpanzee and compared it with ours. Where the two genomes line up, they found that about 98.8 percent of the individual letters are identical, which is the source of the popular statement that we are 99 percent chimp. The figure counts only single-letter differences, which number around 35 million across the genome. Add the stretches of DNA that are inserted or missing in one species, and the difference rises to roughly 4 percent. For comparison, any two people differ in about 0.1 percent of their letters, so we are about a dozen times more different from a chimpanzee than from each other.
 
-# The Great Dying
-@src Standard paleontology text
+Our closest living relatives are the chimpanzees and the bonobos, equally close to us, and our lines split roughly six to eight million years ago. One famous difference is in the chromosomes. Chimps have 24 pairs and we have 23, because two ape chromosomes fused end to end in our ancestors to form our chromosome 2, and the leftover marks of the fusion can still be seen.
 
-About 252 million years ago, the biggest mass extinction in Earth's history happened at the end of the Permian period. Massive volcanic eruptions in what's now Siberia pumped out huge amounts of carbon dioxide and other gases, and changed the climate and the chemistry of the oceans.
+What makes us different is less about the number of genes than how they are used. In 1975 Mary-Claire King and Allan Wilson argued that small changes in switches that turn genes on and off, particularly early in development, could account for large differences in the animal. Later work found regions of the genome that evolved fast in humans, many of them active in the developing brain. A tiny difference in the plan can produce a very large difference in the animal, and a high percentage of agreement tells us little about how different two species really are.
 
-An estimated 80 to 96 percent of marine species, and about 70 percent of land vertebrates, died. It took millions of years for life to recover. The survivors then gave rise to a new set of animals, including the dinosaurs. It's a reminder that life on Earth has come close to ending, and that a large, fast change in the atmosphere can be deadly. The planet recovers, but on a timescale much longer than a human life.
+# Neanderthal DNA
+@src Green et al., Science, 2010; Zeberg and Pääbo, Nature, 2020; Nobel Prize in Physiology or Medicine, 2022
+@conf solid
 
-# The largest organism
-@src US Forest Service
+Neanderthals were a human species that lived in Europe and western Asia from roughly 400,000 years ago until about 40,000 years ago, and their bones had long been known. In 1997 the Swedish geneticist Svante Pääbo, then in Munich and later at the Max Planck Institute in Leipzig, recovered a short piece of DNA from the first Neanderthal bone ever found. In 2010 his team published a draft of the whole Neanderthal genome, pieced together from tiny fragments of three bones from a cave in Croatia. It was a technical triumph. The DNA was tens of thousands of years old, broken into short bits, and mixed with DNA from bacteria and from the scientists who handled it.
 
-The largest known living organism by area is a honey fungus, Armillaria ostoyae, in the Malheur National Forest in Oregon. Most of it is underground, spreading through the soil and the roots of trees as thin threads.
+The comparison turned up a surprise. People whose ancestors lived outside Africa carry about 1 to 2 percent Neanderthal DNA, which means that modern humans and Neanderthals met and had children together, probably around 50,000 years ago. Later work found that people in Africa carry a little too, through later migrations. Some of the inherited genes touch the immune system, skin and hair. A stretch on chromosome 3 raises the risk of severe COVID-19, and is carried by about half of people in South Asia. Many Neanderthal stretches have been lost over time, especially from the X chromosome and genes active in the testes, which suggests that hybrid males had lower fertility.
 
-It covers about 2,400 acres, an area as big as well over a thousand football fields. It may be thousands of years old, and the part that you see is just a few mushrooms in the fall. The fungus is a parasite that slowly kills the trees it grows on. It's one single individual, with all of the same DNA. A walk through that forest is, in a way, a walk across the body of one very large and very old living thing.
+The same method soon revealed another group. In 2010 Pääbo's team sequenced a finger bone found in Denisova Cave in Siberia and identified a previously unknown population, the Denisovans, whose DNA is found in 3 to 5 percent of the genomes of people in Papua New Guinea and nearby islands. Pääbo received the 2022 Nobel Prize in Physiology or Medicine for these discoveries. The old picture of Neanderthals as a separate branch that vanished has changed. In a small way, they are still with us.
 
-# The wood wide web
-@src Karst et al., 2023
+# Where our species began
+@src Hublin et al., Nature, 2017; Scerri et al., Trends in Ecology and Evolution, 2018; Vidal et al., Nature, 2022
+@conf mixed
+
+For a long time, we thought that Homo sapiens emerged in East Africa about 200,000 years ago, based on fossils from Ethiopia. In 2017 researchers led by Jean-Jacques Hublin reported new finds from Jebel Irhoud in Morocco, where miners had uncovered bones decades earlier. Dating burned flint tools found with the bones, they estimated an age of about 315,000 years, which was far older than anyone expected. The skulls have a face and teeth much like ours, but the braincase is long and low, more like those of earlier humans. Our modern round skull shape seems to have evolved gradually after that. In 2022 a new study pushed the date of the Omo Kibish fossils in Ethiopia back to at least 233,000 years.
+
+These finds change the picture of where we came from. Some scientists now argue that our species did not begin in one small place, but arose from several African populations that were linked by occasional contact, evolving in parts over a long period. They call it African multiregionalism. Genetic studies agree that the deepest splits among living people go back roughly 300,000 years or more.
+
+People did not all leave Africa at once. Fossils in Israel and Greece, from around 180,000 to 210,000 years ago, may show earlier excursions that did not last, though the Greek find is disputed. The main migration that populated the rest of the world is thought to have taken place about 60,000 years ago. The picture is still changing as new fossils and ancient DNA come in. We know much more than a generation ago, and there are probably more surprises to come.
+
+# Viruses and bacteria
+@src Sender, Fuchs and Milo, PLOS Biology, 2016; standard microbiology references
+@conf solid
+
+Bacteria and viruses are often lumped together as germs, but they are very different. A bacterium is a living single cell, a few thousandths of a millimeter long, with its own machinery for making proteins and copying DNA. It reproduces by splitting in two, which can take as little as twenty minutes under good conditions. Most bacteria are harmless or helpful. They help us digest food, make some vitamins, and keep harmful microbes in check. In nature bacteria turn nitrogen from the air into forms plants can use. A few species cause diseases such as tuberculosis, cholera and strep throat.
+
+Viruses are far smaller, often tens to hundreds of times smaller than bacteria. A virus is not a cell. It is a packet of genetic material, either DNA or RNA, wrapped in a protein coat, and sometimes a fatty envelope. It has no machinery of its own, and can reproduce only by getting into a host cell and making the cell build more viruses. Colds, flu, measles, chickenpox and COVID-19 are caused by viruses. Some viruses even infect bacteria, and are called bacteriophages.
+
+The difference matters for treatment. Antibiotics attack features of bacterial cells, so they do nothing against a virus. More than 200 kinds of virus can cause a common cold, and taking antibiotics for one only adds to the problem of resistance. Against viruses we use vaccines, which have eradicated smallpox, and antiviral drugs for some infections, including HIV, herpes, influenza and hepatitis C.
+
+Your body is home to a great many bacteria. A 2016 estimate was that an average adult carries about 38 trillion bacterial cells, about as many as the roughly 30 trillion human cells, and that all of them together weigh about 200 grams. Most of them live in the gut, and most do you no harm.
+
+# Penicillin
+@src Fleming, 1929; Florey, Chain and Heatley, 1940; Nobel Prize in Physiology or Medicine, 1945
+@conf solid
+
+In September 1928 the Scottish bacteriologist Alexander Fleming returned from vacation to his laboratory at St Mary's Hospital in London. A plate on which he had been growing staph bacteria had been contaminated by a mold, and around the mold was a clear ring where the bacteria had been killed. Many people would have thrown the dish away. Fleming looked at it with curiosity, grew the mold, which was a species of Penicillium, and showed that the juice it made, which he called penicillin, killed many disease-causing bacteria. He published in 1929. But the substance was unstable and hard to produce, and he moved on to other work.
+
+The step from curiosity to medicine was made at Oxford by Howard Florey, Ernst Chain and the biochemist Norman Heatley. In May 1940 they injected eight mice with a deadly dose of streptococci and treated four of them with penicillin. By the next morning the four that were treated were alive and the other four were dead. In 1941 the first patient, a policeman named Albert Alexander, improved sharply, but the supply ran out and he died. The team was even reusing penicillin extracted from the patient's urine.
+
+Production moved to the United States, where a mold from a cantaloupe found in a market in Peoria, Illinois, in 1943 gave far higher yields. By D-Day in June 1944 there was enough penicillin for the Allied wounded, and it saved many thousands of lives in the Second World War. Fleming, Florey and Chain shared the Nobel Prize in Physiology or Medicine in 1945. It was the first of the antibiotics. The story shows that discoveries need both a lucky observation and years of hard work by someone who follows it up.
+
+# Keystone species
+@src Paine, American Naturalist, 1966; Estes and Palmisano, Science, 1974; Rogers-Bennett and Catton, 2019
+@conf solid
+
+In 1963 the ecologist Robert Paine began an experiment on the rocky shore at Mukkaw Bay on the coast of Washington state. In one patch of the shore he removed every sea star of one species, the ochre star, an orange or purple predator that feeds on mussels. Within a year or two the mussels spread over the rocks, and other species that had lived on the bare rock, such as barnacles, limpets and algae, were crowded out. The patch went from 15 species to 8. Paine published the results in 1966 and later introduced the name keystone species, after the wedge-shaped stone at the top of an arch, which holds the others in place.
+
+A keystone species has an effect on its community that is far larger than its numbers would suggest. Sea otters are another example. In the 1970s James Estes showed that around Alaska's Aleutian Islands, where otters were present, they ate sea urchins, and kelp forests thrived. Where hunting had wiped out the otters, urchins multiplied and ate the kelp down to bare rock, which also removed the shelter that fish depend on.
+
+The lesson has returned. In 2013 a wasting disease killed most of the sunflower sea stars from Mexico to Alaska. Along parts of northern California, a marine heat wave also struck, and the urchins, no longer held back, helped strip more than 90 percent of the bull kelp forest.
+
+Ecologists still argue about how to define the term, and which species truly qualify. But the main idea holds. Not all species matter equally to an ecosystem, and the loss of one may have effects far beyond what we would expect.
+
+# Wolves in Yellowstone
+@src Ripple and Beschta, Biological Conservation, 2012; Marshall et al., Ecology, 2013; Smith et al., 2003
 @conf contested
 
-Popular books have described forests as having an underground "wood wide web," in which trees share food and send warnings through fungi connected to their roots. It's a beautiful idea, and it has been repeated in films and talks, so many people believe it.
+Wolves were hunted out of Yellowstone National Park by the 1920s, as part of the policy of the time to eliminate predators. In January 1995 and 1996 about 31 wolves from Canada were released there. Elk, the wolves' main prey, had grown to about 19,000 in the park by the early 1990s. Their numbers fell afterward, to about a third of that by the 2010s, though hunting outside the park, bears, cougars and drought also played a part, so it is hard to say how much was due to wolves. Elk also changed their behavior, in some places avoiding open river valleys and thickets where they could easily be ambushed.
 
-But in 2023 a team led by Justine Karst reviewed the research and found that the evidence for forest-wide sharing of nutrients and signals is far weaker than the stories suggest. Fungi do connect to roots, but what they do with the connection is less clear. Some of the best-known claims rest on a small number of experiments. It's a fine example of an appealing idea that has run ahead of the science, and of why it's worth asking how well something has been shown.
+A popular video and many articles told a bigger story. Wolves, they said, brought back willows and aspens along the streams, which gave beavers food and building material, and the new vegetation held the river banks and even changed the courses of the rivers. This is called a trophic cascade. Some parts of the story are supported. Researchers William Ripple and Robert Beschta found that willows grew taller in some places, and beaver colonies in the northern range grew from just one in 1996 to nine by 2009. Other scientists have found that recovery is patchy, and that it also tracks the amount of water, the many other predators, and the numbers of elk.
+
+The claim that wolves reshaped the rivers physically is the weakest part. Rivers respond mainly to floods, snow and the land itself, and it has not been shown that the wolves caused a measurable change. The wolves are a real success story, with a more modest and more complex effect than the legend suggests.
+
+# The ten percent rule
+@src Lindeman, Ecology, 1942; Pauly and Christensen, Nature, 1995
+@conf solid
+
+Energy is lost at every step up a food chain. A plant captures sunlight, a rabbit eats the plant, and a fox eats the rabbit. At each step, only part of the energy is passed on. Most of what an animal eats is burned for living and moving, and given off as heat, or is left in waste and parts that the next animal cannot eat. In 1942 the young American ecologist Raymond Lindeman, who studied energy in a small Minnesota lake called Cedar Bog Lake, proposed that about 10 percent is passed up from one level to the next. He died of an illness at the age of 27, before his paper was published, and it became a founding work of ecology.
+
+The number is a rough guide. In 1995 Daniel Pauly and Villy Christensen examined 48 marine ecosystems and found an average of about 10 percent, with a wide range around it. For plant eaters on land it can be a few percent, and warm-blooded animals such as birds and mammals pass on less than cold-blooded ones, because they burn so much energy keeping warm.
+
+The idea explains much. It is why there are far fewer lions than zebras, and fewer zebras than grasses, and why food chains rarely have more than four or five links, since too little energy is left for another level of predators. It also helps explain why eating plants directly makes more efficient use of land than eating animals that have eaten plants. A cow, for instance, returns only a few percent of the energy in its feed as food for people.
+
+Like many simple rules, it is an approximation. But it explains a great deal about how nature is arranged.
+
+# The Great Dying
+@src Burgess, Bowring and Shen, PNAS, 2014; Stanley, PNAS, 2016; Penn et al., Science, 2018
+@conf solid
+
+About 252 million years ago, at the end of the Permian period, life on Earth suffered its worst crisis, called the end-Permian mass extinction, or the Great Dying. The cause was a huge outpouring of lava in what is now Siberia, from flood basalts known as the Siberian Traps, which spread over an area of millions of square kilometers. The eruptions released vast amounts of carbon dioxide, and as the magma burned through coal and carbonate rocks it released still more, along with methane and sulfur gases. The Earth warmed sharply, and by some estimates the tropical ocean surface rose by about 8 degrees Celsius. The oceans became more acidic and lost much of their oxygen.
+
+An estimated 80 to 90 percent or more of marine species and about 70 percent of land vertebrate species died. It is the only known mass extinction to have hit insects heavily. Dating of volcanic ash layers suggests that the main phase lasted less than 100,000 years, a blink in geologic time. Recovery was slow. Coral reefs did not return for about 10 million years, and in the early Triassic that followed, a few survivors, such as the pig-sized plant eater Lystrosaurus, spread across the world.
+
+New groups later rose from the survivors, including the archosaurs, which gave rise to the dinosaurs and eventually the birds, as well as crocodiles. Scientists study the event as a warning. A 2018 study of how the extinction played out estimated that if emissions continue unchecked, the warming and oxygen loss in the oceans could by the year 2100 produce about a fifth of the end-Permian loss of marine life. The planet recovers, but on a timescale much longer than a human life.
+
+# The largest organism
+@src US Forest Service; Ferguson et al., 2003; Edgeloe et al., Proc. R. Soc. B, 2022
+@conf mixed
+
+A famous record holder is a honey fungus called Armillaria ostoyae, growing in the Malheur National Forest in the Blue Mountains of eastern Oregon. It was first noticed in the 1990s, when foresters flew over and saw patches of dying trees, and DNA tests of samples from many places showed that they belonged to a single individual. Most of it is hidden underground. It spreads through the soil as thin black threads called rhizomorphs, and through the roots of trees, and all of it has the same DNA.
+
+It covers about 2,400 acres, which is almost four square miles, or roughly 1,800 football fields. Its age is uncertain, and estimates range from about 2,000 to over 8,000 years. The part that most visitors see are clusters of honey-colored mushrooms that appear in the fall. The fungus is a parasite, which slowly kills the conifers it grows on, so a large stretch of the forest has dead trees in it, but it also recycles the wood. Armillaria in other places has been found to glow faintly in the dark, a glow that is called foxfire.
+
+Records are slippery. A grove of quaking aspens in Utah called Pando is a single clone with a connected root system, and is thought to be the heaviest known organism, at around 6,000 tons. In 2022 researchers reported that a seagrass meadow in Shark Bay, Western Australia, is a single plant that stretches about 180 kilometers, which would make it the largest by area. The sizes depend on how an individual is defined. A walk through the Oregon forest is, in a way, a walk across the body of one very large and very old living thing.
+
+# The wood wide web
+@src Simard et al., Nature, 1997; Karst, Jones and Hoeksema, Nature Ecology and Evolution, 2023
+@conf contested
+
+Popular books and films have described forests as having an underground wood wide web, in which big old trees nourish seedlings, share food with their neighbors and send warnings through fungal threads connected to their roots. In 1997 the Canadian forest ecologist Suzanne Simard published a paper in Nature, showing that carbon labeled with a radioactive marker moved between paper birch and Douglas fir seedlings growing close together. The forester Peter Wohlleben's book The Hidden Life of Trees, published in German in 2015, and the film Avatar helped to spread the idea, and many people now believe it as fact.
+
+Part of the picture is solid. Most land plants live in partnership with fungi called mycorrhizal fungi, which grow around and into roots and trade soil nutrients, especially phosphorus, for sugars from the plant. Fungal threads can link the roots of different plants. The questions are about what travels along them in a real forest, how much, and whether it helps anyone.
+
+In 2023 a team led by the ecologist Justine Karst, with Melanie Jones and Jason Hoeksema, reviewed the field research. Their paper in Nature Ecology and Evolution found that the evidence for three popular claims, that fungal networks are widespread in forests, that they pass resources from big trees to seedlings, and that this helps seedlings survive, was thin. Many studies had been done in greenhouses, and the best known claims rest on a few experiments. They said that positive findings were cited more often than negative ones.
+
+Simard and others disagree, and say there is evidence the review underplayed. The debate is live, and it is a fine example of how an appealing idea can run ahead of the science, and why it is worth asking how well something has been shown.
 
 # Phototropism
-@src Darwin & Darwin, 1880
+@src Darwin and Darwin, The Power of Movement in Plants, 1880; Went, 1928; Christie et al., Science, 1999
+@conf solid
 
-Have you noticed a houseplant bending toward a window? That's phototropism. In 1880 Charles Darwin and his son Francis experimented with grass seedlings, covering different parts of them, and found that the tip senses the light and sends a signal to the part below, which bends.
+Have you ever noticed a houseplant leaning toward a window? That bending is called phototropism, from the Greek for turning toward light. In 1880 Charles Darwin and his son Francis, then at Down House in Kent, studied it in their book The Power of Movement in Plants. They grew seedlings of canary grass and oats in the dark and lit them from one side. When they covered the very tip of a seedling with a tiny cap of foil or opaque paint, it did not bend. When they covered the lower part but left the tip bare, it bent as usual. They concluded that the tip senses the light, and that some kind of influence travels from the tip down to the lower part, which does the bending.
 
-The signal turned out to be a plant hormone, which was later named auxin. It was one of the first plant hormones to be identified. The side of the stem that's away from the light grows faster, and so the plant curves toward it. A simple experiment with a few seedlings and some bits of foil led to the discovery of one of the chemical messengers that control how plants grow, and it came from the same man who wrote On the Origin of Species.
+Over the next decades, other scientists identified that influence. In 1913 Peter Boysen-Jensen showed that it could pass through a thin block of gelatin but not through a sheet of mica. In 1928 the Dutch scientist Frits Went cut off tips, stood them on small blocks of agar jelly, and then placed the blocks off-center on decapitated seedlings. The seedlings curved even in darkness, which showed that a chemical was involved. He named it auxin, from the Greek for to increase, and it was the first plant hormone to be found. The chemical was later identified as indole-3-acetic acid.
+
+The details turned out to be a little different from what Darwin supposed. The light is detected by receptors called phototropins, which respond to blue light, and were identified in the 1990s. Light makes auxin move toward the shaded side of the stem. There, the extra auxin makes cells expand more, so the shaded side grows faster than the lit side and the stem curves toward the light.
+
+Auxin is used in everyday life. Gardeners dip cuttings in rooting powder, which is based on synthetic auxins, and some weed killers work by overloading broad-leaved plants with an auxin-like chemical. A simple experiment with a few seedlings and some bits of foil opened the way to understanding the chemical signals that control how plants grow.
 
 # The waggle dance
 @src von Frisch, 1967; Riley et al., Nature, 2005

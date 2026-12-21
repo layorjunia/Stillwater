@@ -151,8 +151,14 @@ In 2014 Sandi Mann and Rebekah Cadman at the University of Central Lancashire as
 The people who'd done the boring task came up with more, and more creative, ideas. The researchers suggested that boredom makes the mind wander and search for stimulation, which leads to daydreaming and new associations. It's a small study, but it fits other work. It suggests that constant entertainment from a phone, filling every gap, may crowd out the quiet that creative thoughts come from.
 
 # The cost of an interruption
-@src Mark, Gudith & Klocke, 2008; Stothart, Mitchum & Yehnert, 2015
+@src Stothart et al., 2015; Kushlev et al., 2016; Kushlev and Dunn, 2015
+@conf mixed
 
-In studies of office workers, Gloria Mark found that people are interrupted or switch tasks about every three minutes. In one analysis, it took on average about 23 minutes to return to the original task after an interruption, though people often did other work in between. The figure is quoted widely, though it comes from observation of specific workplaces.
+You do not have to touch your phone for it to interrupt you. In 2015 Cary Stothart, Ainsley Mitchum and Courtney Yehnert at Florida State University published a study in the Journal of Experimental Psychology: Human Perception and Performance. Students did a computer task that demanded steady attention. During it, the researchers sent some of them a phone call or a text message. The students were not allowed to answer and were not supposed to look. Even so, they made more errors on the task after a notification than when none came, and calls and texts did similar damage. The authors suggested that the alert itself makes the mind wander toward the phone.
 
-Even a small interruption has a cost. In 2015 Cary Stothart and his colleagues found that when people's phones simply buzzed with a notification during a task, without being picked up, they made more mistakes than people who weren't notified. Hearing the alert was enough to scatter attention. If you need to concentrate, silence your phone, and let it wait.
+A longer test came in 2016, in a paper by Kostadin Kushlev, Jason Proulx and Elizabeth Dunn. About two hundred people spent one week with their phone alerts on and one week with them off, in random order. They filled in a questionnaire modeled on symptoms of attention-deficit disorder. In the weeks with alerts on, people reported more inattention and more hyperactivity. The scale is a clinical one, but the study measured ordinary people's feelings, and does not mean that notifications cause the disorder.
+
+The same team looked at email. In 2015 Kushlev and Dunn asked 124 adults to check email only three times a day for one week and to check as often as they liked for another week. Participants reported lower daily stress during the limited week. The result fits an idea that constant checking keeps people in a state of low-level alertness.
+
+These studies have limits. The lab task was short, and a drop in accuracy on a button-pressing exercise is far from a measure of a ruined afternoon of work. The longer studies rest on what people said about themselves, and they knew which condition they were in. And a notification may carry useful information, so removing it has a price. Still, the evidence points one way. The cheapest improvement is to turn off every alert that is not a person who needs you now, and to check the rest at set times. Messages are not urgent just because they arrive at the moment you happen to be working.
+
