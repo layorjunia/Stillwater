@@ -186,9 +186,9 @@
     readAll('2026-11-22'); eq(refsOf('2026-11-23'), 'Matthew 1:18–25 | Genesis 1:20–31', 'the second day, led by the New Testament:'); eq(study.days['2026-11-23'].l, 'n', 'so marked:');
     ok(semIndex.byId.has(study.days['2026-11-23'].m), 'with a Seminary lesson, as it fits');
     readAll('2026-11-23'); const s3 = studyAssign('2026-11-24');
-    eq(s3.l + ' ' + refsOf('2026-11-24'), 's Genesis 2:1–17 | Matthew 2:1–15', 'the third day is the Seminary’s, with passages that fit beside it:');
+    eq(s3.l + ' ' + refsOf('2026-11-24'), 's Genesis 2:1–17', 'the third day is the Seminary’s, with the lesson that goes with what is being read and the passage that fits beside it:');
     ok(s3.m && semIndex.byId.has(s3.m), 'with a Seminary lesson that fits beside the two passages: ' + s3.m + ', ' + s3.m2);
-    readAll('2026-11-24'); eq(refsOf('2026-11-25'), 'Genesis 2:18–25 | Matthew 2:16–23', 'and the fourth is the Old Testament’s again, at the next passage:');
+    readAll('2026-11-24'); eq(refsOf('2026-11-25'), 'Genesis 2:18–25 | Matthew 2:1–15', 'and the fourth is the Old Testament’s again, at the next passage (Matthew 2:1–15 had no room on the Seminary day, so it comes round):');
   });
 
   t('a day is 15 to 20 minutes: the three take turns to lead, another reading joins only within 20 minutes, and one reading alone may run longer', () => {
@@ -196,7 +196,7 @@
     try {
       let one = 0, more = 0, prev = 'o';
       const firstDay = studyAssign('2026-01-01'); eq(firstDay.l, 'o', 'the first day ever is led by the Old Testament:');
-      for (const d of daysFrom('2026-01-01', 250)) {   // the Seminary has 314 lessons, and a longer run uses them all up, after which it cannot lead
+      for (const d of daysFrom('2026-01-01', 200)) {   // the Seminary leads while it has a lesson to give: the courses with no passage of their own run out in time, and the rest wait for their passages
         const r = studyAssign(d), items = studySlots(r).map(i => studyItem(r, i)), n = items.length + (r.m ? 1 : 0) + (r.m2 ? 1 : 0);
         if (d !== '2026-01-01') eq(r.l, STUDY_TRACKS[(STUDY_TRACKS.indexOf(prev) + 1) % 3], d + ' is led by the next track:');
         const lead = r.l === 's' ? !!r.m : items[0] && items[0].kind === (r.l === 'o' ? 'Old Testament' : 'New Testament');
@@ -206,6 +206,24 @@
         prev = r.l; readAll(d);
       }
       ok(more > 100, 'readings are put together to fill the day: ' + one + ' of one reading, ' + more + ' of more');
+    } finally { studySaveNow = was; semSaveNow = wasSem; }
+  });
+
+  t('the Seminary lesson goes with the Bible being read: a lesson of the story, the books or the life of Jesus comes only when its passage is next, or was read', () => {
+    reset(); const was = studySaveNow, wasSem = semSaveNow; studySaveNow = () => {}; semSaveNow = () => {};
+    try {
+      let offered = 0; const off = [], seen = new Set();
+      for (const d of daysFrom('2026-11-22', 700)) {
+        const near = studyNear(d, studyReadIds(d)), r = studyAssign(d);
+        for (const id of [r.m, r.m2].filter(Boolean)) {
+          const L = semIndex.byId.get(id); if (!semBound(L)) continue;
+          offered++; seen.add(id); if (![...near, ...(near.older || [])].some(it => semFit(L, it))) off.push(d + ' ' + id);
+        }
+        readAll(d);
+      }
+      eq(off.join(', '), '', 'lessons offered with no passage they go with:');
+      ok(offered > 40, 'and many are offered as the reading goes on: ' + offered);
+      ok(seen.has('the-birth-stories') && seen.has('the-baptism-and-the-wilderness') && seen.has('the-fall-what-went-wrong-in-eden'), 'among them the birth stories, the baptism and the fall');
     } finally { studySaveNow = was; semSaveNow = wasSem; }
   });
 
@@ -221,9 +239,9 @@
   t('the plan follows what was read: after a finished day the next day is the next of each', () => {
     reset();
     readAll('2026-11-22'); readAll('2026-11-23'); readAll('2026-11-24');
-    eq(refsOf('2026-11-25'), 'Genesis 2:18–25 | Matthew 2:16–23', 'the next day is the next passage of each:');
+    eq(refsOf('2026-11-25'), 'Genesis 2:18–25 | Matthew 2:1–15', 'the next day is the next passage of each:');
     readAll('2026-11-25');
-    eq(refsOf('2026-11-26'), 'Matthew 3', 'and the next day the next one (the day is full with the Seminary lesson after it):');
+    eq(refsOf('2026-11-26'), 'Matthew 2:16–23', 'and the next day the next one (the day is full with the Seminary lessons after it):');
     readAll('2026-11-26');
     const s = studyAssign('2026-11-27'), first = study.days['2026-11-24'].m;
     ok(s.m && s.m !== first && sem.read[first] > 0, 'and the next Seminary day a lesson not yet read: ' + s.m);
@@ -244,17 +262,16 @@
     readAll('2026-11-22');
     eq(refsOf('2026-11-27'), 'Matthew 1:18–25 | Genesis 1:20–31', 'after four silent days, the next turn and the next lessons:');
     readAll('2026-11-27'); readAll('2026-12-01');
-    eq(refsOf('2026-12-05'), 'Genesis 2:18–25 | Matthew 2:16–23', 'and it carries on where it was:');
+    eq(refsOf('2026-12-05'), 'Genesis 2:18–25 | Matthew 2:1–15', 'and it carries on where it was:');
   });
 
   t('un-marking a lesson puts it back in line', () => {
     reset();
     readAll('2026-11-22');
     study.days['2026-11-22'].r[0] = 0;
-    // the Genesis and Matthew notes are short topic notes now, so Genesis 1:1–19 fits beside Matthew 1:18–25 and comes straight back on the second day, still before Genesis 1:20–31
-    eq(refsOf('2026-11-23'), 'Matthew 1:18–25 | Genesis 1:1–19', 'un-read, Genesis 1:1–19 is offered again on the second day:');
-    readAll('2026-11-23');
-    ok(/Genesis 1:20–31/.test(refsOf('2026-11-24')) || /Genesis 2:1–17/.test(refsOf('2026-11-24')), 'and the Old Testament goes on after it: ' + refsOf('2026-11-24'));
+    // the Seminary lesson of a day is the one that goes with what is read, and its minutes use some of the day, so the un-read lesson comes back on whichever day has room, still before Genesis 1:20–31
+    const ots = []; for (const d of daysFrom('2026-11-23', 12)) { const r = studyAssign(d); studySlots(r).map(i => studyItem(r, i)).filter(x => x.kind === 'Old Testament').forEach(x => ots.push(x.ref)); readAll(d); }
+    eq(ots.slice(0, 3).join(' | '), 'Genesis 1:1–19 | Genesis 1:20–31 | Genesis 2:1–17', 'un-read, Genesis 1:1–19 is offered again, before Genesis 1:20–31, and the Old Testament goes on after it:');
   });
 
   t('a lesson already read is never offered again, whatever order days are opened in', () => {

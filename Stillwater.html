@@ -3884,7 +3884,7 @@ const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
 const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
 
 const STORAGE_KEY = 'stillwater_v4';
-const APP_VERSION = "1.25.83";
+const APP_VERSION = "1.25.84";
 const APP_BUILT = "Nov 25";
 const UPDATE_ORIGIN = 'https://stillwater-space.vercel.app';
 
@@ -5940,9 +5940,9 @@ function studyLeadFor(day) {
 }
 /** The next Seminary lesson for a day, once its text is on this device (a requirement that cannot be read would be unfair):
     the lesson, null when there is none to be had, or 'wait' while its course is being fetched. */
-function studySemNext(day) {
+function studySemNext(day, near) {
   if (!semIndex) return null;
-  const L = semPick(day); if (!L) return null;
+  const L = semPick(day, near); if (!L) return null;
   const body = semBodies[L.cid];
   if (body === undefined) {
     semLoadBody(L.cid).then(() => { if (state.mode === 'study' && stState.screen === 'home' && !semState.open && !rdState.open) renderStudy(true); });
@@ -5952,14 +5952,30 @@ function studySemNext(day) {
 }
 /** A second Seminary lesson for a day that already has `first`: the next unread lesson of the same course (the two read on together),
     else the first unread of another course; null when there is none, or 'wait' while its course is being fetched. */
-function studySemSecond(first) {
+function studySemSecond(first, near) {
   const L1 = semIndex && semIndex.byId.get(first); if (!L1) return null;
   const list = semIndex.byCourse[L1.ci], at = list.indexOf(L1);
-  const L = list.slice(at + 1).find(x => !semRead(x.id)) || semIndex.byCourse.map(l => l.find(x => !semRead(x.id) && x.id !== first)).find(Boolean) || null;
+  const L = semBestFor(near, Object.keys(sem.days).length, first)
+    || (semBound(L1) ? null : list.slice(at + 1).find(x => !semRead(x.id)))
+    || semIndex.byCourse.map(l => l.find(x => !semRead(x.id) && x.id !== first && !semBound(x))).find(Boolean) || null;
   if (!L) return null;
   const body = semBodies[L.cid];
   if (body === undefined) { semLoadBody(L.cid).then(() => { if (state.mode === 'study' && stState.screen === 'home' && !semState.open && !rdState.open) renderStudy(true); }); return 'wait'; }
   return body && body[L.id] ? L : null;
+}
+/** The passages a day's Seminary lesson should go with: the next Old Testament and New Testament readings (what he is about to read), then
+    what he read in the last week, newest first (and, as `.older`, everything read before that). semPick looks for an unread lesson whose key passages lie in them. */
+function studyNear(day, done) {
+  const out = [], o = STUDY_OT.find(it => !done.has(it.id)), n = STUDY_NT.find(it => !done.has(it.id));
+  if (n) out.push(n); if (o) out.push(o);
+  const weekAgo = dayKey(addDays(keyToDate(day), -7)), older = [];
+  for (const k of Object.keys(study.days).sort().reverse()) {
+    if (k >= day) continue;
+    const d = study.days[k];
+    (d && d.a || []).forEach((id, i) => { const it = id && d.r && d.r[i] > 0 ? STUDY_BY_ID.get(id) : null; if (it) (k < weekAgo ? older : out).push(it); });
+  }
+  out.older = older;    // read longer ago: a lesson that goes with these is still better than none, when nothing goes with the rest
+  return out;
 }
 /** A day of 15 to 20 minutes. The track whose turn it is leads with its next reading (Old Testament, New Testament, Seminary, in
     turn); then the next reading of each other track is added while the day stays within 20 minutes; a day still under 15 takes one
@@ -5970,9 +5986,9 @@ function studyCompose(day) {
   if (semIndex === null || semIndex === undefined || semNotesIndex === null || semNotesIndex === undefined) return null;
   const done = studyReadIds(day), lead = studyLeadFor(day), at = STUDY_TRACKS.indexOf(lead);
   const order = STUDY_TRACKS.map((t, i) => STUDY_TRACKS[(at + i) % STUDY_TRACKS.length]);
-  const a = [], cap = STUDY_DAY_HI / STUDY_PACE;
+  const a = [], cap = STUDY_DAY_HI / STUDY_PACE, near = studyNear(day, done);
   let est = 0, m = null, m2 = null, first = null;
-  const next = (t) => t === 's' ? (!m ? studySemNext(day) : !m2 ? studySemSecond(m) : null) : ((t === 'o' ? STUDY_OT : STUDY_NT).find(it => !done.has(it.id) && !a.includes(it.id)) || null);
+  const next = (t) => t === 's' ? (!m ? studySemNext(day, near) : !m2 ? studySemSecond(m, near) : null) : ((t === 'o' ? STUDY_OT : STUDY_NT).find(it => !done.has(it.id) && !a.includes(it.id)) || null);
   const cost = (t, x) => t === 's' ? x.m : studyEst(x);
   const take = (t, x) => { if (t === 's') { if (m) m2 = x.id; else m = x.id; } else a.push(x.id); est += cost(t, x); if (!first) first = t; };
   for (const t of order) {
@@ -6451,7 +6467,7 @@ studyLoad();
    The files under study/sem/ are kept on the device (Cache API); SEM_REV goes up whenever they change, and names the cache.
    --------------------------------------------------------------------------- */
 const SEM_KEY = 'stillwater_seminary_v1';
-const SEM_REV = 84;
+const SEM_REV = 85;
 const SEM_CACHE = 'sw-sem-v' + SEM_REV;
 const SEM_ID = /^[a-z0-9-]{3,40}$/;
 const SEM_DAY = /^\d{4}-\d{2}-\d{2}$/;
@@ -6516,7 +6532,9 @@ async function semFetchJson(path) {
   try { if (cache) await cache.put(url, res.clone()); } catch (e) {}
   return await res.json();
 }
-/** The index: [id, course number, title, minutes, how settled it is] per lesson. A row that is not sound is skipped, never fatal. */
+/** The index: [id, course number, title, minutes, how settled it is, key passages] per lesson (the passages are "CODE.chapter.first verse.last verse",
+    verse 0 for a whole chapter, chapter 0 for a whole book, and may be left out). A row that is not sound is skipped, never fatal. */
+const semRefParse = (x) => { const m = /^([1-3]?[A-Z]{2,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})$/.exec(String(x)); return m ? [m[1], +m[2], +m[3], Math.max(+m[3], +m[4])] : null; };
 function semShape(d) {
   if (!d || !Array.isArray(d.courses) || !Array.isArray(d.lessons)) throw new Error('seminary: unexpected shape');
   const courses = d.courses.map(c => ({ id: Array.isArray(c) && /^[a-z]{2,10}$/.test(c[0]) ? c[0] : '', n: Array.isArray(c) && typeof c[1] === 'string' ? c[1] : '',
@@ -6526,7 +6544,8 @@ function semShape(d) {
     if (!Array.isArray(r) || r.length < 5) continue;
     const [id, ci, t, m, cf] = r;
     if (typeof id !== 'string' || !SEM_ID.test(id) || !byCourse[ci] || !courses[ci].id || typeof t !== 'string' || !t || byId.has(id)) continue;
-    const L = { id, ci, cid: courses[ci].id, t, m: Math.max(1, Math.min(30, Math.floor(Number(m)) || 3)), cf: Math.max(0, Math.min(2, Math.floor(Number(cf)) || 0)) };
+    const L = { id, ci, cid: courses[ci].id, t, m: Math.max(1, Math.min(30, Math.floor(Number(m)) || 3)), cf: Math.max(0, Math.min(2, Math.floor(Number(cf)) || 0)),
+      refs: Array.isArray(r[5]) ? r[5].map(semRefParse).filter(Boolean) : [] };
     byId.set(id, L); byCourse[ci].push(L);
   }
   return { courses, byId, byCourse, total: byId.size };
@@ -6554,14 +6573,49 @@ function semPrefetch() {
 /* ---- which lesson, and how far he is ---- */
 const semRead = (id) => sem.read[id] > 0;
 const semCount = (ci) => { const l = semIndex.byCourse[ci]; return [l.filter(x => semRead(x.id)).length, l.length]; };
-/** The day's lesson: the one already chosen for it, else the first unread lesson of the course whose turn it is (turns advance with each day chosen). */
-function semPick(day) {
+/** How well a lesson goes with a Bible passage: 3 when one of its key passages overlaps the passage verse for verse, 2 when it lies in the same
+    chapter, 1 when the lesson is the introduction to the passage's book, 0 when it has nothing to do with it. */
+function semFit(L, it) {
+  let best = 0;
+  for (const [code, ch, v1, v2] of L.refs) {
+    if (code !== it.code) continue;
+    if (ch === 0) best = Math.max(best, 1);
+    else if (ch === it.ch) best = Math.max(best, !v1 || (v1 <= it.v2 && v2 >= it.v1) ? 3 : 2);
+  }
+  return best;
+}
+/** The unread lesson that goes best with the passages in `near` (the reading in front of him first, then what he read lately), or null when none
+    of them has a lesson. Equal fits go to the course whose turn it is, then to the earlier lesson of the course. */
+function semBestFit(near, turn, skip) {
+  const C = semIndex.byCourse.length; let best = null, top = 0;
+  const by = new Map(); near.forEach((it, i) => { if (!by.has(it.code)) by.set(it.code, []); by.get(it.code).push([it, i]); });
+  for (const L of semIndex.byId.values()) {
+    if (semRead(L.id) || !L.refs.length || L.id === skip) continue;
+    let s = 0;
+    for (const code of new Set(L.refs.map(r => r[0]))) for (const [it, i] of by.get(code) || []) { const f = semFit(L, it); if (f) s = Math.max(s, f * 100 - Math.min(i, 60)); }
+    if (!s) continue;
+    s = s * 1000 - ((L.ci - turn % C + C) % C) * 20 - semIndex.byCourse[L.ci].indexOf(L);
+    if (s > top) { top = s; best = L; }
+  }
+  return best;
+}
+/** The best lesson for the passages near the day, else for anything read longer ago. */
+const semBestFor = (near, turn, skip) => near && near.length ? (semBestFit(near, turn, skip) || (near.older && near.older.length ? semBestFit(near.older, turn, skip) : null)) : null;
+/** The courses that go with the Bible passage by passage (the story, the book introductions, the life of Jesus): a lesson of these is offered when it
+    fits what he is reading, not as a turn of the round. The other courses (theology, history, creeds and the rest) have no passage of their own. */
+const SEM_BOUND = new Set(['story', 'books', 'jesus']);
+const semBound = (L) => !!(semIndex.courses[L.ci] && SEM_BOUND.has(semIndex.courses[L.ci].id));
+/** The day's lesson: the one already chosen for it, else the unread lesson that goes with the passages `near` (when the planner gives them), else
+    the first unread lesson of the course whose turn it is (turns advance with each day chosen). With `near`, a lesson that belongs to a passage
+    waits for its passage: the round skips those courses (unless nothing else is left). */
+function semPick(day, near) {
   if (!semIndex) return null;
   const asked = study.days[day] && study.days[day].m && semIndex.byId.get(study.days[day].m); if (asked) return asked;   // the card is always the lesson the day needs
   const kept = sem.days[day] && semIndex.byId.get(sem.days[day]); if (kept) return kept;
   const n = Object.keys(sem.days).length, C = semIndex.byCourse.length;
+  const fit = semBestFor(near, n); if (fit) return fit;
   for (let k = 0; k < C; k++) {
-    const next = semIndex.byCourse[(n + k) % C].find(l => !semRead(l.id));
+    const next = semIndex.byCourse[(n + k) % C].find(l => !semRead(l.id) && !(near && near.length && semBound(l)));
     if (next) return next;
   }
   return null;

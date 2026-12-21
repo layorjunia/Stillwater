@@ -293,6 +293,26 @@ def quotes_not_in_bible(L):
     return out
 
 
+# a book introduction also goes with the books its note covers (the page keeps the same table: SEM_BOOK_ALIAS)
+BOOK_GROUP = {'1SA': ['1SA', '2SA'], '1KI': ['1KI', '2KI'], '1CH': ['1CH', '2CH'], 'EZR': ['EZR', 'NEH'], '1JN': ['1JN', '2JN', '3JN']}
+
+
+def index_refs(L):
+    """The key passages of a lesson as "CODE.chapter.first verse.last verse" (verse 0 = the whole chapter; chapter 0 = the whole book), so that the page
+    can offer a lesson on the day its passage is read. A book introduction is for its whole book."""
+    out = []
+    for r in L['ref']:
+        p = parse_ref(r)
+        if p:
+            code, ch, v1, v2 = p
+            out.append('%s.%d.%d.%d' % (code, ch, v1, v2 or v1))
+    m = re.fullmatch(r'book-([a-z0-9]{3})', L['id'])
+    if m:
+        code = m.group(1).upper()
+        out += ['%s.0.0.0' % c for c in BOOK_GROUP.get(code, [code])]
+    return sorted(set(out), key=out.index)
+
+
 def main():
     allow_drop = '--allow-drop' in sys.argv
     files = sorted(glob.glob(os.path.join(SRC, '*.md')))
@@ -345,7 +365,11 @@ def main():
         bodies = {}
         for L in bycourse[cid]:
             mins = max(2, math.ceil(L['words'] / 140))
-            index['lessons'].append([L['id'], ci, L['title'], mins, CONFS.index(L['conf'])])
+            row = [L['id'], ci, L['title'], mins, CONFS.index(L['conf'])]
+            refs = index_refs(L)
+            if refs:
+                row.append(refs)
+            index['lessons'].append(row)
             bodies[L['id']] = {'b': L['blocks'], 'r': L['ref'], 'q': L['q']}
         path = os.path.join(OUT, cid + '.json')
         if bodies:
