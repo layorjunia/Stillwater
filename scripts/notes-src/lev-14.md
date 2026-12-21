@@ -1,51 +1,67 @@
 @book LEV
-@clean
+@v2
 
 # 14:1-9
-## A ritual for someone already healed
-Nothing in chapter 14 cures anyone. The ritual restores a person who has already recovered. The person is still living apart, so the priest goes out of the camp to him to check that the disease is gone (14:3). Chapter 13 was about deciding who must leave the community. This chapter is about the way back. The Hebrew word for the law of his cleansing, torah, is the same word used for the whole Law, and the ritual here is the first step in rejoining the people.
+## The priest goes out
+Jesus touched lepers before they were cleansed (Mark 1:41), which would have made Him unclean under the law, and the priest in this chapter does not touch the person at all. The first act of restoration takes place in the open country where the person has been living.
 
-## Two birds
-The priest has two live clean birds brought, along with cedar wood, scarlet yarn and hyssop (14:4). One bird is killed over fresh water in a clay pot. The Hebrew for fresh water is literally living water, meaning flowing water. The live bird is dipped, together with the cedar, yarn and hyssop, into the blood of the dead bird (14:5-6). The priest sprinkles the person seven times, pronounces him clean, and releases the live bird into the open field. One bird dies and the other goes free, carrying the blood of the first, and the person who was shut out is declared clean in the same moment.
+## Cedar, hyssop and scarlet
+The bird ritual uses cedar wood, scarlet yarn and hyssop, the same three materials that burn with the red heifer in Numbers 19:6. Hyssop was a small bushy plant, probably a kind of marjoram, and its sprigs made a convenient brush for sprinkling. David's prayer in Psalm 51:7, purge me with hyssop, draws on this vocabulary of cleansing. The materials link two rites that deal with the same kind of uncleanness, the contact with death.
 
-Cedar, scarlet wool and hyssop are used together again in the ritual for the red heifer (Numbers 19:6). Hyssop is the plant used to brush blood on the doorframes at the first Passover (Exodus 12:22), and David prays, purify me with hyssop, and I will be clean (Psalm 51:7).
+## A bird set free
+One bird is killed over running water in a clay vessel, and the other is dipped in the blood and released into the open field. The release recalls the goat sent into the wilderness on the Day of Atonement (16:21-22), and Mesopotamian and Hittite rituals also sent impurity away with a bird or animal. The released bird is a picture of the sickness flying off, and it needs no explanation to anyone who sees it.
 
 ## Shaving and waiting
-The person washes his clothes, shaves off all his hair, and bathes, and then he is ceremonially clean (14:8). He may enter the camp but must stay outside his tent for seven days. On the seventh day he shaves again, this time the head, beard and eyebrows, and washes and bathes once more (14:9). The Levites were cleansed for service by a similar shave and wash (Numbers 8:7), and the seven-day wait echoes the seven days the priests waited at the entrance of the Tent of Meeting (8:33). The pattern is stepwise, outside the camp, then in the camp but not at home, then at home, and only then at the altar.
+The healed person shaves off all his hair, washes his clothes and bathes. This is the pattern for the Levites' purification in Numbers 8:7. The staged return, with a second shaving at the end of the week, welcomes the person back in steps and not all at once.
 
 # 14:10-20
-## The eighth day
-On the eighth day the person brings two unblemished male lambs, a year-old ewe lamb, a grain offering of three-tenths of an ephah of fine flour with oil, and a log of olive oil (14:10). A log is a little over half a pint, so the oil is a small measure. The first lamb is a guilt offering, waved with the oil (14:12). As with the sin offering, it belongs to the priest, because it is most holy (14:13). The text does not say why a guilt offering is required. Elsewhere it deals with a debt owed to God, and a man shut out of worship for weeks owes the sanctuary the time he was away from it.
+## The guilt offering first
+The sequence on the eighth day begins with the guilt offering, which is the opposite of the usual order, since the sin offering normally comes first. The reason is not given. The guilt offering elsewhere deals with a breach of faith, and some have suggested that the time spent away from the sanctuary was treated as a loss. The log of oil, about a third of a liter, is a measure that appears nowhere else in the Bible.
 
-## Blood and oil on the same three places
-The priest puts blood from the guilt offering on the person's right earlobe, right thumb and right big toe (14:14). Then he pours oil into his left palm, sprinkles it seven times before the LORD, and puts oil on the same three places on top of the blood of the guilt offering (14:15-17). The rest of the oil goes on the person's head (14:18). These are the same three places that received the ordination blood in 8:23, and the oil on the head is the same sign Aaron received. A person who had been shut out of the sanctuary is marked in the way the priests were marked on the day they were brought in.
+## Ear, thumb and toe
+The blood and oil on the right ear, thumb and big toe repeat the pattern used to ordain the priests (8:23-24). A person recovering from a skin condition was, in effect, installed again as a member of the community. The ritual for returning from exclusion borrows its form from the ritual for beginning service.
 
-## Then the usual offerings
-Only after that does the priest offer the sin offering to make atonement for the one to be cleansed from his uncleanness, and then the burnt offering and grain offering (14:19-20). The word atonement is used for a person who may have done nothing wrong. Some cases of skin disease in Scripture are linked to a particular wrong, such as Miriam (Numbers 12), Uzziah (2 Chronicles 26) and Gehazi (2 Kings 5:27), but nothing in chapters 13 or 14 says the disease itself is punishment. The sequence ends with the person fully restored, having brought the same three offerings as a priest at his ordination.
+## Oil on the head
+The oil poured on the head of the healed person recalls the anointing of Aaron in 8:12. In Israel oil was a common daily luxury for hair and skin, and a person coming out of weeks of isolation would have had little access to it. The ritual gave back an ordinary comfort in a sacred form.
+
+## Four offerings
+The four offerings together include every main type except the peace offering, and the whole is among the most elaborate rituals in Leviticus. The scale of it explains why the law made provision for the poor.
 
 # 14:21-32
-## The poor man's offering
-The chapter has a lower scale for the person who cannot afford the full set. The two male lambs shrink to one, which stays a guilt offering, and the ewe lamb is replaced by a pair of birds. The flour offering falls from three-tenths of an ephah to one-tenth, while the log of oil is the same for everyone (14:21-22). The guilt offering is the one item that is never reduced. The same sliding scale has appeared before, for the sin offering (5:7) and after childbirth (12:8), and the aim in each case is the same, that a person who has recovered should not stay outside the camp because of what he owns.
+## What his hand can reach
+The chapter's wording for the poor person's offering is the idiom whose hand reaches, tasseg yado, repeated in 14:21, 22, 30, 31 and 32. The language continues the picture of the hand that is filled at ordination, and here the hand is simply as full as the offerer can make it. The measure is the person's capacity, not a fixed price.
 
-## Equal marking
-The ritual of blood and oil is not cut down at all. The blood of the guilt offering goes on the right ear, thumb and big toe (14:25), the oil goes on top of it, and the priest makes atonement before the LORD for the one to be cleansed. A poor man comes out of the sanctuary with exactly the same marks as a rich man. The only difference is in what lay on the altar.
+## One lamb and two birds
+Only the sin and burnt offerings could be commuted to birds, as with the woman after childbirth in 12:8 and the sin offering in 5:7.
+
+## The same rite for all
+The poor man's ritual still includes the blood and oil on the ear, thumb and toe. The poorer offerings did not reduce the ceremonies that mattered, which means that the person at the bottom of society received the same restoration as a wealthy one. The system's dignity lay in this equal treatment of the rite.
+
+## Jesus and the priests
+When Jesus healed ten lepers He told them to go and show themselves to the priests (Luke 17:14), and He told the cleansed man in Matthew 8:4 to offer the gift that Moses commanded. The instructions send the healed to follow the chapter's procedure. Jesus does not set the law aside, and the priest's declaration remained necessary for rejoining the community.
 
 # 14:33-43
-## A law for houses in the land
-Chapter 13 covered skin and portable goods such as clothing and leather. A fixed house with walls of stone and plaster belongs to the land, and this is the one law in chapters 13 and 14 that begins when you come into the land of Canaan (14:34). God says that He puts the mark on a house in the land that is their possession. The text names no sin here. It is a condition of the house, like the other conditions in the chapter, and it is something the owner must report.
+## A law for the land
+The rule about houses begins with when you come into the land of Canaan, which makes it different from the skin laws that apply in the wilderness. Houses of stone and plaster belonged to settled life, and the tents of the wilderness could not host the condition. The text anticipates a future in which Israel has houses.
 
-## The owner reports, the priest orders
-The owner does not diagnose. He goes to the priest and says that something like a mark appears in his house (14:35). Before the priest comes to look, the house is emptied. The stated reason is that otherwise everything inside would be declared unclean. Emptying the house first keeps the loss to the walls. The law protects the owner's belongings before it asks what is wrong with the building.
+## Emptying the house first
+The priest orders the house emptied before he inspects it, so that nothing inside becomes unclean. The detail shows consideration for the owner's goods, and it also meant the owner could protect his property while the priest took his time. A priest could not declare the contents unclean if they had been removed first.
 
-## The wall inspection
-The priest looks for greenish or reddish depressions that appear deeper than the wall (14:37). If he finds them, he closes the house for seven days (14:38). On the seventh day, if the mildew has spread on the walls, the contaminated stones are pulled out and thrown into an unclean place outside the city (14:39-40). The inside of the house is scraped completely and the plaster dumped in the same place (14:41). Other stones and fresh mortar replace them (14:42). As with skin and cloth, the method is to wait seven days and see whether the mark spreads.
+## Green and red
+The text speaks of greenish or reddish depressions in the wall. These fit the damp, mildew and salt efflorescence that affect stone and plastered walls in damp weather, and the salts in rainwater can leave colored deposits on mud brick. The condition was visible and common, and the chapter is about what to do when it appeared.
+
+## Scraping and replastering
+If the stain persists after a week, the stones are removed and replaced and the house is scraped and replastered. The process is similar to a modern repair: take out the infected material, rebuild and wait. The wait gave the owner a second week before the priest returned.
 
 # 14:44-57
-## Demolition as the last step
-If the mildew comes back after the stones have been replaced and the house replastered, the priest examines it again, and if it has spread, it is a destructive mildew and the house is unclean (14:43-44). The house is torn down, with its stones, timber and plaster, and carried out of the city to an unclean place (14:45). Whoever enters during the days it is closed is unclean until evening (14:46). Anyone who sleeps or eats in it must wash his clothes (14:47). The sequence shows how the law is built. It examines, waits, repairs, examines again, and only then destroys.
+## Tearing down
+If the condition returns after the replastering, the whole house is demolished and the materials taken to an unclean place outside the city. The law treats the stone as a source of recurrence. The resulting loss is real, and the chapter says nothing about compensation, though it shows a concern for community health by moving the debris outside the town.
 
-## A house is cleansed like a person
-If the mildew has not spread after the house is replastered, the priest declares the house clean because the mildew is gone (14:48). Then he uses the same rite as for a person, two birds, cedar wood, scarlet yarn and hyssop, one bird slaughtered over fresh water in a clay pot, the live bird dipped in the blood, and the house sprinkled seven times (14:49-52). The live bird is released into the open fields outside the city (14:53). A house that has been restored is treated in the same words as a person who has been restored, and both are said to be atoned for.
+## The bird ritual for a house
+If the house is declared clean, it is purified with the same ritual as a healed person, with two birds, cedar, hyssop and scarlet, and the priest is said to make atonement for the house, in Hebrew kipper. Atonement for a building is unusual, and it shows how widely the Bible applies the vocabulary of cleansing. The same verb is used of the altar in Exodus 29:36.
 
-## One law for skin, cloth and walls
-One Hebrew word covers skin, fabric and walls, and the law gives one method for all three. The priest examines, isolates for a week, examines again, and either pronounces clean or removes what cannot be saved. The closing verses say that this is the law for every kind of infectious skin disease, for mildew in clothing and in a house, and for swellings, rashes and bright spots, to decide when something is unclean and when it is clean (14:54-57). The chapters put the decision in the priest's hands and leave a way back at every step.
+## Whether it ever happened
+The Talmud (Sanhedrin 71a) records a dispute over whether a house was ever actually declared leprous, with some saying it never happened and never would, and Rabbi Jonathan claiming to have seen one demolished. The discussion shows that even in antiquity the rules were treated as part of the law's learning and not only as practical regulation.
+
+## Teaching the clean and the unclean
+The final verses summarize the whole section as the law of tsara'at for skin, garment and house, to teach when a thing is unclean and when it is clean. The verb for teach is the root of torah, which gives the section its closing label, zot torat ha-tsara'at, this is the torah of tsara'at. The law is understood as instruction, a body of knowledge to be taught by priests.
