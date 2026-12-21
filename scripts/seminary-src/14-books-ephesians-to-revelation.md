@@ -97,18 +97,21 @@ The letter ends with firm practical advice. Paul says some of the church are "id
 # 1 Timothy
 @id book-1ti
 @ref 1TI 1:12-17; 1TI 2:1-6; 1TI 3:14-16; 1TI 6:6-12
-@conf scholars
+@q Paul says the love of money, not money, is the root. How would you tell the difference in your own life?
 
-First Timothy has six chapters and is the first of three letters, along with Second Timothy and Titus, that are called the Pastoral Letters, because they give guidance to leaders who care for churches. Timothy was Paul's young helper, whom Paul calls "my true child in the faith" (1 Timothy 1:2). He had been left in Ephesus to deal with false teachers.
+Timothy came from Lystra in what is now central Turkey, the son of a Jewish mother and a Greek father, which made him useful to a mission that had to work in both worlds. Paul came to treat him as a son and sent him into difficult places. Here he is stationed in Ephesus, home of the great temple of Artemis, to deal with teachers who traded in speculative genealogies and legends. The letter is Paul's manual for that situation. Tradition places it after the events of Acts, perhaps around AD 62 to 64, because Paul's travel plans here do not fit the Acts story.
 
-## The author and the date
-The traditional view is that Paul wrote after he was released from the imprisonment described at the end of Acts, probably around AD 62 to 64. Some modern scholars think that the Pastoral Letters were written in Paul's name by a follower after his death, and they point to the vocabulary and the church order that the letters assume. Others reply that the letters are personal in a way that a forger would hardly have achieved.
+## The question of authorship
+Along with 2 Timothy and Titus, this is one of the Pastoral Letters, and their authorship is argued over. In 1921 the English historian P. N. Harrison counted words and argued that their vocabulary is unlike Paul's other letters, and defenders have replied that a different topic, a later stage of life and a secretary account for the difference. The letters are quoted early. Polycarp of Smyrna, about AD 110 to 135, repeats the warning about the love of money (1 Timothy 6:10), and the Muratorian list of books from about the late 100s includes them. A few early lists did not, and Marcion left them out.
 
-## How it is arranged
-Chapter 1 deals with false teaching and with Paul's own testimony as a forgiven persecutor: "I was formerly a blasphemer, a persecutor, and a violent man; yet because I had acted in ignorance and unbelief, I was shown mercy," and "Christ Jesus came into the world to save sinners," of whom he says, "I am the worst" (1 Timothy 1:13, 15). Chapter 2 calls for prayer for everyone, including "kings and all those in authority," and for order in worship. Chapter 3 gives the qualifications for overseers and deacons, and describes the church as "God's household, which is the church of the living God, the pillar and foundation of the truth." Chapters 4 to 6 warn about those who forbid marriage and certain foods, give advice on caring for widows and elders, and warn about the love of money.
+## What the church looked like
+The letter is the best window into a church's daily structure at this time. It sets out the character expected of overseers and deacons and lays most of its weight on a reputation for reliability, hospitality and self-control, with only one skill, teaching (1 Timothy 3:1-13). It describes the church as God's household (1 Timothy 3:15) and passes on what looks like a hymn about Christ (1 Timothy 3:16). It regulates a roll of widows whom the church supports, with age and character requirements, and it asks that leaders who work at teaching be paid. In supporting that, Paul quotes Deuteronomy 25:4 on the ox and then a line that matches Luke 10:7, and he calls both "Scripture" (1 Timothy 5:17-18).
 
-## What to look for
-Paul says that a leader should be above reproach in character, and the long lists in chapter 3 are mostly about behavior and not about gifts. The letter is concerned with sound teaching, and it keeps coming back to the point that godliness is the goal. Paul tells Timothy, "Let no one despise your youth, but set an example for the believers in speech, in conduct, in love, in faith, in purity" (1 Timothy 4:12). The warning about money has become a classic: "godliness with contentment is great gain," but "the love of money is the root of all kinds of evil. By craving it, some have wandered away from the faith and pierced themselves with many sorrows" (1 Timothy 6:6, 10). The letter also holds a short early hymn about Christ in 3:16, which says that he "appeared in the flesh, was vindicated by the Spirit, was seen by angels, was proclaimed among the nations, was believed in throughout the world, was taken up in glory." And it ends with a charge to "Fight the good fight of the faith" (1 Timothy 6:12).
+## Hard passages
+The instructions about women in worship have drawn the most debate. Ephesus was the city of Artemis, and false teaching was in view, and the verb translated "have authority" appears only here in the New Testament, so its sense is argued. Christians have read the passage as a lasting rule, as an answer to a local problem, or as something between the two. Elsewhere Paul had women who prayed and prophesied in church (1 Corinthians 11:5) and he names women as co-workers in his letters.
+
+## Money and contentment
+The final chapter's warning is better known than its source. A Greek saying credited to Diogenes the Cynic, in the 300s BC, called the love of money the mother city of all evils. Paul's version is more careful. The trouble is craving money, not having it, and it is "a root," not the only one. His cure is a contentment so plain that food and clothing count as enough. Five times the Pastorals use the phrase "the saying is trustworthy," and three of them are here, with the best-known being that Christ came to save sinners, of whom Paul counts himself the foremost (1 Timothy 1:15).
 
 # 2 Timothy
 @id book-2ti
@@ -235,18 +238,21 @@ The "spirits in prison" of 1 Peter 3:18-22 are among the most debated figures in
 # 2 Peter
 @id book-2pe
 @ref 2PE 1:3-8; 2PE 1:16-21; 2PE 3:8-13
-@conf scholars
+@q The letter says patience, not slowness, explains the delay. Where do you most need to read a delay that way?
 
-Second Peter has three chapters and is a short farewell letter in which the apostle warns against false teachers and encourages growth in the faith. It speaks as the testament of a man who knows that he will soon die: "I know that this tent will soon be laid aside, as our Lord Jesus Christ has made clear to me" (2 Peter 1:14). It urges the readers to remember what they have been taught.
+Second Peter is the New Testament book whose place was hardest to secure. Origen, about AD 230, knew that some doubted it, and Eusebius listed it among the disputed writings. Jerome, around AD 400, wrote that many rejected it because its style differs from 1 Peter. It does claim Peter, writing as the apostle who expects soon to die, as Jesus had told him (2 Peter 1:14-15), and it calls itself his second letter (2 Peter 3:1). Some historians think a follower wrote it in his name, and others think Peter used a different secretary than for 1 Peter. The earliest surviving manuscript, a papyrus called P72 from about the third or fourth century, copies 1 and 2 Peter and Jude together, which shows these letters were being copied together by then.
 
-## The author and the date
-The letter names Simon Peter as the author, which would place it in the mid-60s AD. It is the most disputed letter in the New Testament. It was accepted slowly by the early church, its style differs from 1 Peter, and many scholars think that it was written later in Peter's name. Others defend Peter's authorship, and explain the difference in style by a different secretary.
+## Borrowing from Jude
+Most readers think that the long second chapter, with its warnings about false teachers, borrows from the little letter of Jude. The two list the same examples of judgment. Jude has the archangel Michael refusing to slander the devil (Jude 1:9), and 2 Peter keeps only the principle (2 Peter 2:11). The overlap fits what the letter says it is doing: reminding readers of what they already know (2 Peter 1:12-15).
 
-## How it is arranged
-Chapter 1 says that "His divine power has given us everything we need for life and godliness," and so believers should add to their faith goodness, knowledge, self-control, perseverance and love (2 Peter 1:3, 5-7). Peter recalls the transfiguration, where he was an eyewitness: "we did not follow cleverly devised fables when we made known to you the power and coming of our Lord Jesus Christ, but we were eyewitnesses of His majesty" (2 Peter 1:16). Chapter 2 warns that false teachers will "secretly introduce destructive heresies," and gives examples of judgment from the Old Testament. This chapter is closely parallel to Jude. Chapter 3 deals with scoffers who ask where the promised coming is, and gives the answer that the Lord is patient and the day will come.
+## Sharing the divine nature
+The most striking sentence is the promise that believers may become "partakers of the divine nature" (2 Peter 1:4). It reads as a bold claim, and Eastern Orthodox churches built a whole doctrine on it, called theosis, for which Athanasius' saying that the Son of God became human so that we might become divine is the classic summary. Western writers more often read it as meaning that Christians share God's moral character and eternal life without becoming anything less than creatures. The ladder of virtues that follows (2 Peter 1:5-7) uses a familiar Greek form of moral list, and its stress falls on growth: each virtue is added to the one before and all of them rest on faith.
 
-## What to look for
-The letter says that Scripture did not come from human will, but that "men spoke from God as they were carried along by the Holy Spirit" (2 Peter 1:21). In chapter 3, Peter speaks of Paul's letters in the same breath as "the rest of the Scriptures," which is an important early note about how the first Christians saw them. When people ask why Christ has not yet returned, the answer is, "With the Lord a day is like a thousand years, and a thousand years are like a day. The Lord is not slow in keeping His promise as some understand slowness, but is patient with you, not wanting anyone to perish but everyone to come to repentance" (2 Peter 3:8-9). And the letter ends with an invitation to hope: "we are looking forward to a new heaven and a new earth, where righteousness dwells" (2 Peter 3:13).
+## An eyewitness of glory
+Peter claims to have seen the Transfiguration and heard the voice from heaven on the holy mountain (2 Peter 1:16-18). He sets it against "cleverly devised myths" and then says that the prophetic word is even more certain (2 Peter 1:19-21), which makes the Old Testament's reliability a theme here.
+
+## The delay
+Chapter 3 answers scoffers who say that nothing has changed since the fathers died and ask where the promised coming is (2 Peter 3:3-4). The reply borrows Psalm 90:4, that a thousand years are like a day to the Lord (2 Peter 3:8), and an early Christian writing, the Epistle of Barnabas, had already used the same verse to reckon the world's age. Peter's own point is moral: the delay is God's patience, giving time for repentance (2 Peter 3:9). The oldest manuscripts, such as Codex Vaticanus, read in verse 10 that the earth and its works "will be found," or laid bare, and later copies say "burned up," so the exact picture of the end is less fixed than many suppose. Last, the writer calls Paul's letters hard to understand and ranks them with the other Scriptures (2 Peter 3:15-16), an early hint that Paul's writings were being gathered.
 
 # 1, 2 and 3 John
 @id book-1jn
