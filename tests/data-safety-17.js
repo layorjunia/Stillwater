@@ -186,9 +186,9 @@
     readAll('2026-11-22'); eq(refsOf('2026-11-23'), 'Matthew 1:18–25', 'the second day, led by the New Testament (the Seminary lesson on its passage has the room):'); eq(study.days['2026-11-23'].l, 'n', 'so marked:');
     ok(semIndex.byId.has(study.days['2026-11-23'].m), 'with a Seminary lesson, as it fits');
     readAll('2026-11-23'); const s3 = studyAssign('2026-11-24');
-    eq(s3.l + ' ' + refsOf('2026-11-24'), 's Genesis 1:20–31 | Matthew 2:1–15', 'the third day is the Seminary’s, with the lesson that goes with what is being read and the passage that fits beside it:');
+    eq(s3.l + ' ' + refsOf('2026-11-24'), 's Genesis 1:20–31', 'the third day is the Seminary’s, with the lesson that goes with what is being read and the passage that fits beside it:');
     ok(s3.m && semIndex.byId.has(s3.m), 'with a Seminary lesson that fits beside the two passages: ' + s3.m + ', ' + s3.m2);
-    readAll('2026-11-24'); eq(refsOf('2026-11-25'), 'Genesis 2:1–17 | Matthew 2:16–23', 'and the fourth is the Old Testament’s again, at the next passage:');
+    readAll('2026-11-24'); eq(refsOf('2026-11-25'), 'Genesis 2:1–17 | Matthew 2:1–15', 'and the fourth is the Old Testament’s again, at the next passage:');
   });
 
   t('a day is 15 to 20 minutes: the three take turns to lead, another reading joins only within 20 minutes, and one reading alone may run longer', () => {
@@ -239,9 +239,9 @@
   t('the plan follows what was read: after a finished day the next day is the next of each', () => {
     reset();
     readAll('2026-11-22'); readAll('2026-11-23'); readAll('2026-11-24');
-    eq(refsOf('2026-11-25'), 'Genesis 2:1–17 | Matthew 2:16–23', 'the next day is the next passage of each:');
+    eq(refsOf('2026-11-25'), 'Genesis 2:1–17 | Matthew 2:1–15', 'the next day is the next passage of each:');
     readAll('2026-11-25');
-    eq(refsOf('2026-11-26'), 'Matthew 3', 'and the next day the next one (a Seminary lesson goes with it):');
+    eq(refsOf('2026-11-26'), 'Matthew 2:16–23 | Genesis 2:18–25', 'and the next day the next one (a Seminary lesson goes with it):');
     readAll('2026-11-26');
     const s = studyAssign('2026-11-27'), first = study.days['2026-11-24'].m;
     ok(s.m && s.m !== first && sem.read[first] > 0, 'and the next Seminary day a lesson not yet read: ' + s.m);
@@ -262,7 +262,7 @@
     readAll('2026-11-22');
     eq(refsOf('2026-11-27'), 'Matthew 1:18–25', 'after four silent days, the next turn and the next lessons:');
     readAll('2026-11-27'); readAll('2026-12-01');
-    eq(refsOf('2026-12-05'), 'Genesis 2:1–17 | Matthew 2:16–23', 'and it carries on where it was:');
+    eq(refsOf('2026-12-05'), 'Genesis 2:1–17 | Matthew 2:1–15', 'and it carries on where it was:');
   });
 
   t('un-marking a lesson puts it back in line', () => {

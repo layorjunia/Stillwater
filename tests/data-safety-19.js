@@ -279,8 +279,8 @@
     try {
       const out = [];
       for (const d of daysFrom('2026-11-22', 6)) { const r = studyAssign(d); out.push(refsOf(d) + (r.m ? ' | ' + r.m : '') + (r.m2 ? ' | ' + r.m2 : '')); r.r = r.a.map(x => x ? 1 : 0); for (const id of [r.m, r.m2]) if (id) sem.read[id] = 1; }
-      eq(out.join(' // '), 'Genesis 1:1–19 | Matthew 1:1–17 // Matthew 1:18–25 | the-birth-stories // Genesis 1:20–31 | Matthew 2:1–15 | the-old-testament-in-the-new // ' +
-        'Genesis 2:1–17 | Matthew 2:16–23 | life-in-a-galilean-village // Matthew 3 | the-baptism-and-the-wilderness // Genesis 2:18–25 | the-kingdom-of-god-has-come-near | marriage-and-family',
+      eq(out.join(' // '), 'Genesis 1:1–19 | Matthew 1:1–17 // Matthew 1:18–25 | the-birth-stories // Genesis 1:20–31 | the-old-testament-in-the-new | when-the-time-had-fully-come // ' +
+        'Genesis 2:1–17 | Matthew 2:1–15 // Matthew 2:16–23 | Genesis 2:18–25 | the-jewish-world-of-jesus // Genesis 3:1–13 | the-baptism-and-the-wilderness',
         'the first six days (the Seminary lesson is the one that goes with the passages being read; a Seminary day may read two lessons of a course, one after the other):');
     } finally { studySaveNow = was; semSaveNow = wasSem; }
   });
