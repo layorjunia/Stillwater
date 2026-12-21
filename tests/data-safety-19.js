@@ -279,8 +279,8 @@
     try {
       const out = [];
       for (const d of daysFrom('2026-11-22', 6)) { const r = studyAssign(d); out.push(refsOf(d) + (r.m ? ' | ' + r.m : '') + (r.m2 ? ' | ' + r.m2 : '')); r.r = r.a.map(x => x ? 1 : 0); for (const id of [r.m, r.m2]) if (id) sem.read[id] = 1; }
-      eq(out.join(' // '), 'Genesis 1:1–19 | Matthew 1:1–17 // Matthew 1:18–25 | Genesis 1:20–31 | one-story-in-sixty-six-books // Genesis 2:1–17 | what-theology-is-for | how-god-makes-himself-known // ' +
-        'Genesis 2:18–25 | Matthew 2:1–15 | book-gen // Matthew 2:16–23 | the-church-in-the-first-century | why-christians-were-persecuted // Genesis 3:1–13 | four-portraits-of-one-life',
+      eq(out.join(' // '), 'Genesis 1:1–19 | Matthew 1:1–17 // Matthew 1:18–25 | Genesis 1:20–31 | one-story-in-sixty-six-books // Genesis 2:1–17 | Matthew 2:1–15 | what-theology-is-for // ' +
+        'Genesis 2:18–25 | Matthew 2:16–23 | book-gen // Matthew 3 | the-church-in-the-first-century // Genesis 3:1–13 | four-portraits-of-one-life',
         'the first six days (a Seminary day may read two lessons of a course, one after the other):');
     } finally { studySaveNow = was; semSaveNow = wasSem; }
   });

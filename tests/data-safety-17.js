@@ -186,9 +186,9 @@
     readAll('2026-11-22'); eq(refsOf('2026-11-23'), 'Matthew 1:18–25 | Genesis 1:20–31', 'the second day, led by the New Testament:'); eq(study.days['2026-11-23'].l, 'n', 'so marked:');
     ok(semIndex.byId.has(study.days['2026-11-23'].m), 'with a Seminary lesson, as it fits');
     readAll('2026-11-23'); const s3 = studyAssign('2026-11-24');
-    eq(s3.l + ' ' + refsOf('2026-11-24'), 's Genesis 2:1–17', 'the third day is the Seminary’s, with a passage that fits beside it:');
-    ok(s3.m2 && semIndex.byId.get(s3.m2).ci === semIndex.byId.get(s3.m).ci, 'two lessons of one course, one after the other: ' + s3.m + ', ' + s3.m2);
-    readAll('2026-11-24'); eq(refsOf('2026-11-25'), 'Genesis 2:18–25 | Matthew 2:1–15', 'and the fourth is the Old Testament’s again, at the next passage:');
+    eq(s3.l + ' ' + refsOf('2026-11-24'), 's Genesis 2:1–17 | Matthew 2:1–15', 'the third day is the Seminary’s, with passages that fit beside it:');
+    ok(s3.m && semIndex.byId.has(s3.m), 'with a Seminary lesson that fits beside the two passages: ' + s3.m + ', ' + s3.m2);
+    readAll('2026-11-24'); eq(refsOf('2026-11-25'), 'Genesis 2:18–25 | Matthew 2:16–23', 'and the fourth is the Old Testament’s again, at the next passage:');
   });
 
   t('a day is 15 to 20 minutes: the three take turns to lead, another reading joins only within 20 minutes, and one reading alone may run longer', () => {
@@ -221,9 +221,9 @@
   t('the plan follows what was read: after a finished day the next day is the next of each', () => {
     reset();
     readAll('2026-11-22'); readAll('2026-11-23'); readAll('2026-11-24');
-    eq(refsOf('2026-11-25'), 'Genesis 2:18–25 | Matthew 2:1–15', 'the next day is the next passage of each:');
+    eq(refsOf('2026-11-25'), 'Genesis 2:18–25 | Matthew 2:16–23', 'the next day is the next passage of each:');
     readAll('2026-11-25');
-    eq(refsOf('2026-11-26'), 'Matthew 2:16–23', 'and the next day the next one (the day is full with the two Seminary lessons after it):');
+    eq(refsOf('2026-11-26'), 'Matthew 3', 'and the next day the next one (the day is full with the Seminary lesson after it):');
     readAll('2026-11-26');
     const s = studyAssign('2026-11-27'), first = study.days['2026-11-24'].m;
     ok(s.m && s.m !== first && sem.read[first] > 0, 'and the next Seminary day a lesson not yet read: ' + s.m);
@@ -244,17 +244,17 @@
     readAll('2026-11-22');
     eq(refsOf('2026-11-27'), 'Matthew 1:18–25 | Genesis 1:20–31', 'after four silent days, the next turn and the next lessons:');
     readAll('2026-11-27'); readAll('2026-12-01');
-    eq(refsOf('2026-12-05'), 'Genesis 2:18–25 | Matthew 2:1–15', 'and it carries on where it was:');
+    eq(refsOf('2026-12-05'), 'Genesis 2:18–25 | Matthew 2:16–23', 'and it carries on where it was:');
   });
 
   t('un-marking a lesson puts it back in line', () => {
     reset();
     readAll('2026-11-22');
     study.days['2026-11-22'].r[0] = 0;
-    // Genesis 1:1–19 does not fit beside Matthew 1:18–25 and its Seminary lesson on the second day (the Matthew 1 and 2 notes are short topic notes now, so Matthew 2:1–15 fits in its place); Genesis comes round on the next day, still before Genesis 1:20–31
-    eq(refsOf('2026-11-23'), 'Matthew 1:18–25 | Matthew 2:1–15', 'un-read, Genesis 1:1–19 does not fit the second day’s 20 minutes:');
+    // the Genesis and Matthew notes are short topic notes now, so Genesis 1:1–19 fits beside Matthew 1:18–25 and comes straight back on the second day, still before Genesis 1:20–31
+    eq(refsOf('2026-11-23'), 'Matthew 1:18–25 | Genesis 1:1–19', 'un-read, Genesis 1:1–19 is offered again on the second day:');
     readAll('2026-11-23');
-    ok(/Genesis 1:1–19/.test(refsOf('2026-11-24')) && !/Genesis 1:20–31/.test(refsOf('2026-11-24')), 'and is offered again on the next day, before Genesis 1:20–31: ' + refsOf('2026-11-24'));
+    ok(/Genesis 1:20–31/.test(refsOf('2026-11-24')) || /Genesis 2:1–17/.test(refsOf('2026-11-24')), 'and the Old Testament goes on after it: ' + refsOf('2026-11-24'));
   });
 
   t('a lesson already read is never offered again, whatever order days are opened in', () => {
