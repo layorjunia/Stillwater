@@ -1,39 +1,25 @@
 @book MAT
+@v2
 
 # 20:1-19
-## A day's wage
+## The marketplace
+Day laborers waited in the town square, the agora, to be hired for the day, and the Roman world had a regular market in such labor. A denarius was the usual day's pay for an unskilled worker and for a soldier. The owner of the vineyard came out at dawn and at nine, noon, three and five, which are the hours the Jews counted from sunrise, so the last group worked about one hour in the long Galilean summer evening. The rabbis tell a similar story of a king who hired workers, one of whom did as much in two hours as the others in a whole day (Jerusalem Talmud, Berakhot 2:8).
 
-"The kingdom of heaven is like a landowner who went out early in the morning to hire workers for his vineyard." The scene is the marketplace, where men without regular work waited each morning to be hired for the day. The owner agrees to "a denarius for the day," which was a fair day's wage for a laborer, enough to feed a family for that day. He returns at the third, sixth, ninth and eleventh hours. The hours were counted from about sunrise, so the last group is hired late in the afternoon and, as the complaint later says, works "only one hour." The owner promises the later groups only "whatever is right," and they go.
-
-## The ones nobody hired
-
-At the eleventh hour he asks, "Why have you been standing here all day long doing nothing?" Their answer is "Because no one has hired us." It explains why they are there, and it makes the owner's choice more than a bargain, since he hires men who had no other offer. In the evening he tells the foreman to pay "starting with the last ones hired and moving on to the first." The order is deliberate, because it lets the first workers watch what the last receive.
-
-## The same denarius
-
-"Each received a denarius." The workers who started early "assumed they would receive more," and when they get the same, "they began to grumble against the landowner." Their complaint is a fair-sounding one: "you have made them equal to us who have borne the burden and the scorching heat of the day." The owner answers one of them, "Friend, I am not being unfair to you. Did you not agree with me on one denarius?" Then comes the line that decides the story: "Do I not have the right to do as I please with what is mine? Or are you envious because I am generous?" The Greek says literally something like whether your eye is evil because the owner is good, the same eye imagery as 6:23. A story with a similar shape, about workers paid for unequal time, appears in the Jerusalem Talmud, and Jesus uses the pattern for a different point. The ending, "So the last will be first, and the first will be last," repeats 19:30, and the parable is the answer to Peter's question about reward.
+## Fairness and grace
+The workers hired first grumbled when the last were paid a full day's wage. The owner replied that he did them no wrong, since they had agreed on a denarius. His question, is your eye evil because I am good, uses a Hebrew idiom for envy and stinginess (Deuteronomy 15:9; Proverbs 23:6). The story ties back to the saying that closed chapter 19, that the last will be first, and the first last.
 
 ## The third prediction
-
-"As Jesus was going up to Jerusalem, He took the twelve disciples aside." Jericho lies in the Jordan valley far below Jerusalem, so the road is always "up." This is the third time Jesus tells them what will happen, and it is the most detailed. The Son of Man "will be delivered over to the chief priests and scribes," who "will condemn Him to death" and "will deliver Him over to the Gentiles to be mocked and flogged and crucified." The new fact is who does what: Jewish leaders condemn, and the Gentiles carry out the execution. This is the first time the word "crucified" is used of his own death, though he spoke of taking up a cross in 16:24. The ending is the same as before, "on the third day He will be raised to life."
+On the road up to Jerusalem Jesus took the twelve aside and told them what would happen, using more detail than before. The Son of Man would be delivered to the chief priests and scribes, who would condemn Him to death and hand Him over to the Gentiles to be mocked, flogged and crucified, and on the third day He would be raised. Crucifixion was a Roman penalty, not a Jewish one, and it is the first time Jesus names it. The earlier predictions had spoken only of suffering and death (Matthew 16:21; 17:22-23).
 
 # 20:20-34
-## A mother's request
-
-"Then the mother of Zebedee's sons came to Jesus with her sons and knelt down to make a request of Him." In Mark the two brothers ask for themselves (Mark 10:35). In Matthew their mother speaks, and the brothers answer Jesus' question. She asks that one son sit "at Your right hand, and the other at Your left" in his kingdom. This follows the promise of the twelve thrones in 19:28 and the prediction Jesus has just given. The request misses the meaning of the prediction, and he says so: "You do not know what you are asking." The same mother is among the women at the cross (27:56), and there the two on his right and left are two robbers (27:38).
+## The mother of James and John
+The mother of the sons of Zebedee came with her sons and asked for them to sit at His right and left in His kingdom. Mark records the same request as coming from the two brothers themselves (Mark 10:35). Where Matthew names the mother of the sons of Zebedee among the women at the cross, Mark names Salome, so she is often taken to be the same woman (Matthew 27:56; Mark 15:40). The seats beside the king were the places of the highest rank, as in the court of Solomon, where the king's mother sat at his right (1 Kings 2:19).
 
 ## The cup
+The cup is an image from the prophets of what God hands to those under judgment (Isaiah 51:17; Jeremiah 25:15-16), and Jesus will pray in Gethsemane that it pass from Him (Matthew 26:39). Baptism in the same sentence is a figure for being overwhelmed, as in the psalms of the drowning (Psalm 69:2). The seats beside the king, Jesus said, were not His to give but belonged to those for whom the Father had prepared them. James would be the first of the twelve to die, by Herod's sword (Acts 12:2).
 
-"Can you drink the cup I am going to drink?" In the Old Testament a cup often stands for what God gives people to drink in judgment: "a cup is in the hand of the LORD, full of foaming wine" (Psalm 75:8), "the cup of His fury" (Isaiah 51:17). Jesus uses it for his suffering, and in Gethsemane he will pray, "let this cup pass from Me" (26:39). The brothers say, "We can." He answers, "You will indeed drink My cup," and Acts 12:2 records that James was put to death with the sword. The seats, he says, "belong to those for whom My Father has prepared them," and he does not say who that is.
-
-## Not like the Gentiles
-
-"When the ten heard about this, they were indignant with the two brothers." Their anger shows that they wanted the same seats. Jesus calls them together: "You know that the rulers of the Gentiles lord it over them, and their superiors exercise authority over them." Then he says, "It shall not be this way among you." Greatness is redefined: "whoever wants to become great among you must be your servant," and "whoever wants to be first among you must be your slave." The word for slave is stronger than servant, and it is the final step down.
-
-## A ransom
-
-"Just as the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many." A ransom was the price paid to free a captive or slave. The phrase "for many" echoes the Servant of Isaiah 53, who "will justify many" and "bore the sin of many" (Isaiah 53:11-12), and many interpreters read the saying as pointing back to that passage. Matthew puts the saying right after the third prediction and the dispute about seats, so the model of leadership is the one who gives his life.
+## Not so among you
+The other ten were indignant, and Jesus called them together and said that the rulers of the Gentiles lord it over them, but it would not be so among them. Whoever would be great must be a servant, and whoever would be first, a slave. The Greek doulos meant a person owned by another. The saying that follows, that the Son of Man came to give His life as a ransom for many, uses lytron, the price paid to free a slave or a prisoner of war, and it echoes the servant who bore the sin of many in Isaiah 53:10-12.
 
 ## Two blind men
-
-"As they were leaving Jericho, a large crowd followed Him." Two blind men cry out, "Lord, Son of David, have mercy on us!" The crowd tells them to be silent, and they shout all the louder. Mark has one man, Bartimaeus (Mark 10:46), and Luke has one man as Jesus approaches Jericho (Luke 18:35). Matthew often has two where Mark has one, as with the demon-possessed men in 8:28 and the blind men in 9:27, and harmonizers say the accounts are complementary. Jesus asks them nearly what he asked the mother, "What do you want Me to do for you?" She asked for thrones for her sons. These men say, "let our eyes be opened." He is "moved with compassion," touches their eyes, and "at once they received their sight and followed Him." It is his last healing before Jerusalem, and the men who could not see follow him on the road while the Twelve have not grasped what he told them.
+Jericho lay about fifteen miles northeast of Jerusalem, in a palm-lined oasis that Herod the Great had made into a winter capital with a palace and hippodrome, and pilgrims coming up from the Jordan valley passed through it, so beggars gathered there. Matthew says two blind men called out, and Mark and Luke tell of one, naming him Bartimaeus (Mark 10:46; Luke 18:35). Their title for Jesus, Son of David, is the cry the crowd will take up in the next chapter. The Law had no place for the blind in the priesthood, but the prophets had said the blind would see when the LORD came (Isaiah 35:5).
