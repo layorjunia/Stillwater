@@ -241,7 +241,7 @@
     readAll('2026-11-22'); readAll('2026-11-23'); readAll('2026-11-24');
     eq(refsOf('2026-11-25'), 'Genesis 2:18–25 | Matthew 2:1–15', 'the next day is the next passage of each:');
     readAll('2026-11-25');
-    eq(refsOf('2026-11-26'), 'Matthew 2:16–23', 'and the next day the next one (the day is full with the Seminary lessons after it):');
+    eq(refsOf('2026-11-26'), 'Matthew 2:16–23 | Genesis 3:1–13', 'and the next day the next one (a Seminary lesson goes with it):');
     readAll('2026-11-26');
     const s = studyAssign('2026-11-27'), first = study.days['2026-11-24'].m;
     ok(s.m && s.m !== first && sem.read[first] > 0, 'and the next Seminary day a lesson not yet read: ' + s.m);
