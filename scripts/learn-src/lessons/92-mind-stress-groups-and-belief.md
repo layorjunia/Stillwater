@@ -123,9 +123,16 @@ In the late 1960s and early 1970s the Dutch researcher Geert Hofstede analyzed a
 Another dimension was individualism, which is the degree to which people see themselves as individuals more than as members of groups. The ideas have been used widely, in business and in the study of communication across cultures. Critics point out that IBM employees are not typical of their countries, that the surveys were not made to study culture, and that cultures change. It is a useful starting point for talking about differences, but it should not be used to predict a single person.
 
 # Where stress got its name
-@conf mixed
-@src Selye, Nature, 1936
+@src Selye, Nature, 1936; Selye, The Stress of Life, 1956; Holmes and Rahe, 1967
+@conf solid
 
-In the mid-1930s Hans Selye, a young researcher at McGill University in Montreal, injected rats with an extract from the ovary, hoping to discover a new hormone. The rats showed three changes. The outer part of the adrenal glands grew larger, the thymus gland shrank, and the stomach and intestine developed ulcers. At first he believed that he had found a hormone. Then he found that the same changes followed other irritating substances, and also cold, injury or exhaustion.
+Stress is an old word. In Middle English it appeared as a shortened form of distress, and by the 1800s engineers had given it a precise meaning: stress is the force applied to a material, and strain is the change of shape that results. A beam under a load is under stress and, if it sags, it shows strain. In that vocabulary, stress is the cause and strain is the effect.
 
-In a short letter to Nature in 1936 he described a common reaction of the body to many kinds of harm. He later called it the general adaptation syndrome, and he became famous for bringing the word stress into the study of health. Many details of his picture have been revised since. But the idea that very different kinds of strain can trigger a shared response in the body remains central.
+The man who carried the word into medicine was Hans Selye, a Vienna-born endocrinologist working in Montreal. In 1936 he published a short letter in the journal Nature titled "A syndrome produced by diverse nocuous agents." Selye had been injecting rats with tissue extracts, hoping to find a new hormone. Whatever he injected, the animals showed the same three changes: the outer layer of the adrenal glands swelled, the thymus and lymph tissue shrank, and the stomach developed ulcers. He got the same pattern from cold, from injury and from forced exertion.
+
+Selye concluded that the body has a general response to harm of almost any kind. He named it the general adaptation syndrome and divided it into three stages: alarm, resistance and exhaustion. He used the word stress for the body's response, and he coined stressor for whatever provoked it. He later said that he had chosen the wrong word, because in ordinary English and in engineering the stress is the force and the reaction is the strain. By then the word had caught on and could not be recalled.
+
+It spread through ordinary speech over the following decades. Selye wrote a popular book, The Stress of Life, in 1956, and in the 1970s he coined eustress for stress that is good for you, such as the excitement of a win. In 1967 the psychiatrists Thomas Holmes and Richard Rahe published a scale of 43 life events ranked by how much readjustment each demanded, with the death of a spouse at 100 and marriage at 50. That tied the word to everyday life and not only to laboratory rats.
+
+Selye's central claim, that the response is the same whatever the cause, did not survive. Later research found that the hormonal response depends heavily on how a situation is appraised, and that newness, unpredictability and lack of control draw a stronger reaction than physical demand alone. So the word now covers three different things: the demand, the reaction, and the wear that builds up when the reaction goes on too long. When someone says they are stressed, it is worth asking which of the three they mean, because the remedies differ.
+

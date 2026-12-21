@@ -40,11 +40,18 @@ A fox sees a bunch of ripe grapes hanging high on a vine, and leaps again and ag
 In 1983 the philosopher Jon Elster used the fable to name a pattern in human desire, in his book Sour Grapes. People tend to adjust what they want to what they think they can get, without noticing that they are doing it. He called it adaptive preference formation. It is not the same as choosing to want less. It happens without choice. It raises a question about our wants. Are they truly ours, or have they been trimmed to fit our circumstances?
 
 # A scientific word that became an insult
-@src Goddard, 1910; Pinker, The Blank Slate, 2002
+@src Goddard, 1910; Oxford English Dictionary; Rosa's Law, 2010
+@conf solid
 
-In 1910 the American psychologist Henry Goddard proposed a scheme for sorting people with intellectual disabilities, at a meeting of the American Association for the Study of the Feeble-Minded. Earlier categories were idiot and imbecile, which were used for those with the most severe disabilities. He invented a new word for the mildest group, moron, from a Greek word that means foolish. They were people with a mental age of between eight and twelve.
+Idiot comes from the Greek idiotes, a private person, one who had no public office or special skill, from idios, "one's own," the same root as idiom and idiosyncrasy. Latin turned it into idiota, an uneducated person, and by the Middle Ages English used it for a simple or foolish one. Imbecile comes from the Latin imbecillus, "weak, feeble." Moron is the youngest of the three, a deliberate coinage of 1910 from the Greek moros, "dull, foolish."
 
-All three words were technical terms, used by doctors and in laws. Over time they passed into everyday speech as insults, and by the later twentieth century experts dropped them, and chose new words, such as mentally retarded and later intellectual disability. The linguist Steven Pinker calls this pattern the euphemism treadmill. A polite word takes on the stigma of the thing it names, so people look for another, and the new one in turn can become an insult.
+The coiner was Henry Goddard, a psychologist who directed research at the Vineland Training School in New Jersey. In 1908 he had brought Alfred Binet's intelligence test from France, and in 1910 the American Association for the Study of the Feeble-minded adopted his scheme of classifying people by mental age. Idiots had a mental age up to about two years, imbeciles three to seven, and morons eight to twelve. These were meant as technical labels for degrees of intellectual disability, used by doctors, schools and courts.
+
+The labels carried consequences. In Buck v. Bell in 1927 the United States Supreme Court upheld a Virginia law allowing the compulsory sterilization of people judged unfit, in the case of Carrie Buck, who had been classed as feeble-minded. Justice Oliver Wendell Holmes wrote that "three generations of imbeciles are enough." The legal historian Paul Lombardo later studied the records and concluded that Carrie Buck was of normal intelligence, which shows how loosely the categories were applied.
+
+Meanwhile the words escaped the clinic. Ordinary speakers took them up as insults, and a word used as an insult stops working as a neutral label. Professionals replaced them in turn: mental deficiency, then mental retardation, which itself became an insult, then intellectual disability. The psychologist Steven Pinker calls this the euphemism treadmill, in which a new polite term picks up the stigma of the old one and has to be replaced. In 2010 the United States passed Rosa's Law, signed on October 5, which substituted "intellectual disability" for "mental retardation" in federal health, education and labor laws.
+
+The current clinical definition no longer uses mental age. It requires deficits in intellectual functioning, which in practice means a test score roughly two standard deviations below the average, about an IQ of 70, together with limits in everyday adaptive skills, and it requires that these began in childhood. The history explains why idiot is rude today even though it was an exact medical term a century ago: a word that is borrowed for abuse cannot go back to being a diagnosis.
 
 # Baker and baker
 @src McWeeny et al., British Journal of Psychology, 1987; Cohen, 1990
