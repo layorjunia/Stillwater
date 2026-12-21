@@ -4,64 +4,89 @@
 # Why one child moves us more than a thousand
 @series mind
 @conf mixed
-@src Small, Loewenstein & Slovic, Organizational Behavior and Human Decision Processes, 2007
+@src Schelling 1968; Small, Loewenstein & Slovic, 2007; Slovic, 2007
 
-The psychologist Paul Slovic noticed that people who will give to help one named child often feel little when told of thousands in need. He called the effect compassion fade, and he and Deborah Small wrote of a collapse of compassion. The usual explanation is that feeling depends on being able to picture a victim, and that a crowd is hard to picture.
+In a 1968 essay the economist Thomas Schelling pointed out a strange habit in how people value lives. Let one named girl need an expensive operation, he wrote, and strangers will fill the post office with small donations. Let a policy quietly cost many more lives over the years, with no face attached, and almost no one stirs. Researchers now call this the identifiable victim effect: people give more, and feel more, for one specific person than for the same need described as a statistic.
 
-In 2007 Small, George Loewenstein and Slovic ran four field experiments with ordinary citizens. In one, people were shown an appeal about Rokia, a seven-year-old girl in Mali. When her story was given with statistics about the many others in need, donations went down and not up.
+The psychologist Paul Slovic argued that the problem is deeper than dull numbers. Feeling does not grow with the count. Concern is strongest for one person and flattens or even shrinks as the number rises, a pattern he calls compassion fade or psychic numbing. In a 1997 study with colleagues, people rated a program that saved a fixed number of lives as far less valuable when those lives were a small share of a huge refugee camp than when they were most of a small one, though the number saved was the same.
 
-Then they tried teaching people about the bias. When people were prompted to think carefully, they gave less to the single identified child, but they did not give more to the statistical group. Information drove down the feeling and did nothing to replace it. The authors found one small gain. People who were told about the effect became more consistent in how they treated the two kinds of victims.
+In 2007 Deborah Small, George Loewenstein and Slovic tested what this does to giving. People who had just been paid a few dollars for an unrelated survey were offered a chance to donate some of it to a charity that helps children in Africa. One group read about Rokia, a seven-year-old girl in Mali facing hunger. Another read statistics about hunger across several African countries. People gave more to Rokia. When the statistics were added to Rokia's own story, giving fell. In a further experiment, the authors reported, people first asked to do a few arithmetic calculations gave less to Rokia than people who were not, which suggests that thinking in numbers switches off some of the feeling instead of adding to it. Awareness did not repair the problem. In another experiment the authors told people about the effect, and, as reported, those people gave less to the single child but no more to the group. The gap narrowed only because the high end came down.
+
+The size of the effect is smaller than the famous examples suggest. A 2016 meta-analysis by Seyoung Lee and Thomas Feeley, which pooled many studies, found a small average effect that varied a good deal from one study to the next. Tehila Kogut and Ilana Ritov reported in 2005 that part of the pull may come from being one rather than from being named, since a single child drew more than a group of eight. A later study by Daniel Västfjäll and colleagues, published in 2014, found that giving began to fall as soon as a second child was added.
+
+A usable rule follows. Let the story decide where your attention goes, and let the numbers decide the amount and the cause. In a calm moment, set what you will give in a year, compare charities by what a dollar buys, and treat a strong feeling for one case as a reason to look more closely, not as a measure of how large the problem is.
 
 # Whose fault is the mess?
 @series mind
-@src Ross & Sicoly, J. Personality and Social Psychology, 1979
+@src Ross & Sicoly, J. Personality and Social Psychology, 1979; Tversky & Kahneman, 1973
 
-Ask each member of a couple what share of the housework he or she does, and add up the answers. Often the total is more than 100 percent. In 1979 the psychologists Michael Ross and Fiore Sicoly studied this, and called it an egocentric bias.
+Ask each member of a couple what share of the housework he or she does, and add the two answers. The total is often well over 100 percent. In 1979 the psychologists Michael Ross and Fiore Sicoly published a paper called Egocentric biases in availability and attribution, built on this arithmetic. Egocentric here does not mean selfish. It means that each person judges the group from the inside, from the one position they actually occupied.
 
-They asked 37 married couples to estimate their own responsibility for a list of household activities, such as preparing breakfast, shopping and making important decisions. They also studied discussion groups of students, intercollegiate basketball players and groups in the laboratory. In each case people remembered their own contributions to a joint product more easily than those of others, and they claimed more responsibility for it.
+In their first study, 37 married couples estimated how responsible each spouse was for a list of household activities, such as preparing breakfast, shopping and making important decisions. Because the two shares for any activity must add up to 100, any total above that proves that someone is overclaiming. Totals above 100 percent were the usual result. The list also included negative items such as causing arguments, and people tended to claim too large a share of those as well. The researchers also studied basketball players and groups of students working together in a laboratory, and they saw the same pattern.
 
-The reason they gave is not vanity. It is availability. Your own efforts are vivid to you, since you were there for each one, while those of a partner happen out of your view. You remember what you did, and you do not remember what you did not see. A popular account of the study notes that couples even overclaimed responsibility for causing arguments. The sensible response is to expect that everyone feels they do more than their share.
+The explanation they gave is about memory, not vanity. In 1973 Amos Tversky and Daniel Kahneman described the availability heuristic: the easier it is to bring examples to mind, the more common or important a thing seems. Your own contributions are the most available ones. You were present for every minute of your effort, you felt what it cost, and you often did not see what the other person did. Ross and Sicoly asked people to list specific contributions and found that each person could list more of their own than of the partner's. The inflated shares followed from the lopsided lists.
+
+Later work supports the idea that retrieval is the cause. In a 2005 study Kenneth Savitsky and colleagues reported that asking people to estimate each group member's share one at a time, by name, brought the total closer to 100 percent than asking only for their own share. Thinking about the others made their work available too.
+
+None of this means that every claim is exaggerated. In some households one person really does more, and the bias does not decide who. It means that each side's honest estimate is likely to run high, so a disagreement does not show that someone is lying. A practical way to settle it is to write out the tasks, including the ones nobody sees, such as planning, remembering and keeping track, and to estimate the other person's share first.
 
 # The vaccine that frightens parents more than the disease
 @series think
-@src Ritov & Baron, J. Behavioral Decision Making, 1990
+@src Ritov & Baron, J. Behavioral Decision Making, 1990; Spranca, Minsk & Baron, 1991
 
-Imagine a flu that is expected to kill 10 children in every 10,000. A vaccine prevents the flu, but it can itself kill some children. Would you vaccinate your child? In 1990 Ilana Ritov and Jonathan Baron put questions of this kind to people, and many chose not to vaccinate even when the vaccine's risk was lower than the risk of the disease.
+Omission bias is the habit of judging a harm that comes from acting as worse than an equal harm that comes from not acting, and of choosing inaction because of it. In 1990 Ilana Ritov and Jonathan Baron tested it with a flu scenario. A flu epidemic is expected to kill 10 children in every 10,000. A vaccine prevents the flu but can itself kill some children. They asked people whether they would vaccinate, and how much risk from the vaccine they would accept.
 
-In their later work, many people preferred not to vaccinate when the disease killed 10 in 10,000 and the vaccine killed 5 in 10,000 or fewer. A child who dies of the vaccine would be a result of something the parent did. A child who dies of the flu is a result of something the parent did not do. People judge harm from action as worse than harm from inaction. The pattern is called omission bias.
+Many people refused to vaccinate even when the vaccine's risk of death was lower than the disease's, in some versions about half of it. The reason they gave was not a belief that the numbers were wrong. A child who dies from the vaccine died because of something the parent did. A child who dies from the flu died of something the parent merely failed to prevent. The two feel unequal, though both children are equally dead. Ritov and Baron also found that when the vaccine's risk was described as uncertain, with a range instead of one figure, people became more reluctant still.
 
-It is not universal. The authors noted that the effect can reverse when the person making the choice is seen as responsible for those affected, such as a doctor, who may feel pushed to act. The lesson is that doing nothing is also a choice with consequences. If the numbers say that acting reduces harm, the feeling that inaction is safer is a bias.
+The pattern is not limited to vaccines. In 1991 Mark Spranca, Elisa Minsk and Baron gave people pairs of cases with the same intent and the same result, one involving an act and one an omission. People rated the act as worse. Philosophers have long argued that there is a real moral difference between doing and allowing, and the law reflects it in many places, so the distinction itself is not irrational. The bias lies in letting it override the numbers when the inaction produces more harm.
+
+It also reverses. Michael Bar-Eli and colleagues found in 2007 that goalkeepers facing penalty kicks almost always dive left or right, although standing in the middle stops more kicks. For a goalkeeper action is the norm, so a goal that follows doing nothing feels worse. Omission bias is strongest where passivity is the default and weakest where people are expected to act.
+
+Real vaccine scares show the cost. In Britain in the 1970s, reports linking the whooping cough vaccine to brain damage led to a steep fall in vaccination, and large whooping cough epidemics followed. Later large studies did not confirm the link. That episode was mainly about a mistaken belief in the vaccine's danger, but omission bias makes any real danger weigh more than it should. The useful question is which choice leaves fewer children harmed, no matter who caused it. A pediatrician is the right person to supply the actual risks for a particular child.
 
 # How a TV show changed how men rated a photo
 @series mind
 @conf mixed
-@src Kenrick & Gutierres, J. Personality and Social Psychology, 1980
+@src Kenrick & Gutierres, J. Personality and Social Psychology, 1980; Kenrick et al., 1989
 
-A contrast effect is a change in how we judge something because of what we saw just before. A gray square looks lighter after a dark one. The oldest known description is by the eleventh-century scholar Ibn al-Haytham, who noticed that spots of paint look darker against a white background and paler on a black one.
+A contrast effect is a change in how we judge something because of what we judged just before it. The oldest everyday demonstration is of temperature. In his 1690 Essay Concerning Human Understanding, John Locke noted that if one hand is hot and the other cold, the same lukewarm water feels cool to the first and warm to the second. The water has not changed. The reference point in each hand has.
 
-In 1980 Douglas Kenrick and Sara Gutierres studied it with people. Male students who were watching the television show Charlie's Angels, whose three main characters were very attractive, were asked to rate a photograph of a woman. They rated her as less attractive than did men who had been watching another program.
+In 1980 the psychologists Douglas Kenrick and Sara Gutierres asked whether judgments of beauty work the same way. In one study, male students who had been watching Charlie's Angels, a television series that began in 1976 about three private detectives played by Kate Jackson, Farrah Fawcett and Jaclyn Smith, were asked to rate the attractiveness of a photograph of an ordinary woman. They rated her lower than men who had been watching a different program. In follow-up experiments men shown photographs of very attractive women, and not television, also rated an average woman as less attractive.
 
-Nothing about the woman had changed. The standard in the men's heads had. The finding is used to explain why people may feel less satisfied with their own appearance, or their partner's, after looking at the pictures in magazines and on screens. It applies to many things. A moderate price looks cheap after a very high one, and a good grade looks poor if the last paper was great.
+In 1989 Kenrick, Gutierres and Goldberg extended the idea to partners. Men who had looked at nude centerfold photographs rated an average stranger as less attractive and, in their experiment, rated their own partner as less attractive and reported feeling less love for her. The standard in the head had moved, and the real person was measured against it.
+
+The effect is not special to faces. In 1976 Albert Pepitone and Mark DiNubile reported that people judged a crime as less serious after reading about a much worse one. In 2013 Uri Simonsohn and Francesca Gino analyzed thousands of MBA admissions interviews collected over ten years and found that an applicant was scored lower right after strong applicants earlier the same day.
+
+The limits matter. These were mostly short experiments with student volunteers, and they measured a shift on a rating scale shortly after exposure. They did not show that an evening of television changes how someone feels about a spouse of many years. People also know their own partners in far more detail than a photograph. The dependable lesson is narrower: a judgment made right after an extreme comparison is skewed. When the decision matters, such as hiring or grading or sentencing, score each case against a written standard, not against the one before it.
 
 # The same proposal, three different senders
 @series think
-@src Ross & Stillinger, 1988; Stillinger et al., 1991
+@conf mixed
+@src Ross & Stillinger, 1991; Maoz, Ward, Katz & Ross, 2002; Cohen, 2003
 
-A proposal can be judged on its merits, or on who made it. In the late 1980s Lee Ross and Constance Stillinger called the second habit reactive devaluation, in which a proposal is thought worse when it seems to come from an opponent.
+A proposal can be judged on its merits or on who made it. Lee Ross, a Stanford social psychologist who spent much of his career on conflict, and Constance Stillinger gave the second habit a name in the late 1980s and early 1990s: reactive devaluation. It is the tendency to rate an offer as less attractive because it comes from an adversary. The obvious reasoning is that if they offered it, it must be good for them and so bad for us.
 
-In an experiment, pedestrians in the United States were asked about a plan to reduce nuclear arms on both sides. When told that the plan came from President Ronald Reagan, 90 percent said it would be favorable or even-handed for the United States. When told that it came from a group of unspecified policy analysts, 80 percent said so. When told that it came from the Soviet leader Mikhail Gorbachev, only 44 percent did.
+The best known demonstration is an unpublished Stanford survey about nuclear arms that Ross and Stillinger later described. People were asked to evaluate a plan for reducing nuclear weapons on both sides. When the plan was said to come from President Ronald Reagan, 90 percent of respondents judged it favorable or even-handed toward the United States. When it was said to come from a group of neutral analysts, 80 percent did. When it was said to come from the Soviet leader Mikhail Gorbachev, only 44 percent did. The text of the plan was identical in each version.
 
-The plan was the same in each case. Other studies found the same thing. Israeli participants rated a peace proposal lower when told that it came from the Palestinian side than when told that it was an Israeli proposal. It is a problem for negotiation, since a good offer from a rival may be rejected only because of its source. One remedy is to have a neutral party present it.
+Real conflicts show it too. In 2002 Ifat Maoz, Andrew Ward, Michael Katz and Ross reported studies in which Jewish Israelis rated peace proposals that were labeled either Israeli or Palestinian. The same proposal was rated less favorably when it carried the Palestinian label. In a related finding, Geoffrey Cohen reported in 2003 that people judged welfare policies by what their own political party was said to favor, not by the policy's content, and then denied that the party label had influenced them.
+
+Some of the discount is reasonable, because an adversary's offer does carry information about what the adversary wants. The experiments show something more than that, because the label alone moved the rating while the content stayed fixed. The result is that a good offer can be refused only because of its sender, and a bad one accepted because of its sender.
+
+There are remedies. One is to have a neutral party present the proposal. Another is to use a single text that neither side owns. At the 1978 Camp David talks, American mediators drafted one negotiating text and revised it many times, so that no concession carried an adversary's name. For your own use, there is a simple test. Remove the labels, or imagine the proposal arriving on your own side's letterhead, and see whether your rating changes.
 
 # The fire that was not caused by the closet
 @series think
 @src Johnson & Seifert, J. Experimental Psychology: Learning, Memory and Cognition, 1994
 
-When a news report is corrected, people do not always correct their thinking. In 1994 Hollyn Johnson and Colleen Seifert tested this with a story about a warehouse fire. Participants read a series of messages. Early on, it was said that the fire had probably been started by volatile materials, such as paint and gas cylinders, that were carelessly stored in a closet.
+A correction does not delete a belief. In 1994 Hollyn Johnson and Colleen Seifert showed this with a made-up news story about a warehouse fire, extending earlier work by Wilkes and Leatherbarrow. Participants read the story one message at a time, as if following a news report. An early message said that paint and pressurized gas cylinders had been stored carelessly in a closet.
 
-Later in the story, they were told that the closet had in fact been empty. Afterward the participants were asked questions about the fire. Even people who clearly remembered the correction still gave answers that used the false cause, such as saying that the fire was so intense because of the stored materials.
+Later, one group received a message that the closet had in fact been empty. Afterward all participants answered questions about the fire, including questions about why it had burned so intensely. Many people who had read the correction, and who could say that the closet was empty, still explained the fire by pointing to the paint and gas. Remembering the correction and using it were separate things. The researchers called the lingering effect of the retracted claim the continued influence effect.
 
-This is called the continued influence effect. A false explanation fills a gap in our understanding, and when it is taken away, the gap remains. Later research has found that the effect is robust across stories, and it suggests that a correction works better when it gives a replacement explanation. People would rather have a wrong account than no account.
+Their explanation is that the story had a hole in it. The false cause explained the fire, and once it was removed nothing took its place. People prefer a causal account with a flaw to no account at all, so the old cause kept filling in. In a later experiment of theirs the correction came with a replacement, that the investigation had turned up signs of arson. The reliance on the false cause dropped substantially, which supports the explanation.
+
+Later research confirmed the pattern and refined it. A 2010 study by Ullrich Ecker, Stephan Lewandowsky and David Tang found that warning people in advance that some information might be corrected reduced the influence of the false claim but did not remove it. A 2020 meta-analysis by Nathan Walter and Riva Tukachinsky concluded that corrections reduce belief in misinformation but rarely eliminate its effects. A worry that correcting a myth might make people believe it more, called the backfire effect, has mostly not held up. Thomas Wood and Ethan Porter tested dozens of political claims in 2019 and found almost no backfire.
+
+The practical rule is the one the experiment points to. When you correct something, give the replacement story, not only the negation. When you are the one who has been corrected, ask what you now think caused the event. If the honest answer is that nobody knows yet, say that to yourself, so that the gap does not quietly refill with the old guess.
 
 # The child who sees an insult in a smile
 @series mind

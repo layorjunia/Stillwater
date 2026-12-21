@@ -3,93 +3,114 @@
 
 # The cliff that was staged for the camera
 @series history
-@src Disney, White Wilderness, 1958; accounts of its making
+@src Disney, White Wilderness, 1958; Cruel Camera, CBC, 1982; Gilg, Hanski and Sittler, 2003
+@conf solid
 
-Many people believe that lemmings, small rodents of the Arctic, throw themselves off cliffs in a mass suicide. The idea was spread by a 1958 Disney nature film, White Wilderness. It showed a crowd of lemmings plunging into the sea. In fact the animals in the scene were pushed off the cliff by the filmmakers, to create the illusion.
+The lemming scene in Disney's 1958 film White Wilderness is one of the most famous staged moments in nature filmmaking. The film won the Academy Award for best documentary feature, and in it a crowd of small rodents pours over a cliff into the water while the narrator explains that they are driven by an urge to die. By later accounts, including a 1982 Canadian television documentary called Cruel Camera, none of it happened as shown. It was shot in Alberta, far from any Arctic sea. The lemmings were brought in from elsewhere, a few animals were filmed on a snow-covered turntable to look like a migrating horde, and the ones that reached the water were pushed or thrown into a river.
 
-The belief is older than the film. It goes back at least to the late nineteenth century, though where it started is uncertain. Lemmings do move around in large numbers when their population is high, and some drown when they try to cross water. But they are looking for food and space, and they are not trying to die.
+Real lemmings are stocky, short-tailed rodents related to voles. The Norwegian lemming of Scandinavia and the collared lemmings of the Arctic tundra have populations that boom and crash on a cycle of roughly three to five years. In a peak year the animals are so numerous that young ones leave crowded ground and spread across the land looking for food and space. Lemmings can swim, so a group that meets a river or a fjord may try to cross it, and some drown, especially in wide or rough water. That is the true event underneath the legend: a crowd on the move, with accidental deaths, and no plan to die.
 
-The phrase has entered everyday speech, and people say that a crowd rushing to a bad decision is like lemmings going over a cliff. It is a good example of a myth that a single powerful film can fix in the public mind. The scene that taught millions of people about animal behavior was made up.
+The legend is older than Disney. Writers in sixteenth-century Europe reported that lemmings fell from the clouds in storms, which was their way of explaining why the animals seemed to appear from nowhere in vast numbers. The sudden appearance is real, and population cycles are the cause. A 2003 study of lemmings in northeast Greenland, by Olivier Gilg, Ilkka Hanski and Benoit Sittler, pointed to predators, above all the stoat, a small relative of the weasel, as the driver of the regular cycle. When lemmings are many, their hunters thrive, and then the hunters eat the population down to a handful.
+
+The scene worked because it matched what audiences already half believed, and few viewers in 1958 had any way to check it. The word lemming now means a mindless follower in English, and a 1991 computer game called Lemmings gave the idea to another generation. The usable lesson is a question to ask of any dramatic wildlife clip: how did the crew get this shot, and did the animals behave this way before the camera arrived? Nature footage of that era was sometimes staged, and a narrator can attach any motive he likes to an animal on the screen.
 
 # The pen that did not cost millions
 @series history
-@src Fisher Pen Company; NASA purchases, 1960s
+@src Fisher Pen Company; NASA and Apollo records, 1965 to 1969; Apollo 1 fire, 1967
+@conf solid
 
-A well-known story says that NASA spent millions of dollars to develop a pen that would write in space, while the Soviets simply used pencils. It is a good joke about waste, but it is not true. The pen was developed on his own by Paul C. Fisher, who ran the Fisher Pen Company, and he spent about a million dollars of his own money on it.
+The story goes that NASA, finding that ballpoint pens would not write in weightlessness, spent years and millions of dollars on a space pen, while the Soviets simply used a pencil. Nearly every part of it is wrong. The pen was developed by a private manufacturer, Paul C. Fisher of the Fisher Pen Company, who by the company's account spent about a million dollars of his own money on the work. The cartridge, named the AG-7 for anti-gravity, appeared in the mid 1960s. NASA paid nothing toward its development. It tested the finished pen and then bought it, like any customer.
 
-Pencils were not a good choice in a spacecraft. Their shavings and bits of graphite can float about, and are a hazard around instruments and in the air that the crew breathes. NASA tested the Fisher pen, which uses pressurized ink and writes upside down and in extreme heat and cold, and approved it. It bought 400 pens at about six dollars each.
+The design solves real problems. An ordinary ballpoint relies on gravity to bring ink down to the ball, and it skips when the ink is cold, when the pen points up, or when the paper is wet or greasy. In the Fisher cartridge the ink is a thixotropic gel, which means it is almost solid at rest and thins into a liquid only when the rolling ball shears it, so it stays put until you write. The ink is sealed in a tube and pushed from behind by nitrogen gas at about 35 pounds per square inch, so it reaches the ball whichever way the pen points. The pen writes upside down and from far below freezing to well above the boiling point of water.
 
-The Soviet Union later bought the same pens for its Soyuz flights. A related myth says that NASA invented Tang, Velcro and Teflon. It did not, though many other products, such as memory foam and space blankets, did come from space research. The story survives because it is about a simple answer to an expensive problem, but the reality was that the engineers were right.
+Pencils were a genuine hazard. Graphite conducts electricity, and a snapped tip or a floating shaving in weightlessness can short out equipment or be breathed in. Wood and paper burn, and American spacecraft cabins held pure oxygen at low pressure, where fires spread fast. That mattered enormously after the Apollo 1 fire in January 1967 killed three astronauts during a launch pad test. NASA had also been buying mechanical pencils, and a 1965 news report on a price of a little over four dollars each drew public criticism for waste.
+
+NASA reportedly ordered 400 Fisher pens in 1967 at a discount, a little under three dollars each, and astronauts first used them on Apollo 7 in October 1968. The Soviet space program bought the pens too, starting around 1969. Neither side spent millions on a pen, and both ended up with the same one. Related myths credit NASA with inventing Tang, which General Foods made in 1957, Velcro, which the Swiss engineer George de Mestral developed in the 1940s and 1950s, and Teflon, which a DuPont chemist discovered in 1938. Memory foam did come from NASA-funded research in the 1960s. When a story makes one side foolish and the other clever, check what the problem actually was.
 
 # Why the far side of the Moon is not dark
-@series sci
-@src Luna 3, 1959; tidal locking
+@src Luna 3, 1959; Chang'e 4, 2019; Chang'e 6, 2024; lunar science references
+@conf solid
 
-The Moon always shows the same face to the Earth, because it turns once on its axis in exactly the time that it takes to go around us once. It is called tidal locking. Because of it, people long thought of the other side as hidden and mysterious, and called it the dark side of the Moon.
+The Moon turns once on its axis in about 27.3 days, and it takes about the same time to go once around the Earth. Because the two periods match, the same hemisphere always faces us. This is called synchronous rotation, or tidal locking. Earth's gravity pulls harder on the near side of the Moon than on the far side, which stretches the Moon slightly, and over a very long time the friction of that stretching slowed the Moon's spin until its long axis pointed at us. Many large moons in the solar system are locked to their planets in the same way.
 
-But it is not dark. As the Moon travels around the Earth, the sun shines on every part of it. The far side gets about as much sunlight as the near side, and has a day and a night just as the near side does. At new moon, when we see nothing, the far side is fully lit.
+Locked does not mean dark. The Sun lights every part of the Moon in turn. A full cycle of phases, from new Moon to new Moon, takes about 29.5 days, and in that time every spot on the surface gets roughly two weeks of daylight followed by two weeks of night. At new Moon, when the side facing us is black, the far side is in full sunshine. A person standing in the middle of the far side would watch the Sun cross the sky and would never see the Earth, which stays below the horizon forever.
 
-Nobody on Earth had seen it until 1959, when the Soviet probe Luna 3 took the first photographs. The word dark refers to the fact that it was unknown, in the sense of the old phrase dark continent, and not to a lack of light. That is why the better name is far side. Astronomers also found it looks different from the near side, with far fewer of the dark plains.
+The Moon also rocks slightly in its orbit, so over time we can see about 59 percent of its surface from Earth, and the other 41 percent never. Nobody saw any of the hidden part until October 1959, when the Soviet probe Luna 3 photographed it. The film was developed on board, scanned, and radioed home as a crude television picture. The images were blurry, but they showed that the two faces differ. The near side has broad dark plains called maria, Latin for seas, which are ancient lava flows and cover about a third of it. The far side has only a few small ones, a couple of percent of its area. The Soviet team named one of them Mare Moscoviense, the Sea of Moscow.
+
+Why the halves differ is still debated, though the crust is known to be thicker on the far side. It holds the South Pole-Aitken basin, an impact scar roughly 2,500 kilometers across and one of the largest known craters in the solar system. China's Chang'e 4 made the first soft landing on the far side in January 2019, and it needed a relay satellite to talk to Earth, since the Moon blocks radio. Chang'e 6 brought back the first far side samples in June 2024. The only sense in which the far side is dark is that it was unseen, and the better name is the one astronomers use.
 
 # The frog that jumps out, and the one that says ribbit
 @series history
-@src Studies of frog thermal tolerance; Pacific tree frog
+@src Goltz, 1869; critical thermal maximum method; FrogWatch USA; Pacific tree frog
+@conf solid
 
-A famous story says that if you put a frog in a pot of cold water and heat it slowly, the frog will not notice, and will be boiled to death. It is used as a warning about change that creeps up on people. It is not true of frogs. If a frog is dropped into boiling water, it dies at once. If it is in water that is slowly heated, it tries to escape long before it reaches the temperature at which it would be harmed.
+The story says that a frog dropped into hot water leaps out, but a frog in cool water that is heated slowly stays put until it is cooked. It is told as a parable about gradual change, in business, politics and climate. As biology it is false. A healthy frog in a pot that is slowly warmed becomes agitated as the temperature climbs and tries to get out. Biologists who study how much heat amphibians can take warm the animal at a steady rate, often about one degree Celsius per minute, and watch for escape attempts long before the point at which the frog can no longer right itself when turned over, which is the standard sign of real trouble.
 
-The saying is a metaphor, and it can still be used as one. But the frog is not as foolish as it suggests. Frogs, like other animals, react to discomfort, and they get out.
+The experiments behind the tale were done in the 1800s on frogs with their brains removed. German physiologists such as Friedrich Goltz, in the 1860s, found that such animals would sit in slowly heated water, because the part of the nervous system that registers danger and decides to jump was gone. An intact frog has no such handicap. The tale was later repeated in psychology books and management talks, usually without the detail about the brain. A frog dropped straight into boiling water is not saved either, since it is badly scalded within seconds and likely to die even if it jumps out. The metaphor may still be useful, but the frog does not support it.
 
-Another mistaken idea about frogs comes from the movies. The classic ribbit sound is made by only a few species, mainly the Pacific tree frog and the Baja California chorus frog. It spread because of its heavy use in films shot in Hollywood, where those frogs live, and soon many viewers thought that all frogs sound like that. Frogs around the world call in very different ways.
+The second myth is about sound. Most people were taught that frogs say ribbit. Only a few kinds do. The two-part rib-bit call belongs to the Pacific tree frog, also called the Pacific chorus frog, and its close relatives of the American West Coast, small frogs that live within reach of Hollywood. Sound editors are said to have recorded them and reused the call so often that it became the movie sound of a frog, whether the scene was set in a Louisiana swamp or a pond in Japan.
+
+Real frogs sound different from species to species, because the call is a mating signal that has to tell a female of the right species where a male is. The American bullfrog gives a deep jug-o-rum, the spring peeper a single high peep that in a chorus of thousands rings like sleigh bells, the wood frog a clucking like ducks, and the coqui of Puerto Rico says its own name, ko-KEE. Only the males call. Because the calls are so distinct, frogs are easier to identify by ear than by sight, and FrogWatch USA, a program of the Association of Zoos and Aquariums, trains volunteers to count frogs by their calls.
 
 # Four fish with unfair reputations
-@series sci
-@src Goldfish memory studies; piranha and pacu reports; candiru case report, 1997
+@src Goldfish learning studies; Queiroz and Magurran, 2005; Samad, 1997; Spotte, 2002
+@conf mixed
 
-The memory of a goldfish is said to last three seconds. It does not. A goldfish can remember for up to a few months. That is why people can train them to expect food at certain times and to respond to signals.
+Goldfish are the standard example of a short memory, said to forget everything every three seconds, so that the bowl never gets boring. No known experiment supports the number. Laboratory work points the other way. Goldfish have been trained to push a lever for food, to tell colors and shapes apart, and to respond to a sound or a light, and the training has been reported to last for weeks and in some studies months. Well-kept goldfish live a decade or more. Anyone whose pet swims to the front of the tank at feeding time has watched the memory working.
 
-Piranhas are famous as killers. In fact they eat many things, plants as well as meat. They swim in schools mainly to protect themselves from predators and not to attack. Attacks on humans are very rare, and happen when they are under stress and feel threatened, and then the bites are usually on hands and feet.
+The red-bellied piranha of the Amazon basin has razor-edged, interlocking triangular teeth, and its fame as a swarm that strips a cow in minutes is mostly legend. In the wild it eats fish, insects, seeds, fruit and carrion. A 2005 study of wild red-bellied piranhas by Helder Queiroz and Anne Magurran concluded that their schools are mainly for safety in numbers, and not for hunting in packs. Bites on people do happen, nearly always small ones on hands and feet, and most often in low, crowded water. In late 2013 dozens of bathers at a river beach in Rosario, Argentina, were bitten, almost all of them lightly.
 
-A relative, the pacu, was falsely said to bite off men's testicles. The story began in 2013, when a report about a pacu found in the strait between Sweden and Denmark was changed by a joke into a claim that it ate nuts. The candiru, a parasitic catfish of the Amazon, is said to swim up a person's urethra. The only documented case, written up in 1997, was heavily criticized by other scientists, and the story is now largely regarded as a myth.
+The pacu is a close relative of the piranha, but its teeth are flat crushers and not blades, suited to the fruit and nuts that fall into flooded forest. Aquarium owners have dumped pacu into lakes and rivers around the world, and each time one turns up, news stories repeat the claim that it bites off men's testicles. That claim comes from rumor and news reports, and the fish's diet and teeth point to crushing seeds, not to attacking swimmers.
+
+The candiru is a thin, small catfish of the Amazon basin, and it really is a parasite. It slips into the gill chamber of a larger fish, anchors itself with small spines, and feeds on blood. The tale that it swims up a man's urethra goes back to travelers' accounts in the 1800s. The one case taken seriously by medical writers was reported in 1997 by a Brazilian urologist, Anoar Samad, in Manaus, and it has been disputed ever since. In 2002 the biologist Stephen Spotte reviewed the evidence in a book on candiru and found it unconvincing. Each of the four reputations is a vivid story that was easier to repeat than to check.
 
 # The pink sweat of the hippopotamus
-@series sci
-@src Hippopotamus skin secretions; hipposudoric acid
+@src Saikawa and colleagues, Nature, 2004; hippopotamus biology
+@conf solid
 
-Hippos are said to sweat blood and to give pink milk. They do neither. The skin of a hippo gives off a reddish fluid, and it can look alarming. It is not sweat and it is not blood. The color comes from a red pigment called hipposudoric acid.
+A hippopotamus spends its days in rivers and wallows, and its skin gives off a thick fluid that looks red or orange. People once took it for blood, and later for sweat, and the animal picked up the nickname blood sweat. Neither is right. The fluid comes from glands under the skin. It is colorless when first released, turns red-orange within minutes of meeting the air, and darkens to brown after some hours. The animal does not cool itself with it, since staying in water does that.
 
-The pigment seems to act as a natural sunscreen, protecting the hippo's skin in the strong sun. Hippos spend much of the day in water, but their skin is thin and can crack and burn when it dries. The secretion forms a film over the skin, which helps to protect it.
+The chemistry was worked out in 2004 by Saikawa and colleagues in Japan, who published their results in Nature. They found two pigments in the secretion, a red one that they named hipposudoric acid and an orange one, norhipposudoric acid. The first part of those names is the animal, and the second part comes from the Latin word sudor, which means sweat, so the names carry the old mistake inside them. Both pigments are acids, and they are unlike the pigments known from other animals.
 
-The milk is not pink, either. It is white or a pale beige. The idea that a hippo's milk could be pink seems to come from the mistaken view of the red secretion as blood. The animal is a good example of the kind of misunderstanding that takes hold, when a very odd-looking natural thing is given a dramatic explanation.
+What the secretion does is still inferred from laboratory tests. In the tests the pigments absorbed ultraviolet light, which fits the idea of a built-in sunscreen, and the fluid slowed the growth of some disease-causing bacteria. That second finding would suit an animal that fights with its huge teeth and then lies in dirty water with open wounds. A hippo has little hair and a thin outer skin that loses water fast in dry air, so it stays in water or mud by day and walks out to graze at night.
+
+The pink milk is a different matter, and it is an internet legend. Hippo milk is whitish, and no researcher has reported a pink one. A hippo calf can nurse underwater while holding its breath. As a final point of context, the closest living relatives of the hippopotamus are not pigs, which it resembles, but whales and dolphins, and the two lines separated more than 50 million years ago. A red fluid that looks like a clue to something dramatic turned out to be an unusual and specific piece of skin chemistry.
 
 # Porcupines and skunks do not do what the stories say
-@series sci
-@src Porcupine anatomy; skunk odor treatments
+@src Cho, Karp and Langer, PNAS, 2012; skunk spray chemistry; hydrogen peroxide remedy
+@conf solid
 
-A porcupine cannot shoot its quills. The quills are loose, and they come out easily when they touch an attacker. A porcupine defends itself by turning its back and reversing into the enemy, so that the quills stick in. They do not fly through the air, though the stories say so.
+A North American porcupine carries about 30,000 quills. A quill is a stiff, sharp hair thickened with keratin, the protein in fingernails, and it lies flat while the animal is calm and rises when it is alarmed. Quills do not fly. They sit loosely in the skin, so a touch from an attacker pulls them free, and a porcupine defends itself by turning its back and lashing its tail, or in several Old World species by running backward into the threat. The story of a porcupine shooting quills across a clearing is a story and nothing more.
 
-Another idea concerns skunks. Many people think that a bath in tomato juice cures a dog that has been sprayed. It does not. After a time, a person who has been sprayed stops noticing the smell, because of olfactory fatigue, the nose's tendency to tune out a smell that continues. Tomato juice seems to work because the smell has faded, and not because the juice has changed it.
+Quills stay in because each tip is covered with microscopic backward-pointing barbs. A 2012 study in the journal PNAS, by a team that included Jeffrey Karp and Robert Langer, found that a barbed tip pushes into tissue with roughly half the force that a smooth quill needs, and that it is much harder to pull out because the barbs hook the tissue. A dog with a face full of quills needs a veterinarian, and the quills should not be cut or pulled at home.
 
-Treatments that really work are chemical, and break down the compounds in the spray. People should not rely on a household remedy because it seems to work. Both myths are about the same mistake, which is believing that an animal weapon does something more dramatic than it does, or that a remedy works because its use was followed by relief.
+A skunk throws its spray from two glands near the base of the tail, and it can aim it accurately for roughly ten feet. The smell comes mainly from thiols, sulfur compounds that the human nose detects in extremely small amounts. The animal warns first, by stamping, hissing and raising its tail, and it sprays as a last step. Spray in the eyes stings badly.
+
+Tomato juice does not remove the smell. A thiol stays a thiol, and the juice changes nothing in it. What happens is that the nose adapts to a steady smell and stops reporting it, which is called olfactory fatigue, and the juice gets the credit. The spray also holds compounds called thioacetates that slowly turn into thiols when wet, so the smell can return when a dog gets damp. What works is chemistry that changes the thiols. A well-known recipe from a chemist is a quart of 3 percent hydrogen peroxide, a quarter cup of baking soda and a teaspoon or two of liquid dish soap, mixed fresh. The peroxide oxidizes thiols into compounds with little or no smell. It should never be kept in a sealed bottle, since it releases oxygen gas, and it can bleach fur. A vet is the right person when the animal was sprayed in the face.
 
 # Three more animal tales that are not true
-@series sci
-@src Rabbit diet; catnip response; elephant behavior
+@src Bugs Bunny, 1940; Todd, 1962; McComb, Baker and Moss, Biology Letters, 2006; Uenoyama and colleagues, 2021
+@conf solid
 
-Rabbits do not live on carrots. In the wild they eat grasses, clovers and dark green plants. Carrots are rich in sugar, and a rabbit that eats a great many of them is likely to be unhealthy. They are a treat, and not a main meal.
+Rabbits do not live on carrots. Cartoon rabbits do, and the habit goes back to Bugs Bunny, who appeared with a carrot in A Wild Hare in 1940, and whose chewing is usually traced to Clark Gable's carrot scene in the 1934 film It Happened One Night. Wild rabbits eat grass, clover, leaves and bark. A pet rabbit's diet should be mostly hay, because its teeth grow all its life and need coarse fiber to wear down, and its gut needs fiber to keep moving. Rabbits also re-eat soft droppings called cecotropes, made in a fermentation chamber called the cecum, to take in nutrients and bacteria. Carrots are fairly sugary, so they are a treat.
 
-Catnip does not affect every cat. Only about two thirds of cats respond to it. Whether a cat does so is inherited. Other plants, such as valerian root, can have a similar effect on cats that are not interested in catnip.
+Catnip does not work on every cat. The plant is Nepeta cataria, and the active chemical is nepetalactone, which the plant seems to make as a defense against insects. Estimates of the share of cats that respond run from about half to three quarters. A 1962 genetics paper by Neil Todd concluded that the response is inherited through a single dominant gene. Kittens under about three months show nothing, and in a responsive adult the rolling, rubbing and drooling fades in around ten minutes. A 2017 study of 100 domestic cats found that most reacted to silver vine, including many that ignored catnip. A 2021 study from Iwate University in Japan reported that cats rubbing against these plants spread compounds on their fur that repel mosquitoes.
 
-Old elephants do not leave the herd and go to a special graveyard to die. The tale has been told for a long time, and has appeared in adventure stories, but there is no evidence for it. What is true is that elephants show strong interest in the bones of dead elephants, touching and turning them, and this behavior may have helped to feed the legend. They are social animals, and they mourn in their own way.
+Old elephants do not walk to a secret graveyard to die. Ivory hunters and adventure stories spread the idea, but no such place exists. An elephant has six sets of molars in a lifetime, each set pushing forward to replace the last, and when the final set wears down, often around the age of sixty, the animal cannot chew coarse food. It drifts toward soft vegetation near rivers and swamps, where it eventually starves. Many old elephants die in the same wet places, and bones collect there and wash together.
+
+What is true is that elephants take a strong interest in the dead. In 2006, Karen McComb, Lucy Baker and Cynthia Moss reported in Biology Letters that wild elephants in Amboseli, Kenya, spent more time investigating elephant skulls and ivory than other objects such as a buffalo skull or a piece of wood, touching them with trunks and feet. Each of the three tales begins with something real, such as a carrot nibbled, a plant that does work on many cats, or a herd lingering over bones, and then inflates it.
 
 # The eagle that sounds like a hawk
-@series sci
-@src Bald eagle vocalizations; red-tailed hawk
+@src Cornell Lab of Ornithology bird guides; red-tailed hawk and bald eagle vocalizations
+@conf solid
 
-When a bald eagle appears in a film or a television advertisement, it is often accompanied by a loud and fierce scream. The sound is real, but it does not belong to the eagle. It is the cry of a red-tailed hawk, which is used in the sound track because it fits our idea of what an eagle should sound like.
+When a bald eagle fills the screen in a film, a documentary or a television advertisement, the sound that goes with it is usually a loud, fierce scream. The sound is real, but it belongs to a red-tailed hawk. The red-tail is the most widespread hawk in North America, and its call is a hoarse scream that falls in pitch and lasts two or three seconds, often written as kee-eeeee-arr. It has been dubbed over eagles so often that many people think it is the eagle's voice.
 
-The real call of the bald eagle is much softer and higher. It is a series of weak, chirping notes, and it resembles the calls of gulls more than anything else. To many people it is a surprise, and even a disappointment, for a bird that is the national symbol of the United States.
+The bald eagle's own call is nothing like that. It is a thin, high-pitched run of chirps and whistles, often written as kleek-kik-ik-ik-ik, and to many ears it sounds weak for a bird that can have a wingspan of six to seven feet. The call is heard mostly near the nest and between mates, which suggests a signal for short distances, and not a war cry. Golden eagles are usually quiet birds. A big bird of prey does not have to have a big voice.
 
-The mix-up shows how much of what we think we know about animals comes from how they are shown in the media, and how little from the animals. A sound that is used often enough becomes the right one in people's minds. Even those who have seen real eagles are often startled by the sound that they make.
+Sound editors choose a hawk because audiences expect an eagle to sound powerful, and a thin chirping sound spoils the picture. The choice is old enough that it has taught generations of viewers the wrong sound. The bald eagle was placed on the Great Seal of the United States in 1782, and it later nearly vanished from the lower 48 states, with fewer than 500 nesting pairs around 1963, before recovering after the pesticide DDT was banned in 1972. A bird that has been through all that is not improved by a borrowed scream.
+
+The practical use is for anyone outdoors in North America. A screaming raptor overhead on a hike is probably a red-tailed hawk, circling or perched. An eagle, close by, is more likely to be heard twittering. The Merlin Bird ID app from the Cornell Lab of Ornithology can identify many birds from a recording of their call, and it is a quick way to check what a sound belongs to.
 
 # The sixty starlings and the Shakespeare myth
 @series history

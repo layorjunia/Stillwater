@@ -222,7 +222,7 @@ def parse_lessons(path, problems):
         bad, W_ = [], sum(len(x.split()) for x in c.get('p', []))
         if not c['t']: bad.append('no @series')
         if not 2 <= len(c['h']) <= 56: bad.append('title %d chars' % len(c['h']))
-        if not 2 <= len(c['p']) <= 7: bad.append('%d paragraphs' % len(c['p']))
+        if not 2 <= len(c['p']) <= 5: bad.append('%d paragraphs' % len(c['p']))
         if not 105 <= W_ <= 640: bad.append('%d words' % W_)
         if any(len(x.split()) < 18 for x in c['p']): bad.append('a paragraph under 18 words')
         if any(not re.search(r'[.?!"]$', x) for x in c['p']): bad.append('a paragraph that ends without a full stop')
