@@ -35,7 +35,7 @@ The students who expected to pay by card bid far more. The size of the gap depen
 
 The brain gives some support to this account. In 2007 Brian Knutson and colleagues reported that when shoppers in a scanner saw a price that they thought too high, activity rose in a region called the insula, and that this activity predicted a decision not to buy. If a card lowers the sting at the moment of payment, fewer of those refusals will happen. Later work has generally linked card use with higher spending than cash, though the size of the effect varies with the people, the goods and the way the payment is made.
 
-The limits are worth stating. The study was a single auction with a particular group of students bidding for a particular item, and one experiment cannot show how large the effect is across ordinary shopping. A card also has real uses, from safety to record keeping, and nothing here says that paying in cash makes people wiser. What it shows is that willingness to pay is not a fixed property of the buyer, and that the way a payment feels is part of the price. A cheap test follows. Before a larger purchase, picture counting out the amount in cash, and notice whether you still want the thing at that price.
+What it shows is that willingness to pay is not a fixed property of the buyer, and that the way a payment feels is part of the price. A cheap test follows. Before a larger purchase, picture counting out the amount in cash, and notice whether you still want the thing at that price.
 
 # Losses disguised as wins
 @src Dixon, Harrigan, Sandhu, Collins and Fugelsang, Addiction, 2010; Schull, Addiction by Design, 2012

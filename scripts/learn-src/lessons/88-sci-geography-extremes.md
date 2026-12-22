@@ -59,11 +59,11 @@ UNESCO declared Baikal a World Heritage Site in 1996. The numbers show why it ma
 @src British Antarctic Survey; National Snow and Ice Data Center
 @conf solid
 
-A desert is defined by dryness, not by heat. By the usual measure, a region that receives less than about 250 millimeters of precipitation a year, counted as water, is a desert, whatever its temperature. By that measure the largest desert in the world is Antarctica, at about 14.2 million square kilometers, ahead of the Sahara at about 9.2 million. Antarctica averages roughly 150 millimeters of water a year, falling as snow, and the interior gets less than 50. A station at Dome Argus, high on the plateau, has been reported to get only 10 to 30 millimeters.
+A desert is defined by dryness, not by heat. By the usual measure, a region that receives less than about 250 millimeters of precipitation a year, counted as water, is a desert, whatever its temperature. By that measure the largest desert in the world is Antarctica, at about 14.2 million square kilometers, ahead of the Sahara at about 9.2 million. Antarctica averages roughly 150 millimeters of water a year, falling as snow, and the interior gets less than 50. The high plateau at Dome Argus is reported to get only 1 to 3 centimeters of snow a year.
 
 That little snow adds up because almost nothing melts. Over a very long time it has built an ice sheet that averages about 1.9 kilometers thick and approaches five kilometers in places. The ice holds most of the world's fresh water, and if all of it melted, global sea level would rise by nearly 60 meters. The cold is extreme. The lowest air temperature ever measured at the surface, 89.2 degrees below zero Celsius, was recorded at Vostok Station in July 1983.
 
-On the coast, in the McMurdo Dry Valleys, much of the ground is bare of ice and snow. Strong winds that blow down from the plateau, and sublimation, which turns ice straight into vapor without melting it, leave a barren, scoured landscape. Some spots there are reported to be drier than anywhere in the Atacama.
+On the coast, in the McMurdo Dry Valleys, much of the ground is bare of ice and snow. Strong winds that blow down from the plateau, and sublimation, which turns ice straight into vapor without melting it, leave a barren, scoured landscape. Parts of the valleys are counted among the driest places on Earth.
 
 No one is native to Antarctica. Roughly 1,000 people stay at research stations through the winter and about 5,000 in summer, most of them scientists and support staff, under the Antarctic Treaty, which came into force in 1961 and sets the continent aside for peaceful and scientific use.
 

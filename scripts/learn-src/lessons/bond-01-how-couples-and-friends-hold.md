@@ -109,7 +109,7 @@ The effect was small. Critics pointed out that a person would have to read or wr
 
 It fits with older work on emotional contagion. In the 1990s Elaine Hatfield, John Cacioppo and Richard Rapson described how people tend to mimic the expressions and postures of those around them and come to feel some of what they feel. What the Facebook study suggests is that written words can do part of that work.
 
-The practical thing is to treat your feed as something that affects your mood, in a small way that adds up. If an hour of scrolling leaves you in a worse state, the research makes that an unsurprising result of what you were fed, and not a personal failing.
+The practical thing is to treat your feed as something that affects your mood, in a small way that adds up. If an hour of scrolling leaves you in a worse state, that may partly reflect what you were fed, and it is not a personal failing.
 
 # What the longest study found
 @src Harvard Study of Adult Development; Waldinger & Schulz, The Good Life, 2023

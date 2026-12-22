@@ -365,7 +365,7 @@ But the numbers show how little this has to do with real monkeys. Take a short l
 
 In 2003 researchers at Plymouth University left a computer keyboard in the enclosure of six crested macaques in the Paignton Zoo in England for a month. The monkeys typed about five pages, mostly the letter S, and then began to hit the keyboard with a stone and use it as a toilet.
 
-The theorem is really about how chance behaves over infinite time. It is a reminder that an event may be possible and still be so improbable that it will never happen in the lifetime of the universe. Possible and likely can be very far apart, while a rare event is also different from an impossible one.
+The theorem is really about how chance behaves over infinite time. It is a reminder that an event may be possible and still be so improbable that it will never happen in the lifetime of the universe.
 
 # Logarithms and the slide rule
 @src Napier, 1614; Briggs, 1617; Oughtred, c. 1622; Hewlett-Packard HP-35, 1972
@@ -539,7 +539,7 @@ Pi Day falls on March 14, written 3/14 in the American style, since the first th
 
 The date has picked up other meanings. March 14 is the birthday of Albert Einstein, born in 1879. In 2009 the United States House of Representatives passed a non-binding resolution recognizing it as Pi Day. In November 2019 UNESCO proclaimed March 14 the International Day of Mathematics, first marked in 2020, to point out how mathematics supports science, technology and everyday decisions.
 
-You do not need many digits of pi for practical work. NASA's Jet Propulsion Laboratory says that about fifteen digits are enough for its interplanetary navigation. About 40 digits would give the circumference of a circle as wide as the observable universe to the accuracy of the width of a hydrogen atom. Computers have nonetheless calculated pi to more than 100 trillion digits, mainly as a way of testing hardware and software, since a single error ruins the results.
+You do not need many digits of pi for practical work. NASA's Jet Propulsion Laboratory says that about fifteen digits are enough for its interplanetary navigation. About 38 digits would give the circumference of a circle as wide as the observable universe to the accuracy of the width of a hydrogen atom. Computers have nonetheless calculated pi to more than 100 trillion digits, mainly as a way of testing hardware and software, since a single error ruins the results.
 
-Many schools and museums run events, from contests of reciting digits to measuring round objects. A simple activity is to take any circle, such as a can or a plate, measure around the edge with a string, measure across the middle and divide. The answer will be a little over three, just as it has been for every circle in history.
+A simple activity is to take any circle, such as a can or a plate, measure around the edge with a string, measure across the middle and divide. The answer will be a little over three, just as it has been for every circle in history.
 

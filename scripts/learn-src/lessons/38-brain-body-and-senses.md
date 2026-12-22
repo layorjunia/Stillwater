@@ -195,7 +195,7 @@ Contagious itch turned out to be a normal response, one experienced by most peop
 
 Two findings concern who is more susceptible. The degree of contagion was related to neuroticism, a trait tied to negative emotion and anxiety, and the response of the left BA44 differed with a person's neuroticism score. It was not related to empathy, which many people would expect, since catching a feeling from someone else sounds like an empathic act. The authors suggested that habitual activation of this network of itch-related regions might contribute to psychogenic itch disorders, in which itching has no skin cause.
 
-Contagious yawning is the better-known case of one person's bodily state turning up in another, and the two are often mentioned together. The study does not show that they share a mechanism. It is a laboratory experiment with volunteers, and it shows that the effect is common and tied to a particular brain network, not how long it lasts or how much it matters outside the lab.
+Some people are more susceptible than others. In a 2011 study by Papoiu and colleagues, patients with atopic dermatitis, a form of eczema, reported more itch and scratched more often than healthy volunteers while watching videos of other people scratching.
 
 A useful way to see it is that a sensation in the skin can be produced entirely by the brain, from a picture or a sentence. That fits the ordinary experience that paying close attention to a small itch makes it louder, and that turning attention to something else often quiets it.
 

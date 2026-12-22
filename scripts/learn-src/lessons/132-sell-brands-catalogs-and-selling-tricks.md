@@ -136,9 +136,9 @@ The usable lesson is narrow. Telling people what others like them do can raise c
 @src Kraut, Journal of Experimental Social Psychology, 1973; Miller, Brickman and Bolen, 1975
 @conf mixed
 
-Telling people what kind of person they are may change what they do. In 1973 the psychologist Robert Kraut tested the idea in a field experiment on giving to charity, published in the Journal of Experimental Social Psychology. His subjects were 153 working-class and middle-class people who were approached at home. Some gave to a first charity, and some refused. Some of those who gave were then labeled charitable people, some of those who refused were labeled uncharitable, and control groups were given no label.
+Telling people what kind of person they are may change what they do. In 1973 the psychologist Robert Kraut tested the idea in a field experiment on giving to charity, published in the Journal of Experimental Social Psychology. His subjects were residents who were approached at home. Some gave to a first charity, and some refused. Some of those who gave were then labeled charitable people, some of those who refused were labeled uncharitable, and control groups were given no label.
 
-Later, a canvasser came to each home asking for a different charity. People who had been labeled charitable gave more than the unlabeled people who had also given, and people who had been labeled uncharitable gave less than the unlabeled refusers. The differences were statistically reliable, at the usual cutoff of p below .05. The label seems to have joined the person's picture of himself, and his later behavior followed it.
+Later, a canvasser came to each home asking for a different charity. People who had been labeled charitable gave more than the unlabeled people who had also given, and people who had been labeled uncharitable gave less than the unlabeled refusers. The label seems to have joined the person's picture of himself, and his later behavior followed it.
 
 Kraut also tested a second idea, that labeled people would be more sensitive to who was asking. The canvasser was either deeply involved in the cause or uninvolved. Everyone gave more to the involved canvasser, but the labeled people did not distinguish between the two any more than the others did.
 

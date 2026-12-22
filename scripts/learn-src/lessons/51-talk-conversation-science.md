@@ -77,7 +77,7 @@ He wrote down what he heard and walked away. The pattern was clear. In the most 
 
 The background was a change in New York speech. Before the Second World War, dropping the r in words like "floor" was normal and respectable, and pronouncing it was typical of speakers from elsewhere. After the war the r became the prestige form, and younger speakers used it more. The shops caught the change as it spread from top to bottom of the social scale. Labov also found, in the interviews that made up the rest of his project, that speakers in the lower middle class overshot, using the prestige form even more than the highest class did when they were reading aloud, a pattern called hypercorrection.
 
-The study is remembered for its method. It was fast, anonymous and based on speech in an ordinary setting, and a few seconds of recorded speech from hundreds of people gave a social map. It also shows that speakers have a feel for prestige without knowing it. Nobody in the stores was thinking about the letter r, yet they all changed it when they were asked to say it with care.
+The study is remembered for its method. It was fast, anonymous and based on speech in an ordinary setting, and a few seconds of speech from hundreds of people, written down on the spot, gave a social map. It also shows that speakers have a feel for prestige without knowing it. Nobody in the stores was thinking about the letter r, yet they all changed it when they were asked to say it with care.
 
 # Speaking like an islander
 @src Labov, Word, 1963
@@ -187,7 +187,7 @@ For anyone who interviews or evaluates others, the useful question is a plain on
 @src Emberson, Lupyan, Goldstein and Spivey, Psychological Science, 2010
 @conf solid
 
-Overhearing someone else's phone call is more irritating than overhearing two people talking face to face, and it is natural to blame volume or rudeness. In 2010 Lauren Emberson, Gary Lupyan, Michael Goldstein and Michael Spivey tested another one in Psychological Science. When you overhear a phone call, you hear only one side, which they called a halfalogue. Their idea was that half of a conversation is hard to ignore because it cannot be predicted.
+Overhearing someone else's phone call is more irritating than overhearing two people talking face to face, and it is natural to blame volume or rudeness. In 2010 Lauren Emberson, Gary Lupyan, Michael Goldstein and Michael Spivey tested another explanation in Psychological Science. When you overhear a phone call, you hear only one side, which they called a halfalogue. Their idea was that half of a conversation is hard to ignore because it cannot be predicted.
 
 In the first experiment, people worked on tasks that needed attention while they overheard a halfalogue, both sides of a conversation, or a monologue. Only the halfalogue lowered their performance. The two-sided conversation and the monologue did not. The authors proposed that the content of a halfalogue is less predictable than that of a full conversation. When both people talk, each reply narrows what comes next. When you hear one side, the missing replies leave gaps, and your mind tries to fill them in, which takes attention.
 

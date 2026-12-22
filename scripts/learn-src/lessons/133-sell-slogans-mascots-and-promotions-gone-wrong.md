@@ -127,7 +127,7 @@ In 1892 he renamed it the California Perfume Company. A business partner who liv
 
 The company took the name Avon Products, Inc. in 1939. By tradition the name came from the river Avon at Stratford, the town of Shakespeare, which McConnell is said to have admired. The Avon lady, who called on customers with a sample case, became one of the best-known figures in American selling, and the company spread to other countries. By 2014 the United States government estimated that Avon had five to six million sales representatives in more than a hundred countries.
 
-Its business model is direct selling. Representatives are not employees, and their income depends on what they sell and, in some cases, on recruiting other sellers. The model is legal, but it carries risks for the people in it, since income depends on sales that may not come. The company itself has also had setbacks. In January 2020 the Brazilian firm Natura bought Avon, and in August 2024 Avon Products filed for Chapter 11 bankruptcy protection to deal with lawsuits over talc-based products.
+Its business model is direct selling. Representatives are not employees, and their income depends on what they sell and, in some cases, on recruiting other sellers. In recent years the company has had setbacks. In January 2020 the Brazilian firm Natura bought Avon, and in August 2024 Avon Products filed for Chapter 11 bankruptcy protection to deal with lawsuits over talc-based products.
 
 The practical idea that began it all was simple. A small free sample opened doors that a sales pitch did not, and a seller from the neighborhood was trusted more readily than a stranger.
 

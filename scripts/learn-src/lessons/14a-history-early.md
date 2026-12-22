@@ -138,7 +138,7 @@ The Roman Peace was a period of about 200 years, from Augustus in 27 BC to the d
 
 The peace was kept by large armies on the borders, and the people conquered by Rome did not always feel peaceful. The Roman historian Tacitus wrote a speech for a British chief, who says that the Romans make a desert and call it peace. There were wars throughout, including the conquest of Britain from AD 43, the great Jewish revolts of AD 66 to 73 and 132 to 135, and wars on the Danube.
 
-But it was a time of prosperity, in which a traveler could go from Britain to Syria under the same laws and the same coins, on a system of paved roads that was about 80,000 kilometers long. Cities grew, aqueducts and baths were built, and Latin and Greek spread. The peace did not mean that there were no wars. It means that, for most people inside the empire, war was far away. It ended in the 160s, when a plague that probably was smallpox swept through the army and the cities, and war returned to the Danube.
+But it was a time of prosperity, in which a traveler could go from Britain to Syria under the same laws and the same coins, on a system of paved roads that was about 80,000 kilometers long. Cities grew, aqueducts and baths were built, and Latin and Greek spread. The peace did not mean that there were no wars. It means that, for most people inside the empire, war was far away. It began to fray in the 160s, when a plague that probably was smallpox swept through the army and the cities, and war returned to the Danube.
 
 # The Silk Road
 @src Sima Qian; Richthofen, 1877; Hansen, The Silk Road: A New History, 2012
@@ -294,7 +294,7 @@ Mali was one of the main sources of gold for the Mediterranean world, and the jo
 @src Benedictow, The Black Death, 1346 to 1353, 2004; Bos et al., Nature, 2011; Spyrou et al., Nature, 2022
 @conf mixed
 
-The plague that swept through Europe between 1347 and 1351 killed perhaps a third or more of the population, and more than that in some places. It was caused by the bacterium Yersinia pestis, and it came along trade routes from Asia, spread by fleas on rats, and by people. DNA studies have confirmed the bacterium in plague graves in London, and a study in 2022 found the earliest strain in the graves of a lake in what is now Kyrgyzstan, in 1338 and 1339. Whole villages were emptied. It reached Sicily in October 1347 on ships from the Black Sea.
+The plague that swept through Europe between 1347 and 1351 killed perhaps a third or more of the population. Estimates run from about 30 to 60 percent of Europe's people, and the historian Ole Benedictow argues for about 60 percent. It was caused by the bacterium Yersinia pestis, and it came along trade routes from Asia, spread by fleas on rats, and by people. DNA studies have confirmed the bacterium in plague graves in London, and a study in 2022 traced the earliest strain to graves near Lake Issyk-Kul in what is now Kyrgyzstan, dated 1338 and 1339. Whole villages were emptied. It reached Sicily in October 1347 on ships from the Black Sea.
 
 With so many dead, workers were scarce, wages rose and the old feudal order, in which peasants were tied to the land, weakened. In England, a law of 1351 tried to freeze wages, and resentment of such rules was one cause of the Peasants' Revolt of 1381. It took Europe about two centuries to recover its population. The disease returned in waves for centuries, up to the Great Plague of London in 1665.
 

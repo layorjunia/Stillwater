@@ -298,13 +298,13 @@ He did much else. He is credited with a method for finding prime numbers, now ca
 @src Socrates Scholasticus, Ecclesiastical History, c. 440; Synesius of Cyrene, Letters; Watts, Hypatia, 2017
 @conf mixed
 
-Hypatia was a mathematician, astronomer and philosopher in Alexandria, Egypt, in the late 4th and early 5th centuries. She taught students from various religions, Christians among them, and she was widely respected for her learning and her character. She was the daughter of a mathematician, Theon, and she helped edit some of his works, including a version of Euclid's Elements that was used for centuries. She is reported to have written commentaries on the mathematics of Diophantus and Apollonius, though they have not survived.
+Hypatia was a mathematician, astronomer and philosopher in Alexandria, Egypt, in the late 4th and early 5th centuries. She taught students from various religions, Christians among them, and she was widely respected for her learning and her character. She was the daughter of a mathematician, Theon, and his commentary on Book III of Ptolemy's Almagest says that the edition was prepared by his daughter, the philosopher Hypatia. She is reported to have written commentaries on the mathematics of Diophantus and Apollonius, though no separate copy of them survives.
 
 Her students included Synesius of Cyrene, who later became a bishop, and he wrote letters to her that have survived. In one he asked for help in building a hydroscope, a tool for measuring the density of liquids, and an astrolabe, an instrument for finding the positions of the stars. They show that she was a teacher of practical science as well as of philosophy. She also advised Orestes, the Roman governor of Egypt.
 
 In March 415 she was killed by a mob of Christians during a period of political and religious conflict in the city, in a dispute between the governor and the bishop, Cyril. Her death has been remembered as a symbol of the loss of ancient learning, though historians note that the libraries of Alexandria had declined for a long time before it, and that she is better seen as a victim of political violence.
 
-Very little of her own writing survives, so most of what we know comes from letters by her students and from later accounts, some of which were written decades after her death by people with their own aims. Her story is a reminder of how fragile a tradition of learning can be.
+Very little of her own writing survives, so most of what we know comes from letters by her students and from later accounts, some of which were written decades after her death by people with their own aims. 
 
 # Ibn al-Haytham
 @src Ibn al-Haytham, Book of Optics, 1011 to 1021; Sabra, The Optics of Ibn al-Haytham, 1989

@@ -101,7 +101,7 @@ The everyday meaning is that you see more than you can report. A glance at a bus
 @src Peterson and Peterson, J. Experimental Psychology, 1959; Keppel and Underwood, 1962; Cowan, 2001
 @conf mixed
 
-In 1959 Lloyd Peterson and Margaret Peterson at Indiana University tested how long a small item stays in mind when nothing is done to keep it there. On each trial a person heard a three-letter nonsense syllable, such as CHJ, and then a number from which to count backward, in threes, which stopped them from repeating the letters to themselves. After a delay of between 3 and 18 seconds, a signal told them to recall the letters. A group of 24 students took part.
+In 1959 Lloyd Peterson and Margaret Peterson at Indiana University tested how long a small item stays in mind when nothing is done to keep it there. On each trial a person heard a three-letter nonsense syllable, such as CHJ, and then a number from which to count backward, in threes or fours, which stopped them from repeating the letters to themselves. After a delay of between 3 and 18 seconds, a signal told them to recall the letters. A group of 24 students took part.
 
 Memory dropped steeply. About 80 percent of the syllables were recalled after a delay of 3 seconds, and only about 10 percent after 18. The Petersons took this as evidence that an item in short-term memory fades in a matter of seconds unless it is rehearsed. The experiment became a standard demonstration, and the method is still called the Brown-Peterson task, after John Brown, who found something similar in England in 1958.
 

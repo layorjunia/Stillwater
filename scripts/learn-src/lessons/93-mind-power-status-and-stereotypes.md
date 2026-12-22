@@ -71,7 +71,7 @@ In 2003 Alan Sanfey, James Rilling and their colleagues scanned the brains of re
 
 Later work tested the link more directly. In 2006 Daria Knoch and colleagues used magnetic stimulation to disrupt the right dorsolateral prefrontal cortex, and people became more willing to accept unfair offers, although they still rated those offers as unfair. That suggested that this region helps to carry out the rejection, and not only to feel that the offer is wrong.
 
-The insula signal can be read in more than one way. It might mean general negative arousal, or it might mean the sense that a social rule has been broken, and the scans alone cannot decide between them. The number of people in each study was also small by present standards.
+The insula signal can be read in more than one way. It might mean general negative arousal, or it might mean the sense that a social rule has been broken, and the scans alone cannot decide between them. 
 
 For everyday use, the finding says that the pull to refuse an unfair deal is a bodily one, and that it can cost something real. When you feel that tug in a negotiation or a family argument, you can ask what accepting would cost, what refusing would cost, and which of the two you would choose if you were not angry.
 
@@ -102,7 +102,7 @@ A related idea was proposed in 2008 by Aaron Kay and colleagues, who called it c
 
 The everyday version is familiar. A person waiting for important news finds omens in small events, or suddenly sees a plan behind a run of bad luck. A pattern can be real. The point is that the urge to find one rises when we feel helpless, and the urge is not evidence that a pattern exists.
 
-The results come from brief recall tasks given to volunteers, so they show a tendency in the laboratory and not the cause of any particular conspiracy belief, which has many sources, and independent repetitions are what would show how large the effect is. A December 2026 erratum in Science adds that in one of the recall experiments the result on the main score for seeing images in the noise is no longer significant if one excluded participant is counted, though the conspiracy result holds and the authors say their main conclusion stands. A usable lesson is still there. When you feel powerless, treat a pattern that you have just noticed as a hypothesis to test and not as a discovery, and note that in the study a short reminder of what a person values weakened the pull.
+A December 2026 erratum in Science adds that in one of the recall experiments the result on the main score for seeing images in the noise is no longer significant if one excluded participant is counted, though the conspiracy result holds and the authors say their main conclusion stands. A usable lesson is still there. When you feel powerless, treat a pattern that you have just noticed as a hypothesis to test and not as a discovery, and note that in the study a short reminder of what a person values weakened the pull.
 
 # Thirty-six samples, thirteen effects
 @series think

@@ -20,7 +20,7 @@ Treat the numbers and the method with some care. The 69 percent figure comes fro
 @src Gottman, J. Consulting and Clinical Psychology, 1993; Gottman and Krokoff, 1989
 @conf mixed
 
-The old belief says that the calmest couples are the happiest. John Gottman tested it. In a 1993 paper he reported on married couples who had been filmed discussing a disagreement and were then followed over the following years. He sorted them into five types according to how they handled conflict. Three of the types stayed together, and two did not.
+The old belief says that the calmest couples are the happiest. John Gottman tested it. In a 1993 paper he reported on 73 married couples who had been filmed discussing a disagreement and were then followed for four years. He sorted them into five types according to how they handled conflict. Three of the types were stable, and two were unstable, with more serious thoughts of divorce and more divorces over the four years.
 
 The first stable type he called validating. These couples stay calm, show that they have heard each other, and state their own view with respect. The second he called volatile. These couples argue with energy, interrupt, raise their voices, and also laugh and show a lot of affection. The third he called conflict-avoiding. These couples let most differences lie, agree to disagree, and put their weight on what they share. The two unstable types, which he called hostile and hostile-detached, had much more negativity in their talk, and the second also showed emotional distance between the partners.
 
@@ -28,7 +28,7 @@ What the three stable types shared was a balance. In all of them, he reported, t
 
 An earlier study by Gottman and Lowell Krokoff, published in 1989, pointed the same way. They followed couples for a period of years and found that disagreement and the open expression of anger went along with unhappiness at the time of the first visit, but predicted improvement in satisfaction later. Defensiveness, stubbornness and withdrawal from the conversation predicted decline. One reading is that raising a problem, even with heat, gets it onto the table, while shutting down leaves it to grow.
 
-Treat this with some caution. The samples were small and mostly American, and the five types were identified after the outcomes were known, so a couple cannot pick a type and expect the result. Later studies have not always reproduced the delayed benefit of anger. The sturdier lesson is about what to watch for. A loud fight is not in itself a warning, and a quiet marriage is not proof of health. What marks trouble is contempt, defensiveness and shutting down, and too little warmth to balance them.
+Later studies have not always found the delayed benefit of anger, so the surer lesson is about what to watch for. A loud fight is not in itself a warning, and a quiet marriage is not proof of health. What marks trouble is contempt, defensiveness and shutting down, and too little warmth to balance them.
 
 # Exit, voice, loyalty and neglect
 @src Rusbult, Zembrodt and Gunn, 1982; Rusbult et al., 1986 and 1991
@@ -82,7 +82,7 @@ In the same year Niall Bolger and his colleagues published a diary study of marr
 
 A plausible reason is that a tired, pressured person has less patience, less attention and a shorter fuse, and that a partner who meets silence or irritability may read it as rejection and answer in kind. The stress then becomes a marital problem, even though the marriage did not cause it.
 
-Couples can also handle stress together. The Swiss psychologist Guy Bodenmann calls this dyadic coping. Supportive coping means one partner listens, comforts or helps with the problem. Common coping means the pair tackles it as a team. Delegated coping means asking the partner to take over a task. Negative coping is help that is hostile, half-hearted or mocking. A meta-analysis in 2015 by Francesca Falconier and her colleagues, which pooled many studies, found that more positive dyadic coping went along with higher relationship satisfaction.
+Couples can also handle stress together. The Swiss psychologist Guy Bodenmann calls this dyadic coping. Supportive coping means one partner listens, comforts or helps with the problem. Common coping means the pair tackles it as a team. Delegated coping means asking the partner to take over a task. Negative coping is help that is hostile, half-hearted or mocking. A meta-analysis in 2015 by Mariana Falconier and her colleagues, which pooled 72 samples with 17,856 participants, found that more positive dyadic coping went along with higher relationship satisfaction, with an overall correlation of .45.
 
 Most of this evidence is correlational, so it cannot show that coping together causes satisfaction. Couples who are happy may simply find support easier to give. The practical reading, which is an inference and not a finding, is that withdrawal after a hard day is easy for a partner to take personally. One plain sentence, such as saying that you had a bad day and need twenty minutes, tells the partner it is not about them, and it invites supportive coping instead of leaving the partner to guess.
 

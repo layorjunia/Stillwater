@@ -135,7 +135,7 @@ Goals are said to work in four ways. They direct attention toward what matters a
 
 The effect has conditions. People have to accept the goal and be committed to it. They need feedback on how they are doing, because without it a target cannot guide effort. They need the ability to do the work, and the benefit levels off when a goal goes beyond what a person can do. Task complexity matters as well. When the task is new and the skills are missing, a specific performance number can backfire, because attention goes to the score and not to learning, and in those cases "do your best" can do better. A specific learning goal, such as "find three different ways to solve this type of problem," restores the advantage.
 
-The theory has drawn serious objections. In 2009 Lisa Ordóñez, Maurice Schweitzer, Adam Galinsky and Max Bazerman argued in a paper titled "Goals Gone Wild" that goal setting is overprescribed and can produce narrow focus, risk taking, unethical behavior and loss of interest in the work itself. Locke and Latham replied sharply, questioning the paper's scholarship, and Ordóñez and her coauthors answered in turn.
+The theory has drawn serious objections. In 2009 Lisa Ordóñez, Maurice Schweitzer, Adam Galinsky and Max Bazerman argued in a paper titled "Goals Gone Wild" that goal setting is overprescribed and can produce narrow focus, risk taking, unethical behavior and loss of interest in the work itself.
 
 The practical summary is more careful than the slogan. Write a goal as something you could check, with a number and a date. Make it a stretch but not an impossibility. Arrange feedback so that you can see progress. And when the skill is new, set the goal on learning the method first and on the score second.
 
@@ -251,15 +251,15 @@ The practical point follows from the boundary. When you need many ideas, such as
 @src Sio and Ormerod, Psychological Bulletin, 2009; Wallas, The Art of Thought, 1926
 @conf solid
 
-When you are stuck, is it better to keep pushing or to stop? In 1926 the English social psychologist Graham Wallas described creative problem solving in four stages: preparation, incubation, illumination and verification. Incubation was the quiet middle stage, when the problem is set aside and the mind seems to work without help. The idea has been tested in laboratories ever since, with mixed results. Some experiments found that a break helped, and others found nothing.
+When you are stuck, is it better to keep pushing or to stop? In 1926 the English social psychologist Graham Wallas described creative problem solving in four stages: preparation, incubation, illumination and verification. Incubation was the quiet middle stage, when the problem is set aside and the mind seems to work without help. The idea has been tested in laboratories ever since, with mixed results.
 
 In 2009 Ut Na Sio and Thomas Ormerod combined the evidence from more than a hundred experiments into a meta-analysis. Overall, setting a problem aside did improve the chance of solving it later, so the effect is real, and what varied was how big it was. It was larger for divergent problems, where many answers are possible and the task is to generate ideas, than for insight problems with a single hidden solution, whether in words or in pictures. It was larger when people had worked on the problem for longer before the break. And it depended on what they did during the break. A mentally demanding activity gave a smaller benefit than an easy one, and for word-based insight problems an undemanding task did better than doing nothing at all.
 
 Two explanations compete. One is Wallas's: the mind keeps working on the problem below awareness. The other is that a break lets a mistaken approach fade, so that when you return you are not stuck on the same wrong idea. Psychologists such as Steven Smith have argued for this second view, which fits the finding that long preparation helps, since it takes time to get fixed on a mistaken path. Sio and Ormerod concluded that different kinds of problems seem to draw on different kinds of process, so no single explanation covers every case.
 
-The limits are important. A break does not rescue a problem you never worked on, because the benefit grew with prior effort. The tasks in these experiments were laboratory puzzles, and laboratory breaks are usually short, so we know less about overnight rests. And a break is not a guarantee: it improved the odds on average.
+A break does not rescue a problem you never worked on, because the benefit grew with the length of the earlier effort.
 
-The usable version is specific. Work on the problem until you are really stuck, then switch to something that does not demand much thought, such as a walk, dishes, or a simple chore, and return later. It is better to spend the break on something easy than on a new difficult task.
+The usable version is specific. Work on the problem until you are really stuck, then switch to something that does not demand much thought, such as a walk, dishes, or a simple chore, and return later.
 
 # Bored into creativity
 @src Mann and Cadman, Creativity Research Journal, 2014; Gasper and Middlewood, 2014

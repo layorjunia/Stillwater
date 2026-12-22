@@ -231,7 +231,7 @@ In 2017 Can Kabadayi and Mathias Osvath, at Lund University in Sweden, tested ra
 
 Their results matched those reported for apes, which the authors read as evidence that planning evolved independently in birds and primates, whose last common ancestors lived more than 300 million years ago. If so, a large complex of behavior that looked like a special human gift can arise in a very different brain.
 
-It is a laboratory study of captive birds, and the question is not closed. The work drew published comments, and some researchers argue that careful training can produce choices that look like planning without any picture of the future in the bird's mind. The safest reading is that ravens can flexibly choose a useful object for a later need, in a setting that is new to them, and that this ability is not limited to food storing. What counts as a true plan, and whether it needs mental time travel, are separate questions that the experiment does not settle.
+The practical reading is that ravens can flexibly choose a useful object for a later need, in a setting that is new to them, and that this ability is not limited to food storing.
 
 # Betty the crow
 @src Weir, Chappell and Kacelnik, Science, 2002; Hunt and Gray, 2004

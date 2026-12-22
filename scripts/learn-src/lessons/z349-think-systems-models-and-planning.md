@@ -26,7 +26,7 @@ A reinforcing loop does the opposite: the result feeds more of itself. Compound 
 
 Reinforcing loops do not run forever. A bacteria colony in a dish roughly doubles at regular intervals until food or space gives out, and then a balancing loop that was too weak to notice at small size takes over. The result is the S-shaped curve of growth that flattens at a limit. Reinforcing loops can also run downward. When shops leave a street, fewer shoppers come, which makes more shops leave. The loop is neutral about direction and amplifies whatever starts it.
 
-The founder of cybernetics, Norbert Wiener, named the field in 1948 from a Greek word for steersman, and Jay Forrester's group at MIT showed in the following decade that the behavior of a business or a city often comes from its loop structure more than from outside shocks. Most real systems contain both kinds of loop, and which one dominates can change over time.
+The founder of cybernetics, Norbert Wiener, named the field in 1948 from a Greek word for steersman, and Jay Forrester of MIT argued in Industrial Dynamics in 1961, and in Urban Dynamics in 1969, that the behavior of a business or a city often comes from its internal structure more than from outside shocks. Most real systems contain both kinds of loop, and which one dominates can change over time.
 
 The practical use is a pair of questions. When something persists, ask what target a balancing loop might be holding it near, because an effort that pushes against a balancing loop meets resistance in proportion to the push, and the better move is to change the target or the loop. When something keeps escalating, ask where the reinforcing loop is and what limit or break could interrupt it.
 

@@ -41,7 +41,7 @@ The claim did not hold up. When others tried to reproduce it, they failed, and V
 
 There is a real, smaller finding behind the myth. In laboratories, words shown too briefly to read can sometimes nudge a simple choice, but the effects are small, short-lived and depend on an existing need. Nothing shows that a hidden message can create a desire or make anyone do what they do not want to do.
 
-The case is worth remembering for its pattern. A claim that matched a widespread fear, delivered with a precise percentage and a scientific manner, spread faster than anyone checked it, and it took years for the correction to catch up. The percentages were exact, which made them sound solid. When a story about the mind is both frightening and neat, ask who ran the test and whether anyone else got the same result.
+The case is worth remembering for its pattern. A claim that matched a widespread fear, delivered with a precise percentage and a scientific manner, spread faster than anyone checked it, and it took years for the correction to catch up. When a story about the mind is both frightening and neat, ask who ran the test and whether anyone else got the same result.
 
 # A hidden brand, for the thirsty
 @src Karremans, Stroebe and Claus, 2006; Verwijmeren et al., 2011
@@ -109,9 +109,9 @@ The model sets this beside two other kinds of knowledge, knowledge of the topic 
 
 There is some evidence that this works. Margaret Campbell and Amna Kirmani found in 2000 that people are more likely to infer an ulterior motive when it has been made obvious to them and when they have attention to spare. Knowing is not the same as resisting, then, and a busy person who is not looking misses it. The knowledge also develops with age. Researchers who study children and advertising generally find that before about age 7 or 8 children do not grasp that an ad is trying to persuade, and they tend to take it as information or entertainment.
 
-This explains a large part of what marketers do. If seeing a pitch triggers resistance, then one strategy is to avoid being seen as a pitch. Sponsored articles, product placement and influencer posts are all built to look like something other than advertising. A 2018 study by Michelle Amazeen and Ashley Muddiman reported that only about 17 percent of participants could identify native advertising, a figure that rose to about 27 percent when readers were primed to look for it.
+This explains a large part of what marketers do. If seeing a pitch triggers resistance, then one strategy is to avoid being seen as a pitch. Sponsored articles, product placement and influencer posts are all built to look like something other than advertising. A 2018 study by Michelle Amazeen and Ashley Muddiman reported that only about 17 percent of participants correctly identified an article labeled sponsored content as advertising, against about 27 percent of those warned in advance, a difference too small to count as reliable.
 
-The usable part is two questions to ask of anything that is trying to move you: what does this source want from me, and what move is it making right now? Naming the move is often enough to take its force away, and the habit is the nearest thing to a defense that ordinary people have.
+The usable part is two questions to ask of anything that is trying to move you: what does this source want from me, and what move is it making right now? Naming the move helps most when you have attention to spare, so ask the two questions before a purchase or a click, not in the middle of one.
 
 # Banner blindness
 @src Benway and Lane, 1998; Hervet et al., 2011; Resnick and Albert, 2014

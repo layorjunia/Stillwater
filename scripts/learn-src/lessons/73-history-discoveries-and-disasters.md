@@ -69,7 +69,7 @@ On April 14, 1935, known as Black Sunday, a cold front from Canada pushed a wall
 
 The government responded. The Soil Erosion Service, created in 1933 under Hugh Hammond Bennett, became the Soil Conservation Service in 1935. Farmers were taught and encouraged to use contour plowing, strip farming, terracing and crop rotation, and the Civilian Conservation Corps planted the Great Plains Shelterbelt, more than 200 million trees in rows to break the wind. By 1938 the amount of blowing soil had fallen by about 65 percent. Regular rain returned in the fall of 1939.
 
-The Dust Bowl is a clear case of a disaster with two causes, a natural drought and a human way of farming that left the soil exposed to it. It also shows that damage of this kind can be reversed, but slowly, and only after it has done its worst.
+The Dust Bowl is a clear case of a disaster with two causes, a natural drought and a human way of farming that left the soil exposed to it. The remedies worked by keeping the ground covered and the wind broken, with shelterbelts, strip farming and contour plowing.
 
 # Cutting through continents
 @src McCullough, The Path Between the Seas, 1977
@@ -133,7 +133,7 @@ By the usual account, a young Bedouin shepherd named Muhammed edh-Dhib was looki
 
 The scale is large. Researchers have reconstructed about 981 different manuscripts from the eleven caves. Cave 4 alone gave roughly 15,000 fragments from about 500 texts, around 90 percent of the finds, while Cave 11 yielded 21 texts, including the Temple Scroll, at 8.15 meters the longest. Almost all are in Hebrew, with some in Aramaic and a few in Greek, and nearly all are on parchment. One, the Copper Scroll from Cave 3, is a list written on metal. The scrolls date from about the third century BC to the first century AD.
 
-About 22 percent are copies of books of the Hebrew Bible, and fragments of nearly every book survive. They are about a thousand years older than the oldest Hebrew Bible manuscripts known before, which are medieval. The comparison showed that the text had been copied with great care, since many passages match closely, and it also revealed that some books circulated in more than one version. The rest are other Jewish writings of the period and sectarian texts, such as rule books and commentaries, written by a particular community.
+About a quarter are copies of books of the Hebrew Bible, and fragments of nearly every book survive. They are about a thousand years older than the oldest Hebrew Bible manuscripts known before, which are medieval. The comparison showed that the text had been copied with great care, since many passages match closely, and it also revealed that some books circulated in more than one version. The rest are other Jewish writings of the period and sectarian texts, such as rule books and commentaries, written by a particular community.
 
 Who wrote them is still debated. Archaeologists long linked the scrolls to the Essenes, a Jewish group described by ancient writers, who may have lived at Qumran, which Roland de Vaux excavated from 1951. Some recent interpretations instead attribute the texts to Jerusalem priests or to other groups, and some suggest that the manuscripts were brought from elsewhere and hidden. Ownership is also disputed, since most pieces are held at the Shrine of the Book in Jerusalem, while Jordan and the Palestinian Authority also claim them.
 

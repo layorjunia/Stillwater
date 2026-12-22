@@ -50,7 +50,7 @@ The operating system is the program that runs the computer. It sits between the 
 
 Because of the operating system, a program does not need to know whether the disk is made by one company or another. The main ones today are Windows, macOS, Linux, Android and iOS. Most of them are related. Unix was written at Bell Labs starting in 1969 by Ken Thompson and Dennis Ritchie, and it is the ancestor of macOS and, in spirit, of Linux. In August 1991 a Finnish student, Linus Torvalds, posted a message that he was making a free operating system, just a hobby, that would not be big. Linux now runs most of the internet's servers, all of the world's top supercomputers, and, as the core of Android, most of the world's phones.
 
-A modern system is huge. The Linux core has over 30 million lines of code. Yet when everything works, you do not notice it, which is the point of a good operating system.
+A modern system is huge. The Linux core, called the kernel, has over 30 million lines of code. The kernel runs with full access to the hardware, while ordinary programs run with fewer rights, so a program that crashes usually cannot take the whole machine down with it.
 
 # The CPU, the GPU and memory
 @src Hennessy and Patterson, Computer Architecture; Hopper, Smithsonian lectures; NVIDIA, 1999
@@ -70,7 +70,7 @@ A transistor is a tiny electronic switch with no moving parts. John Bardeen and 
 
 In 1965 Gordon Moore, who later cofounded Intel, noticed that the number of components that could be put on a chip had been doubling every year, and predicted that it would continue for a decade. In 1975 he revised the pace to about every two years. It held for decades, and made computers ever faster and cheaper. The numbers fit. Going from 2,300 transistors in 1971 to about 100 billion fifty years later is a rise of some forty million times, which takes about 25 doublings, or one every two years.
 
-It has been slowing in recent years, as the parts get close to the size of only a few atoms, and as the heat from them gets hard to remove. Around 2005 the clock speeds of chips stopped rising, which is why makers began to add cores instead. It is not a law of nature, but a prediction that came true because an industry worked to make it so, using ever more costly machines that print patterns with extreme ultraviolet light. How much longer it can go on is a question that engineers argue about.
+It has been slowing in recent years, as the parts get close to the size of only a few atoms, and as the heat from them gets hard to remove. Around 2005 the clock speeds of chips stopped rising, which is why makers began to add cores instead. It is not a law of nature, but a prediction that came true because an industry worked to make it so, using ever more costly machines that print patterns with extreme ultraviolet light at a wavelength of 13.5 nanometers. The doubling period is often misquoted as 18 months, a figure that comes from an Intel colleague, David House, who in 1975 reasoned that doubling the transistor count every two years would roughly double chip performance every 18 months.
 
 # The internet and the web
 @src Cerf and Kahn, 1974; Berners-Lee, Weaving the Web, 1999; CERN, 1993
