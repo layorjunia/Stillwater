@@ -102,7 +102,7 @@ A related idea was proposed in 2008 by Aaron Kay and colleagues, who called it c
 
 The everyday version is familiar. A person waiting for important news finds omens in small events, or suddenly sees a plan behind a run of bad luck. A pattern can be real. The point is that the urge to find one rises when we feel helpless, and the urge is not evidence that a pattern exists.
 
-The results come from brief recall tasks given to volunteers, so they show a tendency in the laboratory and not the cause of any particular conspiracy belief, which has many sources, and independent repetitions are what would show how large the effect is. A usable lesson is still there. When you feel powerless, treat a pattern that you have just noticed as a hypothesis to test and not as a discovery, and note that in the study a short reminder of what a person values weakened the pull.
+The results come from brief recall tasks given to volunteers, so they show a tendency in the laboratory and not the cause of any particular conspiracy belief, which has many sources, and independent repetitions are what would show how large the effect is. A December 2026 erratum in Science adds that in one of the recall experiments the result on the main score for seeing images in the noise is no longer significant if one excluded participant is counted, though the conspiracy result holds and the authors say their main conclusion stands. A usable lesson is still there. When you feel powerless, treat a pattern that you have just noticed as a hypothesis to test and not as a discovery, and note that in the study a short reminder of what a person values weakened the pull.
 
 # Thirty-six samples, thirteen effects
 @series think
