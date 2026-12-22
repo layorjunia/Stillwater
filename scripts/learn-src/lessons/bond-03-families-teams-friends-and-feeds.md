@@ -45,18 +45,16 @@ The message is that forgiveness behaves like other skills, and does not seem to 
 A few cautions apply. These trials test whether forgiveness can be learned by people who want to learn it. They tell us that forgiveness can be learned, and they do not tell us that everyone should forgive, or that forgiving requires going back to the relationship. Those are separate decisions.
 
 # How many hours make a friend?
-@src Hall, Journal of Social and Personal Relationships (2018)
-@conf solid
+@src Hall, J Soc Pers Relat 2018; Dunbar's social brain hypothesis; Hall's Communicate Bond Belong theory
+@conf mixed
 
-Adults often say it is harder to make friends than it used to be. In 2018 Jeffrey Hall of the University of Kansas tried to put a number on what it takes. His study, published in the Journal of Social and Personal Relationships, estimated how many hours of time together it takes for people to move from one stage of friendship to the next.
+Jeffrey Hall, a communication researcher at the University of Kansas, tried to put a number on something people feel but rarely measure, and published the result in the Journal of Social and Personal Relationships in 2018. Summaries of the work give roughly 50 hours of time together to move from acquaintance to casual friend, about 90 hours to become a friend, and more than 200 hours to become a close friend. The stages are the useful part, because they show that closeness is built by accumulated time and not by a single good evening.
 
-The headline numbers were roughly 50 hours together to go from acquaintance to casual friend, about 90 more hours to become a friend, and more than 200 hours to become a close friend. The numbers came from two studies. In the first, 355 adults who had recently moved estimated the time they had spent with a new acquaintance, and in the second, 112 first-year college students reported their hours with two new acquaintances three times over nine weeks. They are rough estimates from self-reports, and not a law of nature.
+The evidence came from two studies. In the first, 355 adults recruited online who had recently moved estimated the time they had spent with a new acquaintance, and more hours together went with closer friendship. Time spent in leisure activities predicted closeness too. In the second, 112 first-year university students reported hours spent with two new acquaintances at three points over nine weeks, and hours together went with growth in closeness from one point to the next. Two kinds of everyday talk predicted that growth as well. Hall framed the work with Robin Dunbar's social brain hypothesis and his own Communicate Bond Belong theory, and measured friendship against hours together, shared activities and everyday talk.
 
-What kind of time counts? Hall found that time spent on leisure activities predicted closeness, and in the student study two types of everyday talk predicted changes in closeness from one wave to the next. The kind of time seems to matter as much as the amount.
+The limits matter. Hours were estimated by the participants, the samples were recently relocated adults and new students, and the design shows association, not a law of friendship. Treat 50, 90 and 200 as averages from those groups, not as switches that flip.
 
-The practical point is about patience and design. Friendship is a stage-by-stage process, and a handful of coffees will usually not get you to a close friend. If you want a friend, you need repeated, unhurried time with the same person, ideally in settings where you can relax, such as a standing weekly meal or a club that meets every week. A single great conversation is a good start and then needs follow-up.
-
-It also helps explain why friendships fade after a move or a job change. Without regular time together, the hours stop adding up.
+Still, the arithmetic is useful. A friendship that needs more than 200 hours cannot be built on one two-hour dinner a month, which would take over eight years to reach it. Three hours a week would take about 15 months. So the practical move is to pick a few people and turn contact into a routine, a standing walk or a weekly meal, because shared and repeated time is what the research tracks, and routine is what makes the hours add up.
 
 # One asks, the other leaves
 @src Christensen & Heavey (1990); later studies of the demand-withdraw pattern
@@ -101,12 +99,12 @@ The study also caused a public argument over consent. Users had not been asked, 
 What should you take from it? The best-supported conclusion is modest: the tone of what you read probably nudges the tone of what you write, but only a little, and it is hard to know about your own mood from this study. You can still run a simple test. Notice how you feel after twenty minutes of a feed, and choose what to follow accordingly.
 
 # Being left out hurts, even in a ball game
-@src Williams (Cyberball, 2000); Eisenberger et al. (2003); Hartgerink et al. (2015)
+@src Williams (Cyberball, 2000); Williams, Annu. Rev. Psychol., 2007; Eisenberger et al. (2003)
 @conf mixed
 
 Kipling Williams wanted a way to study being ignored. In 2000 his lab introduced Cyberball, a very simple computer game in which you toss a virtual ball with two other players. Partway through, the other two start throwing only to each other, and you stop getting the ball. Nothing else happens. You are not insulted or threatened. You are just left out of a game that does not matter.
 
-People still feel bad. In study after study, being excluded in Cyberball produces measurable distress, and a 2015 meta-analysis of 120 Cyberball studies with nearly 12,000 participants, by Chris Hartgerink and colleagues, found that the average effect is large, with d above 1.4, and that it held across the number of players, age, gender and country. The effect has been found even when the excluders were computer-generated opponents or people the participant disliked. That is part of what makes ostracism so striking: the sting does not need a relationship.
+Williams later summarized what the research on ostracism shows. In a 2007 review he described being ignored, excluded or rejected as a threat that the mind detects reflexively, as pain and distress. Brief episodes bring sadness and anger and threaten basic needs. People then try to repair what was threatened, either by rebuilding belonging, self esteem and trust, which tends to lead to prosocial thoughts and behavior, or by trying to regain control and recognition, which can lead to antisocial ones. Chronic exposure to ostracism appears to wear down coping resources and to bring depression and helplessness.
 
 A 2003 brain-imaging study by Naomi Eisenberger and colleagues used Cyberball inside an fMRI scanner. They reported that activity in a region called the dorsal anterior cingulate cortex rose with how much social pain people said they felt. This was widely read as evidence that social pain and physical pain share a brain system.
 

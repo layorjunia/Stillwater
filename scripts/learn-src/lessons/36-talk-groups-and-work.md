@@ -275,7 +275,7 @@ For a language learner the consequence is a steep curve. The few commonest words
 
 # A foreign language and clearer thinking
 @series think
-@src Keysar, Hayakawa and An, Psychological Science, 2012; Costa et al., PLOS ONE, 2014
+@src Keysar et al., Psychol. Sci., 2012; Costa et al., 2014; Circi et al., 2021; Oganian et al., 2016
 @conf mixed
 
 Suppose a disease is expected to kill 600 people and you must choose between two programs. In one version, the first program will save 200 people, and the second has a one in three chance of saving everyone and a two in three chance of saving no one. In another version the same options are described in terms of deaths: 400 people will die under the first, while the second has a one in three chance that nobody dies and a two in three chance that all 600 do. The outcomes are identical, but when Amos Tversky and Daniel Kahneman tried both versions in 1981, most people chose the sure option when it was described as lives saved and the gamble when it was described as lives lost. This is the framing effect.
@@ -284,7 +284,7 @@ In 2012 Boaz Keysar, Sayuri Hayakawa and Sun Gyu An reported in Psychological Sc
 
 The authors' explanation is that a foreign language gives emotional and cognitive distance. A native language is learned in childhood, is tied to feeling, and is thought to be processed quickly and intuitively, while a foreign language takes effort, which slows a person down and mutes the emotional response. Related work fits this idea. In 2014 Albert Costa and colleagues found that people tended to give more utilitarian answers to moral dilemmas, such as the trolley problem, when they read them in a foreign language.
 
-The effect is not universal. Later studies have found it for some kinds of judgments and not for others, and researchers suspect that it depends on how fluent the person is, since someone who is nearly as fluent as a native speaker feels less distance. It also does not make the foreign-language answer better, only less swayed by the wording. Distance can remove a bias, and it can also remove a feeling that was worth having.
+The effect is not universal, and the evidence splits by task. A 2021 meta-analysis by Circi and colleagues pooled 17 studies and 47 experiments, 38 on moral choices and 9 on risk, and found the effect in both, but it is shakier for framing. In 2016 Oganian, Korn and Heekeren ran two experiments with more than 1,500 participants and found the framing effect just as strong in a foreign language, whatever the person's proficiency. What reduced it was switching languages, in either direction, which they linked to a boost in cognitive control. In 2021 Holleman and colleagues tested 978 people in two studies and found no foreign-language effect on three types of framing, though they did find one for a footbridge dilemma. A 2022 meta-analysis of the moral effect found that it shrinks as people's self-rated reading proficiency rises, though the 2021 one found proficiency made no difference. It also does not make the foreign-language answer better, only less swayed by the wording. Distance can remove a bias, and it can also remove a feeling that was worth having.
 
 A usable form of the idea does not need a second language. When a decision feels charged, restate it in flat terms, as the numbers on each side, and see whether the choice still looks the same under the other wording. If your answer changes when 90 percent survive becomes 10 percent die, the description was doing some of the choosing.
 

@@ -97,14 +97,14 @@ The studies were mostly done with letters and short notes, and with relatively m
 The next time you think something kind about someone, such as that they handled a meeting well, that you appreciate a thing they did, or that they helped you at a hard moment, say it, or write it. Be specific and brief. You do not need the perfect phrasing. You can expect that it will mean more to them than you think it will.
 
 # Copying without knowing it
-@src Chartrand & Bargh, Journal of Personality and Social Psychology, 1999
+@src Chartrand & Bargh, JPSP, 1999; Lakin & Chartrand, Psychological Science, 2003; Westfal et al., 2026
 @conf mixed
 
 Have you ever found yourself crossing your arms when the person across from you did, or picking up someone's accent after a few days with them? In 1999 Tanya Chartrand and John Bargh studied what they called the chameleon effect, the tendency to mimic the postures, gestures and expressions of the people we are with, without noticing that we are doing it.
 
-In one experiment, a participant worked with a partner who was secretly part of the research team on a task of describing photographs. In some sessions the partner rubbed their face, and in others the partner shook a foot. The participants tended to do the same thing more often than they usually did, and afterward they showed no awareness either of what they had done or of the partner's particular habit. The copying was automatic.
+The 1999 experiments found that the copying was automatic, since the participants did not notice what they had done, and that being copied made people like their partner more. Does copying also work as a tool for getting along? In 2003 Lakin and Chartrand found that people who had been given a goal of affiliating with a partner showed more nonconscious mimicry, and so did people who had tried and failed to affiliate in an interaction. Mimicry may be part of the repertoire of behaviors that people use, without knowing it, when they want rapport.
 
-The researchers also looked at what it does for a relationship. The result they reported was that when a partner mimicked the person, the interaction went more smoothly and the person liked the partner more. A third experiment found that people who are by nature more empathic showed the chameleon effect to a greater degree than others. Mimicry seems to work as a kind of glue, a sign without words that "I am with you."
+Not every claim about copying has held up. In 2004 van Baaren and colleagues reported that people who were mimicked by an experimenter donated more money to a charity than people in a control condition, which suggested that mimicry makes people more generous. A 2026 direct replication with 317 students found that the mimicry manipulation worked, but that mimicry did not increase donations to charity. One failed replication does not undo the larger literature, but it is a reminder that what being copied does to people beyond liking is still being tested.
 
 
 

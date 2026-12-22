@@ -56,7 +56,7 @@ People also differ in how well they sense their own bodies. In tests where peopl
 A usable idea comes out of this. The location and quality of a sensation, such as tightness in the chest or a hollow stomach, is one clue to what a feeling is, alongside what has just happened and the setting. It is a clue and not a verdict.
 
 # The placebo that releases opioids
-@src Levine, Gordon and Fields, Lancet, 1978; Amanzio and Benedetti, 1999; Hróbjartsson and Gøtzsche, 2010
+@src Levine, Gordon and Fields, Lancet, 1978; Amanzio and Benedetti, 1999; Eippert et al., 2009
 @conf solid
 
 By the mid-1970s researchers had found the body's own painkillers. Opioid receptors were identified in 1973, and in 1975 the first natural opioid molecules were isolated from the brain. That raised a question about an older puzzle. Since the 1950s, and Henry Beecher's paper on the powerful placebo, it had been known that a sugar pill or an injection of salt water could ease pain. No one knew how. A person might be doing no more than telling the doctor what the doctor wanted to hear, or there might be a real change inside the person.
@@ -65,7 +65,7 @@ In 1978 Jon Levine, Newton Gordon and Howard Fields, working at the University o
 
 Later experiments added detail. In 1999 Martina Amanzio and Fabrizio Benedetti found that placebo effects that came from expecting relief could be blocked by naloxone, while effects that came from conditioning with a non-opioid drug were not. Brain imaging by Jon-Kar Zubieta and colleagues in 2005 showed opioid activity increasing in pain-related areas of volunteers given a placebo. In 2011 Benedetti's group reported a placebo effect that naloxone did not block but a drug acting on cannabinoid receptors did. So the opioid route is one pathway among several and not the whole story.
 
-Placebos are also easily oversold. Beecher's figure that about a third of patients respond to a placebo has been shown to be unreliable, because it mixes the placebo with natural recovery. A large Cochrane review by Asbjørn Hróbjartsson and Peter Gøtzsche, updated in 2010, found that placebo effects are small and are seen mainly on pain, nausea and other symptoms that people report themselves. A placebo does not shrink a tumor or cure an infection.
+A pair of studies in 2009 showed where in the nervous system the placebo acts. In the first, Eippert and colleagues combined naloxone with brain imaging in participants and found that naloxone reduced both the behavioral and the neural effects of a placebo. It also reduced placebo responses in the descending pain control system, including the rostral anterior cingulate cortex, the hypothalamus, the periaqueductal gray and the rostral ventromedial medulla. Naloxone abolished the coupling between the rostral anterior cingulate cortex and the periaqueductal gray, which had predicted both the neural and the behavioral placebo effects. In the second, published in Science, Eippert and other colleagues imaged the human spinal cord and found that pain related activity there was strongly reduced under placebo. So an expectation of relief can act on the earliest stages of pain processing in the central nervous system.
 
 The finding does not mean that placebo relief is imaginary, because the pain does change in the brain. What it does mean is that part of what any pain treatment does comes from the person's expectation of it, which is why trials compare a drug with a placebo, and why a small improvement after a treatment is not proof by itself that the treatment works.
 

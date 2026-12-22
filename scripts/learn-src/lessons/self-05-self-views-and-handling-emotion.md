@@ -3,16 +3,16 @@
 @conf solid
 
 # Many selves, one bad day
-@src Linville (1985, 1987); Koch & Shepperd, Journal of Personality (2004)
+@src Linville 1985, 1987; Koch & Shepperd, J Pers 2004; Showers, JPSP 1992
 @conf mixed
 
-In 1985 the psychologist Patricia Linville proposed that people differ in how many separate parts they use to think about themselves. One person sees herself as a student, a friend, a runner, a sister and a volunteer, and those parts feel fairly independent of one another. Another person's sense of self rests on one or two overlapping parts, such as a career and a title. Linville called the first pattern high self-complexity. Her idea was that when something goes wrong in one part of a complex self, the damage stays local, because other parts are still standing. In a simple self, one failure spreads everywhere.
+In 1985 Patricia Linville published a paper on self-complexity whose subtitle was "Don't put all of your eggs in one cognitive basket." Her idea was that people differ in how many distinct parts they use to think about themselves, such as roles, traits and activities, and in how little those parts overlap. Someone who sees herself as a student, sister, runner, friend and volunteer has a complex self. Someone whose identity rests on one or two overlapping parts, such as a job and its title, has a simple one. When something goes wrong, only the aspects it touches are affected, so in a complex self the damage can stay local, while in a simple self one failure covers most of who you are.
 
-Her early studies supported the idea. In 1985 she reported that people lower in self-complexity had larger swings in mood over a two-week period. In 1987 she found that among people under high stress, those with higher self-complexity were less prone to depression, perceived stress, physical symptoms, and illnesses such as flu.
+In 1987 Linville reported a prospective study that tested this. Subjects completed measures of stressful events, self-complexity, depression and illness in two sessions two weeks apart, and the analysis controlled for their earlier depression and illness. Among people who had high levels of stressful events, those higher in self-complexity were less prone to depression, perceived stress, physical symptoms, and flu and other illnesses.
 
-Later work has been less tidy. A 2004 review by Koch and Shepperd concluded that the results are inconsistent, apparently because researchers define and measure self-complexity in different ways, though they suggested that careful measurement may still show a positive link with coping.
+Later work has been less tidy. A 2004 review by Koch and Shepperd found inconsistent results, apparently because researchers define and measure self-complexity differently, for example as the number of self-aspects or as how little they overlap. They suggested that with careful measurement a positive link with coping may still emerge. Carolyn Showers added a twist in 1992. People who kept their positive and negative self-knowledge in separate compartments had higher self-esteem and lower depression when their positive aspects were important to them, and lower self-esteem and higher depression when their negative aspects were important. So more compartments are not automatically safer.
 
-The cautious conclusion is not that you should collect roles for their own sake. It is that a life with several separate sources of meaning, such as work, friends, family, a craft, and a place you belong, gives you somewhere else to stand when one of them goes badly. Whether that works as a measurable buffer, and for whom, is still being sorted out.
+A practical reading, offered as an implication of the model and not as a tested treatment, is to keep several separate sources of meaning, such as work, friends, family, a craft and a place you belong. On a bad day in one of them, name the others that are still standing. The point is not to collect roles for their own sake, but to avoid resting your whole sense of worth on a single one.
 
 # Wanting to be seen as you see yourself
 @src Swann & Read (1981); Swann, Pelham & Krull (1989); Swann, Stein-Seroussi & Giesler (1992)
