@@ -2,75 +2,104 @@
 @conf solid
 
 # Thinking about your own thinking
-@src Flavell, American Psychologist, 1979
+@src Flavell, American Psychologist, 1979; Flavell, Friedrichs and Hoyt, 1970; Education Endowment Foundation
+@conf solid
 
-In the 1970s the developmental psychologist John Flavell noticed that young children are poor at something older children do without effort. A five-year-old who is asked to memorize a list of toys will stare at it for a moment and announce that she is done. An older child studies the list, tests herself and goes back to the items that she keeps missing. In 1979 Flavell gave the skill a name, metacognition, which means knowing about your own knowing.
+In the 1970s the developmental psychologist John Flavell noticed that young children are poor at something older children do without effort. In a famous experiment in 1970, he and his colleagues asked children to study a set of pictures until they were sure that they could recall them perfectly. Kindergartners tended to say that they were ready almost at once, and then forgot most of the items. Older children studied for longer, tested themselves and went back to the items that they kept missing. Flavell named the skill metacognition, which means knowing about your own knowing, and in 1979 he set out the idea in a paper that is still widely cited.
 
-It has two halves. One is knowledge about how minds work, such as the fact that a long list is harder than a short one, and that you forget things you don't rehearse. The other is control, which means checking how a task is going and changing your approach when it isn't working. Most of us do the first reasonably well and the second badly, and that gap explains a surprising amount of wasted study time.
+It has two halves. One is knowledge about how minds work, such as the fact that a long list is harder than a short one, and that you forget things you do not rehearse. The other is control, which means checking how a task is going and changing your approach when it is not working. Most of us do the first reasonably well and the second badly, and that gap explains a surprising amount of wasted study time.
+
+The skill can be taught, and teaching it pays. A review by the Education Endowment Foundation in Britain, which looks at what works in schools, put metacognition and self-regulation among the most cost-effective approaches, with pupils making about seven months of extra progress in a year, on average. The methods are simple ones: plan before starting, check understanding along the way, and look back afterward at what worked. The rest of this series is about how to do that well.
 
 # Monitoring and control
-@src Nelson & Narens, 1990
+@src Nelson and Narens, 1990; Thiede, Anderson and Therriault, 2003; Dunlosky and Rawson, 2012
+@conf solid
 
-Two psychologists, Thomas Nelson and Louis Narens, described metacognition as a loop with two parts. Monitoring is the part that watches your own mind and reports back: this passage makes sense, that one doesn't, I know this name, I'm about to lose it. Control is the part that acts on the report, by rereading, slowing down, asking for help or moving on.
+Two psychologists, Thomas Nelson and Louis Narens, described metacognition in 1990 as a loop with two parts. Monitoring is the part that watches your own mind and reports back: this passage makes sense, that one does not, I know this name, I am about to lose it. Control is the part that acts on the report, by rereading, slowing down, asking for help or moving on. In their picture, the ordinary work of thinking, such as reading or remembering, sits at one level, and the monitor and controller sit above it, passing information up and orders down.
 
-The loop works only as well as its monitor. If your sense of what you know is wrong, your control will be wrong too, however hard you work. A student who feels that a chapter is familiar will stop studying it, even though familiarity and knowledge are different things. That's why much of the research on learning is really about how to get a more honest report from the monitor, so that effort goes where it's needed.
+The loop works only as well as its monitor. If your sense of what you know is wrong, your control will be wrong too, however hard you work. A student who feels that a chapter is familiar will stop studying it, even though familiarity and knowledge are different things. In one experiment, students who judged their learning more accurately picked better items to study again, and scored higher on the test. In another, students who were most overconfident about what they had learned did worse on the exam, which a researcher put as overconfidence producing underachievement.
+
+That is why much of the research on learning is really about how to get a more honest report from the monitor, so that effort goes where it is needed. It also means that the answer to being stuck is rarely just to try harder. It is to find out what you do not know, and then to spend your time there, and not on the parts that already feel comfortable. The next lessons describe the main ways that the monitor goes wrong, and how to check it.
 
 # The feeling of knowing
-@src Hart, 1965
+@src Hart, J. Educational Psychology, 1965; Brown and McNeill, 1966; Reder and Ritter, 1992
+@conf solid
 
-Everyone has had the experience of being sure that they know something, like the name of an actor, without being able to produce it. In 1965 Joseph Hart turned this into an experiment. He asked people general-knowledge questions, and when they couldn't answer, he asked them how sure they were that they'd recognize the answer later on a multiple-choice test. Their hunches turned out to be better than chance. People who felt that they knew it were more likely to recognize it.
+Everyone has had the experience of being sure that they know something, like the name of an actor, without being able to produce it. William James described the state in 1890 as a gap that is intensely active, and in 1966 Roger Brown and David McNeill, who studied it in the lab, called it the tip of the tongue. They found that people in this state could often say the first letter and the number of syllables of the word. In 1965 Joseph Hart turned the feeling into an experiment. He asked people general-knowledge questions, and when they could not answer, he asked them how sure they were that they would recognize the answer later on a multiple-choice test. Their hunches turned out to be better than chance. People who felt that they knew it were more likely to recognize it.
 
-So the feeling isn't just noise. It's a rough signal that a memory is stored and that it's worth continuing to search, which is why the advice to give up on a tip-of-the-tongue word is half right. The signal can also be fooled, though, since a feeling of knowing can come from the mere familiarity of the question's words. It's a useful hint and a poor guarantee.
+So the feeling is not just noise. It is a rough signal that a memory is stored and that it is worth continuing to search, which is why the advice to give up on a tip-of-the-tongue word is only half right. Many of these words do come back by themselves after a few minutes, once you stop pushing, and partial clues, such as the first letter, help.
+
+The signal can also be fooled, though. In 1992 Lynne Reder and Frank Ritter showed that people often decide whether they know an answer from how familiar the question looks, before they have tried to find it. When arithmetic problems had been seen before, people felt that they could solve them, even when they had not memorized the answers. A feeling of knowing can come from the mere familiarity of the question's words. It is a useful hint and a poor guarantee.
 
 # Judging what you've learned
-@src Nelson & Dunlosky, 1991
+@src Nelson and Dunlosky, Psychological Science, 1991; Thiede et al., J. Educational Psychology, 2003
+@conf solid
 
-Students often decide that they've learned something right after reading it, and that is when the judgment is least accurate. In 1991 Thomas Nelson and John Dunlosky had people study word pairs and then rate how likely they were to remember each one. When the rating was made right after studying, it predicted the later test only weakly. When it was made a few minutes later, it was far more accurate. The gap was large, and it's now known as the delayed-JOL effect, one of the most robust findings in the study of memory monitoring.
+Students often decide that they have learned something right after reading it, and that is when the judgment is least accurate. In 1991 Thomas Nelson and John Dunlosky had people study word pairs and then rate how likely they were to remember each one. When the rating was made right after studying, it predicted the later test only weakly, with a correlation of around 0.4. When it was made a few minutes later, the correlation was around 0.9, which is close to perfect. The gap was large, and it is now known as the delayed-JOL effect, one of the most robust findings in the study of memory monitoring, where JOL stands for judgment of learning.
 
-The reason is that right after studying, the answer is still sitting in short-term memory, so everything feels known. After a delay, you have to pull it from long-term memory, and you find out what you really have. The practical lesson is simple. Don't judge your learning right away. Wait, then try to recall, and let that attempt tell you what to study next.
+The reason is that right after studying, the answer is still sitting in short-term memory, so everything feels known. After a delay, you have to pull it from long-term memory, and you find out what you really have. The same idea works for reading. When students wrote down a few key words that summed up a text, after a delay, their later judgments of how well they understood it were more accurate, and they chose better what to reread.
+
+The practical lesson is simple. Do not judge your learning right away. Wait, then try to recall, and let that attempt tell you what to study next. A quick version is to close the book at the end of a session, take a short break, and then write down, from memory, the main points and what you could not remember. The gaps that show up are your next study list, and they are more trustworthy than the feeling of having understood.
 
 # The illusion of knowing
-@src Glenberg, Wilkinson & Epstein, 1982
+@src Glenberg, Wilkinson and Epstein, 1982; Rozenblit and Keil, Cognitive Science, 2002
+@conf solid
 
-In 1982 Arthur Glenberg and his colleagues gave students short passages that contained an obvious contradiction, such as a statement in the middle of a paragraph that said the opposite of an earlier one. Many readers rated the passage as easy to understand and never noticed the problem. They'd been reading the words smoothly and taking the smoothness as a sign of comprehension.
+In 1982 Arthur Glenberg and his colleagues gave students short passages that contained an obvious contradiction, such as a statement in the middle of a paragraph that said the opposite of an earlier one. Many readers rated the passage as easy to understand and never noticed the problem. They had been reading the words smoothly and taking the smoothness as a sign of comprehension. Later research has found that, across many studies, the match between how well people think they understood a text and how well they do on a test is weak, with a correlation of only about 0.3.
 
-Psychologists call this the illusion of knowing. Fluent reading feels like understanding, and rereading makes the text more fluent, so rereading feels productive even when it adds little. One way out is to put the text away and explain it in your own words, or to ask yourself a question about it that you can't answer without thinking. If you can't do that, you haven't understood it yet, however clear it felt.
+Psychologists call this the illusion of knowing. Fluent reading feels like understanding, and rereading makes the text more fluent, so rereading feels productive even when it adds little. A related finding, from Leonid Rozenblit and Frank Keil in 2002, is the illusion of explanatory depth. People rate how well they understand how a zipper or a flush toilet works, then are asked to write a step-by-step explanation, and when they cannot, they rate their understanding again, far lower.
+
+One way out is to put the text away and explain it in your own words, or to ask yourself a question about it that you cannot answer without thinking. The method is sometimes called the Feynman technique, after the physicist, who liked to test an idea by trying to teach it in plain words. If you cannot do that, you have not understood it yet, however clear it felt. The attempt to explain is a test that the feeling cannot fake.
 
 # Knowing how much you know
-@src Kruger & Dunning, 1999
+@src Kruger and Dunning, J. Personality and Social Psychology, 1999; Gignac and Zajenkowski, Intelligence, 2020
 @conf mixed
 
-In 1999 David Dunning and Justin Kruger tested students on logic, grammar and humor, and asked them to estimate how they'd done. Those in the bottom quarter scored around the 12th percentile, but on average they thought they'd scored around the 62nd. The top performers were a little modest. The authors argued that skill and the ability to judge skill go together, so the least skilled people can't see their own mistakes.
+In 1999 David Dunning and Justin Kruger tested students on logic, grammar and humor, and asked them to estimate how they had done. Those in the bottom quarter scored around the 12th percentile, but on average they thought they had scored around the 62nd. The top performers were a little modest. The authors argued that skill and the ability to judge skill go together, so the least skilled people cannot see their own mistakes. Dunning has said that the idea came from a news story, about a bank robber in Pittsburgh in 1995, McArthur Wheeler, who rubbed lemon juice on his face because he thought that it would make him invisible to the cameras.
 
-The idea became famous, and it's often misused as a way to call people stupid. The evidence is more mixed than the legend. Some critics argue that much of the pattern comes from statistics, since anyone who scores very low has more room to overestimate, and that nearly everyone overestimates somewhat. The safe lesson is more modest and more useful. We are all poor judges of our own competence in areas that we know little about, and feedback from outside is the cure.
+The idea became famous, and it is often misused as a way to call people stupid. The evidence is more mixed than the legend. Some statisticians argue that much of the pattern comes from the way the numbers work, since anyone who scores very low has more room to overestimate, and that nearly everyone thinks that they are a bit better than average. The popular graph with a peak called Mount Stupid does not come from the original paper at all.
+
+The safe lesson is more modest and more useful. We are all poor judges of our own competence in areas that we know little about, because the knowledge that we would need to judge is the knowledge that we lack. Feedback from outside, such as a test, a coach or a plain question, is the cure. The experienced are not immune either, since they can be overconfident in the parts that are outside their field.
 
 # Calibration: how sure should you be?
-@src Lichtenstein, Fischhoff & Phillips, 1982
+@src Lichtenstein, Fischhoff and Phillips, 1982; Murphy and Winkler, 1977; Koriat et al., 1980
+@conf solid
 
-A person is well calibrated when their confidence matches their results. If you say that you're 80 percent sure of a hundred different things, you should be right about eighty times. Researchers who tested this in the 1970s and 1980s found that most people are overconfident. When people said that they were 90 percent sure, they were right about 75 percent of the time or less.
+A person is well calibrated when their confidence matches their results. If you say that you are 80 percent sure of a hundred different things, you should be right about eighty times. Researchers who tested this in the 1970s and 1980s found that most people are overconfident. When people said that they were 90 percent sure, they were right about 75 percent of the time or less, and when they said that they were certain, they were wrong in around one case in five. Experts are not immune. In a twenty-year study that started in the 1980s, the psychologist Philip Tetlock gathered some 28,000 predictions from 284 experts on politics and economics, and found that their confidence was well above their accuracy.
 
-The pattern is easy to test on yourself. Write down a prediction with a percentage, such as "I'll finish this by Friday, 70 percent." After a few weeks, look at how often your 70s came true. Weather forecasters are among the few professionals who are well calibrated, because they get daily feedback on exactly this. Most of us never get it, so we never learn that our certainty is a bit too high.
+The pattern is easy to test on yourself. Write down a prediction with a percentage, such as I will finish this by Friday, 70 percent. After a few weeks, look at how often your 70s came true. Weather forecasters are among the few professionals who are well calibrated, because they get daily feedback on exactly this. When a forecaster says that there is a 70 percent chance of rain, it rains on about 70 percent of those days. Most of us never get it, so we never learn that our certainty is a bit too high.
+
+A good way to improve is to ask, before you commit, for one reason that you might be wrong. In experiments, people who did this were less overconfident. Scoring your guesses, as forecasters do, with a simple measure invented for weather predictions in 1950 called the Brier score, rewards honest numbers over bold ones.
 
 # Delayed testing tells the truth
-@src Karpicke & Blunt, Science, 2011
+@src Karpicke and Blunt, Science, 2011; Roediger and Karpicke, Psychological Science, 2006
+@conf solid
 
 In 2011 Jeffrey Karpicke and Janell Blunt compared two ways of studying a science text. One group read it and then drew detailed concept maps, which is a popular and effortful method. The other group read it and then wrote down everything that they could remember, over and over. A week later, the second group answered more questions correctly, including questions that needed inference, and not only facts.
 
-The students had predicted the opposite. Most thought that concept mapping would work better, because it felt more organized and thorough. Retrieval felt messy and frustrating, so they underrated it. It's a good example of a larger rule in learning: how easy a method feels is a poor guide to how well it works. The struggle of pulling something out of memory is part of what makes it stick.
+The students had predicted the opposite. Most thought that concept mapping would work better, because it felt more organized and thorough. Retrieval felt messy and frustrating, so they underrated it. It is a good example of a larger rule in learning: how easy a method feels is a poor guide to how well it works. The struggle of pulling something out of memory is part of what makes it stick.
+
+The timing of the test matters, and it explains the title. In an earlier study in 2006, Henry Roediger and Karpicke had students read a passage and then either study it again, several times, or study it once and then take tests on it. Five minutes later, the group that had restudied did better, which made cramming look like a success. A week later, the picture reversed. The students who had tested themselves remembered about 61 percent, and those who had reread remembered about 40 percent. A test given right away rewards the method that feels best, and only a delayed test shows which kind of study lasts. So when you check how well a method works, check it after a gap of days.
 
 # Desirable difficulties
-@src Bjork, 1994
+@src Bjork, 1994; Kornell and Bjork, Psychological Science, 2008; Kornell, Applied Cognitive Psychology, 2009
+@conf solid
 
-Robert Bjork, a psychologist at UCLA, coined the term "desirable difficulties" for conditions that make learning feel slower but make it last longer. Spacing out your practice, mixing different kinds of problems, and testing yourself instead of rereading all slow you down at first and cost you some accuracy during practice. They pay back later, in what you can still do weeks afterward.
+Robert Bjork, a psychologist at UCLA, coined the term desirable difficulties for conditions that make learning feel slower but make it last longer. Spacing out your practice, mixing different kinds of problems, and testing yourself instead of rereading all slow you down at first and cost you some accuracy during practice. They pay back later, in what you can still do weeks afterward. In the theory that he and his wife Elizabeth Bjork built, a memory has two strengths. Retrieval strength is how easily it comes to mind now, and storage strength is how deeply it is stored. Easy practice raises the first, which fades, and effortful practice raises the second.
 
-The catch is that a difficulty is only desirable if you can overcome it. If a task is so hard that you can't make progress, it's just frustrating. Bjork's point is that learners and teachers tend to judge by performance during practice, which rewards the easy conditions. A smooth lesson can produce a lot of quick progress and not much memory, and a bumpy one can do the reverse.
+The learners themselves often get it wrong. In a study in 2009, Nate Kornell had people learn word pairs on flashcards, either all in one sitting or spread out over time. Spacing was better for about nine in ten of the people, and yet most of them believed that cramming had worked as well or better. In another, shown paintings by various artists, people who saw them mixed up learned to recognize new works by the same artists better, although they thought that grouping them by artist was the better way.
+
+The catch is that a difficulty is only desirable if you can overcome it. If a task is so hard that you cannot make progress, it is just frustrating, and beginners need more help and examples. Bjork's point is that learners and teachers tend to judge by performance during practice, which rewards the easy conditions. A smooth lesson can produce a lot of quick progress and not much memory, and a bumpy one can do the reverse.
 
 # Mixing it up beats grouping
-@src Rohrer & Taylor, 2007
+@src Rohrer and Taylor, Instructional Science, 2007; Hall, Domingues and Cavazos, 1994
+@conf solid
 
-Most students practice one kind of problem at a time: ten of one type, then ten of the next. In 2007 Doug Rohrer and Kelli Taylor tested a different way. Some students practiced four kinds of geometry problems in blocks, and others practiced the same problems mixed together. During practice, the blocked group did better. A week later, on a test, the mixed group scored 63 percent, and the blocked group scored 20 percent.
+Most students practice one kind of problem at a time: ten of one type, then ten of the next. In 2007 Doug Rohrer and Kelli Taylor tested a different way. College students learned to find the volume of four kinds of solid shapes, with a set of practice problems. Some practiced in blocks, and others practiced the same problems mixed together. During practice, the blocked group did better, getting about 100 percent right against 76 percent for the mixed group. A week later, on a test, the mixed group scored 63 percent, and the blocked group scored 20 percent.
 
-Mixing forces you to work out which method a problem needs, which is the skill that the test and real life demand. When problems come in blocks, you can just repeat the last move without thinking. Interleaving feels worse while you're doing it, and the effect has been found in sports, art and math. It's an easy change. Shuffle your flashcards, and mix topics in a study session.
+Mixing forces you to work out which method a problem needs, which is the skill that the test and real life demand. When problems come in blocks, you can just repeat the last move without thinking. Interleaving feels worse while you are doing it, and students often say that they learned less, but the effect has been found in sports, art and math. In a study of baseball players, extra batting practice against a mix of pitches, in random order, led to better hitting than the same number of swings against one kind of pitch at a time. A later classroom trial of about 800 seventh graders found that mixed practice gave much better scores on a test a month on.
+
+It is an easy change. Shuffle your flashcards, and mix topics in a study session. Mixing also spreads out the practice of each type, which may explain part of the gain. It helps most when the kinds of problem look alike and are easy to confuse. When you first meet a new idea, a short run of the same type is fine, and the mixing can come after.
 
 # Why spacing works
 @src Cepeda et al., 2008

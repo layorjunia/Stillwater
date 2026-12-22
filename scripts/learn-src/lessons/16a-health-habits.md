@@ -3,233 +3,322 @@
 @conf solid
 
 # How much exercise?
-@src WHO, 2020; Moore et al., PLoS Medicine, 2012
+@src WHO guidelines, 2020; Moore et al., PLoS Medicine, 2012; Wen et al., Lancet, 2011
+@conf solid
 
-The World Health Organization's 2020 guidelines say that adults should aim for 150 to 300 minutes a week of moderate activity, such as brisk walking, or 75 to 150 minutes of vigorous activity, plus muscle-strengthening work on two days. But the guidelines also stress that any activity is better than none. If you can't hit the target, doing even a little less still brings most of the benefit, so don't treat it as all or nothing.
+The World Health Organization's 2020 guidelines say that adults should aim for 150 to 300 minutes a week of moderate activity, such as brisk walking, or 75 to 150 minutes of vigorous activity, plus muscle-strengthening work on two or more days. Older adults are advised to add balance training, and children to get an average of an hour a day. A simple test for moderate effort is that you can talk but not sing. But the guidelines also stress that any activity is better than none. If you cannot hit the target, doing even a little less still brings most of the benefit, so do not treat it as all or nothing.
 
-The payoff is real. In 2012 researchers pooled data from six large studies covering about 650,000 people. They found that people who got about 150 minutes a week of brisk walking, the recommended minimum, had a life expectancy 3.4 years longer than those who got none. That's an association, not proof of cause, since healthier people may exercise more. But the pattern is strong and consistent across many studies.
+The payoff is real. In 2012 researchers pooled data from six large studies covering about 650,000 people. They found that people who got about 150 minutes a week of brisk walking, the recommended minimum, had a life expectancy 3.4 years longer than those who got none, and those who did more gained a bit more, up to around four years. A large study in Taiwan in 2011 found that even 15 minutes a day, about 90 minutes a week, was linked to a death risk 14 percent lower and about three more years of life. That is an association, not proof of cause, since healthier people may exercise more, and people who are ill may be unable to. But the pattern is strong and consistent across many studies.
+
+The largest gain comes at the start. Going from doing nothing to doing a little brings more benefit than going from a lot to a great deal. Exercise helps the heart, blood sugar, mood, sleep, bones and thinking in later life. Spread it out in whatever way you like, whether in one long walk, in short bursts through the day, or in a sport you enjoy, since the body counts all of it. The best plan is the one you will really keep doing.
 
 # The 10,000 steps story
-@src Paluch et al., Lancet Public Health, 2022
+@src Paluch et al., Lancet Public Health, 2022; Lee et al., JAMA Internal Medicine, 2019; Ding et al., 2025
+@conf solid
 
-The round number didn't come from research. It seems to have started with a Japanese pedometer sold in the mid-1960s, called Manpo-kei, which means "10,000 steps meter." It's often said that the number was chosen partly because the character for 10,000 looks like a person walking.
+The round number did not come from research. It seems to have started with a Japanese pedometer sold in the mid-1960s, around the time of the Tokyo Olympics, called Manpo-kei, which means 10,000 steps meter. It is often said that the number was chosen partly because the Japanese character for 10,000 looks like a person walking, and also because it is easy to remember. It was a marketing slogan first, and it was only later that scientists began to test it.
 
-When researchers looked at actual health data in 2022, they found that the risk of early death fell until about 6,000 to 8,000 steps a day for adults over 60, and 8,000 to 10,000 for younger adults. More is fine, but the gains level off. So if 10,000 feels out of reach, there's no need to feel that you've failed. A smaller number is still very valuable, and the biggest gains come from moving from very little to a moderate amount.
+When researchers looked at actual health data, they found that the risk of early death fell as steps rose, then leveled off. In 2019 a study of nearly 17,000 older women, led by I-Min Lee at Harvard, found that the risk fell until about 7,500 steps a day, and that women who walked about 4,400 steps had a lower risk than those who walked 2,700. A 2022 review of 15 studies of nearly 50,000 adults found that the risk of early death fell until about 6,000 to 8,000 steps a day for adults over 60, and 8,000 to 10,000 for younger adults. A larger review in 2025 reached a similar picture, with most of the benefit by about 7,000 steps.
+
+More is fine, but the gains level off. So if 10,000 feels out of reach, there is no need to feel that you have failed. A smaller number is still very valuable, and the biggest gains come from moving from very little to a moderate amount. Pace matters too, since steps at a brisk walk, roughly 100 steps a minute or more, count as moderate exercise. Steps are also an imperfect measure, since they miss swimming and cycling and lifting, and they come from people who may already be healthy. They are a handy way to see how much you move, not a score to be beaten.
 
 # Muscle: aging and soreness
-@src Volpi et al., 2004; Cheung, Hume & Maxwell, 2003
+@src Volpi et al., 2004; Cheung, Hume and Maxwell, 2003; Momma et al., BJSM, 2022
+@conf solid
 
-After about age 30, we gradually lose muscle mass, at a rate of roughly 3 to 8 percent per decade, unless we do something about it. The loss is called sarcopenia, and it speeds up in later life, which affects balance, strength and independence. Strength training, such as lifting weights or using resistance bands twice a week, can slow or even reverse it, at any age, and it's linked with a lower risk of early death.
+After about age 30, we gradually lose muscle mass, at a rate of roughly 3 to 8 percent per decade, unless we do something about it. The loss is called sarcopenia, and it speeds up in later life, which affects balance, strength and independence. Strength training, such as lifting weights or using resistance bands twice a week, can slow or even reverse it, at any age, and trials have shown gains in people in their 80s and 90s. A review in 2022 linked muscle-strengthening exercise with a risk of early death that was about 10 to 17 percent lower, with the best results at around 30 to 60 minutes a week. Muscle also helps to control blood sugar, and protects bones in a fall. Older adults may need a bit more protein than younger ones to keep muscle, and spreading it across meals seems to help.
 
-The ache that peaks a day or two after an unfamiliar workout is called delayed-onset muscle soreness. It used to be blamed on lactic acid building up, but lactate clears from muscles within an hour or so of exercise. The soreness is thought to come from tiny tears in muscle fibers and the inflammation that follows. It fades as your body adapts, which is why the same workout hurts less the next time.
+The ache that peaks a day or two after an unfamiliar workout is called delayed-onset muscle soreness. It used to be blamed on lactic acid building up, but lactate clears from muscles within an hour or so of exercise. The soreness is thought to come from tiny tears in muscle fibers and the inflammation that follows. It is worst after movements in which the muscle lengthens under load, such as walking downhill or lowering a weight, and it usually peaks between one and three days after.
+
+It fades as your body adapts, which is why the same workout hurts less the next time, a protective effect that lasts for weeks. The adaptation is the reason to start gently and add a little at a time. Light movement can ease the stiffness for a while, but stretching before or after does not seem to prevent it. A rare, severe breakdown of muscle, called rhabdomyolysis, can follow extreme exertion, and dark urine, intense pain and weakness are a reason to see a doctor, not a sign to push through.
 
 # Sitting and moving
-@src Dunstan et al., 2012
+@src Dunstan et al., Diabetes Care, 2012; Ekelund et al., Lancet, 2016; Biswas et al., Annals, 2015
 @conf mixed
 
-Long stretches of unbroken sitting have been linked to health risks. In one 2012 experiment, people who got up for just a couple of minutes of light walking every 20 minutes had lower blood sugar and insulin levels after meals than those who sat the whole time.
+Long stretches of unbroken sitting have been linked to health risks. In one 2012 experiment in Australia, overweight adults who got up for just a couple of minutes of light walking every 20 minutes had lower blood sugar and insulin levels after meals than those who sat the whole time, with the sugar spike lower by about a quarter. Large studies that follow people for years find that those who sit for most of the day have higher rates of early death, heart disease and diabetes, even after allowing for their exercise, though the link is weaker in people who are active.
 
-How much of sitting's harm is separate from simply not exercising is still debated, and the experiments so far have been small. Either way, getting up often does no harm. A few easy habits can help: stand while on the phone, take a short walk after a meal, or set a timer to remind you to move. You don't need a gym for any of it. The aim is to break up the long, still stretches of the day.
+How much of sitting's harm is separate from simply not exercising is still debated, and the experiments so far have been small. A 2016 analysis of 16 studies, covering more than a million people, found that about an hour a day of moderate activity, such as brisk walking, seemed to cancel out the extra risk of sitting for eight hours. The slogan that sitting is the new smoking is an exaggeration, since the risk is far smaller. Either way, getting up often does no harm.
+
+A few easy habits can help: stand while on the phone, take a short walk after a meal, or set a timer to remind you to move every half hour. You do not need a gym for any of it, and even standing helps a bit. The aim is to break up the long, still stretches of the day. If your job keeps you at a desk, then a walk at lunch, a few stairs and a stretch are cheap ways to do it, and they tend to make the afternoon feel better too.
 
 # Better sleep: what the evidence supports
-@src Qaseem et al., ACP, 2016; Roenneberg et al., 2006
+@src Qaseem et al., ACP, 2016; Drake et al., 2013; Roenneberg et al., Current Biology, 2012
+@conf solid
 
-For chronic insomnia, the best-supported first treatment isn't a sleeping pill. It's a form of talking therapy called CBT for insomnia, which the American College of Physicians recommended as first-line treatment in 2016. It includes keeping a fixed wake-up time, limiting the time you spend awake in bed, and changing anxious thoughts about sleep. It helps most people, and its benefits last longer than those of sleeping pills.
+For chronic insomnia, the best-supported first treatment is not a sleeping pill. It is a form of talking therapy called CBT for insomnia, which the American College of Physicians recommended as first-line treatment in 2016. It includes keeping a fixed wake-up time, using the bed only for sleep and getting up if you lie awake for a long while, limiting the time you spend in bed at first to about the time you actually sleep, and changing anxious thoughts about sleep. It helps most people, and its benefits last longer than those of sleeping pills, which can cause dizziness, memory trouble and dependence. Several programs now offer it online.
 
-If you could change just one thing about your sleep habits, a good choice might be to wake at the same time every day, including weekends. It anchors your body clock, which makes it easier to feel sleepy at the right time in the evening. Most sleep experts also recommend a cool bedroom, about 60 to 67 degrees Fahrenheit, since your core body temperature naturally falls as you go to sleep. Comfort varies from person to person, so it's a guide and not a rule.
+If you could change just one thing about your sleep habits, a good choice might be to wake at the same time every day, including weekends. It anchors your body clock, which makes it easier to feel sleepy at the right time in the evening. Morning daylight helps to set the clock as well. Researchers call the lag that comes from sleeping later on days off social jet lag, and larger gaps have been linked to poorer health.
+
+Most sleep experts also recommend a cool bedroom, about 60 to 67 degrees Fahrenheit, since your core body temperature naturally falls as you go to sleep. Comfort varies from person to person, so it is a guide and not a rule. Caffeine has a half-life of about five hours, and in one trial a dose taken six hours before bed cut sleep by about an hour, so it is wise to stop early in the day. Most adults need seven or more hours. If trouble persists for months, it is worth speaking to a doctor, since sleep apnea and other conditions are common and treatable.
 
 # Alcohol and sleep
-@src Ebrahim et al., 2013
+@src Ebrahim et al., Alcoholism: Clinical and Experimental Research, 2013
+@conf solid
 
-A drink or two may make it easier to fall asleep, which is why many people use it. But as your body breaks down the alcohol during the night, it disrupts sleep. It reduces REM sleep, the stage when most dreaming occurs, and it fragments the second half of the night.
+A drink or two may make it easier to fall asleep, which is why many people use it. Alcohol is a sedative, and it can shorten the time to drop off and increase deep sleep early in the night. But as your body breaks down the alcohol during the night, at a rate of about one standard drink an hour, it disrupts sleep. It reduces REM sleep, the stage when most dreaming occurs, and it fragments the second half of the night, as the body rebounds from the sedation. It also relaxes the muscles of the throat, which can make snoring and sleep apnea worse, and it makes many people need to get up in the night to use the bathroom.
 
-You may not remember waking, but the sleep is lighter and less restful, and you often feel tired the next day. The effect is larger with more alcohol, and it's stronger in people who aren't used to drinking. If you do have a drink in the evening, it helps to have it a few hours before bed, to give your body time to process it. A "nightcap" is a poor sleep aid, however relaxing it may feel at first.
+You may not remember waking, but the sleep is lighter and less restful, and you often feel tired the next day. Studies that measure sleep with sensors on the body find that even a moderate amount of alcohol makes sleep worse, and the effect is larger with more alcohol. It is stronger in people who are not used to drinking, and tolerance to the sedative effect builds up in regular drinkers within days, while the harm to sleep quality does not go away. People who rely on a drink to sleep can end up needing more.
+
+If you do have a drink in the evening, it helps to have it a few hours before bed, to give your body time to process it. A nightcap is a poor sleep aid, however relaxing it may feel at first. For better sleep, a fixed schedule, a cool dark room and a wind-down routine work better, and they do not leave you with a groggy morning.
 
 # Blue light and sleep
-@src Chang et al., 2015
+@src Chang et al., PNAS, 2015; Duraccio et al., Sleep, 2021
 @conf mixed
 
-It's a common worry that the glow from phones and tablets is ruining our sleep. Bright light late in the evening does delay the body clock, and blue-rich light does so a bit more. A 2014 study found that reading on a light-emitting e-reader before bed delayed the release of melatonin.
+It is a common worry that the glow from phones and tablets is ruining our sleep. Bright light late in the evening does delay the body clock, and blue-rich light does so a bit more, because certain light-sensing cells in the eye respond most strongly to blue. A small study published in 2015 found that young adults who read on a light-emitting e-reader before bed for several nights took longer to fall asleep, made less melatonin, had their body clocks shifted later by about an hour and a half, and felt less alert the next morning than when they read a printed book.
 
-But the effect of typical screens in real life seems small, and what you're doing on the screen, whether it's exciting or stressful, may matter as much. Doomscrolling is probably worse for sleep than the color of the light. A sensible approach is to dim your screens in the evening, put them away for the last half hour before bed, and keep the bedroom dark. Those habits help, whatever the exact role of blue light turns out to be.
+But the effect of typical screens in real life seems small, and what you are doing on the screen, whether it is exciting or stressful, may matter as much. Ordinary room lighting in the evening also has an effect, and a screen held close to the face is no brighter than many lamps. A trial in 2021 found that the night mode setting on a phone made no measurable difference to the sleep of college students. Glasses that block blue light have shown mixed results.
+
+Doomscrolling is probably worse for sleep than the color of the light, since it keeps the mind busy and delays going to bed. A sensible approach is to dim your screens in the evening, put them away for the last half hour before bed, and keep the bedroom dark. Those habits help, whatever the exact role of blue light turns out to be.
 
 # Melatonin
-@src Herxheimer & Petrie, 2002; Cohen et al., 2023
+@src Herxheimer and Petrie, Cochrane, 2002; Cohen et al., JAMA, 2023; CDC MMWR, 2022
+@conf solid
 
-Melatonin is a hormone your brain releases at night to signal that it's dark, and the pills are often taken as sleep aids. But it isn't really a sedative. It works best for shifting the body clock, as with jet lag or for people who go to sleep very late.
+Melatonin is a hormone your brain releases at night to signal that it is dark, and the pills are often taken as sleep aids. Its level starts to rise in the hours before your usual bedtime, and falls again in the morning. But it is not really a sedative. It works best for shifting the body clock, as with jet lag after crossing several time zones, or for people who go to sleep very late. For ordinary insomnia the effect is small. A large review found that it helped people fall asleep only about seven minutes sooner, on average.
 
-Small doses, around 0.5 to 3 milligrams, work as well as large ones, and tests have found that the amounts in supplements vary widely from what's on the label. A 2023 study of gummies found that some contained several times the amount listed. It's sensible to talk with a doctor before giving it to children, since little is known about long-term use. It's a signal for timing, not a knockout drug.
+Small doses, around 0.5 to 3 milligrams, work as well as large ones, and tests have found that the amounts in supplements vary widely from what is on the label. In the United States, melatonin is sold as a supplement, and its makers are not checked in advance. A 2023 study of 25 brands of gummies found that 22 were mislabeled, and that some contained several times the amount listed, up to more than three times. A few also held other substances. In several other countries, it needs a prescription.
+
+It is sensible to talk with a doctor before giving it to children, since little is known about long-term use. Poison centers in the United States saw a rise of more than 500 percent in cases of children swallowing melatonin by accident between 2012 and 2021, and the gummies look like candy, so they should be kept out of reach. It is a signal for timing, not a knockout drug.
 
 # The eight glasses myth
-@src Valtin, 2002
+@src Valtin, Am J Physiol, 2002; Food and Nutrition Board, 1945, 2004; Almond et al., NEJM, 2005
+@conf solid
 
-You've probably heard that you should drink eight glasses of water a day. There's no scientific basis for it. It may trace to a 1945 recommendation of about 2.5 liters a day, which also noted that most of that is already in prepared foods.
+You have probably heard that you should drink eight glasses of water a day. There is no scientific basis for it. A kidney specialist, Heinz Valtin, searched the research in 2002 and found no evidence for the rule. It may trace to a 1945 recommendation of about 2.5 liters a day, or one milliliter for each calorie eaten, which also noted that most of that is already in prepared foods. The second sentence was lost, and the number lived on. The US National Academies in 2004 gave a general figure of about 2.7 liters of total water a day for women and 3.7 for men, and noted that about a fifth of it comes from food.
 
-Needs vary with your size, the weather and how active you are. For most healthy people, thirst is a good guide, and tea, coffee and fruit all count. A simple check is the color of your urine, which should be a pale yellow. Older people feel thirst less, and so may need to drink more deliberately. But for most of us, there's no need to carry a gallon jug around.
+Needs vary with your size, the weather and how active you are. For most healthy people, thirst is a good guide, and tea, coffee, milk and fruit all count. The mild diuretic effect of coffee is small at usual amounts. A simple check is the color of your urine, which should be a pale yellow. Older people feel thirst less, and so may need to drink more deliberately, and so do people who are ill with a fever or vomiting.
+
+Drinking too much is a risk as well. In a study of the 2002 Boston Marathon, about 13 percent of the runners who were tested had dangerously low blood sodium, mostly from drinking too much water during the race. But for most of us, there is no need to carry a gallon jug around.
 
 # Sugar and hyperactivity
-@src Wolraich et al., 1995
+@src Wolraich et al., JAMA, 1995; Hoover and Milich, 1994; McCann et al., Lancet, 2007
+@conf solid
 
-Many parents are sure that sugar makes children hyper. But when scientists tested it in controlled trials, giving some children sugar and others a sugar-free placebo without anyone knowing which, there was no effect on behavior. A 1995 review of 23 such studies found nothing, even in children who were said to be sensitive.
+Many parents are sure that sugar makes children hyper. But when scientists tested it in controlled trials, giving some children sugar and others a sugar-free placebo without anyone knowing which, there was no effect on behavior. A 1995 review of 23 such studies found nothing, either on behavior or on thinking skills, even in children who were said to be sensitive.
 
-In another experiment, parents who were told that their child had had sugar rated the child as more hyperactive, though they hadn't. Expectation shaped what they saw. This doesn't mean that sugar is good for children. It has other well-known downsides, such as tooth decay. But the idea that it makes them wild at a birthday party is more likely to be the effect of the party.
+In another experiment, in 1994, mothers were told that their sons had been given sugar, when in fact they had been given a sugar-free drink. They rated the boys as more hyperactive, and stayed closer to them, and criticized them more. Expectation shaped what they saw. This does not mean that sugar is good for children. It has other well-known downsides, such as tooth decay, and the World Health Organization advises keeping added sugars to under a tenth of daily calories.
+
+The idea that it makes them wild at a birthday party is more likely to be the effect of the party, with its crowd of friends, its games and its lack of routine. One thing that may have fed the belief is a separate finding, in a 2007 British study, that a mix of artificial food colors and a preservative gave a small increase in restless behavior in some children. That effect was small, and it was not about sugar. A calm party, and a fair look at what the child is really doing, are better guides than the candy. If a child's restlessness is constant, at school and at home and on days with no sweets at all, then a talk with the doctor about attention problems, or sleep, or hunger, is far more useful than cutting out dessert.
 
 # Protein and fiber
-@src US Dietary Reference Intakes; USDA Dietary Guidelines
+@src US Dietary Reference Intakes; USDA Dietary Guidelines; Reynolds et al., Lancet, 2019
+@conf solid
 
-The official recommended minimum for adults is 0.8 grams of protein per kilogram of body weight per day, which works out to about 56 grams for a person of 70 kilograms, or 154 pounds. Some experts argue for more, especially for older adults, who absorb protein less efficiently, and for people who lift weights. It's easy to meet from foods like beans, eggs, fish, dairy and meat.
+The official recommended minimum for adults is 0.8 grams of protein per kilogram of body weight per day, which works out to about 56 grams for a person of 70 kilograms, or 154 pounds. Some experts argue for more, around 1.0 to 1.2 grams per kilogram, especially for older adults, whose muscles respond less to a given dose of protein, and for people who lift weights. It is easy to meet from foods like beans, eggs, fish, dairy and meat, and most Americans already eat more than the minimum. Plant foods can supply all of the building blocks if you eat a mix, such as beans with rice or bread, over the course of a day. A small amount at each meal seems to work better for muscle than one big serving in the evening.
 
-Fiber is the part of plants that your body can't digest, and it's good for your gut and your heart. Experts recommend about 25 grams a day for women and 38 for men, but the average American eats only about 16. Beans, oats, vegetables, fruit and whole grains are good sources. Diets high in fiber are linked with a lower risk of heart disease, type 2 diabetes and some cancers. Most people get plenty of protein, but not enough fiber.
+Fiber is the part of plants that your body cannot digest, and it is good for your gut and your heart. Some kinds, found in oats, beans and apples, dissolve in water and help to lower cholesterol, and others, in whole grains and vegetables, add bulk and keep things moving. The bacteria in your large intestine feed on it, and produce acids that nourish the lining of the gut. Experts recommend about 25 grams a day for women and 38 for men, which is 14 grams for every 1,000 calories, but the average American eats only about 16.
+
+Beans, oats, vegetables, fruit and whole grains are good sources. A big review in 2019 for the World Health Organization, which pooled hundreds of studies, found that people who ate the most fiber had a risk of early death and of heart disease that was 15 to 30 percent lower than those who ate the least, at around 25 to 29 grams a day. Diets high in fiber are also linked with a lower risk of type 2 diabetes and some cancers. Most people get plenty of protein, but not enough fiber. If you want to add more, do it gradually and drink water, since a sudden jump can cause gas and cramps.
 
 # Ultra-processed food
-@src Hall et al., Cell Metabolism, 2019
+@src Hall et al., Cell Metabolism, 2019; Monteiro et al., NOVA classification; Lane et al., BMJ, 2024
+@conf mixed
 
-In a 2019 study at the US National Institutes of Health, 20 volunteers lived in a research center for a month. For two weeks they ate meals made mostly of ultra-processed foods, and for two weeks, mostly unprocessed foods, with the menus matched for calories, sugar, fat and fiber on offer.
+In a 2019 study at the US National Institutes of Health, 20 volunteers lived in a research center for a month. For two weeks they ate meals made mostly of ultra-processed foods, and for two weeks, mostly unprocessed foods, with the menus matched for the calories offered, and for sugar, fat, fiber and other nutrients. They were allowed to eat as much or as little as they liked, and the researchers measured every bite. The category comes from a Brazilian scientist, Carlos Monteiro, who grouped foods by how much industrial processing they have had. It covers items made mostly of extracted ingredients and additives, such as soft drinks, packaged snacks, instant noodles, many breakfast cereals and reconstituted meats.
 
-On the ultra-processed diet, they ate about 500 more calories a day, and gained about a kilogram in two weeks. On the unprocessed diet, they lost about a kilogram. They also ate faster on the ultra-processed diet. It was a small study, but a carefully controlled one. It suggests that the way food is made may affect how much we eat, and so it's a reason to eat more food that's close to its natural form.
+On the ultra-processed diet, they ate about 500 more calories a day, and gained about a kilogram in two weeks. On the unprocessed diet, they lost about a kilogram. They also ate faster on the ultra-processed diet, which may be part of why they ate more, since the foods are soft, sweet or salty, and easy to eat in large amounts. It was a small study, but a carefully controlled one, and it did not show which feature of the food mattered.
+
+Large studies that follow people for years link a diet high in ultra-processed food with obesity, heart disease and early death, and a review in 2024 found links with dozens of health outcomes. But most of that work is observational, and these foods are also eaten more by people with lower incomes and less time. Not every item in the class is bad either, since some breads and yogurts count. The study suggests that the way food is made may affect how much we eat, and so it is a reason to eat more food that is close to its natural form.
 
 # The Mediterranean diet
-@src Estruch et al., NEJM, 2013, 2018
+@src Estruch et al., NEJM, 2013 and 2018; Keys, Seven Countries Study; Cochrane Review, 2019
+@conf solid
 
-A pattern of eating rich in vegetables, olive oil, fish, nuts and legumes, with little red meat, has among the best evidence for protecting the heart. The 2013 PREDIMED trial in Spain found that it cut major heart events by about 30 percent.
+A pattern of eating rich in vegetables, olive oil, fish, nuts and legumes, with little red meat, has among the best evidence for protecting the heart. Its study began in the 1950s, when the American physiologist Ancel Keys noticed that men in southern Italy and Greece had far less heart disease than men in the United States. The 2013 PREDIMED trial in Spain then tested it. It enrolled about 7,400 people at high risk of heart disease, and told one group to follow the diet with extra olive oil, another to follow it with a daily handful of nuts, and a third to follow a low-fat diet. The two Mediterranean groups had about 30 percent fewer major heart events, such as heart attacks and strokes.
 
-The paper was retracted in 2018 because of problems with how some participants had been randomized, then reanalyzed and republished with similar results. That kind of correction is how science is supposed to work, and the conclusion held up. The diet isn't exotic or expensive. It's mainly about eating more plants, using olive oil as the main fat, and eating fish more than red meat. The pleasures of sharing meals are part of the tradition.
+The paper was retracted in 2018 because of problems with how some participants had been randomized, since in a few places whole households or clinics had been assigned together. The researchers reanalyzed the data without those participants, and republished it with similar results. That kind of correction is how science is supposed to work, and the conclusion held up, although it is less certain than a trial with no such flaw would make it.
+
+The diet is not exotic or expensive. It is mainly about eating more plants, using olive oil as the main fat, and eating fish more than red meat, with whole grains, fruit and herbs. The traditional pattern includes some wine with meals, but doctors do not advise anyone to start drinking for health. The pleasures of sharing meals, and of moving on foot through the day, are part of the tradition too, and may be part of why it works. It also is a good example of a healthy pattern that is not a short-term diet but a way of eating for life.
 
 # Breakfast and fasting: what the trials show
-@src Sievert et al., BMJ, 2019; Liu et al., NEJM, 2022
+@src Sievert et al., BMJ, 2019; Liu et al., NEJM, 2022; Lowe et al., JAMA Internal Medicine, 2020
 @conf mixed
 
-"Breakfast is the most important meal of the day" was popularized, in part, by cereal marketing. When researchers reviewed the trials in 2019, they found that eating breakfast didn't help people lose weight, and that those who ate it tended to consume slightly more calories overall. Whether you eat breakfast matters less than what you eat during the day. If you're hungry in the morning, eat. If not, there's no need to force it.
+Breakfast is the most important meal of the day, we are told, an idea that was popularized, in part, by cereal marketing. When researchers reviewed 13 trials in 2019, they found that eating breakfast did not help people lose weight, and that those who ate it tended to consume about 260 more calories a day overall, and to weigh slightly more. The studies were small and short, and so the review cannot rule out a small effect. For children, there is some evidence that a meal in the morning helps attention at school, particularly for those who would otherwise go hungry. Whether you eat breakfast matters less than what you eat during the day. If you are hungry in the morning, eat. If not, there is no need to force it.
 
-Eating only during a limited window, say eight hours a day, has also become very popular. In a 2022 trial of 139 people with obesity, one group ate within an eight-hour window and another simply counted calories. After a year, there was no difference in weight loss. Time-restricted eating works for people who find it easier, but the best plan is the one that you can stick with.
+Eating only during a limited window, say eight hours a day, has also become very popular. In a 2022 trial of 139 people with obesity, one group ate within an eight-hour window and another simply counted calories. After a year, there was no difference in weight loss, with both groups losing several kilograms. In a trial in 2020 of 16 hours of fasting each day over twelve weeks, the people who fasted did not lose significantly more weight than the others, and some of what they lost was muscle.
+
+Studies in animals, and some short ones in people, suggest that fasting may improve blood sugar and blood pressure, and research continues. Time-restricted eating works for people who find it easier, because it gives a simple rule and removes late-night snacking, but it is not a magic switch. It may not suit people who take diabetes medicine, who are pregnant, or who have had an eating disorder. The best plan is the one that you can stick with.
 
 # Vitamin D and vitamin C
-@src Manson et al., NEJM, 2019; Hemilä & Chalker, Cochrane, 2013
+@src Manson et al., NEJM, 2019; Hemilä and Chalker, Cochrane, 2013; Institute of Medicine, 2011
+@conf solid
 
-Vitamin D is essential, and many people take supplements hoping to prevent disease. But in the large VITAL trial, 25,871 healthy adults took 2,000 units a day or a placebo for about five years. There was no reduction in cancer or heart disease. People who are actually deficient do need vitamin D, which a blood test can show, but for everyone else, extra pills don't seem to add protection.
+Vitamin D is essential, since it helps the body to absorb calcium for bones, and many people take supplements hoping to prevent disease. Skin makes it from sunlight, and so people in northern places can run low in winter. But in the large VITAL trial, 25,871 healthy adults took 2,000 units a day or a placebo for about five years. There was no reduction in cancer or heart disease. Other large trials since then have agreed. People who are actually deficient do need vitamin D, which a blood test can show, but for everyone else, extra pills do not seem to add protection. The usual recommendation is about 600 to 800 units a day from food and sun, and taking very large doses can raise blood calcium and harm the kidneys.
 
-Vitamin C has a long reputation as a cold preventer, popularized by the chemist Linus Pauling. A Cochrane review of dozens of trials found that taking it regularly doesn't prevent colds in most people. It does shorten them slightly, by about 8 percent in adults. The one exception is people under heavy physical stress, such as marathon runners and skiers, among whom it halved the risk.
+Vitamin C has a long reputation as a cold preventer, popularized by the chemist Linus Pauling, a two-time Nobel winner, who promoted it in a 1970 book. A Cochrane review of dozens of trials found that taking it regularly does not prevent colds in most people. It does shorten them slightly, by about 8 percent in adults, and 14 percent in children, which is less than a day. Starting it after the first sign of a cold has not been shown to help.
+
+The one exception is people under heavy physical stress, such as marathon runners and skiers, among whom it halved the risk. The vitamin itself is essential, and without it people develop scurvy, the disease that killed many sailors until a Scottish naval surgeon, James Lind, showed in 1747 that oranges and lemons cured it. A varied diet, with citrus, peppers, kiwi and greens, gives all that most people need, at about 75 to 90 milligrams a day.
 
 # Multivitamins and fish oil
-@src USPSTF, 2022; ASCEND, 2018
+@src USPSTF, JAMA, 2022; ASCEND, NEJM, 2018; Bhatt et al., REDUCE-IT, NEJM, 2019
 @conf mixed
 
-A multivitamin is a popular daily habit. In 2022 the US Preventive Services Task Force reviewed the evidence and concluded that there isn't enough to say whether most vitamin and mineral supplements prevent cancer or heart disease in healthy adults. They haven't been shown to do harm at normal doses, but a balanced diet comes first. Some people, such as pregnant women, do need particular supplements.
+A multivitamin is a popular daily habit. In 2022 the US Preventive Services Task Force reviewed the evidence and concluded that there is not enough to say whether most vitamin and mineral supplements prevent cancer or heart disease in healthy adults. One large trial of older male doctors found about 8 percent fewer cancers, and another trial found a small gain in memory in older adults, but the findings need to be confirmed. They have not been shown to do harm at normal doses, but a balanced diet comes first. The same panel advised against beta-carotene and vitamin E pills for prevention, since beta-carotene raised the risk of lung cancer in smokers in two big trials. Some people do need particular supplements, such as folic acid for women who may become pregnant, which prevents birth defects of the spine, vitamin B12 for vegans and some older adults, and iron in pregnancy.
 
-Eating fish twice a week is linked with better health, so fish oil capsules seem like a natural idea. But in large trials of healthy people, including VITAL and ASCEND, omega-3 supplements didn't reduce heart attacks or strokes. It may be that the benefit comes from eating fish in place of other foods, or from other nutrients in it. For people with very high triglycerides, a prescription form can help.
+Eating fish twice a week is linked with better health, so fish oil capsules seem like a natural idea. But in large trials of healthy people, including VITAL and ASCEND, omega-3 supplements did not cut the main measure of heart attacks and strokes. It may be that the benefit comes from eating fish in place of other foods, or from other nutrients in it. Some trials found a small rise in irregular heartbeat at higher doses.
+
+For people with very high triglycerides, a prescription form can help. In one trial, REDUCE-IT, a purified form of one of the omega-3 fats, at a high dose, cut heart events by about a quarter in people with high triglycerides who were already on statins, though another trial with a different mix found no benefit. The lesson is that a result for one product in one group of patients does not carry over to the pills on a drugstore shelf.
 
 # Handwashing and colds that aren't from cold
-@src CDC; Eccles, 2002; Johnson & Eccles, 2005
+@src CDC; Semmelweis, 1861; Eccles, 2002; Johnson and Eccles, 2005; Foxman et al., PNAS, 2015
 @conf mixed
 
-The CDC recommends washing your hands with soap and water for at least 20 seconds, which is about as long as humming "Happy Birthday" twice. Scrub the backs of your hands, between your fingers and under your nails. Soap and friction lift germs from the skin, so they're rinsed away. If you can't wash, an alcohol-based sanitizer with at least 60 percent alcohol is a good second choice.
+The CDC recommends washing your hands with soap and water for at least 20 seconds, which is about as long as humming Happy Birthday twice. Wet your hands, lather the backs, between your fingers and under your nails, then rinse and dry them on a clean towel. Soap and friction lift germs from the skin, so they are rinsed away, and drying matters too, since damp skin picks up and passes on germs more easily. Reviews have found that washing reduces diarrhea illness by roughly a quarter to a third. If you cannot wash, an alcohol-based sanitizer with at least 60 percent alcohol is a good second choice, but it works poorly on visibly dirty hands, and it does not kill some germs, such as norovirus. The power of the habit was shown in 1847 by Ignaz Semmelweis, a doctor in Vienna, whose ward saw deaths of new mothers fall sharply when he made doctors wash with a chlorine solution. Most of his colleagues rejected his idea.
 
-Your grandmother may have told you to dry your hair or you'd catch a cold. Colds are caused by viruses, not by chill. But there may be a grain of truth. Cooling of the nose can weaken its defenses against viruses such as rhinovirus, and in winter, people gather indoors, where germs spread. Going out with wet hair doesn't cause an infection by itself, but it may make you more vulnerable if a virus is present.
+Your grandmother may have told you to dry your hair or you would catch a cold. Colds are caused by viruses, not by chill. But there may be a grain of truth. In a 2005 experiment in Wales, volunteers who sat for twenty minutes with their feet in cold water had more cold symptoms in the next days, 29 percent against 9 percent of the others. A 2015 study at Yale found that cooler air in the nose weakened the defenses of cells against a cold virus.
+
+In winter, people also gather indoors, where germs spread. Going out with wet hair does not cause an infection by itself, but it may make you more vulnerable if a virus is present. The most useful habits are still the plain ones, washing hands, and staying home when you are sick.
 
 # Herd immunity for measles
-@src WHO
+@src WHO; CDC, Measles, 2023; Anderson and May, Infectious Diseases of Humans, 1991
+@conf solid
 
-When enough people in a community are immune, a disease can't spread easily, and even those who can't be vaccinated are protected. This is called herd immunity. For measles, which is extremely contagious, about 95 percent of people need to be immune.
+When enough people in a community are immune, a disease cannot spread easily, and even those who cannot be vaccinated are protected. This is called herd immunity. For measles, which is extremely contagious, about 95 percent of people need to be immune. The number comes from simple arithmetic: it is one minus one divided by the average number of people each case infects. The higher that number, the larger the share of people who must be protected to stop the chain.
 
-One infected person can pass it on to 12 to 18 unprotected people. That's why even a small fall in vaccination rates can lead to outbreaks. It also explains why babies who are too young for the vaccine, and people with weakened immune systems, depend on the people around them. Vaccination protects the person who gets it, and it also protects the people around them, which is part of what makes it a community effort.
+One infected person can pass measles on to 12 to 18 unprotected people, and the virus can hang in the air of a room for up to two hours after the sick person has left. That is why even a small fall in vaccination rates can lead to outbreaks. In 2019 the United States had more than 1,200 cases, the most in 27 years, although it had declared measles eliminated in 2000. It also explains why babies who are too young for the vaccine, and people with weakened immune systems, depend on the people around them.
+
+The disease is not mild. About 1 in 20 children with measles gets pneumonia, which is the most common cause of death, about 1 in 1,000 gets a swelling of the brain, and 1 to 3 in 1,000 die, even in rich countries. Two doses of the vaccine are about 97 percent effective, and the WHO estimates that vaccination prevented around 57 million deaths between 2000 and 2022. Vaccination protects the person who gets it, and it also protects the people around them, which is part of what makes it a community effort.
 
 # Sunscreen
-@src Green et al., J Clin Oncol, 2011
+@src Green et al., J Clin Oncol, 2011; American Academy of Dermatology; American Cancer Society
+@conf solid
 
-A sunscreen of SPF 30 blocks about 97 percent of the burning UVB rays, and SPF 50 blocks about 98 percent, so the gain beyond 30 is small. In an Australian trial in the 1990s, people told to use sunscreen daily had about half as many new melanomas, the most dangerous skin cancer, as the others, after about ten years of follow-up.
+A sunscreen of SPF 30 blocks about 97 percent of the burning UVB rays, and SPF 50 blocks about 98 percent, so the gain beyond 30 is small. SPF only describes protection against UVB, so the label to look for is broad spectrum, which means that it also screens out UVA, the rays that age the skin and also contribute to cancer. In an Australian trial in the 1990s, people told to use sunscreen daily had about half as many new melanomas, the most dangerous skin cancer, as the others, after about ten years of follow-up. The numbers were small, 11 cases against 22, but the result fits with what is known about how sunlight damages DNA.
 
-Reapply every two hours and after swimming, as no sunscreen blocks everything. A broad-brimmed hat, a shirt and shade work as well, and they don't wash off. Most of the damage to the skin comes from sun exposure over many years, so it's worth building good habits early. The sun is also the main way our skin makes vitamin D, so the aim is to avoid burns, and not to avoid the sun entirely.
+Most people put on only a quarter to a half of the amount that is tested, and so they get much less than the number on the bottle. A good rule is about a shot glass full for the whole body, and about a teaspoon for the face and neck. Reapply every two hours and after swimming, as no sunscreen blocks everything. A broad-brimmed hat, a shirt and shade work as well, and they do not wash off.
+
+Most of the damage to the skin comes from sun exposure over many years, so it is worth building good habits early. A tan is not protection, it is a sign that the skin has been damaged. Melanoma caught early is almost always cured, with about 99 percent of people alive after five years, which is why a doctor should look at any mole that changes. The sun is also the main way our skin makes vitamin D, so the aim is to avoid burns, and not to avoid the sun entirely.
 
 # Quitting smoking
-@src Jha et al., NEJM, 2013
+@src Jha et al., NEJM, 2013; US Surgeon General, 1990 and 2020; Cochrane Tobacco Addiction Group
+@conf solid
 
-In a large study published in 2013, researchers followed more than 200,000 American adults. Smokers who quit between the ages of 25 and 34 gained about ten years of life compared with those who kept smoking, essentially reaching the life expectancy of those who'd never smoked. Quitting between 35 and 44 gained about nine years, and between 45 and 54, about six.
+In a large study published in 2013, researchers followed more than 200,000 American adults. Smokers who quit between the ages of 25 and 34 gained about ten years of life compared with those who kept smoking, essentially reaching the life expectancy of those who had never smoked. Quitting between 35 and 44 gained about nine years, between 45 and 54, about six, and between 55 and 64, about four. Those who kept smoking lost at least ten years of life, on average.
 
-Even those who quit at 65 gained some years. It's never too late to get something out of quitting. It often takes several tries, and that's normal. Nicotine replacement, medicines and counseling can each improve the chances of success, and a doctor can help to find the right combination. Each attempt teaches you something that can be used next time.
+Even those who quit later gained some years, and the body starts to recover quickly. Within a year, the added risk of heart attack falls by about half, and within ten years the risk of lung cancer falls to about half that of a continuing smoker. It is never too late to get something out of quitting. It often takes several tries, sometimes many, and that is normal, since nicotine is truly addictive. Each attempt teaches you something that can be used next time, such as which situations trigger the urge.
+
+Nicotine replacement, medicines and counseling can each improve the chances of success, and a doctor can help to find the right combination. Using a patch together with gum or lozenges works better than either alone, and the prescription drug varenicline is among the most effective single options. Counseling added to medicine does better than either by itself. In the United States, a free quitline, 1-800-QUIT-NOW, connects callers with a trained coach. Some trials suggest that nicotine e-cigarettes help some smokers quit, but their long-term safety is not known, so it is a question to raise with a doctor. Whichever way you choose, the goal is to stop smoking completely.
 
 # Alcohol and health
-@src WHO, 2023; Stockwell et al., 2016
+@src WHO, 2023; Stockwell et al., 2016; Rumgay et al., Lancet Oncology, 2021; GBD 2016 Alcohol Collaborators
 @conf mixed
 
-In 2023 the World Health Organization stated that no level of alcohol consumption is entirely safe for health. For years, studies suggested that moderate drinking might protect the heart. But a 2016 analysis found that the apparent benefit mostly disappeared when it was taken into account that the "non-drinkers" in many studies included former drinkers who'd quit because of illness, which made abstainers look unhealthy.
+In 2023 the World Health Organization stated that no level of alcohol consumption is entirely safe for health. For years, studies suggested that moderate drinking might protect the heart. But a 2016 analysis of 87 studies found that the apparent benefit mostly disappeared when it was taken into account that the non-drinkers in many studies included former drinkers who had quit because of illness, which made abstainers look unhealthy. Studies that use genes to separate the effect of alcohol from other habits, which are harder to fool, have also found no protection. A large survey of the global burden of disease in 2018 concluded that the level of drinking that minimizes loss of health is zero.
 
-The risks rise with the amount, and they include several cancers, liver disease and accidents. It doesn't mean that one glass of wine is a disaster. It means that no one should take up drinking for their health, and that drinking less is generally better than drinking more. Science on this is still moving, and the best advice is to know the numbers and make your own informed choice.
+The risks rise with the amount, and they include several cancers, liver disease and accidents. Alcohol is classed as a cause of cancer, and is linked to cancers of the mouth, throat, esophagus, liver, colon and breast, and an estimated 4 percent of cancers around the world in 2020 were due to it. Breast cancer risk rises even with a drink a day. Nearly a third of road deaths in the United States involve a driver who has been drinking. A standard drink in the United States holds 14 grams of pure alcohol, which is a 12-ounce beer, a 5-ounce glass of wine or a 1.5-ounce shot of spirits.
+
+It does not mean that one glass of wine is a disaster. The extra risk from a drink or two is small for any one person, and many guidelines still set limits, although some have fallen, and Canada advised in 2023 that two drinks a week or fewer is low risk. It means that no one should take up drinking for their health, and that drinking less is generally better than drinking more. Science on this is still moving, and the best advice is to know the numbers and make your own informed choice.
 
 # Normal body temperature
-@src Wunderlich, 1868; Protsiv et al., eLife, 2020
+@src Wunderlich, 1868; Mackowiak et al., JAMA, 1992; Obermeyer et al., BMJ, 2017; Protsiv et al., eLife, 2020
+@conf solid
 
-The "normal" body temperature of 98.6 degrees Fahrenheit came from a huge study of about 25,000 people by the German doctor Carl Wunderlich in the 1850s. Modern measurements find the average is lower, about 97.5 to 97.9, and a 2020 study found that the average in the US has been drifting downward, by about 0.03 degrees Celsius for each decade of birth.
+The normal body temperature of 98.6 degrees Fahrenheit came from a huge study of about 25,000 people by the German doctor Carl Wunderlich, who published it in 1868 after taking, by his account, millions of readings in a Leipzig hospital. His thermometers were about a foot long and were held in the armpit, and some may have read a little high. Modern measurements find the average is lower, about 97.5 to 97.9, and a 2017 study of 35,000 patients put the average mouth reading at 97.9. A 2020 study of the temperatures of three groups, Union Army veterans, and two later groups of Americans, found that the average has been drifting downward, by about 0.03 degrees Celsius for each decade of birth, so that men born in the early 1800s were about 0.6 degrees Celsius warmer than men of today.
 
-It also varies by time of day and between people. It tends to be lowest in the early morning and highest in the late afternoon. Possible reasons for the drift include less infection and inflammation in modern life. The lesson is that "normal" is a range and not a single number. What matters is how your own temperature compares with your usual, and how you feel.
+It also varies by time of day and between people. It tends to be lowest in the early morning and highest in the late afternoon, by about a degree Fahrenheit. In women, it rises by a few tenths of a degree after ovulation. Older adults often run cooler, and may not have much of a fever even when they are very ill. The place where it is taken matters too, since rectal readings are the highest, mouth and ear readings are lower, and a forehead scan may be a bit less accurate.
+
+Possible reasons for the drift include less infection and inflammation in modern life, and a warmer indoor setting that means our bodies burn less to stay warm. A fever is generally counted as 100.4 degrees Fahrenheit, or 38 Celsius, and above. The lesson is that normal is a range and not a single number. What matters is how your own temperature compares with your usual, and how you feel.
 
 # Blood pressure
-@src American Heart Association
+@src American Heart Association and American College of Cardiology, 2017; SPRINT, NEJM, 2015; WHO, 2023
+@conf solid
 
-Blood pressure is written as two numbers, such as 120 over 80. The top number is the pressure in your arteries as the heart beats, and the bottom is the pressure between beats. Normal is below 120 over 80.
+Blood pressure is written as two numbers, such as 120 over 80, in units called millimeters of mercury. The top number, the systolic pressure, is the pressure in your arteries as the heart beats, and the bottom, the diastolic, is the pressure between beats. Normal is below 120 over 80. Under the 2017 guidelines of the American heart groups, 130 over 80 or higher counts as high blood pressure, and 180 over 120 or more, with symptoms such as chest pain or confusion, is an emergency. The first measurement was made in 1733 by a clergyman, Stephen Hales, who put a brass tube into the artery of a horse and watched the blood rise eight feet in a glass pipe.
 
-High blood pressure usually has no symptoms, so the only way to know is to have it measured. It's a major risk factor for heart disease and stroke, and it's treatable. A single reading can be misleading, since pressure rises when you are stressed or have just been hurrying, so doctors look at several. Less salt, more exercise, a healthy weight and, where needed, medicine can bring it down. It's among the most useful numbers to know about your own body.
+High blood pressure usually has no symptoms, so the only way to know is to have it measured. The World Health Organization estimated in 2023 that more than a billion adults have it, and that nearly half of them do not know. It is a major risk factor for heart disease and stroke, and it is treatable. In a large trial, SPRINT, in 2015, lowering the top number to under 120 in high-risk adults, instead of under 140, cut heart events by about a quarter and deaths by more than a quarter.
+
+A single reading can be misleading, since pressure rises when you are stressed or have just been hurrying, so doctors look at several, and home checks help. Sit quietly for five minutes with your feet flat and your arm supported at heart level. Less salt, more exercise, a healthy weight and, where needed, medicine can bring it down. Losing about a kilogram can lower it by about one point. It is among the most useful numbers to know about your own body.
 
 # Three body myths: knuckles, gum and nails
-@src Unger, 1998; Standard medical references
+@src Unger, Arthritis and Rheumatism, 1998; Castellanos and Axelrod, 1990; Standard medical references
+@conf solid
 
-The idea that cracking your knuckles causes arthritis is a persistent myth. The popping sound comes from gas bubbles in the joint fluid. A doctor named Donald Unger cracked the knuckles of his left hand, but not his right, at least twice a day for more than 60 years, to test it. He found no arthritis in either hand, and he received an Ig Nobel Prize in 2009.
+The idea that cracking your knuckles causes arthritis is a persistent myth. The popping sound comes from gas in the joint fluid, and a 2015 study with a live MRI scan suggested that it is made as a cavity forms in the fluid as the joint is pulled apart. A doctor named Donald Unger cracked the knuckles of his left hand, but not his right, at least twice a day for more than 60 years, to test it. He found no arthritis in either hand, and he received an Ig Nobel Prize in 2009. A study of several hundred people in 1990 found no more arthritis in habitual crackers either, though it did find more hand swelling and a weaker grip in those who did it most. It is a habit that is probably harmless, but it is not necessary.
 
-You may have heard that swallowed gum stays in your stomach for seven years. That's false. Gum base isn't digested like other food, but the gut moves it along like other indigestible things, such as seeds or fiber, and it passes out within a few days. And it's a classic scary story that hair and nails keep growing after death. They don't. Growth requires the energy supply of living cells. What happens is that skin dries out and pulls back, which exposes more of the nails and the stubble on a face, and makes them look longer.
+You may have heard that swallowed gum stays in your stomach for seven years. That is false. Gum base is a rubbery material that is not digested like other food, but the gut moves it along like other indigestible things, such as seeds or fiber, and it passes out within a few days. The rare problems that doctors have reported involved children who swallowed large amounts of it, again and again.
+
+And it is a classic scary story that hair and nails keep growing after death. They do not. Growth requires the energy supply of living cells, and that stops when the heart does. What happens is that skin dries out and pulls back, which exposes more of the nails and the stubble on a face, and makes them look longer. In each case a half-seen fact made a good story, and the story spread because it was more fun than the truth.
 
 # CPR and the Bee Gees
-@src American Heart Association; Matlock et al., 2012
+@src American Heart Association; Matlock et al., 2012; Hafner et al., 2008; Sasson et al., JAMA, 2010
+@conf solid
 
-In cardiopulmonary resuscitation, you push hard and fast on the center of the chest, about 100 to 120 times a minute, to keep blood flowing to the brain. If someone's heart stops, the first few minutes are critical, and what a bystander does can decide whether they live.
+In cardiopulmonary resuscitation, you push hard and fast on the center of the chest, about 100 to 120 times a minute, to keep blood flowing to the brain. The push should go down about two inches, with the chest allowed to come back up each time. If someone's heart stops, the first few minutes are critical, and what a bystander does can decide whether they live. In the United States, about 350,000 people have a cardiac arrest outside a hospital each year, and only about one in ten survives, but CPR from a bystander can double or triple the odds.
 
-The Bee Gees song "Stayin' Alive" has about 103 beats per minute, and in one study, people who practiced to it kept good pace. If you see someone collapse, call emergency services first, and use an automated external defibrillator if there's one nearby. These machines give spoken instructions, and they won't shock someone who doesn't need it. Many communities offer short courses, and learning takes only an afternoon.
+The Bee Gees song Stayin' Alive has about 103 beats per minute, and in studies, people who practiced to it kept good pace. Other songs are used too, such as Another One Bites the Dust, at about 110. If you see someone collapse, call emergency services first, and use an automated external defibrillator if there is one nearby. These machines give spoken instructions, and they will not shock someone who does not need it. Many public places have them, and some are in cabinets on walls.
+
+For an adult who suddenly collapses, the advice for people who have not been trained is hands-only CPR, with no breaths, since the blood already holds oxygen for the first few minutes. For children, and for people who have drowned or stopped breathing from another cause, rescue breaths matter more, and a trained helper should give them. Ribs sometimes break, and that is not a reason to stop. Many communities offer short courses, and learning takes only an afternoon.
 
 # Stroke: FAST
-@src American Stroke Association
+@src American Stroke Association; Saver, Stroke, 2006; Emberson et al., Lancet, 2014
+@conf solid
 
-A stroke happens when blood flow to part of the brain is blocked or a vessel bursts. The acronym FAST helps you recognize it: Face drooping, Arm weakness, Speech difficulty, and Time to call emergency services. Treatment works best within a few hours.
+A stroke happens when blood flow to part of the brain is blocked or a vessel bursts. About 87 percent are of the first kind, caused by a clot. The acronym FAST helps you recognize it: Face drooping, Arm weakness, Speech difficulty, and Time to call emergency services. Some groups add B for balance and E for eyes, such as sudden loss of vision. Treatment works best within a few hours, when a clot-busting drug can be given within about four and a half hours of the first signs, and for large clots a procedure that removes it can work for some people even later.
 
-On average, the brain loses about 1.9 million neurons for each minute that a stroke goes untreated, which is why doctors say "time is brain." If you see any of the signs, don't wait to see if they go away. Note the time that the symptoms began, because it affects which treatments can be used. A call made quickly can mean the difference between full recovery and lasting disability.
+On average, the brain loses about 1.9 million neurons for each minute that a stroke goes untreated, which is why doctors say time is brain. If you see any of the signs, do not wait to see if they go away. Note the time that the symptoms began, or when the person was last known to be well, because it affects which treatments can be used. Do not drive yourself, and do not give food or drink, since swallowing may be affected. A call made quickly can mean the difference between full recovery and lasting disability.
+
+Even signs that fade within minutes are a warning, and they need medical care the same day. This is called a transient ischemic attack, or mini-stroke, and a share of people who have one go on to have a full stroke within days. Stroke is a leading cause of long-term disability, and keeping blood pressure down, not smoking and staying active reduce the chance of one.
 
 # Heart attacks differ in women
-@src American Heart Association
+@src American Heart Association; Pope et al., NEJM, 2000; CDC
+@conf solid
 
-The classic picture of a heart attack, crushing chest pain and pain down the left arm, is more typical of men. Women, while they often do have chest discomfort too, are more likely to have other symptoms: unusual tiredness, nausea, shortness of breath, or pain in the jaw, neck or back.
+The classic picture of a heart attack, crushing chest pain and pain down the left arm, is more typical of men. Women, while they often do have chest discomfort too, and it is still the most common sign in both sexes, are more likely to have other symptoms as well: unusual tiredness, nausea, shortness of breath, light-headedness, or pain in the jaw, neck or back. The pain may come and go, and it may feel more like pressure or an ache than like a stabbing pain. Heart disease is the leading cause of death in women in the United States, accounting for about one death in five.
 
-Because the signs can be less obvious, women sometimes delay getting help, and doctors sometimes miss it. Any of these symptoms deserves a call for help. Don't drive yourself if you suspect a heart attack. An ambulance crew can begin treatment on the way. It's one of those areas of medicine where research has long focused on men, and where awareness has been slowly catching up.
+Because the signs can be less obvious, women sometimes delay getting help, and doctors sometimes miss it. A large study in 2000 found that women under 55 who came to an emergency room in the middle of a heart attack were about seven times more likely than men of the same age to be sent home. Some heart attacks in women, especially younger ones, are caused by a tear in the wall of a heart artery, not by a clogged artery. These can look different on tests.
+
+Any of these symptoms deserves a call for help. Do not drive yourself if you suspect a heart attack. An ambulance crew can begin treatment on the way, and the dispatcher may advise chewing an aspirin. It is one of those areas of medicine where research has long focused on men, and where awareness has been slowly catching up.
 
 # Drowning is quiet
-@src Pia, 1974
+@src Pia, 1974; WHO Global Report on Drowning, 2014; CDC; Thompson and Rivara, Cochrane, 2000
+@conf solid
 
-In films, drowning looks like a person thrashing and shouting. In reality, it's usually silent. A person in trouble can't call out because they need all their breath just to breathe. Their arms tend to press down on the water, they stay upright, and it can take as little as 20 to 60 seconds.
+In films, drowning looks like a person thrashing and shouting. In reality, it is usually silent. A person in trouble cannot call out because they need all their breath just to breathe, and the mouth keeps sinking below the surface and rising again. Their arms tend to press down on the water at their sides, they stay upright with little or no kicking, and it can take as little as 20 to 60 seconds. The lifeguard Francesco Pia described this as the instinctive drowning response in 1974, and it is the reason that a drowning person often cannot wave for help.
 
-It's why parents are advised to watch children near water constantly, and not to rely on hearing a splash or a cry. A child who has gone quiet in the water is a reason for alarm. For adults, the signs to look for include a head low in the water, eyes that look glassy, and no kicking. Lifeguards are trained to recognize it, and it's worth knowing for anyone who spends time near water.
+It is why parents are advised to watch children near water constantly, and not to rely on hearing a splash or a cry. A child who has gone quiet in the water is a reason for alarm. Drowning is the leading cause of accidental death for children aged one to four in the United States, and around the world it kills over 230,000 people a year, by the WHO's count. A four-sided fence with a self-latching gate around a home pool cuts a young child's risk by around four-fifths. Swimming lessons and life jackets help, but nothing replaces an adult whose only job, for those minutes, is to watch.
+
+For adults, the signs to look for include a head low in the water, with the mouth at water level, eyes that look glassy or closed, hair over the forehead, and no kicking. If you see someone in trouble, reach or throw something that floats instead of jumping in, since panicked swimmers can pull a rescuer under. Lifeguards are trained to recognize it, and it is worth knowing for anyone who spends time near water.
 
 # Pain is not the same as damage
-@src Melzack & Wall, 1965; Moseley & Butler, 2015
+@src Melzack and Wall, Science, 1965; Beecher, Annals of Surgery, 1946; Brinjikji et al., AJNR, 2015
+@conf mixed
 
-How much something hurts depends on much more than how badly the body is hurt. The brain decides how to interpret signals from the body, and mood, attention, past experience and the situation all change the result. Soldiers with serious wounds sometimes report little pain, and people with no visible damage can have severe pain.
+How much something hurts depends on much more than how badly the body is hurt. The brain decides how to interpret signals from the body, and mood, attention, past experience and the situation all change the result. In 1946 an army doctor, Henry Beecher, who had treated soldiers wounded in the Italian campaign, noted that only about a quarter of them asked for strong pain relief, when civilians with comparable surgical wounds mostly did. He thought that for the soldiers, a wound meant escape from battle. Soldiers with serious wounds sometimes report little pain, and people with no visible damage can have severe pain. In 1965 Ronald Melzack and Patrick Wall proposed that signals are filtered in the spinal cord, in what they called the gate theory.
 
-Both are real. Understanding this can be a helpful part of managing chronic pain. It doesn't mean that the pain is "all in your head," since the pain is produced by the brain and body together, and it feels exactly as bad as it feels. It means that the nervous system can become oversensitive, and that things like gentle movement, good sleep and reassurance can help to turn the volume down.
+Both are real. Understanding this can be a helpful part of managing chronic pain, which is usually defined as pain lasting more than about three months. Scans do not always explain it. In a review of studies, about a third of 20-year-olds with no back pain had a bulging or degenerating disc on a scan, and by 80 the number was nearly everyone. It does not mean that the pain is all in your head, since the pain is produced by the brain and body together, and it feels exactly as bad as it feels.
+
+It means that the nervous system can become oversensitive, and that things like gentle movement, good sleep and reassurance can help to turn the volume down. Fear of pain and avoiding movement can make it worse, so a graded return to activity, guided by a doctor or physical therapist, is often the best path. Some trials of teaching people how pain works have shown benefit for chronic back pain. It is a hopeful message, since a system that can be turned up can be turned down.
 
 # Time in nature and bright light
-@src White et al., Scientific Reports, 2019; Rosenthal et al., 1984
+@src White et al., Scientific Reports, 2019; Ulrich, Science, 1984; Rosenthal et al., 1984
+@conf mixed
 
-In a 2019 survey of nearly 20,000 people in England, those who spent at least 120 minutes a week in green spaces, such as parks and woods, were significantly more likely to report good health and high well-being than people who spent none. There was no benefit with less than that. It didn't matter if the time was in one long visit or several short ones. It's a measure of association, but it fits other research.
+In a 2019 survey of nearly 20,000 people in England, those who spent at least 120 minutes a week in green spaces, such as parks and woods, were significantly more likely to report good health and high well-being than people who spent none. There was no benefit with less than that, and the gain leveled off at around 200 to 300 minutes. It did not matter if the time was in one long visit or several short ones. It is a measure of association, since healthier people may find it easier to get out, but it fits other research. In a famous study in 1984, patients recovering from gallbladder surgery in a Pennsylvania hospital who had a window looking at trees went home almost a day sooner and needed less pain medicine than those who looked at a brick wall.
 
-Some people become depressed each winter, when the days are short. In 1984 the psychiatrist Norman Rosenthal and his colleagues described the condition, which they called seasonal affective disorder. A common treatment is to sit in front of a special lamp that gives off 10,000 lux of bright light for about 30 minutes in the morning. It has helped many people, and is considered a first-line treatment for the condition.
+Some people become depressed each winter, when the days are short. In 1984 the psychiatrist Norman Rosenthal and his colleagues described the condition, which they called seasonal affective disorder. It affects about 5 percent of adults in the United States, usually for four or five months of the year. A common treatment is to sit in front of a special lamp that gives off 10,000 lux of bright light for about 30 minutes in the morning. It has helped many people, and is considered a first-line treatment for the condition.
+
+Ordinary room lighting is only around 100 to 500 lux, while even a cloudy day outdoors is typically 1,000 to 10,000 or more, and direct sun can be a hundred thousand. That is one reason a morning walk helps. People with bipolar disorder, or with eye disease, should check with a doctor before using a light box, since it can sometimes trigger problems.
 
 # Probiotics
-@src Hill et al., 2014
+@src Hill et al., Nature Reviews Gastroenterology and Hepatology, 2014; Cochrane, 2013; Suez et al., Cell, 2018
 @conf mixed
 
-Probiotics are live bacteria in foods like yogurt or in supplements, and they're marketed for all kinds of health benefits. The evidence is good for a few things, such as preventing diarrhea that's caused by antibiotics.
+Probiotics are live bacteria in foods like yogurt or in supplements, and they are marketed for all kinds of health benefits. An international expert panel defined them in 2014 as live microbes that, in adequate amounts, give a health benefit. The evidence is good for a few things, such as preventing diarrhea that is caused by antibiotics, where a review of dozens of trials found that it dropped from about 18 percent to about 8 percent in those who took them. They also seem to help prevent a serious bowel illness in some premature babies, although in 2023 the US Food and Drug Administration warned of the risk of infection in such infants, since some products are not made to the standards for medicines.
 
-For general gut health in healthy people, though, results are mixed and depend on the specific strain. Claims on labels often run ahead of what research can support. A strain that helps with one condition may do nothing for another, and the bacteria in a capsule may not survive the stomach. Fermented foods like yogurt, kefir and sauerkraut are inexpensive and can be a pleasant part of a varied diet, though the evidence for their benefits is still being collected.
+For general gut health in healthy people, though, results are mixed and depend on the specific strain. Claims on labels often run ahead of what research can support. A strain that helps with one condition may do nothing for another, and the bacteria in a capsule may not survive the stomach. A study in 2018 found that people who took probiotics after a course of antibiotics took longer for their own gut bacteria to recover than those who took none.
+
+Fermented foods like yogurt, kefir and sauerkraut are inexpensive and can be a pleasant part of a varied diet. In a small Stanford trial in 2021, ten weeks of eating more of them raised the variety of bacteria in the gut and lowered some signs of inflammation. The evidence for their benefits is still being collected. Fiber, from beans, oats and vegetables, feeds the bacteria that are already there, and is probably a better bet for most people.
 
 # Small habits: posture, eye breaks and stretching
-@src Slater et al., 2019; Sheppard & Wolffsohn, 2018; Behm et al., 2016
+@src Slater et al., JOSPT, 2019; Sheppard and Wolffsohn, 2018; Behm et al., 2016; He et al., JAMA, 2015
 @conf mixed
 
-We're often told to sit up straight to avoid back pain. But reviews of the research haven't found a strong link between slouching and pain. A more useful rule may be that the best posture is the next one: changing position regularly, instead of staying in any one posture for a long time. And for back pain that you already have, staying active generally helps more than resting in bed.
+We are often told to sit up straight to avoid back pain. But reviews of the research have not found a strong link between slouching and pain. A more useful rule may be that the best posture is the next one: changing position regularly, instead of staying in any one posture for a long time. And for back pain that you already have, staying active generally helps more than resting in bed, and guidelines advise returning to normal activity as soon as you can. Most episodes get better within weeks.
 
-To reduce eye strain from long stretches at a screen, eye doctors suggest the 20-20-20 rule: every 20 minutes, look at something at least 20 feet away for 20 seconds. Remembering to blink fully also helps. And holding a stretch for a long time before lifting weights or sprinting has been found in some studies to briefly reduce muscle power. A dynamic warm-up, with light movements like leg swings, is a better way to prepare. The research behind each of these is limited, but all three are sensible.
+To reduce eye strain from long stretches at a screen, eye doctors suggest the 20-20-20 rule: every 20 minutes, look at something at least 20 feet away for 20 seconds. Remembering to blink fully also helps, since people blink only a third as often when they stare at a screen, and the eyes dry out. The evidence for the rule itself is thin, but it costs nothing. For children, time outdoors seems to lower the risk of nearsightedness, and in a Chinese trial, 40 minutes more outside each school day cut new cases by about a quarter.
+
+And holding a stretch for a long time before lifting weights or sprinting has been found in some studies to briefly reduce muscle power, by a few percent for holds of a minute or more. A dynamic warm-up, with light movements like leg swings, is a better way to prepare, and warm-up programs have cut injuries by about a third in trials in young soccer players. Stretching is still worthwhile for flexibility over weeks. The research behind each of these is limited, but all three are sensible.
+
