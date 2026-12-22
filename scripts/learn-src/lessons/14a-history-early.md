@@ -3,269 +3,380 @@
 @conf solid
 
 # Writing: from clay marks to the alphabet
-@src Schmandt-Besserat; Standard history of writing
+@src Schmandt-Besserat, Before Writing, 1992; Robinson, The Story of Writing, 1995; Darnell et al., 2005
+@conf mixed
 
-Writing began in Sumer, in what is now southern Iraq, around 3400 to 3200 BC. It seems to have started out as a bookkeeping tool, with little clay tokens and marks pressed into clay to keep track of grain, sheep and beer. Over the centuries, the marks became wedge-shaped signs, called cuneiform, that could stand for sounds. Then people could write names, laws, letters and stories, and the oldest known literature was born.
+Writing began in Sumer, in what is now southern Iraq, around 3400 to 3200 BC, in the city of Uruk. It seems to have started out as a bookkeeping tool. The earliest clay tablets are lists of rations, sheep, grain and beer, and almost nobody wrote a story or a letter for the first few hundred years. The archaeologist Denise Schmandt-Besserat has argued that the marks grew out of small clay tokens that people had used for counting goods, though some scholars doubt that link. Over the centuries, the marks became wedge-shaped signs, pressed into wet clay with a cut reed and called cuneiform, from the Latin for wedge. By about 2600 BC the signs stood for sounds as well as things, so people could write names, laws, letters and stories, and the oldest known literature was born. The first author whose name we know is Enheduanna, a priestess and the daughter of King Sargon of Akkad, who wrote hymns around 2300 BC.
 
-Most of the world's alphabets descend from a different, later invention. Around 1800 BC, workers from Canaan in Egypt's Sinai turquoise mines adapted a few Egyptian hieroglyphs into a simple script, with a sign for each sound. The Phoenicians spread it around the Mediterranean, the Greeks added vowels, and the Romans passed their version on to us. A system of about two dozen signs was far easier to learn than hundreds, and it put reading within reach of ordinary people.
+Writing seems to have been invented independently at least three times. Egyptian hieroglyphs appeared around 3200 BC, Chinese writing is clear on oracle bones from about 1250 BC, and the Maya and other peoples of Mesoamerica developed scripts by about 600 BC.
+
+Most of the world's alphabets descend from a different, later invention. Around 1800 BC, workers from Canaan in Egypt's Sinai turquoise mines and in the Egyptian desert adapted a few Egyptian hieroglyphs into a simple script, with a sign for each sound. The picture of an ox, aleph, stood for the first sound of its name, and the picture of a house, beth, for B. The Phoenicians spread the alphabet around the Mediterranean, the Greeks added vowels around 800 BC, and the Romans passed their version on to us. A system of about two dozen signs was far easier to learn than hundreds, and it put reading within reach of ordinary people.
 
 # The wheel
-@src Gasser & Velušček, 2003
+@src Gasser and Velusek, Ljubljana Marshes wheel, 2002; Anthony, The Horse, the Wheel and Language, 2007
+@conf mixed
 
-The first wheels weren't for carts. They turned the potter's wheel, and wheeled vehicles appear a little later, around 3500 BC. A wheel and axle found in the Ljubljana marshes in Slovenia has been dated to about 3150 BC, among the oldest known.
+The first wheels may not have been for carts. Pottery wheels, which turn a lump of clay, and wheeled vehicles both appear in Mesopotamia and Europe within a few centuries of each other, around 3500 BC, and scholars are still unsure which came first. A clay pot found at Bronocice in Poland, from about 3400 BC, has a picture of a four-wheeled wagon on it, and a wooden wheel with its axle, found in the Ljubljana marshes in Slovenia in 2002, has been dated to about 3150 BC, among the oldest known. It is about 70 centimeters across, made of ash and oak.
 
-It seems odd that the wheel came well after boats and plows, but it's actually hard. The axle and the hole have to fit very closely, and that takes skilled work. A wheel that spins on a fixed axle, or an axle that turns with the wheel, needs careful carpentry. Many people in the ancient Americas never used wheeled carts for transport, even though they knew the idea, partly because they had no large animals to pull them.
+It seems odd that the wheel came well after boats and plows, but it is actually hard. The wheel is not the clever part, since a log can roll. The clever part is the axle. The axle and the hole have to fit very closely, so that the two turn against each other without binding, and that takes skilled work. A wheel that spins on a fixed axle, or an axle that turns with the wheel, needs careful carpentry, and the early wheels were solid discs of planks. Light spoked wheels came around 2000 BC, with the fast horse-drawn chariots of the steppe.
+
+Many people in the ancient Americas never used wheeled carts for transport, even though they knew the idea. Archaeologists have found clay toys on wheels from Mexico. The reason is partly that they had no large animals to pull a cart, since the llama is too small, and partly that rugged mountain country is better crossed on foot. A wheel needs roads, and it is worth a lot only when something pulls it.
 
 # Göbekli Tepe and the start of farming
-@src Schmidt, 2006; Standard archaeology text
+@src Schmidt, 2006; Dietrich et al., 2012; Lev-Yadun, Abbo & Gopher, Science, 2006
+@conf mixed
 
-In 1994 the German archaeologist Klaus Schmidt began to dig on a hilltop in southeastern Turkey, and found huge T-shaped stone pillars carved with animals, arranged in circles. It was built about 11,500 years ago, before farming, and before pottery. That overturned the idea that people first settled down in towns and only then built monuments. Perhaps the need to gather for such a place helped to start settled life.
+In the mid 1990s the German archaeologist Klaus Schmidt began to dig on a hilltop in southeastern Turkey, called Göbekli Tepe, and found huge T-shaped stone pillars carved with animals, arranged in circles. The tallest are about five and a half meters high and weigh as much as ten metric tons or more. They are carved with foxes, boars, snakes, vultures and wild cattle. The earliest circles were built about 11,500 years ago, before farming, and before pottery, by people who still lived by hunting and gathering. That overturned the idea that people first settled down in towns and only then built monuments. Schmidt suggested that the need to gather for such a place helped to start settled life, in his words that first came the temple, and then the city. Other archaeologists think that people may also have lived on the hill.
 
-About 11,000 years ago, in a region of the Middle East called the Fertile Crescent, people began to plant seeds on purpose. Wheat, barley, lentils and peas were among the first crops. Farming let people stay in one place, store food and support larger numbers, and that led to villages, then cities, kings and writing. It also brought new problems, such as crowded living and disease.
+About 11,000 years ago, in a region of the Middle East called the Fertile Crescent, people began to plant seeds on purpose. Wheat, barley, lentils and peas were among the first crops, and sheep, goats, cattle and pigs were tamed nearby. DNA studies suggest that the einkorn wheat was first grown on mountain slopes not far from Göbekli Tepe. Farming also began on its own in other places, such as China, Mexico, the Andes and New Guinea.
+
+Farming let people stay in one place, store food and support larger numbers, and that led to villages, then cities, kings and writing. By 7000 BC the town of Çatalhöyük, in Turkey, was home to several thousand people. It also brought new problems. Skeletons of early farmers are often shorter and show more tooth decay, and diseases such as measles and flu jumped from herds to people who lived crowded around them.
 
 # The Great Pyramid
-@src Lehner, 1997
+@src Lehner, The Complete Pyramids, 1997; Tallet, Les papyrus de la mer Rouge, 2017
+@conf solid
 
-The Great Pyramid of Giza was built around 2560 BC as the tomb of the Egyptian king Khufu. It stood about 146 meters high, and it was the tallest human-made structure in the world for nearly 4,000 years, until the spire of Lincoln Cathedral in England surpassed it in the 1300s.
+The Great Pyramid of Giza was built around 2560 BC as the tomb of the Egyptian king Khufu. It stood about 146 meters high, and its base is about 230 meters on each side. It was the tallest human-made structure in the world for nearly 4,000 years, until the spire of Lincoln Cathedral in England surpassed it in the early 1300s. Today, with its top stones gone, it is about 139 meters tall.
 
-The workers weren't slaves, as people used to think. Archaeologists found their town nearby, with bakeries and graves, which shows they were paid and fed. They were organized in gangs with humorous names, such as "Friends of Khufu." It's an impressive engineering feat, done with copper tools, ramps and teamwork. Each of the roughly two million blocks had to be cut, moved and set in place, and the pyramid is still the only one of the Seven Wonders of the Ancient World that survives.
+The workers were not slaves, as people used to think. The archaeologist Mark Lehner and his team found their town nearby, with bakeries, breweries and graves, which shows that they were fed and given a proper burial. The workforce may have been 20,000 to 30,000 people, working in rotation. They were organized in gangs with humorous names, such as Friends of Khufu, which they painted on the walls. In 2013 archaeologists found papyri at Wadi al-Jarf, on the Red Sea, the oldest inscribed papyri known. They contain the diary of an official named Merer, who led a crew of some 40 men in hauling limestone blocks by boat to Giza.
+
+It is an impressive engineering feat, done with copper tools, ramps, sledges and teamwork. Each of the roughly 2.3 million blocks, averaging two and a half tons, had to be cut, moved and set in place, and the pyramid took about 20 years to build. It is still the only one of the Seven Wonders of the Ancient World that survives. It is so old that Cleopatra lived closer in time to the Moon landing than to the building of the pyramid.
 
 # The Code of Hammurabi
-@src Roth, 1995
+@src Roth, Law Collections from Mesopotamia and Asia Minor, 1995; Louvre, Stele of Hammurabi
+@conf solid
 
-Around 1754 BC the king of Babylon, Hammurabi, had 282 laws carved on a tall black stone pillar, so that everyone could see them. It covered trade, property, family and crime. Punishments depended on the social rank of the victim and the offender, and many were based on "an eye for an eye."
+Around 1754 BC the king of Babylon, Hammurabi, had 282 laws carved on a tall black stone pillar, so that everyone could see them. The pillar was found in 1901 in Susa, in Iran, where an enemy king had taken it as loot some 600 years later, and it is now in the Louvre in Paris. The laws cover trade, property, family and crime. Punishments depended on the social rank of the victim and the offender. Many were based on an eye for an eye, so that a man who put out the eye of a free man lost his own, though if the victim was a commoner he paid a fine in silver, and if a slave he paid half the slave's price.
 
-It's one of the oldest long written law codes, and it reflects the idea that the king's role is to ensure justice. At the top of the pillar, the king is shown standing before the sun god, who is handing him the symbols of authority. The code was copied by scribes for more than a thousand years. Its value for us is that it shows what people worried about in a very ancient city, from lost cattle to rental disputes and bad builders.
+It is not the oldest law code, since a king of Ur named Ur-Nammu wrote one about 300 years earlier, but it is the most complete from its time. It reflects the idea that the king's role is to ensure justice. At the top of the pillar, the king is shown standing before the sun god Shamash, the god of justice, who is handing him the symbols of authority. The code was copied by scribes for more than a thousand years, as a school exercise.
+
+Its value for us is that it shows what people worried about in a very ancient city, from lost cattle to rental disputes and bad builders. One law says that a builder whose house collapses and kills its owner is put to death. Another sets the fees that a doctor may charge for an operation. Another says that a person who accuses someone of a crime and cannot prove it is to be punished.
 
 # The Rosetta Stone
-@src Champollion, 1822
+@src Champollion, Lettre a M. Dacier, 1822; Parkinson, Cracking Codes, 1999
+@conf solid
 
-For 1,400 years, nobody could read Egyptian hieroglyphs. The knowledge of how had been lost, and the pictures on temple walls were a mystery. In 1799 French soldiers digging near the town of Rashid, or Rosetta, found a stone slab carved with the same decree in three scripts: hieroglyphs, a cursive Egyptian script and ancient Greek. It dates from 196 BC.
+For about 1,400 years, nobody could read Egyptian hieroglyphs. The last known inscription was carved in AD 394, and after that the knowledge of how to read them was lost, and the pictures on temple walls were a mystery. In 1799 French soldiers digging near the town of Rashid, or Rosetta, during Napoleon's campaign in Egypt, found a stone slab carved with the same decree in three scripts, hieroglyphs, a cursive Egyptian script called Demotic, and ancient Greek. It dates from 196 BC, and records the thanks of a council of priests to the young king Ptolemy V. The British took the stone after the French surrendered in 1801, and it has been in the British Museum since 1802.
 
-Using the Greek as a key, the French scholar Jean-François Champollion announced in 1822 that he could read hieroglyphs. His breakthrough was to realize that the signs could stand for sounds, as well as for things. It opened up three thousand years of Egyptian history, from temples and tombs to letters and stories. The stone is now in the British Museum, and it has become a symbol of the effort of decoding any unknown language.
+Scholars could read the Greek, and that was the key. The English scientist Thomas Young worked out in the 1810s that the oval rings called cartouches held royal names, such as Ptolemy. Then the French scholar Jean-François Champollion, who knew Coptic, the last form of the Egyptian language, announced in 1822 that he could read hieroglyphs. His breakthrough was to realize that the signs could stand for sounds, as well as for things. It opened up three thousand years of Egyptian history, from temples and tombs to letters and stories. Before him, most scholars had believed that the signs were purely symbolic, a sacred picture code, and that idea had held back every earlier attempt. Champollion died in 1832, aged 41, only ten years after his breakthrough. The stone has become a symbol of the effort of decoding any unknown language, and Egypt has asked for it to be returned.
 
 # The first Olympic Games
-@src Standard classical history
+@src Hippias of Elis victor list; Kyle, Sport and Spectacle in the Ancient World, 2007
+@conf mixed
 
-By tradition, the first Olympic Games were held in 776 BC at Olympia in Greece, in honor of Zeus. They took place every four years, and included foot races, wrestling, boxing and chariot races. A sacred truce was declared so that athletes could travel safely, even when cities were at war.
+By tradition, the first Olympic Games were held in 776 BC at Olympia in Greece, in honor of Zeus. The date comes from a list of winners that was compiled about 400 BC, and it names Coroebus of Elis as the first champion, in a footrace of about 190 meters, the only event for the first thirteen Games. They took place every four years, and later included longer foot races, wrestling, boxing, the pentathlon and chariot races. A sacred truce was declared so that athletes and spectators could travel safely to the Games, even when cities were at war.
 
-Only free Greek men were allowed to compete, and the Games continued for more than a thousand years. Winners received a wreath of olive leaves and great fame at home, though no medals. The early athletes competed without clothes. The Games were ended in the late fourth century AD, and they were revived in Athens in 1896. The modern Games are much larger, but they still follow the same four-year rhythm.
+Only free Greek men were allowed to compete, and they competed without clothes, which is why the Greek word gymnos, naked, gave us gymnasium. Married women were not allowed to watch, but women could own chariot teams, and Cynisca of Sparta won the chariot race in 396 BC and again in 392 BC. Winners received a wreath of olive leaves and great fame at home, with free meals and statues, though no medals.
+
+The Games continued for more than a thousand years, until the late fourth century AD, when the Christian Roman emperor Theodosius I banned pagan festivals, and they were revived in Athens in 1896, thanks to the Frenchman Pierre de Coubertin, with about 240 athletes from 14 nations. Women first took part in 1900. The Games also gave the Greeks a way of counting time, since cities that disagreed about their calendars could still date events by the Olympiad, the four-year period between Games. The modern Games are much larger, but they still follow the same four-year rhythm.
 
 # Athenian democracy
-@src Aristotle, Constitution of the Athenians
+@src Aristotle, Constitution of the Athenians; Hansen, The Athenian Democracy in the Age of Demosthenes, 1991
+@conf solid
 
-In 508 BC the Athenian leader Cleisthenes reformed the government, giving citizens a vote in an assembly that made the laws. Any citizen could speak and vote. Officials were often chosen by lot, so that rich and poor had an equal chance.
+In 508 BC the Athenian leader Cleisthenes reformed the government, giving citizens a vote in an assembly that made the laws. The Assembly met on a hill called the Pnyx about 40 times a year, and at least 6,000 citizens had to be present for some decisions. Any citizen could speak and vote, by raising a hand. Officials were often chosen by lot, so that rich and poor had an equal chance, using a stone machine for the draw. A council of 500 prepared the business of the Assembly, and its members were drawn by lot for one year, and nobody could serve more than twice. Juries of 501 or more citizens, chosen by lot, decided court cases, and from the mid fifth century BC jurors were paid, so that poor men could serve. A jury of that kind voted to put the philosopher Socrates to death in 399 BC.
 
-But citizens were only free adult men born in Athens, perhaps a fifth of the population. Women, slaves and foreigners were left out. It was a limited democracy, but it introduced the idea that ordinary people should decide. The word itself comes from the Greek for "rule by the people." Later democracies have been far wider, and they've grown from that early seed, along with a lot of arguments about who should be counted.
+But citizens were only free adult men born in Athens to Athenian parents, perhaps a tenth to a fifth of the population. Women, slaves and foreigners were left out. It was a limited democracy, but it introduced the idea that ordinary people should decide. The word itself comes from the Greek demokratia, rule by the people. The Greek word idiotes meant a private person who took no part in public life, which is where we get idiot.
+
+Later democracies have been far wider, and they have grown from that early seed, along with a lot of arguments about who should be counted. The Athenian system ended in 322 BC, when Macedon put an end to it.
 
 # Marathon
-@src Herodotus, Histories
+@src Herodotus, Histories 6.102 to 6.117; Lucian, Pro lapsu, 2nd century AD
 @conf mixed
 
-In 490 BC the Athenians defeated a much larger Persian army at the plain of Marathon, one of the most famous battles in history. The victory saved Athens, and gave its citizens confidence in the young democracy.
+In 490 BC the Athenians and a small force from Plataea defeated a much larger Persian army at the plain of Marathon, one of the most famous battles in history. Herodotus says that 192 Athenians died, against 6,400 Persians. The Persian king Darius had sent the army to punish Athens for helping a revolt against his rule, and the Athenian general Miltiades persuaded his colleagues to attack rather than wait. The victory saved Athens, and gave its citizens confidence in the young democracy. The mound that covers the Athenian dead is still there.
 
-The popular story that a runner raced 26 miles to Athens with the news, shouting "Victory!" and then dropped dead, is a much later legend. What's better documented is that a runner named Pheidippides ran about 150 miles to Sparta to ask for help. The modern marathon race comes from the legend, and its length, 26.2 miles, was fixed at the 1908 London Olympics. It's a nice case of a story that's better known than the facts behind it.
+The popular story that a runner raced 26 miles to Athens with the news, shouting Victory, and then dropped dead, is a much later legend. It does not appear in Herodotus, who wrote within about 50 years of the battle, and the first versions of it came from writers some 500 years later. What is better documented is that a runner named Pheidippides ran about 150 miles to Sparta to ask for help, which took him about two days, and Herodotus says that he met the god Pan on the way. The Spartans were holding a religious festival and came too late.
+
+The modern marathon race comes from the legend. It was introduced at the first modern Olympic Games in Athens in 1896, and its length, 26.2 miles, or 42.195 kilometers, was fixed at the 1908 London Olympics, when the course ran from Windsor Castle to the stadium. It is a nice case of a story that is better known than the facts behind it.
 
 # Alexander the Great
-@src Arrian, Anabasis
+@src Arrian, Anabasis of Alexander; Plutarch, Life of Alexander; Green, Alexander of Macedon, 1991
+@conf solid
 
-Alexander became king of Macedon at the age of 20, in 336 BC, after his father was murdered. In just over a decade he conquered the Persian Empire, defeating King Darius, and led his army as far as the Indus River in India by 326 BC. His soldiers refused to go further.
+Alexander became king of Macedon at the age of 20, in 336 BC, after his father, Philip II, was murdered. As a boy he was taught by Aristotle. In just over a decade he conquered the Persian Empire, winning the battles of the Granicus in 334 BC, Issus in 333 BC and Gaugamela in 331 BC, and defeating King Darius III, and he led his army as far as the Indus River in India by 326 BC. His soldiers, tired after eight years and thousands of miles, refused to go further. By tradition he never lost a battle.
 
-He died in Babylon in 323 BC, at 32, and his generals divided up the empire. It spread Greek culture across much of Asia, and cities he founded, such as Alexandria in Egypt, became centers of learning. His tutor in boyhood was Aristotle. Alexander was a brilliant soldier, and often a cruel conqueror. Within a short life, he changed the map of the ancient world, and his legend lasted for many centuries.
+He died in Babylon in 323 BC, at 32, probably of a fever, though no one knows for sure. His generals divided up the empire among themselves. It spread Greek culture across much of Asia, and Greek became a language of the whole Middle East for centuries. Cities he founded, such as Alexandria in Egypt, became centers of learning, and its library was one of the glories of the ancient world. The statues of the Buddha made in Gandhara, in what is now Pakistan, show Greek influence in the folds of their robes.
+
+Alexander was a brilliant soldier, and often a cruel conqueror. He destroyed the city of Thebes in 335 BC and sold about 30,000 of its people into slavery, and thousands more were killed or sold after the siege of a Phoenician port city in 332 BC. He burned the Persian palace at Persepolis. Within a short life, he changed the map of the ancient world, and his legend lasted for many centuries.
 
 # The First Emperor of China
-@src Sima Qian, Records of the Grand Historian
-
-In 221 BC King Zheng of Qin finished conquering the other states of China and declared himself Qin Shi Huang, the first emperor. He standardized writing, weights and measures, and even the width of cart axles, so that wagons could run in the same ruts across the empire.
-
-His tomb is guarded by thousands of life-size clay soldiers, the Terracotta Army, which was discovered in 1974 by farmers digging a well. Each figure has a different face. The emperor was also a harsh ruler, who burned books and punished critics. His dynasty collapsed within a few years of his death, but the idea of a single united China lasted. The name China itself may come from his state of Qin.
-
-# The Great Wall and space
-@src Standard reference
-
-One of the most popular facts is that the Great Wall of China is visible from the Moon, and it's not true. Astronauts say it's barely visible, if at all, even from low Earth orbit, because it's narrow and is similar in color to the land around it.
-
-The claim appeared in print in the 1930s, decades before anyone went into space. China's first astronaut, Yang Liwei, said in 2003 that he could not see the wall from orbit. Cities, airports and large highways are much easier to see, especially at night. It's a good example of a widely repeated claim that turns out to be false, and of why it's good to check an assertion even when it sounds reasonable.
-
-# From Republic to Empire: Rome and the Ides of March
-@src Livy, Polybius; Plutarch, Suetonius
-
-According to tradition, the Romans overthrew their last king in 509 BC and set up a republic, in which leaders were elected. Two consuls shared power for a year, and the Senate advised them. The Republic lasted nearly 500 years, as Rome grew from a city into the ruler of the Mediterranean.
-
-On March 15, 44 BC, the Ides of March in the Roman calendar, Julius Caesar was stabbed to death in the Senate by a group of about 60 senators. They hoped to save the Republic from a man who'd had himself made dictator for life. But the killing led to another civil war, and within 17 years to the rule of Caesar's adopted heir, Augustus, as the first emperor, in 27 BC. The plotters' attempt to restore the Republic ended it.
-
-# The Pax Romana
-@src Standard Roman history
-
-The "Roman Peace" was a period of about 200 years, from Augustus in 27 BC to the death of Marcus Aurelius in AD 180, when the Roman Empire was relatively stable. Trade and travel flourished, with good roads and shipping across the Mediterranean.
-
-The peace was kept by large armies on the borders, and the people conquered by Rome didn't always feel peaceful. But it was a time of prosperity, in which a traveler could go from Britain to Syria under the same laws and the same coins. Cities grew, aqueducts and baths were built, and Latin and Greek spread. The peace didn't mean that there were no wars. It means that, for most people inside the empire, war was far away.
-
-# The Silk Road
-@src Sima Qian
-
-The Silk Road wasn't one road but a network of trade routes linking China, India, Persia and Rome. The Han emperor sent an envoy, Zhang Qian, west around 138 BC to find allies, and that opened up the routes.
-
-Silk, paper, spices and ideas traveled along them, as did religions. So did diseases. Most traders only carried goods part of the way, passing them to others, so a piece of silk might change hands dozens of times before it reached Rome. The name "Silk Road" was coined in 1877 by a German geographer, Ferdinand von Richthofen. It's a useful picture of how connected the ancient world already was, and of how much we owe to the traders who crossed the deserts and mountains.
-
-# The Library of Alexandria
-@src Bagnall, 2002
+@src Sima Qian, Records of the Grand Historian; Portal, The First Emperor, 2007
 @conf mixed
 
-The popular story is that the great Library of Alexandria in Egypt was destroyed in a single great fire. In fact, it declined over centuries. Funding was cut, scholars were driven out in political purges, and a number of fires damaged parts of it, including one set by Julius Caesar's troops in 48 BC that burned some storage warehouses.
+In 221 BC King Zheng of Qin finished conquering the other states of China and declared himself Qin Shi Huang, the first emperor. He had come to the throne at 13 and had taken over the rule himself at about 21, and then he defeated six rival states in ten years. Having done it, he did not return to the old system, in which kings ruled their own lands under a distant overlord. He divided the empire into districts run by officials whom he appointed and could dismiss, which was the start of the Chinese civil service. He also standardized writing, weights and measures, coins, and even the width of cart axles, so that wagons could run in the same ruts across the empire.
 
-Historians reject the idea of one dramatic loss. The library was founded in the 3rd century BC, and at its peak it may have held several hundred thousand scrolls. It was part of the Museum, a kind of research institute where scholars lived and worked. Its slow fading is a less dramatic story than the legend, but a sadder one, since it shows how a great institution can be lost through neglect.
+His tomb is guarded by thousands of life-size clay soldiers, the Terracotta Army, which was discovered in 1974 by farmers digging a well near Xi'an. Several thousand figures have been dug up so far, along with horses and chariots, and each figure has a different face. They were originally painted in bright colors. The ancient historian Sima Qian wrote that the tomb itself had rivers of mercury, and soil tests near the burial mound have shown unusually high levels of mercury. The mound has not been opened.
+
+The emperor was also a harsh ruler, who forced hundreds of thousands of people to build roads, walls and his tomb, and who in 213 BC ordered books burned and later punished critics, according to Sima Qian, who wrote about a century later. He died in 210 BC, while touring the empire and hoping to find a medicine for immortality. His dynasty collapsed within four years, but the Han dynasty that followed kept his system, and the idea of a single united China lasted. The name China itself may come from his state of Qin.
+
+# The Great Wall and space
+@src NASA Earth Observatory; Yang Liwei, 2003; Stukeley, 1754; Ripley, 1932
+@conf solid
+
+One of the most popular facts is that the Great Wall of China is visible from the Moon, and it is not true. The Moon is about 384,000 kilometers away, and from there no building or road can be seen, only continents, oceans and clouds. Astronauts say that the wall is barely visible, if at all, even from low Earth orbit, about 400 kilometers up, because it is narrow, only a few meters wide, and is similar in color to the land around it. A few astronauts have found parts of it with a camera and a long lens, but it is hard to find.
+
+The claim is much older than space flight. An English antiquary wrote in 1754 that the wall could be seen from the Moon, and it appeared in books of curiosities in the 1930s, decades before anyone went into space. China's first astronaut, Yang Liwei, said in 2003 that he could not see the wall from orbit, and Chinese textbooks were then changed. Cities, airports and large highways are much easier to see, especially at night, when their lights shine. The big greenhouses in the south of Spain show up clearly as a white patch.
+
+The wall itself is also not a single thing. It is a set of walls built over some 2,000 years by different states, and what most visitors see is the brick and stone wall of the Ming dynasty, built from the 1400s to the 1600s. It is a good example of a widely repeated claim that turns out to be false, and of why it is good to check an assertion even when it sounds reasonable.
+
+# From Republic to Empire: Rome and the Ides of March
+@src Plutarch, Life of Caesar; Suetonius, Divus Julius; Livy, Polybius
+@conf solid
+
+According to tradition, the Romans overthrew their last king in 509 BC and set up a republic, in which leaders were elected. Two consuls shared power for a year, so that neither could become a king, and the Senate advised them. The Republic lasted nearly 500 years, as Rome grew from a city into the ruler of the Mediterranean. The system broke down in the first century BC, as generals with loyal armies fought each other for power. Julius Caesar crossed the river Rubicon with his army in 49 BC, defeated his rival Pompey, and early in 44 BC had himself made dictator for life.
+
+On March 15, 44 BC, the Ides of March in the Roman calendar, Caesar was stabbed to death in a meeting hall next to the Theater of Pompey by a group of about 60 senators led by Brutus and Cassius. They hoped to save the Republic from a man who had made himself a king in all but name. According to Suetonius, he had 23 wounds. A soothsayer is said to have warned him that the Ides of March would be dangerous.
+
+But the killing led to another civil war, and the plotters were beaten at Philippi in 42 BC. Caesar's great-nephew and adopted heir, Octavian, then defeated Mark Antony and Cleopatra in 31 BC, and in 27 BC the Senate gave him the name Augustus, so that he became the first emperor, within 17 years of the assassination. He said that he had restored the Republic, and he kept its offices, but he held the real power. The plotters' attempt to restore the Republic ended it. The titles kaiser and tsar both come from the name Caesar.
+
+# The Pax Romana
+@src Gibbon, Decline and Fall, 1776; Tacitus, Agricola; Scheidel, The Roman Empire, 2007
+@conf mixed
+
+The Roman Peace was a period of about 200 years, from Augustus in 27 BC to the death of Marcus Aurelius in AD 180, when the Roman Empire was relatively stable. The historian Edward Gibbon, writing in the 1700s, called the time of the five good emperors, from AD 96 to 180, the happiest era in human history. Trade and travel flourished, with good roads and shipping across the Mediterranean, where the Roman navy had put an end to piracy. At its largest, under Trajan in AD 117, the empire may have held 50 to 70 million people, perhaps a fifth of humanity.
+
+The peace was kept by large armies on the borders, and the people conquered by Rome did not always feel peaceful. The Roman historian Tacitus wrote a speech for a British chief, who says that the Romans make a desert and call it peace. There were wars throughout, including the conquest of Britain from AD 43, the great Jewish revolts of AD 66 to 73 and 132 to 135, and wars on the Danube.
+
+But it was a time of prosperity, in which a traveler could go from Britain to Syria under the same laws and the same coins, on a system of paved roads that was about 80,000 kilometers long. Cities grew, aqueducts and baths were built, and Latin and Greek spread. The peace did not mean that there were no wars. It means that, for most people inside the empire, war was far away. It ended in the 160s, when a plague that probably was smallpox swept through the army and the cities, and war returned to the Danube.
+
+# The Silk Road
+@src Sima Qian; Richthofen, 1877; Hansen, The Silk Road: A New History, 2012
+@conf solid
+
+The Silk Road was not one road but a network of trade routes linking China, India, Persia and Rome. The Han emperor Wu sent an envoy, Zhang Qian, west around 138 BC to find allies against the nomads of the steppe. Zhang Qian was captured and held for ten years, escaped, and came back in 126 BC with reports of rich lands and a breed of large horses. That opened up the routes. The name Silk Road was coined only in 1877, by a German geographer, Ferdinand von Richthofen.
+
+Silk, paper, spices and ideas traveled along them, as did religions. Buddhism came to China from India along these routes, and later Islam and Christianity spread along them too. Grapes, alfalfa and fast horses went to China, and the Romans, who paid for silk with gold and silver, grumbled that the trade drained their money. So did diseases. The Black Death in the 1300s probably followed trade routes from Central Asia to Europe.
+
+Most traders only carried goods part of the way, passing them to others, so a piece of silk might change hands dozens of times before it reached Rome. The great traders were the Sogdians of Central Asia, who spoke a language that was used all along the road. In 1900 a Daoist priest found a sealed cave near Dunhuang, in the western desert, holding some 40,000 manuscripts, including the Diamond Sutra of AD 868, the oldest dated printed book. It is a useful picture of how connected the ancient world already was, and of how much we owe to the traders who crossed the deserts and mountains.
+
+# The Library of Alexandria
+@src Bagnall, Alexandria: Library of Dreams, 2002; Casson, Libraries in the Ancient World, 2001
+@conf mixed
+
+The popular story is that the great Library of Alexandria in Egypt was destroyed in a single great fire. In fact, it declined over centuries. It was founded around 285 BC by the first Ptolemies, the Greek kings of Egypt, as part of the Museum, a kind of research institute whose name means shrine of the Muses, where scholars lived and worked on the king's salary. There, Euclid is said to have taught, and Eratosthenes, a head librarian, measured the size of the Earth. Callimachus made the first catalog. Ships that came into the harbor were searched, and their books were taken and copied. At its peak the library may have held several hundred thousand scrolls, though the ancient figures vary a great deal and are hard to trust.
+
+The decline was gradual. In 145 BC a king expelled the scholars in a political purge. A number of fires damaged parts of it, including one set by Julius Caesar's troops in 48 BC that burned some storage warehouses by the harbor. In the third century AD a Roman emperor destroyed the quarter where the Museum stood, and the daughter library in the temple of Serapis was destroyed in AD 391. The story that the Arabs burned it in AD 642 is a legend that first appears some 500 years later.
+
+Historians reject the idea of one dramatic loss. Its slow fading is a less dramatic story than the legend, but a sadder one, since it shows how a great institution can be lost through neglect. Scrolls rotted unless they were recopied, and so most of ancient literature was lost. Of the 120 or so plays that Sophocles wrote, only seven survive.
 
 # Paper
-@src Tsien, 1985
+@src Tsien, Paper and Printing, 1985; Bloom, Paper Before Print, 2001
+@conf mixed
 
-The Chinese had paper by the 2nd century AD, and it was a thousand years before Europe took it up. The court official Cai Lun is traditionally credited with inventing it around AD 105, but archaeologists have found older fragments.
+The Chinese had paper by the second century BC, and it was a thousand years before Europe took it up. The oldest scraps, made of hemp, date from about 100 BC. The court official Cai Lun is traditionally credited with improving it around AD 105, using bark, rags and fishnets, and with presenting it to the emperor, but archaeologists have found fragments that are older. Paper was made by beating fibers in water to a pulp, scooping the pulp up on a fine screen, pressing it and drying it, a method that is still used today.
 
-Arab papermakers learned the craft after 751, at the Battle of Talas, according to tradition, and it reached Europe in the 1100s, through Spain. Paper made printing and widespread literacy affordable. Before then, people wrote on parchment, which was made from animal skins, or on papyrus, which was costly and fragile. A cheap, light and smooth material for writing changed what was possible, from letters and books to government records and, eventually, newspapers.
+Arab papermakers learned the craft after 751, when Chinese prisoners taken at the Battle of Talas are said to have taught it in Samarkand. Baghdad had a paper mill by about 800, and the craft reached Europe in the 1100s, through Spain. Italian mills of the late 1200s added watermarks. Paper made printing and widespread literacy affordable. Before then, people wrote on parchment, which was made from animal skins, or on papyrus, which was costly and fragile. A Bible on parchment took the skins of well over a hundred animals, and Gutenberg's printed Bibles in the 1450s were mostly on paper.
+
+A cheap, light and smooth material for writing changed what was possible, from letters and books to government records and, eventually, newspapers. Until the 1840s, European paper was made from rags, and there was a shortage when printing grew. Then a German inventor made paper from ground wood, which was cheap but contained acids, and that is why old newspapers turn yellow and crumble while old rag paper lasts.
 
 # Vesuvius
-@src Pliny the Younger, Letters
+@src Pliny the Younger, Letters 6.16 and 6.20; Sigurdsson, Cashdollar & Sparks, 1982
+@conf solid
 
-In AD 79 Mount Vesuvius erupted and buried the Roman towns of Pompeii and Herculaneum. A young man named Pliny the Younger watched from across the bay and described the towering cloud in two letters to the historian Tacitus. His uncle, Pliny the Elder, sailed toward the eruption to rescue people and died on the shore.
+In AD 79 Mount Vesuvius erupted and buried the Roman towns of Pompeii and Herculaneum. The traditional date is August 24, though some finds suggest that it was later, in the fall. A young man named Pliny the Younger, then 17, watched from across the bay and described the towering cloud, shaped like an umbrella pine, in two letters to the historian Tacitus. His uncle, Pliny the Elder, who commanded the Roman fleet, sailed toward the eruption to rescue people and died on the shore, probably overcome by fumes.
 
-The ash preserved homes, shops, loaves of bread, paintings and graffiti so well that we can read about daily life in a Roman town. One wall has a scrawled complaint about a bad innkeeper, and another has an election slogan. Excavations that began in the 1700s are still going on, and new discoveries come up every year. It's a time capsule, made by a disaster.
+The eruption came in two stages. First came about 18 hours of falling pumice and ash, which collapsed roofs, and then, early the next day, glowing avalanches of hot gas and ash raced down the mountain and killed everyone who was left. At Herculaneum the heat was about 500 degrees Celsius, and hundreds of people who had taken shelter in boat houses by the shore died at once.
+
+The ash preserved homes, shops, loaves of bread, paintings and graffiti so well that we can read about daily life in a Roman town. One wall has a scrawled complaint about a bad innkeeper, and another has an election slogan. The bodies decayed and left hollows in the ash, and in the 1860s archaeologists filled them with plaster, to make casts of the victims. Excavations that began in the 1700s are still going on, and new discoveries come up every year. In 2023 a contest using computer scans and AI read the first words from a charred scroll found at Herculaneum. It is a time capsule, made by a disaster, and the volcano itself, which last erupted in 1944, is still active.
 
 # The Council of Nicaea
-@src Eusebius; Nicene Creed
+@src Eusebius, Life of Constantine; Ayres, Nicaea and its Legacy, 2004
+@conf mixed
 
-In AD 325 the Roman emperor Constantine called bishops from across the empire to Nicaea, in what's now Turkey, to settle a dispute over the nature of Christ: whether the Son was created or eternal. The disagreement threatened the unity of the church, and so of the empire.
+In AD 325 the emperor Constantine called the first council of bishops from across the whole Roman Empire, in Nicaea, a city in what is now Turkey. He had just united the empire under his rule, and a quarrel in the Church of Egypt threatened it. Around 300 bishops came, mostly from the eastern half, and tradition says 318. Many of them had been persecuted a few years before, and some bore scars of it. The emperor himself opened the meeting.
 
-The council produced an early form of the Nicene Creed, which affirms that the Son is of one substance with the Father. A revised version is still recited in many churches today. It was the first time that the bishops of the whole church had met in an assembly of this kind. It also set the date for Easter to be reckoned in a common way. The council shows how closely the story of the early church was tied to the Roman state.
+The quarrel was about the nature of Christ. An Alexandrian priest named Arius taught that the Son had been created by the Father, and so was lower than he was, and that there was a time when the Son was not. Most bishops disagreed. The council decided that the Son is of one substance with the Father, and wrote a creed, the Nicene Creed, that said so. Only two bishops refused to sign, and Arius was sent away. The creed was expanded at the Council of Constantinople in 381, and that is the form that most Christians recite today.
+
+The council also set a common way of fixing the date of Easter and passed twenty rules about the clergy. It did not choose the books of the Bible, as popular novels claim, and it did not make Christ divine by a vote, since Christians had worshiped him as divine long before. The argument did not end. Arius's supporters returned, and the dispute went on for decades, and Constantine himself was baptized only on his deathbed, in 337, by a bishop who favored Arius.
 
 # The fall of Western Rome
-@src Standard Roman history
+@src Heather, The Fall of the Roman Empire, 2005; Ward-Perkins, The Fall of Rome, 2005
+@conf mixed
 
-In 476 the Germanic general Odoacer removed the teenage emperor Romulus Augustulus, and didn't bother to replace him. That date is traditionally given as the end of the Western Roman Empire.
+The traditional date for the fall of the Western Roman Empire is AD 476, when the Germanic general Odoacer removed the teenage emperor Romulus Augustulus and sent the imperial signs to the emperor in Constantinople. He did not name a successor. Odoacer ruled Italy as king, until another Gothic leader, Theodoric, killed him in 493. At the time, few people would have seen it as the end of an era, and the eastern half of the empire went on for another thousand years, until the Turks took Constantinople in 1453.
 
-Historians now see it as a slow change over about a century, not a sudden collapse, as barbarian kingdoms took over provinces. Most people probably didn't notice that anything special had happened. The Eastern Roman Empire, centered on Constantinople, continued until 1453. The Roman Empire's decline has been the subject of debate ever since. Some blame economics, others politics or invasion, and many today speak of transformation rather than fall. Whatever the cause, the Latin language, Roman law and Christianity carried on, and they shaped the kingdoms that followed.
+There was no single cause. The empire had been under strain for more than a century. There were civil wars, in which armies chose emperors, disease, heavy taxes, and the cost of defending long borders. From the 370s the Huns pushed the Goths and other peoples into Roman land. The Goths destroyed a Roman army and killed the emperor Valens at Adrianople in 378, and Alaric's Goths sacked the city of Rome in 410, the first time in 800 years. The Vandals took Carthage in 439, and with it Rome's grain and tax supply from Africa, and sacked Rome in 455.
+
+Historians still argue over whether to call it a fall or a transformation. Some stress that Roman law, Latin and the Church lived on, and that the new kingdoms were heirs to the old. Others point to the evidence of a real collapse in the west, where trade, towns and the quality of everyday goods such as pottery and roof tiles declined sharply. The city of Rome, which had perhaps a million people at its height, shrank to a small fraction of that by the 500s.
 
 # Hagia Sophia
-@src Procopius
+@src Procopius, Buildings; Mainstone, Hagia Sophia, 1988
+@conf mixed
 
-The great church of Hagia Sophia in Constantinople, now Istanbul, was built in only five years, from 532 to 537, for the emperor Justinian. Its enormous dome, about 55 meters high, seems to float on a ring of windows.
+The great church of Hagia Sophia in Constantinople, now Istanbul, was built in only five years, from 532 to 537, for the emperor Justinian. His earlier church had been burned down in the Nika riots of January 532, and he used the chance to build something that had never been seen. His architects, Anthemius of Tralles and Isidore of Miletus, were really mathematicians and physicists, and about 10,000 workers are said to have been employed. Its enormous dome, about 31 meters across and 55 meters high, seems to float on a ring of 40 windows. The trick is in the pendentives, curved triangles of masonry that carry the weight of a round dome down onto four great piers. The writer Procopius, who lived in Constantinople at the time, said that the dome seems to hang from heaven by a golden chain.
 
-For almost a thousand years it was one of the largest enclosed spaces in the world. When Justinian first walked in, he is said to have exclaimed that he had outdone Solomon, who built the first temple. It was later a mosque, then a museum, and in 2020 became a mosque again. The building shows how much skill the engineers of the sixth century had, and it has survived earthquakes, fires and many changes of rule.
+For almost a thousand years it was the largest cathedral in the world, until the one in Seville was built in the 1500s. When Justinian first walked in, he is said, in a story told some 200 years later, to have exclaimed that he had outdone Solomon, who built the first temple. The first dome fell in an earthquake in 558, and was rebuilt in a steeper form, four years later.
+
+Hagia Sophia became a mosque after the Turks took the city in 1453, and minarets were added. In 1935 it became a museum, and in 2020 it became a mosque again. A Viking guard of the emperors carved his name in runes on a marble railing in the gallery. The building shows how much skill the engineers of the sixth century had, and it has survived earthquakes, fires and many changes of rule.
 
 # The Hijra
-@src Standard Islamic history
+@src Standard Islamic history; Umm al-Qura calendar; Hijri calendar conversion rule
+@conf solid
 
-The Islamic calendar counts years from AD 622, the year of the Hijra, when the Prophet Muhammad and his followers moved from Mecca to Medina after persecution. The word means "migration."
+The Islamic calendar counts years from AD 622, the year of the Hijra, when the Prophet Muhammad and his followers moved from Mecca to the town of Yathrib, which was renamed Medina, the city of the Prophet, after persecution. The word means migration, from a root that means to leave. The move was a turning point, since in Medina the Muslims became a community with a government of its own. The calendar was adopted some 15 years later, around AD 638, by the caliph Umar, who chose the Hijra over the Prophet's birth or death as its starting point. Years are marked AH, from the Latin for the year of the Hijra. In late 2026 the Islamic year is 1448.
 
-The calendar is lunar, with twelve months of 29 or 30 days, so the year is about 11 days shorter than the solar year. This means that the Islamic months, like Ramadan, move through the seasons, falling about 11 days earlier each year. Over about 33 years, the month goes all the way around. It's a different way of keeping time, tied to the Moon and not to the Sun, and it's still used to set the dates of Islamic holidays.
+The calendar is lunar, with twelve months of 29 or 30 days, set by the sighting of the new crescent Moon, so the year is about 354 days, some 11 days shorter than the solar year. This means that the Islamic months, like Ramadan, move through the seasons, falling about 11 days earlier each year. Over about 33 years, the month goes all the way around. A Muslim who fasts through a hot summer Ramadan as a boy may fast through a cold, short winter one as an older man. Each day starts at sunset.
+
+A rough way to convert a year is to subtract 622 from the Gregorian year and multiply by 33 over 32. For 2026 that gives 1448. It is a different way of keeping time, tied to the Moon and not to the Sun, and it is still used to set the dates of Islamic holidays. Iran uses a separate solar calendar, which also starts in 622.
 
 # The House of Wisdom
-@src Gutas, 1998
+@src Gutas, Greek Thought, Arabic Culture, 1998; al-Khalili, The House of Wisdom, 2010
+@conf mixed
 
-In ninth-century Baghdad, the caliphs supported a center of scholarship known as the House of Wisdom. Scholars there translated Greek, Persian and Indian works into Arabic, and added their own discoveries in mathematics, astronomy and medicine. Al-Khwarizmi, who gave us the word algebra, worked there.
+In ninth-century Baghdad, the Abbasid caliphs supported a center of scholarship known as the House of Wisdom. Baghdad had been founded in 762, and the caliphs Harun al-Rashid and his son al-Ma'mun gathered scholars there. Historians still argue about whether the House of Wisdom was a formal academy or more a royal library and translation office. The scholars there translated Greek, Persian and Indian works into Arabic, and added their own discoveries in mathematics, astronomy and medicine. Al-Khwarizmi, who gave us the word algebra, worked there, and so did the brothers known as the Banu Musa, who wrote on geometry and clever machines, and Hunayn ibn Ishaq, a Christian doctor who translated Galen. Al-Ma'mun is said to have paid translators the weight of their books in gold.
 
-Many ancient texts, including some by Aristotle and Galen, survived because they were translated. Some were later translated back from Arabic into Latin, and so they came to Europe. It was part of a wider movement of translation that lasted for around two centuries. The House of Wisdom was destroyed when the Mongols sacked Baghdad in 1258. It stands as a reminder that knowledge is passed down by people, and that it can be lost.
+Many ancient texts, including some by Aristotle, Euclid, Ptolemy and Galen, survived because they were translated. The title of Ptolemy's work, the Almagest, is from the Arabic for the greatest. In the 1100s many of them were translated again from Arabic into Latin, in Toledo in Spain, by scholars such as Gerard of Cremona, and so they came to Europe. It was part of a wider movement of translation that lasted for around two centuries, and cheap paper helped it along.
+
+The House of Wisdom was already declining when the Mongols sacked Baghdad in 1258, and they destroyed many libraries. A story says that the Tigris ran black with the ink of the books, though that is probably a picture. It stands as a reminder that knowledge is passed down by people, and that it can be lost.
 
 # Charlemagne
-@src Einhard, Life of Charlemagne
+@src Einhard, Life of Charlemagne; McKitterick, Charlemagne, 2008
+@conf solid
 
-On Christmas Day in the year 800, Pope Leo III crowned the Frankish king Charlemagne as Emperor in Rome. He ruled much of western Europe, and promoted education, setting up schools in monasteries.
+On Christmas Day in the year 800, Pope Leo III crowned the Frankish king Charlemagne as Emperor in Rome, in St. Peter's. He ruled much of western Europe, from northern Spain to Germany and Italy, and promoted education, setting up schools in monasteries. In 789 he ordered that every monastery and cathedral should have a school, and he brought the English scholar Alcuin of York to run the school at his court in Aachen. His biographer Einhard says that Charlemagne claimed that he would not have gone into the church that day if he had known what the pope was planning.
 
-His scribes also developed a clear and legible handwriting style, Carolingian minuscule, which later became the model for our lowercase letters. The letters you're reading now descend from the script of Charlemagne's court. He himself, according to his biographer, could read but had trouble learning to write, and kept tablets under his pillow to practice. He's often called the father of Europe, and his empire was split among his grandsons within a generation after his death.
+His scribes also developed a clear and legible handwriting style, Carolingian minuscule, with lowercase letters, spaces between words and punctuation. Italian scholars of the 1400s admired it, thinking it was Roman, and early printers copied it, so that it later became the model for our lowercase letters. The letters you are reading now descend from the script of Charlemagne's court. He himself, according to Einhard, could read, and spoke Latin well, but had trouble learning to write, and kept tablets under his pillow to practice. Most of the Latin classics that we have, including works by Virgil, Cicero and Caesar, survive because monks copied them in this clear script in the 800s.
+
+He also standardized money, with a pound of silver divided into 240 pennies. That system lasted in Britain, as pounds, shillings and pence, until 1971. He is often called the father of Europe, and his empire was split among his three grandsons by the Treaty of Verdun in 843, within a generation after his death, forming the beginnings of France and Germany.
 
 # The Vikings in America
-@src Kuitems et al., Nature, 2021
+@src Kuitems et al., Nature, 2021; Ingstad, 1960s excavations; Saga of the Greenlanders
+@conf solid
 
-About 500 years before Columbus, Norse explorers reached North America. At L'Anse aux Meadows in Newfoundland, archaeologists found the remains of buildings, and wood that had been cut with metal tools, which the locals didn't have.
+About 500 years before Columbus, Norse explorers reached North America. The Norwegian explorer Helge Ingstad and his wife, the archaeologist Anne Stine Ingstad, found a site called L'Anse aux Meadows at the northern tip of Newfoundland in 1960. They dug up the remains of eight buildings made of turf, and a forge for working iron, and wood that had been cut with metal tools, which the local people did not have. Butternuts were also found, a tree that grows only farther south, so the Norse probably went well beyond Newfoundland.
 
-In 2021 scientists used a solar storm recorded in tree rings to date the cutting precisely, to the year 1021. It's the earliest known European presence in the Americas. The Norse sagas tell of voyages to a land called Vinland, and this site is the only confirmed evidence of them. The settlement did not last long, perhaps because of conflict with the local people or the distance from home. The find shows how a single year can be read from the rings of a tree.
+In 2021 scientists used a solar storm recorded in tree rings to date the cutting precisely, to the year 1021. A huge burst of cosmic rays in AD 993 left a spike in the carbon in every tree growing that year, and counting rings forward from it gave the exact year. It is the earliest known European presence in the Americas, and the first time that a year has been fixed for it.
+
+The Norse sagas tell of voyages from Greenland to a land called Vinland, led by Leif Erikson, around the year 1000, and this site is the only confirmed evidence of them. The Norse had settled Greenland about 985, when Erik the Red, who had been exiled from Iceland, led settlers there, and the Greenland colonies lasted until the 1400s. The Vinland settlement did not last long, perhaps because of conflict with the local people or the distance from home. The Americas had been home to other peoples for at least 15,000 years before that. The find shows how a single year can be read from the rings of a tree.
 
 # The Norman Conquest
-@src Bayeux Tapestry; Anglo-Saxon Chronicle
+@src Bayeux Tapestry; Anglo-Saxon Chronicle; Bates, William the Conqueror, 2016
+@conf mixed
 
-On October 14, 1066, William, Duke of Normandy, defeated the English King Harold at the Battle of Hastings. Harold was killed, perhaps by an arrow in the eye, as the Bayeux Tapestry seems to show, though that's debated.
+On October 14, 1066, William, Duke of Normandy, defeated the English King Harold at the Battle of Hastings, which was actually fought a few miles inland. Harold had just beaten a Norwegian invasion in the north on September 25 and then marched his army about 300 miles south in less than two weeks. The English fought on foot behind a wall of shields, and the battle was won, according to the sources, when some of the Normans pretended to flee and drew the English off their hill. Harold was killed, perhaps by an arrow in the eye, as the Bayeux Tapestry seems to show, though that is debated. William was crowned king on Christmas Day, and 20 years later he ordered the Domesday Book, a survey of all the land and wealth of England.
 
-French became the language of England's rulers for around 300 years, and English absorbed thousands of French words, which is why we have both "cow" and "beef." The English peasants who raised the animals used the old English word, while the Norman lords who ate the meat used the French one. The Tapestry itself is a 70-meter strip of embroidered cloth. The Conquest changed English law, language and landholding more than any other event in the country's history.
+French became the language of England's rulers for around 300 years, and English absorbed thousands of French words, which is why we have both cow and beef. The English peasants who raised the animals used the old English word, while the Norman lords who ate the meat used the French one. The same is true of sheep and mutton, and pig and pork, as the novelist Walter Scott noticed in Ivanhoe in 1819.
+
+The Tapestry itself is a 70-meter strip of embroidered cloth, made within about 10 years of the battle, and it is kept in Bayeux in France. The Conquest changed English law, language and landholding more than any other event in the country's history. By 1086 almost all of the great estates were in the hands of Normans.
 
 # Magna Carta
-@src Holt, 1992
+@src Holt, Magna Carta, 1992; British Library, Magna Carta
+@conf solid
 
-In 1215 a group of English barons forced King John to put his seal to a charter limiting his power. It promised, among other things, that no free man could be punished except by the lawful judgment of his peers or the law of the land.
+In 1215 a group of English barons forced King John to put his seal to a charter limiting his power, at Runnymede beside the Thames, on June 15. The king had taxed them heavily to pay for a failed war in France. The charter promised, among other things, that no free man could be punished except by the lawful judgment of his peers or the law of the land, and that the king would not sell, deny or delay justice to anyone. It also set up a council of 25 barons who could take action if the king broke his word.
 
-Most clauses later became obsolete. The Pope soon annulled the charter, and the barons and the king went to war. But the idea that even a king is under the law influenced many later constitutions, including the American one. It was reissued several times by later kings, and a few of its clauses are still part of English law. The document itself is a collection of very specific grievances, but its spirit has been taken as a promise of liberty.
+Most clauses later became obsolete. The Pope soon annulled the charter, and the barons and the king went to war. John died the next year. But the idea that even a king is under the law influenced many later constitutions, including the American one, and the due process clause of the Fifth Amendment echoes the phrase the law of the land. It was reissued several times by later kings, and a few of its clauses are still part of English law, in the version of 1297.
+
+The document itself is a collection of very specific grievances, many of them about feudal payments, as well as clauses about fish weirs on the Thames and standard measures for wine and grain. Its spirit has been taken as a promise of liberty. The name just means great charter. Four copies of the first version of 1215 still survive, two in the British Library and one each in Lincoln and Salisbury cathedrals.
 
 # Genghis Khan
-@src Weatherford, 2004
+@src Weatherford, Genghis Khan and the Making of the Modern World, 2004; Zerjal et al., 2003
+@conf mixed
 
-Temüjin united the Mongol tribes and in 1206 took the title Genghis Khan, "universal ruler." He and his successors built the largest connected land empire in history. Under his grandsons, it stretched from Korea to Hungary.
+Temujin united the Mongol tribes and in 1206 took the title Genghis Khan, which is traditionally translated as universal ruler. He had been born around 1162 into a poor family after his father was poisoned, and he rose by skill and ruthless alliances. He and his successors built the largest connected land empire in history. Under his grandsons, it stretched from Korea to Hungary, and at its height it covered about a sixth of the world's land.
 
-It also protected trade along the Silk Road and spread ideas and technologies, though it was founded on terrible violence, and may have helped to spread the plague. Cities that resisted were often destroyed, and millions died. At the same time, the Mongols allowed religious freedom and promoted trade, and they set up a postal system that was among the fastest of its time. He's a figure of both great achievement and great destruction.
+It also protected trade along the Silk Road and spread ideas and technologies, though it was founded on terrible violence, and may have helped to spread the plague. Cities that resisted were often destroyed, and millions died, though the numbers are uncertain. At the same time, the Mongols allowed religious freedom and promoted trade, and they set up a postal system, the yam, with relay stations about every 40 kilometers, which was among the fastest of its time. A rider carrying a message could cover very long distances in a day. They adopted a written script for Mongolian, and recorded their laws.
+
+A genetic study in 2003 found that about one man in 12 across a large area of Asia carries a Y chromosome that seems to have arisen in Mongolia about a thousand years ago, and it may be from Genghis Khan or his relatives. He died in 1227 during a campaign against the kingdom of Western Xia, and his burial place has never been found. Mongol armies were made up mostly of horse archers, each of whom rode with several spare horses and could cover long distances fast. He is a figure of both great achievement and great destruction.
 
 # Mansa Musa
-@src Ibn Khaldun; al-Umari
+@src Ibn Khaldun; al-Umari, c. 1337; Catalan Atlas, 1375; Hunwick, Timbuktu and the Songhay Empire
+@conf mixed
 
-Mansa Musa ruled the West African empire of Mali in the early 1300s, and was famously wealthy. In 1324 he traveled to Mecca with thousands of attendants and camels laden with gold.
+Mansa Musa ruled the West African empire of Mali from about 1312 to 1337, and was famously wealthy. In 1324 he traveled to Mecca on pilgrimage with thousands of attendants and camels laden with gold. The Arab writers who saw it gave enormous numbers, up to tens of thousands of people, though these numbers are hard to trust.
 
-He gave away so much in Cairo that the price of gold there fell for years. Back in Mali, the city of Timbuktu became a renowned center of learning, with libraries and a university. Mali was one of the main sources of gold for the Mediterranean world, and the journey put it on European maps. A map from 1375 shows him seated on a throne, holding a gold nugget. He may well have been one of the richest people who ever lived.
+He gave away so much in Cairo that the price of gold there fell for years, according to a writer who visited Cairo 12 years later, and the Egyptians were still talking about it. Back in Mali, the city of Timbuktu became a renowned center of learning, with libraries and a university. Musa brought home scholars and architects, and the great mosque of Timbuktu is said to be from his time. Hundreds of thousands of manuscripts from Timbuktu have survived, many kept by families in their homes. At its height, Mali stretched some 2,000 kilometers from the Atlantic coast inland along the Niger River, and its kings were Muslims who ruled people of many faiths.
+
+Mali was one of the main sources of gold for the Mediterranean world, and the journey put it on European maps. A map from 1375, the Catalan Atlas, shows him seated on a throne, holding a gold nugget. Gold came from the lands to the south, and it was traded across the Sahara for salt and goods from the north. He may well have been one of the richest people who ever lived, though it is impossible to compare wealth across the centuries.
 
 # The Black Death
-@src Benedictow, 2004
+@src Benedictow, The Black Death, 1346 to 1353, 2004; Bos et al., Nature, 2011; Spyrou et al., Nature, 2022
+@conf mixed
 
-The plague that swept through Europe between 1347 and 1351 killed perhaps a third or more of the population. It came along trade routes from Asia, spread by fleas on rats, and by people. Whole villages were emptied.
+The plague that swept through Europe between 1347 and 1351 killed perhaps a third or more of the population, and more than that in some places. It was caused by the bacterium Yersinia pestis, and it came along trade routes from Asia, spread by fleas on rats, and by people. DNA studies have confirmed the bacterium in plague graves in London, and a study in 2022 found the earliest strain in the graves of a lake in what is now Kyrgyzstan, in 1338 and 1339. Whole villages were emptied. It reached Sicily in October 1347 on ships from the Black Sea.
 
-With so many dead, workers were scarce, wages rose and the old feudal order, in which peasants were tied to the land, weakened. It took Europe about two centuries to recover its population. The disease returned in waves for centuries. It's one of the worst catastrophes in human history, and it shows how a single microbe can change the course of civilization. It also led to changes in medicine and in attitudes toward the poor.
+With so many dead, workers were scarce, wages rose and the old feudal order, in which peasants were tied to the land, weakened. In England, a law of 1351 tried to freeze wages, and resentment of such rules was one cause of the Peasants' Revolt of 1381. It took Europe about two centuries to recover its population. The disease returned in waves for centuries, up to the Great Plague of London in 1665.
+
+It is one of the worst catastrophes in human history, and it shows how a single microbe can change the course of civilization. It also led to changes in medicine, such as the first quarantine rules and public health boards. In many places people blamed Jews and other outsiders, and they were attacked and killed. The Italian writer Boccaccio lived through it in Florence in 1348, and he opened his Decameron with a description of the plague, followed by 100 tales told by young people sheltering outside the city. Plague still exists today, and it is treated with antibiotics.
 
 # The printing press
-@src Eisenstein, 1979
+@src Eisenstein, The Printing Press as an Agent of Change, 1979; British Library, Gutenberg Bible
+@conf solid
 
-Around 1450 the German goldsmith Johannes Gutenberg developed a way to print with movable metal type. Before that, books had to be copied by hand, and a Bible might take a scribe months.
+Around 1450 the German goldsmith Johannes Gutenberg, working in Mainz, developed a way to print with movable metal type. Printing itself was older, and the Chinese and Koreans had printed with movable type centuries before, but Gutenberg combined several things into a system that worked at scale. He cast letters in a hand mold from an alloy of lead, tin and antimony, so that every copy of a letter was alike. He mixed an oil-based ink that stuck to metal, and he adapted a screw press from the kind used for wine and olives. Before that, books had to be copied by hand, and a Bible might take a scribe months.
 
-His famous Bible appeared around 1455. By 1500, more than 20 million books had been printed in Europe. Books became cheap, and ideas, from science to religion, could spread quickly. The printing press helped bring about the Reformation, the Scientific Revolution and the rise of literacy. Gutenberg himself didn't get rich from it, and he lost his workshop to a creditor. It's among the most influential inventions in history, and the first great step toward the age of mass communication.
+His famous Bible appeared around 1455, in about 180 copies, and 49 of them survive. A lawsuit by his financial backer, Johann Fust, cost him his workshop, so Gutenberg himself did not get rich from it, though an archbishop later gave him a pension. By 1500, there were presses in some 250 towns, and by one estimate more than 20 million books had been printed in Europe. Books became cheap, and ideas, from science to religion, could spread quickly.
+
+The printing press helped bring about the Reformation, since Luther's pamphlets sold in the hundreds of thousands, as well as the Scientific Revolution and the rise of literacy. It made scholarship cumulative, because a diagram or a table of numbers could be copied exactly, with no scribe's errors. Vesalius's book on the human body, in 1543, depended on it. It also made spelling and grammar more uniform. It is among the most influential inventions in history, and the first great step toward the age of mass communication.
 
 # The fall of Constantinople
-@src Runciman, 1965
+@src Runciman, The Fall of Constantinople 1453, 1965; Crowley, 1453, 2005
+@conf mixed
 
-On May 29, 1453, the Ottoman Sultan Mehmed II captured Constantinople, the capital of the Byzantine Empire, after a siege of 53 days. His army used huge cannons to batter the ancient walls.
+On May 29, 1453, the Ottoman Sultan Mehmed II, then 21 years old, captured Constantinople, the capital of the Byzantine Empire, after a siege of 53 days. The defenders numbered only about 7,000, against an Ottoman army many times larger. His army used huge cannons, one of them built by a Hungarian engineer named Urban, to batter the ancient walls, which had held off attackers for a thousand years. When a great chain across the harbor kept his fleet out, the sultan had his ships hauled overland on greased logs and launched inside it. The last emperor, Constantine XI, died fighting on the walls.
 
-The city became the Ottoman capital, Istanbul. Greek scholars who fled west carried manuscripts with them, which helped to feed the Italian Renaissance. The fall was the end of the Roman Empire, which had lasted, in one form or another, for about 1,500 years. For Europeans, the closing of old trade routes increased the push to find sea routes to Asia, which led to the voyages of exploration that followed. A single siege thus helped to set the Age of Discovery in motion.
+The city became the Ottoman capital, Istanbul, and Hagia Sophia became a mosque. Greek scholars who fled west carried manuscripts with them, which helped to feed the Italian Renaissance, although many scholars had gone earlier and the Renaissance was already under way. The fall was the end of the Roman Empire, which had lasted, in one form or another, for about 1,500 years. It is a common date for the end of the Middle Ages.
+
+It is often said that the fall of the city shut off the old trade routes and so led Europeans to look for sea routes to Asia. That is too simple, since the Portuguese had been sailing down the African coast for decades before 1453, and the Ottomans were glad to trade. But the Ottoman state did control a great deal of the land route, and European interest in a way around it grew. The siege was also an early victory of the gunpowder cannon over the stone wall.
 
 # Columbus and the Columbian exchange
-@src Crosby, 1972; Standard history
+@src Crosby, The Columbian Exchange, 1972; Koch et al., Quaternary Science Reviews, 2019
+@conf mixed
 
-In 1492 the Italian navigator Christopher Columbus, sailing for Spain, crossed the Atlantic and landed in the Caribbean. He believed he'd reached the edge of Asia. Millions of people already lived in the Americas, and his arrival began lasting contact between the hemispheres.
+In 1492 the Italian navigator Christopher Columbus, sailing for Spain with three small ships, crossed the Atlantic and landed on an island in the Bahamas on October 12. He believed he had reached the edge of Asia, which is why the people he met were called Indians. Tens of millions of people already lived in the Americas, and the Norse had reached the continent 500 years earlier, but his arrival began lasting contact between the hemispheres.
 
-After that, plants, animals and diseases crossed the Atlantic in both directions, and changed both sides of the ocean. Potatoes, tomatoes, maize and chocolate went to the Old World, and horses, wheat and smallpox went to the New. The historian Alfred Crosby named the process in 1972. Many of the foods that we think of as typical of European countries, like Italian tomatoes, came from the Americas. The exchange also brought disease, conquest and enslavement for many Indigenous peoples.
+After that, plants, animals and diseases crossed the Atlantic in both directions, and changed both sides of the ocean. Potatoes, tomatoes, maize, chilis and chocolate went to the Old World, and horses, cattle, wheat, sugar and smallpox went to the New. The historian Alfred Crosby named the process in 1972. Many of the foods that we think of as typical of European countries, like Italian tomatoes, came from the Americas, and the chili pepper became central to the cooking of India and Thailand. The horse, which had died out in the Americas about 10,000 years ago, returned, and it transformed the lives of the peoples of the Great Plains.
+
+The exchange also brought disease, conquest and enslavement for many Indigenous peoples. Smallpox, measles and flu were new in the Americas, and the people had no immunity. Studies suggest that the population of the Americas fell by as much as 90 percent over the next century, which is one of the largest losses of life in history. The demand for sugar then led to the transatlantic slave trade on a vast scale.
 
 # Magellan's voyage
-@src Pigafetta, journal
+@src Pigafetta, Relazione, 1525; Bergreen, Over the Edge of the World, 2003
+@conf solid
 
-In 1519 five ships under Ferdinand Magellan left Spain to find a westward route to the Spice Islands. The voyage was long and harsh, with mutiny, storms and starvation. Magellan was killed in a battle in the Philippines in 1521.
+In 1519 five ships under Ferdinand Magellan left Spain to find a westward route to the Spice Islands. Magellan was a Portuguese navigator sailing for the Spanish king. The voyage was long and harsh, with mutiny, storms and starvation. A strait near the southern tip of South America, now named for him, took 38 days to get through, and then the fleet crossed the Pacific, a voyage of three months and 20 days, with no fresh food, in which sailors ate rats, leather and sawdust and many died of scurvy. Magellan was killed in a battle in the Philippines in 1521.
 
-Only one ship, the Victoria, under Juan Sebastián Elcano, completed the journey around the world in 1522, with 18 men of the original crew of about 270. It proved that the world could be circumnavigated. When they arrived, they found that their calendar was a day behind, since they had traveled westward against the Sun. The voyage was a triumph, but it was also very costly in lives.
+Only one ship, the Victoria, under Juan Sebastián Elcano, completed the journey around the world in September 1522, with 18 men of the original crew of about 270. It proved that the world could be circumnavigated, and showed how huge the Pacific was. The cargo of cloves that it carried home was worth more than the cost of the whole expedition.
+
+When they arrived at the Cape Verde islands on the way home, they found that their calendar was a day behind, since they had traveled westward against the Sun. The Venetian scholar Antonio Pigafetta, who had kept a careful journal, had kept the days in order, and it was the local calendar that did not match. The voyage was a triumph, but it was also very costly in lives, and Magellan himself did not live to see it end. Some historians suggest that his servant Enrique, a Malay-speaking man whom he had bought in Malacca, may have been the first person to travel all the way around the globe, but the evidence is thin.
 
 # The fall of the Aztecs
-@src Restall, Seven Myths of the Spanish Conquest (2003)
+@src Restall, Seven Myths of the Spanish Conquest, 2003; Townsend, Fifth Sun, 2019
+@conf mixed
 
-In 1521 Hernán Cortés and his forces captured Tenochtitlan, the Aztec capital, now Mexico City. The Spaniards didn't do it alone. Thousands of Indigenous allies, who resented Aztec rule, fought with them, and smallpox, which the Europeans had brought, killed a huge part of the city's people.
+In 1521 Hernan Cortes and his forces captured Tenochtitlan, the Aztec capital, now Mexico City. The Spaniards did not do it alone. Thousands of Indigenous allies, who resented Aztec rule, which was based on collecting tribute from conquered peoples, fought with them, and the people of Tlaxcala were the most important. Smallpox, which the Europeans had brought in 1520, killed a huge part of the city's people, including the emperor who followed Moctezuma. Cortes landed in 1519 with about 500 men and 16 horses, and in the final siege, which lasted from May to August 1521, he commanded some 900 Spaniards and many tens of thousands of Indigenous fighters.
 
-The conquest had many causes, not just Spanish weapons and horses. Cortés also had help from an Indigenous woman, known as Malintzin or La Malinche, who translated and advised him. The city was larger than any in Spain at the time, with canals, markets and a great temple. The old story that a small band of Spaniards conquered an empire is now seen as much too simple.
+The conquest had many causes, not just Spanish weapons and horses. Cortes also had help from an Indigenous woman, known as Malintzin or La Malinche, who translated and advised him. She spoke Nahuatl, the language of the Aztecs, and Maya, and so the two of them could talk through a second translator.
+
+The city was larger than any in Spain at the time, with perhaps 200,000 people, canals, markets and a great temple. It stood on an island in a lake, joined to the shore by causeways. The Spaniards were driven out of the city once, on the Sad Night of June 30, 1520, with heavy losses, before they came back. The old story that a small band of Spaniards conquered an empire is now seen as much too simple. Cuauhtemoc, the last emperor, was captured on the lake as he tried to escape by canoe. The new city of Mexico was built on the ruins.
 
 # Luther's 95 Theses
-@src Luther, 1517
+@src Luther, Ninety-five Theses, 1517; Roper, Martin Luther, 2016
+@conf mixed
 
-In 1517 Martin Luther, a German monk and professor, wrote a list of 95 arguments against the sale of indulgences, which were pardons that people bought to reduce punishment for sin. According to tradition, he posted them on the church door at Wittenberg.
+On October 31, 1517, Martin Luther, a monk and professor of theology, sent a list of 95 statements for debate to the archbishop of Mainz, and according to tradition he also nailed it to the door of the castle church in Wittenberg, in Germany. Historians are unsure that he nailed it, but they do not doubt that he sent it. It was written in Latin, for scholars, and it was a protest against the sale of indulgences, certificates that were said to reduce a person's punishment for sins, and that were being sold by the preacher Johann Tetzel to raise money to rebuild St. Peter's in Rome.
 
-The printing press carried his ideas across Germany within weeks. The Reformation that followed split Western Christianity, and Luther later translated the Bible into German. His translation helped to shape the German language. Whether he nailed the paper to the door or simply mailed it to his bishop is debated, but the effect was the same. It started a movement that changed religion, politics and education across Europe.
+Within a few months the theses had been translated into German and printed, and they were read all over the country. Luther was a skilled writer, and his pamphlets sold in huge numbers. The printing press turned a local debate into a movement. He argued that people are made right with God by faith alone, and that the Bible, not the pope, is the final authority. In 1521 he was ordered to take back his writings at the Diet of Worms, and refused. He was then hidden in a castle, where he translated the New Testament into German in about ten weeks.
+
+The Church refused to reform, and Western Christianity split into Catholic and Protestant branches. The Reformation also brought decades of wars. Luther's German Bible helped to shape the modern German language, and the date October 31 is still marked as Reformation Day by many Protestants.
 
 # The King James Bible
-@src Daniell, The Bible in English (2003)
+@src Nicolson, Power and Glory, 2003; Daniell, The Bible in English, 2003
+@conf solid
 
-The King James Version of the Bible was completed in 1611 by about 47 scholars, working from Hebrew and Greek texts. It built heavily on the earlier English translation by William Tyndale, who was executed in 1536.
+In 1604 King James I of England agreed to a new translation of the Bible, at a conference where the Puritans complained about the older ones. About 47 scholars, working in six teams at Westminster, Oxford and Cambridge, translated from the Hebrew and Greek, and the work was published in 1611. They were told to follow the older Bishops' Bible where they could, and in fact they borrowed a great deal from William Tyndale, who had been executed in 1536 for translating the Bible into English. Perhaps four fifths of the New Testament is his.
 
-Its rhythmic language shaped English literature and speech, giving us phrases like "the powers that be" and "the skin of my teeth." It was meant to be read aloud in church, so its sentences are made to be heard. For almost three centuries, it was the standard Bible for English speakers. Many people who've never read it use its phrases every day, and its language is still part of what we think of as grand and solemn English.
+The translators wrote for the ear, since it was to be read aloud in church, and the prose has a steady rhythm. It also gave English many phrases that people use without knowing where they come from, such as the skin of my teeth, a fly in the ointment, the salt of the earth, the blind leading the blind, and, from Tyndale, scapegoat. For more than 250 years it was the Bible of the English-speaking world, and it shaped writers from Milton and Bunyan to Lincoln and Melville.
+
+It did not take over at once. The Geneva Bible, with its notes, was more popular for a time, and the King James Version became the standard only after about 1650. It was never formally authorized, though it is also called the Authorized Version. The printers made mistakes. An edition of 1631 left out the word not from the commandment against adultery, and became known as the Wicked Bible.
 
 # Machu Picchu
-@src Burger & Salazar, 2004
+@src Bingham, 1911; Burger et al., Antiquity, 2021; Wilson, The Incas, 2019
+@conf mixed
 
-The Inca citadel of Machu Picchu, high in the Andes of Peru, was probably built around 1450 as an estate for the emperor Pachacuti. It was abandoned about a century later, around the time of the Spanish conquest, and the Spaniards apparently never found it.
+Machu Picchu is an Inca mountain citadel in Peru, high in the Andes at about 2,400 meters above the Urubamba River. It was probably built for the Inca emperor Pachacuti as a royal estate, a country retreat for the court, around 1450, though radiocarbon tests in 2021 suggest that it was in use by 1420. It had temples, houses, a water system and farm terraces that cling to the steep slopes. The Incas had no iron, no wheel and no writing, but they cut stone so exactly that the blocks fit without mortar, and the walls have stood through earthquakes, since the stones can shift slightly and settle back.
 
-In 1911 the American explorer Hiram Bingham brought it to world attention, although local farmers had known about it all along. The stonework is so precise that blades of paper can't be slipped between some of the blocks, and the Incas built without mortar. It sits at about 2,400 meters, on a ridge between two peaks. Today it's one of the most visited sites in South America, and it has become a symbol of Inca engineering.
+It was abandoned about the time of the Spanish conquest, in the 1570s, and the Spaniards never seem to have found it. In 1911 the American explorer Hiram Bingham, a Yale lecturer, was led to it by a local farmer, Melchor Arteaga, and he made it famous with articles in National Geographic in 1913. It is often called a lost city, but local farmers knew about it, and some were growing crops on its terraces. Bingham took thousands of objects back to Yale, which returned them to Peru between 2011 and 2012.
+
+The name means old peak in Quechua. The site was made a World Heritage Site in 1983, and it draws about a million and a half visitors a year, which strains the old stones. It remains one of the best examples of the Inca skill at building with the land, and a reminder that the Inca empire stretched along the Andes for thousands of kilometers.
+

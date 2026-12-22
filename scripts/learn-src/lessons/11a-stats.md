@@ -3,60 +3,100 @@
 @conf solid
 
 # Mean, median and mode
-@src Standard statistics text
+@src Gould, The Median Isn't the Message, Discover, 1985; US Census Bureau income reports
+@conf solid
 
-These are three ways of saying "typical," and they can give very different answers. The mean is the usual average, found by adding everything up and dividing. The median is the middle value when you line them all up, and the mode is the most common one.
+The mean, the median and the mode are three ways of saying what is typical, and they can give very different answers. The mean is the usual average, found by adding everything up and dividing by how many there are. The median is the middle value when you line them all up from smallest to largest. The mode is the value that turns up most often, which is the only one of the three that works for things that are not numbers, such as the most common eye color in a room.
 
-If Bill Gates walks into a bar, the average wealth of the people in it shoots up, but the median hardly moves. For things like income or house prices, where a few huge values pull the mean, the median is usually the more honest summary. When you read that the "average" family earns some amount, it's worth asking which average is meant. A different choice can paint a very different picture of how people are doing.
+When the numbers are spread evenly, all three land in about the same place. When a few values are huge, the mean gets dragged toward them and the median does not. If Bill Gates walks into a small bar, the average wealth of the people inside jumps by billions of dollars, while the median hardly changes. Income and house prices work this way. In the United States the mean household income is well above the median, because a small number of very high earners pull the mean up, which is why the median is the figure usually quoted in headlines.
+
+The median can matter for life-and-death reasons. In 1982 the biologist Stephen Jay Gould was diagnosed with abdominal mesothelioma, and he learned that the median survival after diagnosis was only eight months. Instead of despairing, he reasoned that survival times were stretched out toward the long end, with some people living for years, and that his youth and good care put him in that tail. He lived nearly twenty more years and died in 2002 of an unrelated cancer. He wrote about it in an essay titled The Median Isn't the Message.
+
+So when you read the word average in a news story, it is fair to ask which one is meant, and what shape the numbers have. A different choice can paint a very different picture of how people are doing. The median says what the person in the middle has, and the mean says what each person would have if everything were shared out equally, and neither one tells you how far apart the extremes are.
 
 # Standard deviation
-@src Pearson, 1893
+@src Pearson, 1893 lecture and 1894 paper; Wechsler IQ scaling; CDC height data
+@conf solid
 
-The average on its own doesn't tell you how spread out the numbers are. The standard deviation does. Karl Pearson gave it its name in 1893, and it's one of the most widely used numbers in all of statistics.
+An average on its own does not tell you how spread out the numbers are. The standard deviation does, and it is one of the most used numbers in all of statistics. You find it by taking how far each value is from the average, squaring those distances, averaging them and then taking the square root. Karl Pearson introduced the name in a lecture in 1893, and the Greek letter sigma, which is its usual symbol, came into use in his papers soon afterward.
 
-Imagine two classes that both average 70 on a test. In one, the standard deviation is 5, so almost everyone scored between 60 and 80. In the other it's 20, so you have students at 30 and others at 100. The averages match, but the classes are very different places to teach. Whenever you see an average, it's worth wondering about the spread around it, since a number with a wide spread tells you much less about any one case.
+Imagine two classes that both average 70 on a test. In one the standard deviation is 5, so almost everyone scored between 60 and 80. In the other it is 20, so there are students at 30 and others at 100. The averages match, but the two classes are very different places to teach. For data that follow a bell curve, about 68 percent of values fall within one standard deviation of the average, about 95 percent within two, and about 99.7 percent within three.
+
+That rule gives the number a practical meaning. Adult men in the United States average about 69 inches tall, with a standard deviation of roughly 3 inches, so about two thirds of them are between 66 and 72 inches. IQ tests are built to have an average of 100 and a standard deviation of 15, which is why a score of 130, two deviations up, is reached by only about 2 percent of people.
+
+Manufacturers use the same idea to judge quality. The Six Sigma method aims to make a process so consistent that the nearest limit of acceptable quality lies six standard deviations from the average, which by convention works out to about 3.4 defects per million. Whenever you see an average, it is worth wondering about the spread around it, since a number with a wide spread tells you much less about any one case.
 
 # What a confidence interval means
-@src Hoekstra et al., 2014
+@src Hoekstra et al., Psychonomic Bulletin and Review, 2014; Neyman, 1937
+@conf solid
 
-Studies often report a "95% confidence interval." It sounds like there's a 95 percent chance the true value is inside the range, but that's not quite what it means. It means that the method used would capture the true value in 95 percent of repeated studies.
+Studies often report a 95 percent confidence interval, and it sounds as if there is a 95 percent chance that the true value lies inside the range. That is not quite what it means. The claim is about the method. If you repeated the study many times, each time drawing a fresh sample and building an interval the same way, about 95 percent of those intervals would capture the true value and about 5 percent would miss it. Any single interval either contains the truth or does not, and you cannot tell which. The idea was set out by the statistician Jerzy Neyman in the 1930s.
 
-The difference is subtle, and surveys have found that many researchers get it wrong, including trained scientists. A practical reading is that the interval shows the range of values the data can't rule out. A narrow interval means a precise estimate, and a wide one means a lot of uncertainty. When a result is reported as a single number with no interval, it's fair to ask how much it could vary.
+The difference is subtle, and even experts trip over it. In a 2014 study, Rink Hoekstra and colleagues gave 120 researchers and 442 students six statements about a confidence interval, all of which were false. On average each group endorsed more than three of them, and the researchers did no better than the students.
+
+A practical way to read an interval is as the range of values that the data cannot rule out. A narrow interval means a precise estimate, and a wide one means a lot of uncertainty. The width shrinks only with the square root of the sample size, so to cut an interval in half you need about four times as much data. A drug that lowers blood pressure by 5 points, with an interval from 1 to 9, is a very different finding from one with an interval from 4.5 to 5.5, even though the headline number is the same.
+
+A result reported as a single number with no interval should be treated as unfinished. It is fair to ask how much it could vary, and whether the range includes values that would change the conclusion, such as no effect at all.
 
 # The margin of error
-@src Standard polling reference
+@src Pew Research Center, response-rate report, 2019; standard polling formulas
+@conf solid
 
-News stories about polls often mention a margin of error, usually about plus or minus 3 percentage points for a poll of around 1,000 people. It reflects only random chance in picking the sample.
+News stories about polls often mention a margin of error, usually about plus or minus 3 percentage points for a poll of around 1,000 people. It comes from a simple formula. For a sample of 1,000 and a result near 50 percent, the margin works out to about 3.1 points at the usual 95 percent level. It measures one thing only, which is the random luck of who happened to be picked for the sample.
 
-It doesn't cover badly worded questions, or people who didn't respond, which can matter more. If a poll shows 52 percent to 48 percent with that margin, the two sides are statistically tied, even if the headline says someone's ahead. Note that the margin applies to each number separately, so the gap between two candidates has an even larger margin. The next time you see a close poll, it's good to remember that it can't tell you who is leading.
+It does not cover badly worded questions, people who could not be reached, or people who refuse to answer, and these can matter far more. Pew Research Center reported that telephone response rates fell from about 36 percent in 1997 to about 6 percent in 2018. When so few people answer, the ones who do may differ from the ones who do not, and no margin of error captures that. In the 2016 presidential election, polls in several states missed by more than their stated margins, partly for reasons of this kind.
+
+The margin also applies to each number separately, and the gap between two candidates has a margin roughly twice as large. If a poll shows 52 percent to 48 percent with a margin of 3 points, the true lead could be anywhere from about minus 2 to plus 10, so the race is a statistical tie even if the headline says someone is ahead.
+
+Getting a smaller margin is costly. Because it shrinks with the square root of the sample size, going from 1,000 people to 4,000 only halves it, to about 1.5 points. The next time you see a close poll, remember that it cannot tell you who is leading.
 
 # The Literary Digest fiasco
-@src Squire, 1988
+@src Squire, Public Opinion Quarterly, 1988; Bradley et al., Nature, 2021
+@conf solid
 
-In 1936 the magazine Literary Digest mailed out ten million ballots and got back more than 2.4 million, and predicted that Alf Landon would beat Franklin Roosevelt in a landslide. Roosevelt won in one of the biggest landslides in history, carrying all but two states.
+In 1936 the magazine Literary Digest mailed out about ten million ballots, got back more than 2.3 million and predicted that the Republican Alf Landon would beat Franklin Roosevelt, with 57 percent of the vote. Roosevelt won with about 61 percent, carrying every state except Maine and Vermont. The magazine had called the previous elections correctly, and its failure helped end it. It was folded into another magazine in 1938.
 
-The magazine had drawn its sample from its own readers and from telephone and car-owner lists, which in the Depression skewed richer. George Gallup, polling a much smaller but representative sample, got it right. The lesson is that how a sample is chosen matters far more than how big it is. A huge sample that's biased is worse than a small one that's fair, and no amount of data can fix a lopsided way of collecting it.
+Its mailing lists came from its own subscribers, telephone directories and car registrations. In the Depression, people who had a phone or a car were richer than average, and richer voters leaned toward Landon. In 1988 Peverill Squire showed that something else was also at work, because even among those who received a ballot, Landon's supporters were more likely to send it back. George Gallup polled a far smaller sample that was chosen to reflect the whole electorate, and correctly predicted a Roosevelt win.
+
+The lesson is that how a sample is chosen matters more than how big it is. A huge sample that is biased can be worse than a small one that is fair, because its size makes you more confident in a wrong answer. A modern case came in 2021, when two large online surveys of Americans overestimated how many adults had been vaccinated against COVID by about 17 and 14 percentage points, as measured against the official count of shots given. One of them had about 250,000 responses a week. Size could not rescue them from the way their respondents were chosen.
+
+No amount of data can repair a lopsided way of collecting it. Before trusting a number from a big survey, it is worth asking who was able to respond and who was left out.
 
 # Effect size
-@src Cohen, 1988
+@src Cohen, 1988; Physicians' Health Study, 1988 and 1989; Rosnow and Rosenthal, 1989
+@conf solid
 
-A study can find that something "works" and still tell you nothing about how much. Effect size measures how large the difference is. Jacob Cohen suggested rough benchmarks for a standardized difference: 0.2 is small, 0.5 is medium and 0.8 is large.
+A study can find that something works and still tell you nothing about how much. Effect size measures how large a difference is, in a way that can be compared across studies. The most common version, called Cohen's d, is the gap between two group averages divided by the standard deviation. The psychologist Jacob Cohen suggested rough benchmarks in 1988: 0.2 is small, 0.5 is medium and 0.8 is large. In his own illustration, the difference in average height between 15 and 16 year old girls is about 0.2, between 14 and 18 year olds about 0.5, and between 13 and 18 year olds about 0.8. He warned that the labels were conventions, not laws.
 
-A "statistically significant" result with a tiny effect may be of no practical use, particularly in large studies where even trivial differences can be detected. For example, a diet that makes people lose a few ounces over a year might be "significant" with enough participants, but nobody would care. So when you read about a finding, it's good to ask two questions. Is it real? And how big is it? The second question is the one that tells you whether it matters.
+A statistically significant result with a tiny effect may be of no practical use. In a study with enough participants, even trivial differences can be detected. A diet that makes people lose a few ounces over a year might be significant with 100,000 volunteers, but nobody would care. Significance tells you that a difference is probably not due to chance, and it says nothing about whether the difference is big enough to matter.
+
+The reverse is also true, and a small effect can be worth a lot when it applies to millions of people or to a matter of life and death. In the Physicians' Health Study, reported in 1988 and 1989, more than 22,000 male doctors took either aspirin or a placebo every other day. In the early report there were 104 heart attacks in the aspirin group and 189 in the placebo group, a drop of about 44 percent. Yet in the units statisticians use to measure how much one thing explains another, the effect was tiny, a correlation of only about 0.03. Because heart attacks are common and serious, the result changed medical practice.
+
+So two questions are worth asking about any finding. Is it real? And how big is it? The second question is the one that tells you whether it matters.
 
 # Statistical power
-@src Button et al., 2013
+@src Button et al., Nature Reviews Neuroscience, 2013; Cohen, 1962; Sedlmeier and Gigerenzer, 1989
+@conf solid
 
-A study with too few participants may fail to detect a real effect. That's low statistical power. A 2013 review of neuroscience studies estimated that the typical study had a power of only about 21 percent, which means it would miss most real effects.
+Statistical power is the chance that a study will detect an effect that is really there. A study with too few participants has low power, and it can easily miss a real effect. The conventional target is 80 percent, a figure suggested by Jacob Cohen. A coin that lands heads 60 percent of the time is fairly easy to spot as unfair, but it takes roughly 200 flips to have an 80 percent chance of noticing, and ten flips would almost never be enough.
 
-Worse, low power also means that the results that do cross the threshold of significance tend to exaggerate the true effect. A small study that finds a big result is more likely to be a fluke or an overstatement than a large study. It's one reason why many findings from small studies don't hold up when they're repeated. If a surprising result comes from a few dozen people, it's wise to wait for a bigger one.
+Studies often fall far short of the target. In 1962 Cohen surveyed one psychology journal and found that the average study had only about a 48 percent chance of detecting a medium sized effect. A follow-up in 1989 by Peter Sedlmeier and Gerd Gigerenzer found that nothing had improved in 27 years. In 2013 Katherine Button and colleagues estimated that the median power of neuroscience studies was only about 21 percent, which means that most real effects would be missed.
+
+Low power has a second, less obvious cost. When a small study does find a significant result, it tends to be one that overstates the truth, because only the lucky overestimates cross the threshold. This is called the winner's curse. It also means that a significant result from a weak study is more likely to be a fluke than the same result from a strong one. It is one reason why many findings from small studies do not hold up when they are repeated.
+
+When a surprising result comes from a few dozen people, it is wise to wait for a bigger study before taking it seriously. A good report states how many participants were needed to detect the effect it was looking for, and how that number was chosen.
 
 # How to make music make you younger
-@src Simmons, Nelson & Simonsohn, 2011
+@src Simmons, Nelson and Simonsohn, Psychological Science, 2011; Open Science Collaboration, 2015
+@conf solid
 
-In 2011 Joseph Simmons, Leif Nelson and Uri Simonsohn published a paper claiming that listening to the Beatles song "When I'm Sixty-Four" made people nearly a year and a half younger. It was absurd, and it was done on purpose.
+In 2011 Joseph Simmons, Leif Nelson and Uri Simonsohn published a paper in Psychological Science reporting that listening to the Beatles song When I'm Sixty-Four made people nearly a year and a half younger. It was absurd, and it was done on purpose. In the study, 20 students listened either to that song or to a control tune, and were then asked for their birth date and their father's age. A statistical test, with the father's age taken into account, gave a significant result.
 
-It was a deliberate demonstration of how researchers, by making flexible choices about which data to include and which tests to run, can find "significant" results in nonsense. They then proposed rules to stop that kind of p-hacking, such as stating in advance how many participants you will use. The paper was a landmark in the movement to make research more reliable. It showed that a result can be statistically significant and still be completely meaningless.
+The point was to show how researchers can find significant results in nonsense. The authors made ordinary choices that many researchers make without noticing: when to stop collecting data, which measurements to include, which comparisons to test, and whether to adjust for other variables. Through computer simulations they showed that, with such flexibility, a false result could be reported as significant more than 60 percent of the time, instead of the 5 percent that the p-value is supposed to guarantee. They named the flexibility researcher degrees of freedom, and the practice of exploiting it, even unintentionally, is called p-hacking.
+
+They proposed simple rules. Decide in advance how many participants you will use. Collect at least 20 per condition. Report every measure and every condition you tried, and say what the result would be without any data you excluded. Many journals and researchers now go further, by publishing a plan before collecting data, which is called preregistration. In 2015 a large team called the Open Science Collaboration tried to repeat 100 psychology studies. About 97 percent of the originals had found significant results, but only about 36 percent of the repeats did.
+
+The Beatles paper is a landmark in the movement to make research more reliable. It showed that a result can be statistically significant and still be completely meaningless.
 
 # The dead salmon
 @src Bennett, Baird, Miller and Wolford, 2009; Eklund, Nichols and Knutsson, 2016
@@ -171,50 +211,86 @@ Repeating that nudge many times turned the dinosaur into a star, a bullseye, an 
 In practice, plot before computing anything: a histogram for one variable, a scatterplot for two. After fitting a model, plot the residuals, the leftovers, which should look like patternless noise. Plots catch typing errors such as an age of 250, outliers, curves, two hidden subgroups blended into one trend, and ceilings where scores pile up at the maximum. Graphs can mislead too, through a cropped axis or thousands of overlapping dots, so the habit is to plot, check the numbers, and plot again.
 
 # Truncated graphs
-@src Tufte, The Visual Display of Quantitative Information (1983)
+@src Tufte, The Visual Display of Quantitative Information, 1983; Huff, How to Lie with Statistics, 1954
+@conf solid
 
-A bar chart is supposed to show quantities in proportion to the height of the bars. If the vertical axis starts at 95 percent instead of zero, a difference between 97 and 99 can look like the second bar is several times as tall.
+A bar chart is supposed to show quantities in proportion to the height of the bars. If the vertical axis starts at 95 instead of at zero, a difference between 97 and 99 makes the second bar look twice as tall as the first, since the visible parts are 2 and 4 units. The real difference is about 2 percent. Chopping off the bottom of the axis is one of the oldest ways of making small differences look dramatic. Darrell Huff called it the gee-whiz graph in his 1954 book How to Lie with Statistics.
 
-It's a common way to make small differences look dramatic, sometimes by accident. Always check where the axis starts. Edward Tufte called misleading graphs a violation of graphical integrity. For line charts, it's often acceptable not to start at zero, since the trend matters more than the size, but for bars it's a distortion. A quick glance at the numbers on the side of a chart can save you from being misled.
+Sometimes it is done on purpose, and sometimes it is an accident of the software, which often picks an axis that starts near the lowest value in the data. Edward Tufte, in his 1983 book, proposed a lie factor, which is the size of the effect shown in the graphic divided by the size of the effect in the data. A value near 1 means an honest picture. He gave the example of a New York Times graph of the fuel economy standards for American cars, which were to rise from 18 to 27.5 miles per gallon, an increase of 53 percent. The line in the graph grew by 783 percent, a lie factor of about 14.8.
+
+The rules differ by chart type. For bars the length itself carries the meaning, so the axis should start at zero. For a line chart, the slope and the pattern matter more than the size, and it is often acceptable not to start at zero, for example in a chart of body temperature, where a zero axis would hide every change that matters. Other tricks to watch for include pictures whose area grows with the square of the number, so that doubling a value makes a figure four times as large, and a stretched or squeezed chart that exaggerates a slope.
+
+A quick glance at the numbers along the side of a chart can save you from being misled. Ask where the axis starts, and compare the printed values to the heights you see.
 
 # The law of truly large numbers
-@src Diaconis & Mosteller, 1989
+@src Diaconis and Mosteller, JASA, 1989; Samuels and McCabe, 1986; Littlewood, 1953
+@conf solid
 
-When there are enough chances, even extremely unlikely things are bound to happen. The statisticians Persi Diaconis and Frederick Mosteller pointed out that if an event has a one-in-a-million chance on a given day, then with hundreds of millions of people in America, it should happen to hundreds of people every day.
+When there are enough chances, even extremely unlikely things are bound to happen. The statisticians Persi Diaconis and Frederick Mosteller put it this way in a 1989 paper on coincidences: with a large enough sample, any outrageous thing is likely to happen. If an event has a one-in-a-million chance on a given day, then among the 250 million or so Americans of that time, it should happen to about 250 people every day, and to about 100,000 a year.
 
-So coincidences aren't strange. They're expected, when you consider how many opportunities there are. A person who dreams of a friend and gets a call the next morning feels something uncanny, but among millions of dreamers, it will happen to many. That doesn't make it any less memorable for the person it happens to. It just means that you can't take a rare event as proof of anything, if it could have happened to any of a million people.
+A famous example came in 1986, when the New York Times reported that Evelyn Adams had won the New Jersey lottery twice in four months. The paper quoted odds of one in 17 trillion. That number is the chance that one particular person, buying one ticket for each of two drawings, wins both. The better question is how likely it is that somebody, somewhere, wins twice, given the millions of people who buy tickets in many lotteries over many years. By the estimate of Stephen Samuels and George McCabe of Purdue, the chance of a double winner somewhere in the United States in a four-month span was about 1 in 30, and over seven years it was close to even.
+
+So coincidences are not strange. They are expected, when you consider how many opportunities there are. A person who dreams about a friend and gets a call from that friend the next morning feels something uncanny, but among millions of dreamers it will happen to many of them every week. The mathematician J. E. Littlewood made the same point with his law of miracles. If you take in about one event a second for eight hours a day, that is a million events in 35 days, so a one-in-a-million miracle should come along about once a month.
+
+That does not make a coincidence any less memorable for the person it happens to. It just means that a rare event cannot be taken as proof of anything if it could have happened to any of millions of people, and that the right question is how likely it is to happen to someone, not to me.
 
 # The Prussian cavalry
-@src Bortkiewicz, 1898
+@src Bortkiewicz, Das Gesetz der kleinen Zahlen, 1898; Clarke, J. Institute of Actuaries, 1946
+@conf solid
 
-In 1898 the Russian-Polish statistician Ladislaus Bortkiewicz looked at records of how many Prussian cavalry soldiers were killed by horse kicks each year, in 14 army corps over 20 years. The numbers were small, and each death seemed like a random accident.
+In 1898 the Russian-born statistician Ladislaus Bortkiewicz, who worked in Germany, published a short book on what he called the law of small numbers. His data were the official Prussian army records of soldiers killed by a kick from a horse, for 14 army corps over 20 years, which makes 280 corps-years in all. In most of them nobody died. In some, one soldier did, and in a few, two or three. Each death looked like a random accident, and nothing about the whole set suggested a pattern.
 
-He showed that the numbers fit a mathematical pattern known as the Poisson distribution, which describes rare events that occur independently at a steady average rate. It's a classic example of how even odd accidents follow statistical laws. The same pattern describes the number of calls arriving at a switchboard, the number of typos on a page and the number of meteorites that land in a field. Randomness, it turns out, has a shape.
+Bortkiewicz showed that the counts fit a mathematical curve that the French mathematician Siméon Denis Poisson had worked out in 1837. The total was 196 deaths, an average of 0.7 per corps per year. A Poisson curve with that average predicts that about 139 of the 280 corps-years should have no deaths, about 97 should have one, about 34 two, about 8 three and about 1 four. The real counts were 144, 91, 32, 11 and 2.
+
+The Poisson distribution describes events that happen independently, one at a time, at a steady average rate. Besides horse kicks, it fits the number of calls arriving at a switchboard in a minute, the number of typing mistakes on a page and the number of radioactive atoms that decay in a second. During the Second World War, R. D. Clarke used it to study the flying bombs that fell on south London. He divided a map into 576 small squares and found that the 537 hits were scattered just as chance would scatter them, with some squares hit several times and many not at all, which suggested that the bombs were not being aimed at particular spots.
+
+Randomness, it turns out, has a shape, and the shape includes clumps. Random events do not space themselves out evenly, so a cluster of three or four in one place, or a run of bad luck, is what chance looks like, and it is not by itself evidence of a cause.
 
 # The lady tasting tea
-@src Fisher, 1935
+@src Fisher, The Design of Experiments, 1935; Box, R. A. Fisher: The Life of a Scientist, 1978
+@conf solid
 
-In the 1920s, at an English country research station, a woman claimed that she could tell whether the tea or the milk had been poured into a cup first. The statistician Ronald Fisher turned this into a famous experiment: eight cups, four of each kind, presented in random order.
+In the 1920s, at the Rothamsted agricultural research station in England, a scientist named Muriel Bristol was offered a cup of tea with milk and declined it, saying she preferred it when the milk had been poured in first. Her colleagues scoffed that the order could not matter once the two were mixed. The statistician Ronald Fisher, who was there, suggested testing her. He later turned the story into the central example of his 1935 book The Design of Experiments.
 
-If she's just guessing, the chance of getting all eight right is 1 in 70. The example became a model for randomization and significance testing. It shows the logic of a good experiment. Decide in advance what would count as evidence, take away every chance of bias by randomizing, and then ask how likely the result would be by luck alone. According to the story, she got all of them right.
+In his version, eight cups are prepared, four with the milk added first and four with the tea first, and they are presented in random order. She is told that there are four of each and asked to pick them out. If she is only guessing, there are 70 possible ways to choose four cups out of eight, and only one of them is entirely right, so the chance of a perfect score by luck is 1 in 70, or about 1.4 percent. Getting six or more right would happen by luck about one time in four, which would not convince anybody.
+
+The example shows the logic of a good experiment. Decide in advance what would count as evidence. Randomize the order so that no hidden pattern, and no wish of the experimenter, can steer the result. Keep everything else the same, such as the temperature and the amount of milk. Then ask how likely the result would be if nothing were going on, which Fisher called the null hypothesis. If the answer is small enough, usually below 5 percent, a cutoff he suggested in the 1920s as a convenient rule of thumb, the result is called statistically significant.
+
+According to colleagues who were there, she got every cup right. Fisher's book does not say how the real test came out, and the method has outlived the story, since the same logic now sits behind drug trials and many other experiments.
 
 # A/B testing
-@src Bowman, 2009
+@src Siroker, Obama campaign tests, 2007; Kohavi and Thomke, HBR, 2017; Bowman, 2009
+@conf mixed
 
-When a website wants to know which version of a page works better, it can show version A to some visitors and version B to others, chosen at random, and compare the results. It's the same logic as a medical trial.
+When a website wants to know which version of a page works better, it can show version A to some visitors and version B to others, chosen at random, and compare what each group does. It is the same logic as a medical trial and as Fisher's experiments with crops. Because visitors are assigned by chance, the only systematic difference between the two groups is the version they saw, so a difference in sign-ups or sales can be credited to the change.
 
-It lets companies settle arguments with data instead of opinions. In 2009 Google reportedly tested 41 shades of blue for a link bar, and a designer left the company partly because he felt that such testing was replacing design judgment. The case shows both sides. Testing can find what works, and it can also push toward small, safe changes. It's a powerful tool, but it only answers the questions you ask, and some of the best ideas are the ones nobody thinks of testing.
+It lets companies settle arguments with data instead of opinions, and the results are often surprising. In 2007 the Obama campaign tested its sign-up page with different photos and buttons. A plain button that said Learn More beat one that said Sign Up, and the best combination of photo and button raised sign-ups by about 40 percent, which the team estimated brought in roughly 2.8 million extra email addresses and some 60 million dollars in donations. At Microsoft, researchers who run thousands of tests have reported that only about a third of ideas improved the measure they were aimed at, while another third did nothing and the last third made things worse. Even experts cannot predict which ideas will work.
+
+It has limits. An A/B test answers only the question you ask, and it favors small, safe changes. In 2009 the designer Douglas Bowman left Google and wrote that it had become so data-driven that a team could not decide between two blues and was testing 41 shades between them. He felt that testing was replacing design judgment. It also takes care to do well. If you check the results every day and stop the moment one version looks ahead, you will often declare a winner that is only luck, so the sample size and the stopping point should be set in advance.
+
+Some of the best ideas are the ones nobody thinks of testing, and a test can tell you which of two options is better without telling you whether either of them is any good.
 
 # Lottery odds
-@src Multi-State Lottery Association
+@src Multi-State Lottery Association; US National Weather Service lightning statistics
+@conf solid
 
-The chance of winning the Powerball jackpot is about 1 in 292 million. With three drawings a week, if you bought a ticket for every single drawing, you'd expect to wait nearly two million years to win once.
+The chance of winning the Powerball jackpot is about 1 in 292 million. You pick five numbers from 69 and one more from 26, which gives 292,201,338 possible combinations, only one of which wins. With drawings three times a week, if you bought a ticket for every drawing you would expect to wait nearly two million years to win once. Picking the winning ticket is like picking one particular second out of the last nine years.
 
-On average, a ticket is worth less than what you pay for it. People still play, and most of the pleasure is in the daydream. That's fair enough, as long as you think of it as the price of an entertainment and not as an investment. It helps to remember that you're far more likely to be struck by lightning than to win. If you do play, small amounts you can afford to lose are the sensible way.
+On average a ticket is worth less than you pay for it. Roughly half of the money from ticket sales goes back as prizes, so a two dollar ticket returns about a dollar in the long run. A huge jackpot can look like a bargain, since a billion dollars divided by 292 million is more than three dollars per ticket. But the advertised figure is paid out over 30 years, and taking the lump sum cuts it roughly in half. Federal tax takes a large share of what is left, and when the jackpot is huge, so many tickets are sold that there is a good chance of sharing it.
+
+In November 2022 the Powerball jackpot reached 2.04 billion dollars, the largest ever, and the single winning ticket was sold in California. For comparison, the National Weather Service puts a person's lifetime chance of being struck by lightning at about 1 in 15,000, which is about 19,000 times better than the chance of winning with one ticket. Every set of numbers is equally likely, including 1, 2, 3, 4, 5, 6. Many players choose birthdays, which are 31 or lower, so picking larger numbers does not improve your chance, though it does lower the chance of splitting a prize.
+
+People still play, and most of the pleasure is in the daydream. That is fair enough, as long as you think of it as the price of an entertainment and not as an investment, and spend only an amount you can afford to lose.
 
 # The Kelly criterion
-@src Kelly, 1956
+@src Kelly, A New Interpretation of Information Rate, 1956; Thorp, Beat the Dealer, 1962
+@conf solid
 
-If you're offered a bet that's in your favor, how much of your money should you put on it? John Kelly, a physicist at Bell Labs, published a formula in 1956 for the answer. It tells you the fraction of your money to wager, based on your edge and the odds.
+If you are offered a bet that is in your favor, how much of your money should you put on it? In 1956 John Kelly, a physicist at Bell Labs, published a formula for the answer, working from the information theory of Claude Shannon. For a simple bet, the formula says to wager the fraction of your money equal to your edge divided by the odds. Suppose a bet pays even money and you win it 60 percent of the time. The rule says to bet 20 percent of what you have each time, and to bet nothing if you have no edge.
 
-Bet too much, and a bad run can wipe you out, even though you have an edge. Bet too little, and you waste the edge. Many professional gamblers and investors use half the Kelly amount, to be safer, since the formula assumes you know your odds exactly, and in real life you don't. The idea is a good reminder that, in a favorable game, the most important thing is to stay in the game long enough for the edge to work.
+Bet too much, and a bad run can wipe you out even though the odds are on your side. Bet too little, and you waste the edge. Kelly's rule maximizes the long-run growth rate of your money, and it has a sharp cliff on one side. Betting twice the Kelly amount produces no long-run growth at all, and betting more than that loses money even with a winning edge.
+
+The mathematician Edward Thorp used the idea to size his bets when he counted cards at blackjack, which he described in his 1962 book Beat the Dealer, and later when he ran a hedge fund. Many professional gamblers and investors bet only half the Kelly amount. Half of Kelly gives about three quarters of the growth, with far smaller swings, and it protects against the fact that the formula assumes you know your odds exactly, which in real life you rarely do.
+
+The idea is a good reminder that, in a favorable game, the most important thing is to stay in the game long enough for the edge to work, and that your edge is only as good as your estimate of it.
+

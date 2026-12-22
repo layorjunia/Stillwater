@@ -3,88 +3,124 @@
 @conf solid
 
 # The Peace of Westphalia
-@src Standard European history
+@src Wilson, Europe's Tragedy, 2009; Teschke, The Myth of 1648, 2003
+@conf mixed
 
-The treaties signed in 1648 in the German region of Westphalia ended the Thirty Years' War, one of the most destructive wars in European history, which killed perhaps a quarter of the people in the German lands. Whole regions had been laid waste, and armies had lived off the land.
+In 1648 a group of treaties signed in the German towns of Osnabruck and Munster ended the Thirty Years' War, which had begun in 1618 as a religious war between Protestant and Catholic states of the Holy Roman Empire, and had grown into a struggle for power across Europe. It was one of the most destructive wars in European history. Armies lived off the land, plague and famine followed them, and parts of Germany may have lost a third or more of their people. The Catholic king of France took the Protestant side, which showed that power was by then as important as faith.
 
-The agreements said that each ruler would control his own territory, without outside interference, an idea that's often seen as the beginning of the modern system of sovereign states. The war had started as a religious conflict, but it ended as a political one. After it, the principle that a country's borders and its internal affairs are its own business became the basic rule of how nations deal with one another.
+The peace settled the religion of each German state, following the rule that the ruler decided it, and it now included Calvinists as well as Lutherans and Catholics. It recognized the independence of the Dutch and the Swiss, and gave Sweden and France new lands. It was the first great meeting of European powers to settle a war by negotiation. Germany's many small states kept their own rulers, so that the Holy Roman Empire remained a loose patchwork of some 300 territories, until Napoleon ended it in 1806.
+
+Westphalia is often said to have created the modern system of sovereign states, each ruling its own territory without outside interference. Many historians now think that this is an exaggeration, since the treaties did not say so and the idea developed more slowly. But the peace did mark the end of the idea that an emperor or a pope could command all of Christian Europe, and it became a symbol of how states deal with each other.
 
 # The Great Fire of London
-@src Porter, 2008
+@src Pepys, Diary, September 1666; Tinniswood, By Permission of Heaven, 2003
+@conf solid
 
-In September 1666 a fire that began in a baker's shop in Pudding Lane burned for four days and destroyed about 13,000 houses and 87 churches, including St Paul's Cathedral. The city was made largely of timber, and a dry summer and strong wind helped the flames to spread.
+The Great Fire began after midnight on Sunday, September 2, 1666, at the bakery of Thomas Farriner in Pudding Lane. It was a dry summer, and the houses of the old city were made of timber, with thatch and pitch, so that they caught fire easily. A strong east wind drove the flames west, and the fire raged for four days. The Lord Mayor is said to have refused to pull down houses to make a firebreak, until it was too late. The king, Charles II, and his brother James worked with the firefighters, and in the end houses were blown up with gunpowder to stop the spread.
 
-Only six deaths were officially recorded, though the true number may have been higher, since the poor weren't always counted. The disaster led to new building rules, which required brick and stone, and to the first fire insurance companies. The diarist Samuel Pepys buried his wine and a wheel of cheese in his garden to protect them. The architect Christopher Wren designed a new St Paul's, which still stands, and the city that rose from the ashes was safer.
+It destroyed about 13,000 houses, 87 parish churches and old St. Paul's Cathedral, and left perhaps 70,000 of the city's 80,000 people homeless. The official count of deaths is only six, though the real number was probably higher. Some people blamed foreigners, and a French watchmaker, Robert Hubert, confessed falsely and was hanged, though it later came out that he had arrived in London only after the fire began. The diarist Samuel Pepys wrote an account of it, and buried his wine and a wheel of Parmesan cheese in his garden to save them.
+
+The disaster led to a new London. Christopher Wren designed a new St. Paul's, finished in 1710, and 51 other churches. The new law required houses to be built of brick or stone, and the streets were made wider. A column called the Monument, 202 feet tall, which is also its distance from the bakery, was built nearby. The fire also led to the first fire insurance companies, which began to offer cover in the 1680s.
 
 # The social contract thinkers
-@src Hobbes, Leviathan; Locke, Two Treatises
+@src Hobbes, Leviathan, 1651; Locke, Two Treatises, 1689; Rousseau, The Social Contract, 1762
+@conf solid
 
-Why should we obey a government? Three philosophers gave different answers. In 1651 Thomas Hobbes argued that people give up some of their freedom in return for safety. Without a strong ruler, he said, life would be "solitary, poor, nasty, brutish and short."
+Why should we obey a government? Three philosophers gave different answers, all built on the idea of a social contract, an agreement among people to be ruled. In 1651 Thomas Hobbes, who had lived through the English Civil War, argued that people give up some of their freedom in return for safety. Without a strong ruler, he said, there would be a war of everyone against everyone, and life would be solitary, poor, nasty, brutish and short. For him the ruler's power had to be nearly absolute, because a weak government invited chaos.
 
-In 1689 John Locke said that government exists to protect people's rights, and can be replaced if it fails to. In 1762 Jean-Jacques Rousseau said that legitimate government must express the general will of the people. Their ideas shaped the American and French revolutions and the way we think about political power. Each started from the same question of why free people would agree to be governed, and each gave a different answer.
+In 1689 John Locke said that people have natural rights to life, liberty and property, and that government exists to protect them. It rests on the consent of the governed, and it can be replaced if it fails to do its job. Thomas Jefferson's phrase life, liberty and the pursuit of happiness grew out of Locke's ideas. In 1762 Jean-Jacques Rousseau began his Social Contract with the famous line that man is born free, and everywhere he is in chains. He said that legitimate government must express the general will of the people, and that sovereignty belongs to the people as a whole.
+
+Their ideas shaped the American and French revolutions and the way we think about political power. Each started from the same question of why free people would agree to be governed, and each gave a different answer. Hobbes feared disorder most, Locke feared tyranny, and Rousseau feared inequality and the loss of the common good. Arguments between those three fears are still found in political debates today.
 
 # Montesquieu and Kant: two Enlightenment ideas
-@src Montesquieu, 1748; Kant, 1784
+@src Montesquieu, The Spirit of the Laws, 1748; Kant, What Is Enlightenment?, 1784
+@conf solid
 
-In 1748 the French thinker Montesquieu published The Spirit of the Laws, in which he argued that liberty is safest when government power is divided among separate branches, so that each can check the others. His idea strongly influenced the framers of the US Constitution, who divided the government into executive, legislative and judicial branches.
+In 1748 the French thinker Montesquieu published The Spirit of the Laws, in which he argued that liberty is safest when government power is divided among separate branches, so that each can check the others. He took the idea from his study of the English system, though he simplified it. He had already made his name in 1721 with the Persian Letters, a satire of French society seen through the eyes of two Persian visitors. His idea strongly influenced the framers of the US Constitution, who divided the government into executive, legislative and judicial branches. James Madison called him the oracle on the subject in the Federalist Papers.
 
-In 1784 the German philosopher Immanuel Kant answered the question "What is Enlightenment?" in a short essay. He said that enlightenment is people's emergence from their self-imposed immaturity, which he defined as the inability to use one's own understanding without someone else's guidance. His motto was "Sapere aude," or "Dare to know," a phrase that he took from the Roman poet Horace. Together, the two ideas describe a world in which power is checked and people think for themselves.
+In 1784 the German philosopher Immanuel Kant answered the question What is Enlightenment? in a short essay for a Berlin magazine. He said that enlightenment is people's emergence from their self-imposed immaturity, which he defined as the inability to use one's own understanding without someone else's guidance. The cause, he said, was not lack of intelligence but laziness and fear, since it is comfortable to have a book, a pastor or a doctor think for you. His motto was Sapere aude, or Dare to know, a phrase that he took from the Roman poet Horace.
+
+Kant added that people should be free to argue in public as much as they like, while still obeying the law. He also wrote, in 1795, that states ruled by their citizens would be less likely to go to war with each other, an idea that has been much discussed since. Together, the two ideas describe a world in which power is checked and people think for themselves.
 
 # The Declaration of Independence
-@src Declaration of Independence
+@src Declaration of Independence, 1776; Maier, American Scripture, 1997
+@conf solid
 
-On July 4, 1776, the Continental Congress adopted the Declaration of Independence, which stated that "all men are created equal." Thomas Jefferson wrote most of the text, and Congress edited it. It was addressed partly to King George III, and partly to the world.
+On July 4, 1776, the Continental Congress adopted the Declaration of Independence, which stated that all men are created equal. Congress had in fact voted for independence two days earlier, on July 2, and then spent two days editing the text. Thomas Jefferson wrote the first draft in about 17 days as a member of a committee of five that included Benjamin Franklin and John Adams, and Congress cut about a quarter of it. It was addressed partly to King George III, with a list of grievances against him, and partly to the world. It said that people have unalienable rights, among them life, liberty and the pursuit of happiness, and that governments get their power from the consent of the governed.
 
-At the time, the words didn't extend to enslaved people or to women. Later movements, from abolitionists to suffragists to civil rights leaders, used them to demand that the promise be kept. Abraham Lincoln, in 1863, said that the nation was "dedicated to the proposition that all men are created equal." The document is a statement of an ideal that the country has been working to meet, imperfectly, ever since.
+At the time, the words did not extend to enslaved people or to women. Jefferson himself held hundreds of people in slavery. Congress removed a passage in his draft that blamed the king for the slave trade. Later movements, from abolitionists to suffragists to civil rights leaders, used the words to demand that the promise be kept. At Seneca Falls in 1848, women wrote a Declaration of Sentiments that said all men and women are created equal. Abraham Lincoln, in 1863, said that the nation was dedicated to the proposition that all men are created equal.
+
+The document is a statement of an ideal that the country has been working to meet, imperfectly, ever since. It has also been copied in many other countries, including Haiti and Vietnam, by people who wanted to declare their own independence.
 
 # The US Constitution
-@src Standard US history
+@src Madison, Notes of Debates; Bowen, Miracle at Philadelphia, 1966; National Archives
+@conf solid
 
-In the summer of 1787 delegates met in Philadelphia, in secret, to write a new framework of government for the United States. They kept the windows shut in the heat, to keep the debates from being overheard. They debated for about four months, and the final document is only about 4,500 words long.
+In the summer of 1787 delegates met in Philadelphia, in secret, to write a new framework of government for the United States, since the first one, the Articles of Confederation, was too weak. George Washington presided. They kept the windows shut in the heat, to keep the debates from being overheard. They debated for about four months, and the final document is only about 4,500 words long.
 
-It has been amended 27 times, with the first ten amendments, known as the Bill of Rights, added in 1791. It's the oldest written national constitution still in use. Its brevity and its method of amendment are often seen as the reasons it has survived. It sets out the structure of government and leaves much to later generations, who have applied its words to situations that its authors could never have imagined.
+The hardest questions were about power. Small states and large states fought over representation, and the Great Compromise gave them a House based on population and a Senate with two members per state. The delegates also agreed that three fifths of the enslaved people in a state would be counted for representation, and that Congress could not end the slave trade until 1808. Thirty-nine delegates signed it. Supporters then argued for it in the Federalist Papers, 85 essays by Hamilton, Madison and Jay, while opponents demanded a bill of rights as the price of their votes. It took effect when nine of the 13 states had approved it, in June 1788.
+
+It has been amended 27 times, with the first ten amendments, known as the Bill of Rights, added in 1791. It is often called the oldest written national constitution still in use. Its brevity and its method of amendment are often seen as the reasons it has survived. It sets out the structure of government and leaves much to later generations, who have applied its words to situations that its authors could never have imagined, from the telephone to the internet.
 
 # The French Revolution
-@src Standard European history
+@src Hunt, Politics, Culture and Class in the French Revolution, 1984; Doyle, Oxford History, 1989
+@conf solid
 
-On July 14, 1789, a Paris crowd stormed the Bastille, a royal prison and a symbol of tyranny, and the French Revolution began. Later that summer, the Declaration of the Rights of Man and of the Citizen set out ideas of equality and liberty.
+On July 14, 1789, a Paris crowd stormed the Bastille, a royal prison and a symbol of tyranny, and the French Revolution began. Only seven prisoners were inside, but the fortress held gunpowder. The crisis had been building for years, since the king's government was nearly bankrupt after helping the Americans, and bread was dear. Later that summer, the Assembly abolished the privileges of the nobility, and the Declaration of the Rights of Man and of the Citizen set out ideas of equality and liberty.
 
-The revolution overthrew the monarchy and later descended into the Terror, in which thousands were guillotined, and then the rule of Napoleon. It spread ideas of equal citizenship and national sovereignty across Europe. France still celebrates July 14 as its national day. The revolution is both inspiring and dreadful, and a warning that great ideals can be turned to terrible ends. It changed the way people thought about government, whether they liked it or not.
+The revolution overthrew the monarchy in 1792, and the king, Louis XVI, was executed in January 1793. It later descended into the Terror, in which some 17,000 people were officially guillotined, and many more died in prison or without a trial. Then, after the leader of the Terror, Robespierre, was himself guillotined in 1794, came the rule of Napoleon. It spread ideas of equal citizenship and national sovereignty across Europe, along with the metric system and a new code of law.
+
+The year 1791 brought the Declaration of the Rights of Woman, by Olympe de Gouges, who asked that women have the same rights as men and was guillotined in 1793. France still celebrates July 14 as its national day. Even the political words left and right come from the revolution, from the seating of the Assembly, where supporters of the king sat on the right. The revolution is both inspiring and dreadful, and a warning that great ideals can be turned to terrible ends. It changed the way people thought about government, whether they liked it or not.
 
 # The Haitian Revolution
-@src James, The Black Jacobins (1938)
+@src James, The Black Jacobins, 1938; Dubois, Avengers of the New World, 2004
+@conf solid
 
-In 1791 enslaved people in the French colony of Saint-Domingue rose up, in what became the only successful slave revolt in history to found a nation. Led first by Toussaint Louverture, and after his capture in 1802 by Jean-Jacques Dessalines, they defeated French, Spanish and British forces.
+In 1791 enslaved people in the French colony of Saint-Domingue rose up, in what became the only successful slave revolt in history to found a nation. The colony was the richest in the world, producing more sugar and coffee than any other, on the labor of about half a million enslaved people. Led first by Toussaint Louverture, a former slave who became a skilled general, and after his capture in 1802 by Jean-Jacques Dessalines, they defeated French, Spanish and British forces. Yellow fever killed thousands of the French troops that Napoleon sent in 1802 to restore slavery, and Toussaint died in a French prison in 1803.
 
-Haiti declared independence on January 1, 1804, becoming the first Black-led republic and the second independent nation in the Americas. France later demanded a huge payment in exchange for recognizing it, which burdened the country for generations. The revolution frightened slave-owners everywhere, and inspired many others. It deserves to be better known as one of the pivotal events of the age of revolutions.
+The revolt had begun with a secret meeting in the woods in August 1791, and by the end of the year perhaps 100,000 enslaved people were in arms. Toussaint's constitution of 1801 forbade slavery forever. Haiti declared independence on January 1, 1804, becoming the first Black-led republic and the second independent nation in the Americas. The name comes from a Taino word for a land of mountains. Napoleon, having lost his army there, gave up on a French empire in America and sold Louisiana to the United States in 1803.
+
+France later demanded a huge payment in exchange for recognizing it, 150 million francs in 1825, backed by warships, which burdened the country for generations, until 1947. The revolution frightened slave-owners everywhere, and inspired many others. The United States did not recognize Haiti until 1862. It deserves to be better known as one of the pivotal events of the age of revolutions.
 
 # Waterloo
-@src Standard European history
+@src Barbero, The Battle, 2005; Roberts, Napoleon the Great, 2014
+@conf solid
 
-On June 18, 1815, near the village of Waterloo in what is now Belgium, Napoleon's army was defeated by British and allied forces under the Duke of Wellington and by Prussian forces under Marshal Blücher. It was a close fight, and Wellington later called it "the nearest-run thing you ever saw in your life."
+On June 18, 1815, near the village of Waterloo in Belgium, the Duke of Wellington and the Prussian marshal Blucher defeated Napoleon in one of the most famous battles in history. Napoleon had escaped from the island of Elba in February and retaken power in France, and in the Hundred Days that followed the rest of Europe united against him. He struck first at the allied armies, hoping to defeat them one at a time before they could join.
 
-It ended 23 years of nearly constant war in Europe. Napoleon was exiled to the remote island of St. Helena, in the South Atlantic, where he died in 1821. Europe then enjoyed a relatively long peace, and the word "Waterloo" has since come to mean a decisive defeat. The battle is a reminder of how much depended, on a muddy field, on a few hours and a few decisions.
+Wellington held a ridge with about 68,000 men, mostly British, Dutch and German, and the French attacked all day. Heavy rain the night before had soaked the ground, and Napoleon waited until almost noon so that it could dry, which gave the Prussians time to march to the battlefield. When they arrived in the evening, on the French right, the French lines broke. Wellington later called it a close-run thing. About 50,000 men were killed or wounded in a single day. It was the only time that Napoleon and Wellington, who were both born in 1769, ever met in battle, and the fighting centered on two farms, Hougoumont and La Haye Sainte, which the allies held through the afternoon.
+
+Napoleon was sent to the island of St. Helena in the South Atlantic, where he died in 1821. The Congress of Vienna, which had been meeting at the same time, fixed the balance of power among the great states, and Europe was spared a general war for about 40 years. The name has entered the language, and to meet your Waterloo is to face a final, decisive defeat.
 
 # Steam: Watt's engine and the first railways
-@src Watt, 1769; Standard history of technology
+@src Rolt, James Watt, 1962; Wolmar, Fire and Steam, 2007
+@conf solid
 
-Steam engines existed before James Watt, but they wasted most of their heat. In 1769 Watt, a Scottish instrument maker, patented a design with a separate condenser, which made the engine far more efficient. With the help of his business partner Matthew Boulton, steam power spread to mills, mines and later to railways and ships, and powered the Industrial Revolution.
+The first steam engines, built from 1712 by Thomas Newcomen, were used to pump water out of mines. They worked, but they wasted most of their coal, because the cylinder had to be heated and cooled again with each stroke. In 1765 the Scottish instrument maker James Watt, who was repairing a model, saw that if the steam were condensed in a separate chamber, the cylinder could stay hot. His engine used about a quarter of the coal. With the businessman Matthew Boulton he built engines at Birmingham from 1775, and later made them turn wheels, so that they could power mills and factories, and not only pumps. He also invented the idea of horsepower, to explain what the engines could do. The unit of power, the watt, is named for him.
 
-The Stockton and Darlington Railway in northern England opened in 1825, using George Stephenson's steam locomotive to haul coal and passengers. Within a few decades, railways spread across the world. By 1850 Britain had about 6,000 miles of track. Trains made it necessary to standardize time, since each town had previously kept its own local time. The unit of power, the watt, is named for the man who started it all.
+In 1804 Richard Trevithick ran the first steam locomotive on rails in Wales. The first public steam railway, from Stockton to Darlington, opened in 1825 with George Stephenson's engine, and the Liverpool and Manchester Railway, the first between two cities, opened in 1830. Stephenson's Rocket had won a speed contest the year before at about 30 miles an hour.
+
+Railways spread across the world at a speed that astonished people. They moved goods and people faster than a horse, and they made it necessary to set standard clock times across a country, since every town had kept its own time. The US was joined by rail in 1869. The age of steam also began the burning of coal on a scale that changed the air.
 
 # Ending the slave trade
-@src Hochschild, Bury the Chains (2005)
+@src Eltis and Richardson, Atlas of the Transatlantic Slave Trade, 2010; Hochschild, Bury the Chains, 2005
+@conf solid
 
-In 1807 Britain banned its involvement in the transatlantic slave trade, and in 1833 it abolished slavery throughout its empire. The United States abolished it with the 13th Amendment in 1865. Millions of people had been taken from Africa and sold into bondage, and the trade had been one of the biggest sources of wealth of the age.
+Between about 1500 and 1866, ships carried some 12.5 million Africans across the Atlantic to the Americas, and around 1.8 million of them died on the way. The campaign to end the trade was one of the first great popular movements for human rights. In Britain it was led by Quakers and by people such as Thomas Clarkson, who gathered evidence, and William Wilberforce, who spoke in Parliament, and by formerly enslaved writers such as Olaudah Equiano, whose autobiography of 1789 was widely read. A drawing of a slave ship, the Brookes, packed with 454 people, was printed and displayed everywhere. In 1791 hundreds of thousands of people stopped buying sugar.
 
-Campaigners like William Wilberforce, Olaudah Equiano and Thomas Clarkson used pamphlets, petitions and a boycott of slave-grown sugar to turn public opinion, and the enslaved people themselves resisted constantly. Hundreds of thousands of Britons signed petitions, in a time when most could not vote. It was one of the first great campaigns of ordinary people to change a law on moral grounds.
+Denmark banned the trade first, in a law that took effect in 1803. Britain abolished it in 1807, and the United States ended the import of slaves in 1808. Smuggling went on illegally for decades, and the last known slave ship to reach the United States, the Clotilda, landed in Alabama around 1860. The Royal Navy sent a squadron to patrol the coast of West Africa and freed some 150,000 people from captured ships. Slavery itself was a separate matter. Britain ended it in its colonies in 1833, with a payment to the owners but none to the enslaved. The US abolished it in 1865, after the Civil War, and Brazil, the last country in the Americas to do so, in 1888.
+
+It is a reminder that moral change can come from ordinary people who refuse to look away, and that the work is not finished, since tens of millions of people today are still held in forced labor.
 
 # Two books on liberty: Mill and Wollstonecraft
-@src Mill, On Liberty (1859); Wollstonecraft, 1792
+@src Wollstonecraft, Vindication of the Rights of Woman, 1792; Mill, On Liberty, 1859
+@conf solid
 
-In his 1859 book On Liberty, the English philosopher John Stuart Mill argued that society may justly limit a person's freedom only to prevent harm to others. A person's own good, he said, isn't enough reason to force them. He defended free speech even for opinions that are wrong, because a false idea may contain some truth, and because truth that's never challenged becomes a dead dogma.
+In 1792 the English writer Mary Wollstonecraft published A Vindication of the Rights of Woman. She argued that women were not naturally less capable than men, and that they only seemed so because they were denied a good education and were taught to value charm over thought. She wanted girls and boys to be taught together in schools, and women to be able to earn a living. She died in 1797, soon after the birth of her daughter, Mary, who grew up to write Frankenstein.
 
-In 1792 Mary Wollstonecraft published A Vindication of the Rights of Woman, in which she argued that women appear to be less rational than men only because they're denied an education. She called for girls and boys to be taught the same things. It was widely criticized at the time, and later became one of the founding texts of feminism. Mill himself went on to write The Subjection of Women, in 1869.
+In 1859 John Stuart Mill published On Liberty, which he dedicated to the memory of his wife, Harriet Taylor, who had died the year before and whom he credited with a large share of its ideas. His central idea is now called the harm principle, that the only good reason for society to limit anyone's freedom is to prevent harm to others. A person's own good is not enough. He argued strongly for freedom of speech, since an opinion that is silenced may be true, or partly true, and even a false one makes people understand the truth better. He also warned of the tyranny of the majority, in which social pressure crushes people who are different, and not only the laws.
+
+Mill, who had been helped by his wife Harriet Taylor, later wrote The Subjection of Women, in 1869, and as a member of Parliament in 1867 he proposed to give women the vote. The two books are still cited in arguments about freedom and equality, and they show how one generation's argument becomes the next one's common sense.
 
 # The telegraph, the telephone and the light bulb
 @src Morse, 1844; US Patent 174,465

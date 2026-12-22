@@ -143,71 +143,122 @@ Two cautions belong to the story. By modern standards Jenner's experiment was un
 Vaccination spread across Europe and the world within a few years. In 1967 the World Health Organization began an intensified campaign, when smallpox was still infecting an estimated 10 to 15 million people a year. The last natural case was in Somalia in October 1977, and the WHO certified the disease eradicated in December 1979. An estimated 300 million people died of smallpox in the 20th century. So far it is the only human disease to have been eradicated, and the path to that result ran through a country doctor and a milkmaid's hand.
 
 # Florence Nightingale
-@src Nightingale, 1858
+@src Nightingale, Notes on Matters Affecting the Health of the British Army, 1858; Royal Statistical Society
+@conf solid
 
-Florence Nightingale is remembered as the "Lady with the Lamp," a nurse in the Crimean War, but she was also a brilliant statistician. She gathered data and drew striking charts, including a polar-area diagram, to show that far more soldiers died of disease than of battle wounds.
+Florence Nightingale is remembered as the Lady with the Lamp, a nurse in the Crimean War, but she was also a brilliant statistician. She arrived at the army hospital at Scutari, near Constantinople, in November 1854, and found it overcrowded and filthy, with blocked sewers beneath the floors. In the winter of 1854 and 1855, about 42 percent of the patients there died, mostly of infectious diseases such as typhus, cholera and dysentery, and not of wounds.
 
-After sanitary reforms at the hospital at Scutari, the death rate dropped from over 40 percent to about 2 percent. She used her charts to persuade officials and the public, since a picture could succeed where a table of numbers could not. In 1858 she became the first woman elected to the Royal Statistical Society. She spent the rest of her long life as a reformer of nursing and public health, largely working from her bed.
+A sanitary commission sent out by the government in March 1855 flushed the sewers and improved the ventilation, and the death rate fell to about 2 percent by June. Nightingale concluded that the real killer was dirt and crowding. After the war she set out to prove it. She gathered the army's records and had them drawn as striking charts, including a polar-area diagram, sometimes called a rose or coxcomb, in which each wedge's area showed a month's deaths. It showed that about four times as many soldiers had died of disease as of wounds. A picture could succeed where a table of numbers could not, and she sent her charts to officials, to politicians and to Queen Victoria.
+
+She also showed that disease was a danger in peacetime. Soldiers in barracks at home died at about twice the rate of civilian men of the same age, and her campaign led to reforms in barracks, hospitals and army medicine. In 1858 she became the first woman elected to the Royal Statistical Society. In 1860 she opened the Nightingale Training School for nurses at St Thomas' Hospital in London, which set the model for professional nursing.
+
+From 1857 she was often seriously ill, possibly with a chronic infection she had caught in Crimea, and she spent the rest of her long life, which ended in 1910 when she was 90, largely working from her bed. In 1907 she became the first woman to receive the Order of Merit.
 
 # Ada Lovelace
-@src Lovelace, 1843
+@src Lovelace, Notes to Menabrea's Sketch of the Analytical Engine, 1843
+@conf solid
 
-Ada Lovelace was the daughter of the poet Lord Byron, and she studied mathematics. Her mother, worried that she would inherit her father's wildness, made sure she had a thorough training in science and numbers.
+Ada Lovelace was born in 1815, the only legitimate child of the poet Lord Byron, who left the family when she was a month old and died when she was eight. Her mother, Anne Isabella Milbanke, who was herself skilled in mathematics, worried that Ada would inherit her father's wildness, and made sure that she had a thorough training in science and numbers, with tutors such as the mathematician Augustus De Morgan. At 17 she met Charles Babbage, who had designed a mechanical calculator and was now working on a far grander machine, the Analytical Engine.
 
-She translated an article about Charles Babbage's proposed Analytical Engine, a mechanical computer that was never completed, and added her own notes in 1843. They included a step-by-step method for the machine to calculate Bernoulli numbers, which is regarded as the first computer program. She also saw that such a machine could work with symbols and even music, not just numbers. That vision, of a computer as something more than a calculator, was a century ahead of its time.
+The Analytical Engine was a mechanical computer that was never completed. It was to be driven by punched cards, an idea borrowed from the Jacquard loom, which wove patterns into cloth. In 1842 an Italian engineer, Luigi Menabrea, published a description of it, and Lovelace translated it into English. In 1843 she published it along with her own notes, which were about three times as long as the article itself. In the last of them, Note G, she set out a step-by-step method for the machine to calculate Bernoulli numbers, which is regarded as the first published computer program. Historians point out that Babbage had written some sample programs earlier, but hers was the most complete and the first to be published.
+
+What was most original was her vision. She saw that such a machine could work with symbols and not just numbers, and that if music could be expressed in the rules of harmony, the engine might compose pieces of music. That vision, of a computer as something more than a calculator, was a century ahead of its time. She also warned that the engine had no pretensions to originate anything, and that it could only do what it was told. Alan Turing later discussed this as Lady Lovelace's objection, in his 1950 paper on machine intelligence.
+
+She died of cancer in 1852, at 36. In 1980 the United States Department of Defense named a programming language Ada in her honor.
 
 # Alan Turing
-@src Turing, 1936, 1950
+@src Turing, On Computable Numbers, 1936; Turing, Computing Machinery and Intelligence, 1950; Turing, 1952
+@conf solid
 
-In 1936 the young British mathematician Alan Turing described an imaginary machine that could carry out any calculation, a model of what we now call a computer. He was 24, and he made it up to solve a problem in pure logic.
+In 1936 the young British mathematician Alan Turing, who was 24 when it was published, described an imaginary machine that could carry out any calculation. It had a tape, a head that could read and write symbols on it, and a small table of rules. He made it up to solve a problem in pure logic, the decision problem that the mathematician David Hilbert had posed, and he showed that no method can settle every mathematical question. Along the way, he proved that one universal machine could imitate any other if given its rules as a program. That is the idea behind every phone and laptop.
 
-In the Second World War, he worked at Bletchley Park and helped break the German naval Enigma code, work that is thought to have shortened the war. In 1950 he asked whether machines can think, and proposed a test. He was convicted in 1952 for being gay, and the British government pardoned him in 2013. He died in 1954, at the age of 41. The most important prize in computer science, the Turing Award, is named for him.
+In the Second World War, he worked at Bletchley Park, the British codebreaking center, and led the effort to break the German naval Enigma code. He designed a machine called the Bombe, building on earlier Polish work, to test possible settings of the Enigma. The intelligence it produced is thought to have shortened the war by at least two years, by some estimates, though such estimates are rough. In 1950 he published a paper that began with the question whether machines can think, and proposed a test, now called the Turing test, in which a judge talks to a person and a machine and tries to tell them apart. In 1952 he also published a paper on how patterns such as spots and stripes could arise from chemicals spreading through a growing body.
+
+That same year he was convicted of gross indecency for a relationship with another man, which was then a crime in Britain, and he was given hormone injections as a sentence. He died in 1954, at the age of 41, of cyanide poisoning, and the inquest ruled it a suicide. In 2009 the British prime minister apologized, and the Queen pardoned him in 2013. A 2017 law extended pardons to many thousands of other men convicted under the same laws.
+
+The most important prize in computer science, the Turing Award, is named for him, and since 2021 he has been on the British 50 pound note.
 
 # Grace Hopper
-@src Hopper, 1952
+@src Hopper, 1952; Beyer, Grace Hopper and the Invention of the Information Age, 2009; Smithsonian
+@conf solid
 
-Grace Hopper was a mathematician who became a rear admiral in the US Navy. In 1952 she created one of the first compilers, a program that translates instructions into machine code, and she argued that programming should be done in words close to English, which led to the language COBOL.
+Grace Hopper was a mathematician with a doctorate from Yale who became a rear admiral in the United States Navy. She joined the Navy during the Second World War and was assigned to program the Harvard Mark I, one of the first big electromechanical computers. Later she worked on the UNIVAC, the first commercial computer. In 1952 she created one of the first compilers, a program that translates instructions into machine code, and she argued, against much skepticism, that programming should be done in words close to English. Her FLOW-MATIC language led to COBOL, in 1959, which is still used in banks and government systems.
 
-In 1947, when a moth was found stuck in a relay of the Harvard Mark II computer, she taped it into the logbook as the "first actual case of bug being found." The term "bug" was already used in engineering, but the story helped make it famous in computing. She was known for handing out short lengths of wire, a nanosecond long, to show how far light travels in a billionth of a second. She was still on active duty in her late seventies.
+In September 1947, a moth was found stuck in a relay of the Harvard Mark II computer, and the operators taped it into the logbook with the note first actual case of bug being found. The page is now kept at the Smithsonian. The term bug was already used in engineering, as far back as Thomas Edison in the 1870s, but Hopper told the story often, and it helped to make the word famous in computing.
+
+She was known for teaching with props. She handed out short lengths of wire, about a foot long, to show how far light travels in a nanosecond, and she had a coil of wire almost 1,000 feet long to show a microsecond. Young officers could see in their hands why computers needed to be small to be fast. She also taught that the most damaging phrase in an organization was the one that said that something had always been done this way.
+
+She retired from the Navy in 1986, at 79, as one of its oldest officers on active duty. She died in 1992. A Navy destroyer, the USS Hopper, bears her name, and she received the Presidential Medal of Freedom in 2016.
 
 # Katherine Johnson
-@src NASA
+@src NASA biography; Shetterly, Hidden Figures, 2016; Presidential Medal of Freedom, 2015
+@conf solid
 
-Katherine Johnson was a mathematician at NASA who worked as a human "computer" at a time when Black women were segregated at the agency. She had been a gifted student, starting college at 15, and she brought exceptional skill to the job.
+Katherine Johnson was a mathematician at NASA who worked as a human computer, at a time when Black women were segregated at the agency. She was a gifted student who skipped grades, started college at 15 and graduated in mathematics and French at 18. After teaching school for several years, she joined the National Advisory Committee for Aeronautics, NASA's forerunner, at Langley, Virginia, in 1953. She was assigned to the West Area Computing group, whose Black women were housed in a separate building and used separate facilities, in line with the Virginia laws of the time.
 
-She calculated the flight path for Alan Shepard's 1961 mission. In 1962, before John Glenn's orbital flight, the astronaut asked for "the girl" to check the computer's numbers by hand, and he wouldn't fly until she had. President Obama gave her the Presidential Medal of Freedom in 2015. She lived to the age of 101. Her story was told in the book and film Hidden Figures, which brought attention to the many women whose work helped put people into space.
+She calculated the flight path for Alan Shepard's 1961 mission, the first American in space. In 1962, before John Glenn's orbital flight, electronic computers were being used for the first time to work out the orbit. Glenn asked for the girl, as he called her, to check the numbers by hand, and he said that he would not fly until she had. She did, and the numbers agreed. She also worked on the trajectory for the 1969 Apollo 11 mission to the Moon, and on backup procedures that helped bring Apollo 13 home after an explosion on board in 1970.
+
+She retired from NASA in 1986. President Obama gave her the Presidential Medal of Freedom in 2015, and in 2016 NASA named a research building at Langley for her. She lived to the age of 101, dying in 2020. Her story was told in the 2016 book Hidden Figures, by Margot Lee Shetterly, and in the film made from it, which brought attention to the many women whose work helped put people into space.
+
+Her career is a reminder that important work is often done by people whose names do not reach the headlines, and that a talent for careful arithmetic could carry people to the Moon.
 
 # Rosalind Franklin
-@src Franklin & Gosling, 1953
+@src Franklin and Gosling, Nature, 1953; Maddox, 2002; Cobb and Comfort, Nature, 2023
+@conf mixed
 
-The British chemist Rosalind Franklin was an expert in X-ray crystallography. In 1952 she and her student Raymond Gosling produced "Photo 51," a sharp X-ray image of DNA that showed a helical pattern.
+The British chemist Rosalind Franklin was an expert in X-ray crystallography, a technique in which X-rays are beamed at a crystal and the pattern they scatter is used to work out the arrangement of its atoms. She began by studying coal and carbon in Paris, where she learned how to get sharp images. In 1951 she joined King's College London to work on DNA. In May 1952 she and her student Raymond Gosling produced Photo 51, a sharp X-ray image of the moist form of DNA, whose X-shaped pattern showed a helix.
 
-Without her knowledge, a colleague showed it to James Watson, and it gave him and Francis Crick crucial information for their 1953 model. She was close to solving the structure herself. She died of ovarian cancer in 1958, at 37, and the Nobel Prize isn't awarded posthumously. Her work before DNA, on coal and viruses, was also important. Today she is widely recognized as one of the key figures in the discovery of the double helix.
+Without her knowledge, a colleague, Maurice Wilkins, showed the image to James Watson in January 1953. A report of her measurements also reached Watson and Francis Crick, and these gave them crucial information, including the spacing of the helix and the fact that the strands run in opposite directions. They used it in their 1953 model. Franklin had her own draft, which put the phosphate backbone on the outside, and she was close to solving the structure herself. Her paper and the Watson and Crick paper were published together in Nature in April 1953.
+
+She then moved to Birkbeck College and did major work on the structure of viruses, including tobacco mosaic virus and polio, with Aaron Klug, who won the Nobel Prize in 1982. She died of ovarian cancer in 1958, at 37. In 1962 Watson, Crick and Wilkins received the Nobel Prize, and the prize is not awarded after death.
+
+Some historians now argue that she should be seen less as a wronged victim than as a co-discoverer, whose own work was strong and who was on good terms with Crick afterward. Today she is widely recognized as one of the key figures in the discovery of the double helix.
 
 # Barbara McClintock
-@src McClintock, 1950; Nobel, 1983
+@src McClintock, 1950; Keller, A Feeling for the Organism, 1983; Lander et al., Nature, 2001; Nobel Prize, 1983
+@conf solid
 
-Barbara McClintock studied corn, and from the 1940s she noticed that certain genes could move from one place on a chromosome to another, changing the color patterns of the kernels. It was a radical idea, since genes were thought to be fixed in place like beads on a string.
+Barbara McClintock studied corn, and in the 1940s she noticed that certain genes could move from one place on a chromosome to another. In maize, a kernel's color depends on a pigment gene. In some kernels she saw that a gene was switched off by a piece of DNA that had inserted itself in it, and that when this piece jumped out in a single cell, color returned in that cell and all its descendants, which made a spot. Because the jump happened at random times in development, the kernels came out speckled, with spots of different sizes. She named the moving pieces controlling elements.
 
-Most scientists didn't believe her, and she stopped publishing about it for years. Decades later, other researchers found similar "jumping genes" in many organisms, including humans. She won the 1983 Nobel Prize in Medicine, alone, at the age of 81. Her story shows the value of patient observation, and the courage to keep believing in what the evidence shows.
+It was a radical idea, since genes were thought to be fixed in place like beads on a string. She had already shown, in 1931 with her student Harriet Creighton, that chromosomes physically swap pieces when cells divide to make eggs and sperm, which was a major result in its own right. When she presented the moving genes at a conference in 1951, the reaction was cool. Most scientists found it hard to take in and thought that it was a quirk of corn, and she stopped publishing about it in detail after a few years.
+
+Decades later, other researchers found similar jumping genes in bacteria, in fruit flies, and then in many organisms, including humans. Today we know that about 45 percent of human DNA is made up of the remains of such transposable elements. Many have been silenced, but some help to switch genes on and off, and they are a significant source of the changes on which evolution works. She won the 1983 Nobel Prize in Physiology or Medicine, alone, at the age of 81, and she died in 1992.
+
+She described having a feeling for the organism, which was a way of studying each plant closely for years. Her story shows the value of patient observation, and the courage to keep believing in what the evidence shows.
 
 # Henrietta Leavitt
-@src Leavitt & Pickering, 1912
+@src Leavitt and Pickering, Harvard Circular 173, 1912; Johnson, Miss Leavitt's Stars, 2005
+@conf solid
 
-In the early 1900s, Henrietta Leavitt worked at Harvard College Observatory as one of the women hired to measure photographs of stars, for low pay. They were called "computers," and they did careful, tedious work that the male astronomers did not want to do.
+In the early 1900s Henrietta Leavitt worked at the Harvard College Observatory as one of a group of women hired to measure and catalog stars on photographic plates, for pay of about 30 cents an hour. They were called computers, and they did careful, tedious work that the male astronomers did not want to do. Leavitt, who had studied at what became Radcliffe College, spent years comparing plates of the Magellanic Clouds, two small galaxies near our own, and discovered more than 2,400 variable stars, roughly half of all that were known at the time.
 
-Studying pulsing stars in the Magellanic Clouds, she noticed that the brighter ones took longer to pulse. That gave astronomers a way of measuring distances to faraway stars and galaxies. Edwin Hubble later used it to show that the Andromeda nebula is a separate galaxy. Leavitt died of cancer in 1921, and a Swedish mathematician who wanted to nominate her for a Nobel Prize learned that she had already died. She is a fine example of an overlooked person whose work changed the way we see the universe.
+In 1912 she reported a pattern among 25 pulsing stars in the Small Magellanic Cloud, called Cepheids. The brighter ones took longer to pulse. Because all the stars in the cloud are at nearly the same distance from us, differences in how bright they appear had to reflect real differences in how much light they give out. So the time a Cepheid takes to pulse reveals its true brightness, and by comparing that with how bright it looks, you can work out how far away it is. It gave astronomers a ruler for the universe.
+
+The ruler was soon put to work. In 1918 Harlow Shapley used Cepheids to map the Milky Way and showed that the Sun is far from its center. In 1923 and 1924 Edwin Hubble found Cepheids in the Andromeda nebula, and their distance showed that it was a separate galaxy, far outside our own. A few years later he used the same method to show that the universe is expanding. Hubble is said to have remarked that Leavitt deserved the Nobel Prize.
+
+She died of cancer in 1921, at 53. In 1925 the Swedish mathematician Gösta Mittag-Leffler wrote to Harvard to say that he wanted to nominate her, and learned that she had already died. She is a fine example of an overlooked person whose work changed the way we see the universe.
 
 # Cecilia Payne-Gaposchkin
-@src Payne, 1925
+@src Payne, Stellar Atmospheres, 1925; Haramundanis, Cecilia Payne-Gaposchkin: An Autobiography, 1996
+@conf solid
 
-In 1925 Cecilia Payne, then a graduate student at Harvard, concluded in her PhD thesis that stars are made mostly of hydrogen and helium, not of the same mix as the Earth, as scientists had assumed. It was a startling result, and it went against what everyone thought.
+In 1925 Cecilia Payne, then a graduate student at Harvard, concluded in her PhD thesis that stars are made mostly of hydrogen and helium, and not of the same mix of elements as the Earth, as scientists had assumed. She had come from England, where she had been inspired by a lecture by Arthur Eddington about his eclipse expedition, and she had moved to the United States because there were few chances for women in British astronomy. Her thesis was the first PhD in astronomy awarded through Radcliffe College.
 
-A prominent astronomer, Henry Norris Russell, persuaded her to describe the result as probably not real. Four years later, he reached the same conclusion by other means and published it, giving her credit. The astronomer Otto Struve called her thesis the most brilliant ever in astronomy. She went on to become the first woman to be a full professor at Harvard, and later the head of a department there.
+The stars' spectra look different from one another, and astronomers had thought this meant that they were made of different things. Payne used a theory by the Indian physicist Meghnad Saha, which links the temperature of a gas to the way its atoms are ionized, to show that the differences came mainly from temperature. When she corrected for it, the stars all had much the same makeup, and hydrogen was about a million times more abundant than the heavier elements. It was a startling result, and it went against what everyone thought.
+
+Henry Norris Russell, the most prominent astronomer in the United States, told her that it was clearly impossible, and she added a line to her thesis calling the result almost certainly not real. Four years later, Russell reached the same conclusion by other means, and published it, giving her credit. We now know that the Sun is about three quarters hydrogen and a quarter helium by mass. The astronomer Otto Struve called her thesis the most brilliant ever written in astronomy.
+
+For years her courses were not listed under her own name, and her job title was technical assistant. In 1956 she became the first woman to be promoted to full professor at Harvard from within, and then the head of a department there. She said that the reward of a young scientist is the thrill of being the first person to understand something.
 
 # Chien-Shiung Wu
-@src Wu et al., 1957
+@src Wu et al., Physical Review, 1957; Lee and Yang, Physical Review, 1956; Wolf Prize in Physics, 1978
+@conf solid
 
-Physicists believed that nature doesn't distinguish left from right. If you looked at an experiment in a mirror, the laws would look the same. In 1956 Tsung-Dao Lee and Chen-Ning Yang suggested that it might not hold for the weak nuclear force and needed someone to test it.
+Physicists believed that nature does not distinguish left from right. If you looked at an experiment in a mirror, the laws would look the same, and it was called conservation of parity. In 1956 the theorists Tsung-Dao Lee and Chen-Ning Yang saw that it had been tested for gravity and electromagnetism and the strong force, but never for the weak nuclear force, which causes radioactive decay, and they suggested that it might fail there. They needed someone to test it. Wolfgang Pauli had said that he could not believe God was a weak left-hander.
 
-Chien-Shiung Wu, a Chinese-American experimentalist at Columbia, ran a delicate experiment on cobalt-60 at very low temperatures and found that it did break the symmetry. Lee and Yang won the 1957 Nobel Prize in Physics, but she did not. Many physicists have said that she should have shared it. She was nicknamed the "First Lady of Physics," and she also worked on the Manhattan Project. Her careful experiment overturned an idea that had seemed beyond question.
+Chien-Shiung Wu was a Chinese-American experimentalist at Columbia University, and one of the world's leading experts on beta decay. She and a team at the National Bureau of Standards cooled radioactive cobalt-60 to about a hundredth of a degree above absolute zero, so that the heat would not scramble the alignment of its atoms, and lined up the nuclei with a magnetic field. They counted the electrons that came out in each direction. More came out in one direction than the other, which meant that the mirror image of the experiment would give a different result that does not happen in nature. The weak force does break the symmetry, and the result was published in early 1957.
+
+Lee and Yang won the 1957 Nobel Prize in Physics, but she did not. Many physicists have said that she should have shared it. She received the first Wolf Prize in Physics in 1978 and became the first woman president of the American Physical Society in 1975. She was nicknamed the First Lady of Physics.
+
+She also worked on the Manhattan Project, and in 1949 she did an experiment with Irving Shaknov on pairs of photons that is now seen as an early test of quantum entanglement. Her careful experiments overturned an idea that had seemed beyond question.
+

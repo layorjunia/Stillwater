@@ -3,67 +3,112 @@
 @conf solid
 
 # Supply and demand
-@src Marshall, 1890
+@src Marshall, Principles of Economics, 1890; Hayek, The Use of Knowledge in Society, 1945
+@conf solid
 
-When something is scarce, its price tends to rise. When it's plentiful, it falls. The English economist Alfred Marshall drew the now-famous crossing curves of supply and demand in his 1890 textbook. One curve shows how much buyers want at each price, and the other shows how much sellers will provide.
+When something is scarce, its price tends to rise, and when it is plentiful, the price falls. The English economist Alfred Marshall made the picture famous in his 1890 textbook Principles of Economics, with two crossing curves. One curve shows how much buyers want to buy at each price, which falls as the price rises. The other shows how much sellers will offer at each price, which rises as the price rises. Marshall said that asking whether value is set by demand or by supply is like asking which blade of a pair of scissors does the cutting.
 
-The point where they cross is the price at which the amount that sellers want to sell equals the amount that buyers want to buy. It's a simple picture, but it explains a lot about how markets work. It's why umbrellas cost more in a downpour, why concert tickets rise when a show is popular, and why a bumper crop of apples brings down the price. Prices are signals that tell everybody what's scarce.
+The point where the curves cross is the price at which the amount sellers want to sell equals the amount buyers want to buy. If the price is higher, goods pile up unsold, and sellers cut prices to move them. If it is lower, buyers compete for too few goods and bid the price up. That is why umbrellas cost more in a downpour, why concert tickets rise when a show is popular, and why a bumper crop of apples brings down the price.
+
+Prices are signals. The economist Friedrich Hayek pointed out in 1945 that if a new use for tin makes it scarcer, its price rises, and thousands of people who know nothing about the reason all use less of it. When a government holds a price below the level where the curves cross, the signal is blocked and shortages follow. In the United States in the early 1970s, price controls on gasoline were followed by the oil embargo of 1973, and drivers waited in long lines at pumps that had run dry.
+
+The curves are only a picture, and real markets are messier, with sellers who have power over price, buyers with poor information and goods that cannot be stored. But the idea of scarcity setting price is a good first guide to why things cost what they do.
 
 # Marginal thinking
-@src Menger; Jevons; Walras, 1871-74
+@src Smith, 1776; Menger, 1871; Jevons, 1871; Walras, 1874
+@conf solid
 
-Water is essential for life but cheap, and diamonds are useless for survival but expensive. Economists puzzled over this paradox until the 1870s, when Carl Menger, William Stanley Jevons and Léon Walras each realized that value depends on the next unit, not the total.
+Water is essential for life but costs almost nothing, and diamonds are useless for survival but cost a fortune. Adam Smith pointed out this puzzle in 1776, and economists struggled with it for a century. In the early 1870s three of them, Carl Menger in Vienna, William Stanley Jevons in England and Léon Walras in Lausanne, each solved it independently. The answer is that what people will pay depends on the value of the next unit, not on the total value of the whole thing. It is called the marginal revolution.
 
-Because you already have plenty of water, one more glass is worth little, while one more diamond is scarce. Decisions are made at the margin. It's a way of thinking that helps in everyday choices. Instead of asking whether something is good, you ask whether a little more of it is worth the cost. Is one more hour of work worth more than one more hour of sleep? The answer depends on how much of each you've already had.
+Because water is plentiful, one more glass is worth little. Because diamonds are scarce, one more is worth a lot. The same glass of water is worth a fortune to a person in a desert, since the next glass is then the difference between life and death. As you get more of something, each additional unit satisfies less, which is called diminishing marginal utility. The first slice of pizza is better than the fifth.
+
+Thinking at the margin helps with everyday choices. Instead of asking whether something is good, you ask whether a little more of it is worth the cost. Is one more hour of work worth more than one more hour of sleep? The answer depends on how much of each you have already had. Businesses use the same logic. A restaurant may spend 20 dollars per meal on average, counting rent and wages, but the extra cost of serving one more diner in an empty dining room is only the food, perhaps 6 dollars, which is why discounts at slow hours can be profitable. Airlines sell the last empty seats cheaply for the same reason.
+
+It also tells you what to ignore. Money or time already spent, called a sunk cost, cannot be recovered, and it should not affect the decision about the next unit. The question is always what the next step will cost and what it will bring.
 
 # Comparative advantage
-@src Ricardo, 1817
+@src Ricardo, On the Principles of Political Economy and Taxation, 1817; Autor, Dorn and Hanson, 2013
+@conf solid
 
-In 1817 the economist David Ricardo showed something surprising: two parties can both gain from trade even if one is better at everything. Imagine a lawyer who also types faster than her assistant. She still comes out ahead by letting the assistant type, because her time is worth more spent on legal work.
+In 1817 the economist David Ricardo showed something surprising: two parties can both gain from trade even when one of them is better at everything. Imagine a lawyer who also types faster than her assistant. She still comes out ahead by letting the assistant type, because each hour she spends typing is an hour not spent on legal work that is worth far more. What matters is not who is better in absolute terms, but what each gives up to do the job, which is called the opportunity cost.
 
-The same logic applies to countries, and it's the main reason that economists generally favor trade. Each country does best by focusing on what it does relatively well, and trading for the rest. It doesn't mean that everyone benefits equally, or that nobody loses a job. The theory is about the total, and the losers can be real. But it explains why trade, on the whole, makes people richer and not poorer.
+Ricardo's own example used cloth and wine in England and Portugal. He supposed that in England it took the work of 100 men for a year to make a certain amount of cloth and 120 to make a certain amount of wine, while in Portugal it took 90 for the cloth and 80 for the wine. Portugal was better at both. Yet if England made only cloth and Portugal only wine, the same total of 390 years of work produced about 2.2 units of cloth and 2.1 units of wine, instead of 2 of each. Both countries could end up with more.
+
+The same logic applies to countries, and it is the main reason that economists generally favor trade. When the mathematician Stanislaw Ulam challenged the economist Paul Samuelson to name one idea in the social sciences that is both true and not trivial, Samuelson answered comparative advantage.
+
+It does not mean that everyone benefits equally, or that nobody loses a job. The theory is about the total, and the losers can be real. Studies by David Autor and his colleagues estimated that competition from Chinese imports cost the United States about 2 million jobs between 1999 and 2011, concentrated in particular towns. But it explains why trade, on the whole, makes people richer and not poorer, and why helping the people it harms matters.
 
 # Adam Smith: the pin factory and the invisible hand
-@src Smith, The Wealth of Nations (1776)
+@src Smith, The Wealth of Nations, 1776; Smith, The Theory of Moral Sentiments, 1759
+@conf solid
 
-In The Wealth of Nations, published in 1776, Adam Smith described a pin factory where the work was divided into about eighteen distinct steps. He said ten workers, each specializing in a few tasks, could produce about 48,000 pins a day, while a single worker doing everything might make one pin a day, or at most twenty. The division of labor makes everyone far more productive.
+In The Wealth of Nations, published in 1776, Adam Smith described a small pin factory where the work was divided into about eighteen separate operations, such as drawing out the wire, straightening it, cutting it, pointing it and putting on the head. He said that ten workers, each specializing in a few of these tasks, could make upward of 48,000 pins a day, which is 4,800 each. A single worker doing the whole job alone might make one pin a day, and certainly not twenty. The division of labor, he argued, is the main reason that nations grow rich.
 
-The phrase "invisible hand" is one of the best-known in economics, and Smith used it only once in the book. He argued that people pursuing their own interests may, without intending it, end up helping society. Yet he was no simple cheerleader for business. In the same book, he warned that merchants rarely meet together without it ending in a conspiracy against the public. Smith held both ideas, that markets work well and that they need watching.
+The phrase invisible hand is one of the best known in economics, and Smith used it only once in that book, in a passage about merchants who prefer to invest at home. He argued that people pursuing their own interests may, without intending it, end up helping society. He also observed that we expect our dinner not from the kindness of the butcher, the brewer and the baker, but from their concern for their own interest.
+
+Yet he was no simple cheerleader for business. Smith was a professor of moral philosophy, and his first book, The Theory of Moral Sentiments in 1759, was about sympathy and conscience. In The Wealth of Nations he warned that people of the same trade seldom meet together, even for fun, without the conversation ending in a conspiracy against the public or a scheme to raise prices. He also worried that endless repetition of a single task could dull a worker's mind, and he argued for public education to offset it.
+
+Smith held both ideas, that markets work well and that they need watching, and the second is the one that is more often forgotten.
 
 # Inflation
-@src Standard macroeconomics text
+@src US Bureau of Labor Statistics, CPI; Federal Reserve statement, 2012
+@conf solid
 
-Inflation means that prices in general are rising, so each dollar buys less. Many central banks aim for about 2 percent a year, which they consider a healthy level. A little inflation encourages people to spend and invest, and makes it easier for wages to adjust.
+Inflation means that prices in general are rising, so each dollar buys less. It is measured by following the cost of a basket of goods that households typically buy, such as food, rent, fuel and clothing, which in the United States is the Consumer Price Index. Many central banks aim for about 2 percent a year, a target that New Zealand adopted first, in 1990, and that the Federal Reserve announced formally in 2012. A little inflation encourages people to spend and invest instead of hoarding money, and it makes it easier for wages to adjust, since workers resist pay cuts far more than they notice that raises do not keep up with prices.
 
-Even 2 percent adds up. At that rate, prices double in about 35 years. At 7 percent, they double in about 10. That's why money sitting in a drawer slowly loses what it can buy, and why a savings account that pays less than inflation is losing value in real terms. When you compare what something cost in the past with what it costs now, it's worth adjusting for inflation, since a dollar in 1980 bought far more than a dollar does today.
+Even 2 percent adds up. A useful shortcut is the rule of 70: divide 70 by the yearly rate to find the number of years it takes for prices to double. At 2 percent they double in about 35 years, and at 7 percent in about 10. A dollar in 1980 bought as much as about 3.70 dollars did in 2023, which means that today's dollar buys only about 27 cents' worth of what it did then.
+
+This is why money sitting in a drawer slowly loses what it can buy, and why a savings account that pays less than inflation is losing value in real terms. The real interest rate is roughly the rate you are paid minus inflation, so 1 percent on a savings account when prices rise 3 percent is a loss of about 2 percent a year in buying power. Inflation can also come in a burst. In the United States it reached 9.1 percent in June 2022, the highest in more than 40 years.
+
+Too little inflation is a danger too. When prices fall for a long time, which is called deflation, people put off buying things in the hope that they will be cheaper, and debts become harder to repay. Japan struggled with this for decades. When you compare what something cost in the past with what it costs now, it is worth adjusting for inflation.
 
 # Hyperinflation
-@src Hanke & Kwok, 2009
+@src Cagan, 1956; Hanke and Kwok, Cato Journal, 2009; Hanke and Krus, 2012
+@conf solid
 
-When a government prints too much money, prices can spiral out of control. In Germany in 1923, prices at one point doubled every few days, and people were paid twice a day and rushed to spend the money before it lost value. Wheelbarrows of banknotes were needed to buy a loaf of bread.
+When a government prints too much money, prices can spiral out of control. Economists define hyperinflation as prices rising more than 50 percent in a month, a rule set by Phillip Cagan in 1956. Germany in 1923 is the most famous case. France and Belgium had occupied the Ruhr, Germany's industrial heartland, to collect war reparations, and the German government paid the workers there to strike by printing money. At the worst point, in the fall of 1923, prices doubled about every four days. Workers were paid twice a day, and their families waited at the factory gate to rush the money to the shops before it lost value. A loaf of bread that cost about 250 marks in January 1923 cost some 200 billion marks by November.
 
-In Zimbabwe, in November 2008, monthly inflation reached an estimated 80 billion percent. When money stops working, people turn to barter or foreign currencies. Savings are wiped out, and the social order can be badly shaken. Hyperinflation is rare, and it usually follows war, collapse or reckless government finance. It's a stark example of how much we rely on money keeping its value, something we usually take for granted.
+Germany's was not the worst. In Hungary in 1946, prices doubled about every 16 hours, and the largest banknote was worth 100 quintillion pengő, which is a 1 followed by twenty zeros. In Zimbabwe, in November 2008, monthly inflation reached an estimated 80 billion percent, according to a study by Steve Hanke and Alex Kwok, which means that prices doubled about every day. The country printed a 100 trillion dollar note in early 2009 and then gave up its own currency for the U.S. dollar and the South African rand.
+
+When money stops working, people turn to barter or to foreign currencies. Savings held in cash, pensions and bonds are wiped out, and the people who suffer most are those on fixed incomes. The social order can be badly shaken. Some historians link the damage to the German middle class in 1923 to the loss of faith in the republic that followed, though the causes of later events were many.
+
+Hyperinflation is rare, and it usually follows war, collapse or reckless government finance, and Venezuela went through it again in the late 2010s. It is a stark example of how much we rely on money keeping its value, something we usually take for granted.
 
 # Central banks and fiat money
-@src Federal Reserve Act, 1913
+@src Federal Reserve Act, 1913; Federal Reserve Reform Act, 1977; Bureau of Labor Statistics
+@conf solid
 
-A central bank sets short-term interest rates to influence the economy: lowering them to encourage borrowing and spending, and raising them to cool down inflation. The US Federal Reserve was created in 1913, after a series of bank panics, especially one in 1907. It has what's called a dual mandate from Congress, to keep prices stable and to promote maximum employment.
+A central bank manages a country's money and acts as the bank for its banks. Sweden's Riksbank, founded in 1668, and the Bank of England, founded in 1694, are among the oldest. The United States was late. After a series of bank panics, especially the Panic of 1907, which ended only when the financier J. P. Morgan organized a private rescue, Congress created the Federal Reserve in December 1913. In 1977 Congress gave it what is called a dual mandate, to keep prices stable and to promote maximum employment.
 
-The dollar bill in your wallet has no gold behind it, and it isn't worth much as paper. It's money because the government says it is and because everyone accepts it. That's called fiat money, from the Latin for "let it be done." Until 1971, the US dollar could be exchanged for gold at a fixed rate, and when President Nixon ended that, the world moved fully to fiat currencies. Most money today is just numbers in bank accounts.
+Its main tool is the short-term interest rate. Lowering it makes borrowing cheaper and encourages spending, and raising it cools the economy and slows inflation. In 1979 President Carter appointed Paul Volcker as chairman, and he pushed the rate to nearly 20 percent in 1981. Inflation fell from 13.5 percent in 1980 to about 3 percent in 1983, but the price was a deep recession in which unemployment reached 10.8 percent.
+
+The dollar bill in your wallet has no gold behind it, and it is not worth much as paper, since printing one costs only a few cents. It is money because the government says it is and because everyone accepts it. That is called fiat money, from the Latin for let it be done. Until 1971 the United States promised to exchange dollars held by foreign governments for gold at 35 dollars an ounce. When President Nixon ended that in August 1971, the world moved fully to fiat currencies. China had used paper money during the Song dynasty, in the 1000s, and the Mongol emperor Kublai Khan made it the main money of his empire, as Marco Polo described.
+
+Most money today is only numbers in bank accounts. Cash is only about a tenth of the money counted in the broad measure called M2, and the rest exists as entries in computers. The system works because people trust that money will keep its value, which is what a central bank is asked to protect.
 
 # Diversification
-@src Markowitz, 1952
+@src Markowitz, Portfolio Selection, Journal of Finance, 1952; Zweig, 2007
+@conf solid
 
-"Don't put all your eggs in one basket" has a mathematical backing. In 1952 Harry Markowitz showed that if you combine investments that don't all move in the same direction at the same time, you can reduce your overall risk without lowering your expected return.
+The advice not to put all your eggs in one basket has a mathematical backing. In 1952 Harry Markowitz, then a young graduate student at the University of Chicago, published a paper called Portfolio Selection. He showed that if you combine investments that do not all move in the same direction at the same time, you can reduce your overall risk without lowering your expected return. He shared the Nobel Prize in economics for it in 1990.
 
-He won a Nobel Prize for it in 1990. It's often called the only free lunch in finance. A portfolio of many different stocks is much less risky than any one of them, because when one falls, another may rise. The benefit has limits, since in a severe crash nearly everything falls together. But over time, spreading your money across many kinds of assets is one of the most reliable ways to protect it, and it needs no special skill.
+Here is how it works. Suppose two stocks each swing up and down with a standard deviation of 20 percent a year, and their ups and downs are unrelated. A portfolio split evenly between them swings by only about 14 percent, which is 20 divided by the square root of 2, with the same average return as either one alone. Add more unrelated holdings and the risk keeps falling. Studies have found that most of the risk specific to individual companies is gone in a portfolio of a few dozen stocks.
+
+The benefit has limits. Diversification removes the risk that belongs to a single company, but not the risk of the whole market, and in a severe crash nearly everything falls together. In 2008 the U.S. stock market fell about 37 percent, though high-quality government bonds rose that year. That is why spreading money across different kinds of assets, and not only across different stocks, matters.
+
+Markowitz himself was modest about it. He said later that when he planned his own retirement savings, he did not run his own optimization. He split his contributions about evenly between stocks and bonds, to minimize his future regret. Diversification is often called the only free lunch in finance, and it needs no special skill to use.
 
 # Index funds
-@src Bogle, 1976; S&P SPIVA reports
+@src Bogle, 1976; Sharpe, Financial Analysts Journal, 1991; S&P SPIVA reports; Buffett, 2017
+@conf solid
 
-An index fund simply buys all the stocks in a market, rather than trying to pick winners. John Bogle founded the first one available to ordinary investors in 1976, at Vanguard, and he was ridiculed for it at the time. People called it "Bogle's folly," because settling for average seemed un-American.
+An index fund simply buys all the stocks in a market, in proportion to their size, rather than trying to pick winners. John Bogle launched the first index fund for ordinary investors at Vanguard in 1976, and he was ridiculed for it. Competitors called it Bogle's folly, and critics said that settling for average was un-American. The fund hoped to raise 150 million dollars and raised only about 11 million. Today Vanguard alone holds several trillion dollars in index funds.
 
-Reports that compare funds, such as the S&P SPIVA scorecards, regularly find that over a 15-year period, around nine in ten professional stock funds do worse than the index they're trying to beat. Part of the reason is the fees they charge. An index fund is cheap, because it doesn't need anyone to do research. It's a sobering lesson that, for most people, the simplest strategy beats most of the experts.
+The case for it is mostly arithmetic. In 1991 William Sharpe pointed out that, before costs, all investors together must earn the market's return, since together they own the market. So the average professional manager earns less than the market after fees, and the only question is which ones do better through skill. Reports such as the S&P SPIVA scorecards find that over 15 years, close to nine in ten professional stock funds do worse than the index they are trying to beat.
+
+Fees compound. An index fund can charge about 0.05 percent a year, while many actively managed funds charge 0.5 to 1 percent or more. On 100,000 dollars growing at 7 percent a year for 30 years, you end with about 761,000 dollars, and with a fee that is one point higher, which cuts the growth to 6 percent, you end with about 574,000, a loss of about a quarter. In 2007 Warren Buffett bet one million dollars that a plain S&P 500 index fund would beat a group of hedge funds over ten years. It returned about 7 percent a year over the decade to 2017, and the hedge funds about 2 percent.
+
+Index funds still fall when the market falls, and they do not protect against a crash. Their strength is only that they are cheap and simple. It is a sobering lesson that, for most people, the simplest strategy beats most of the experts.
 
 # The efficient market hypothesis
 @src Fama, 1970; Jensen, 1968; Shiller, 1981; Grossman and Stiglitz, 1980
@@ -188,69 +233,108 @@ Insurance is the same problem in another form, called adverse selection. People 
 Markets develop remedies. A seller who offers a long warranty is sending a signal, because a seller of a lemon cannot afford to. Inspections, brand names, certified pre-owned programs and vehicle history reports all give buyers a way to check. Spence's work on signaling showed that a signal works only if it costs a bad seller more than a good one. The theory also has limits. In 1982 Eric Bond compared used pickup trucks that had changed hands with those kept by their first owners and found little sign that the traded ones needed more repairs, so the collapse the model describes is not always visible in real markets, and remedies may be part of the reason. For a buyer, the lesson is to treat the seller's behavior as information. Ask why this seller is selling, and what proof you can get that a bad seller could not afford to give.
 
 # Moral hazard
-@src Standard economics text
+@src Arrow, American Economic Review, 1963; Manning et al., RAND Health Insurance Experiment, 1987
+@conf solid
 
-When someone else bears the cost of a risk, people tend to take more of it. A driver with full insurance may be a little less careful. A bank that expects the government to bail it out if it fails may place bigger bets.
+When someone else bears the cost of a risk, people tend to take more of it. A driver with full insurance may be a little less careful about where to park. A bank that expects the government to rescue it if it fails may place bigger bets. The term comes from the insurance business of the 1800s, where it described the chance that a policyholder would be careless or dishonest because they were covered. In 1963 the economist Kenneth Arrow showed that it is a central problem of health insurance, since the insurer cannot watch everything the insured person does.
 
-Insurers try to limit it with deductibles and co-payments, so that the person still has something to lose. The term comes from the insurance business, where it was first used to describe policyholders who were careless because they were covered. The concept helps explain a lot of modern financial history, including the crisis of 2008. It's not that insured people are bad. It's that everyone, if they are shielded from the consequences, tends to behave a little differently.
+Insurers limit it with deductibles and copayments, so that the person still has something to lose. The largest test was the RAND Health Insurance Experiment, which ran from 1974 to 1982 and randomly assigned several thousand Americans to plans with different cost sharing. People with free care spent about 30 percent more than people who paid a large share. For most of them health ended up no different, though the poorest and sickest did benefit from free care.
+
+It also explains a lot of modern financial history. Deposit insurance, created in the United States in 1933 to stop bank runs, was later blamed in part for the savings and loan crisis of the 1980s, when insured institutions made risky loans with money that was protected. In 2008 the failure of Lehman Brothers was followed by the rescue of other firms and a 700 billion dollar rescue fund, and many people argued that banks that thought they were too big to fail had taken risks they otherwise would not have.
+
+It is not that insured people are bad. It is that everyone, if they are shielded from the consequences, tends to behave a little differently, and the aim of good design is to keep the protection while leaving some stake in the outcome.
 
 # Externalities
-@src Pigou, 1920
+@src Pigou, The Economics of Welfare, 1920; Meade, 1952; Cheung, 1973; Coase, 1960
+@conf solid
 
-An externality is a cost or benefit that falls on someone who didn't choose to take part. A factory's pollution harms people downwind, a negative externality. A neighbor's beautiful garden pleases passers-by, a positive one.
+An externality is a cost or benefit that falls on someone who did not choose to take part in the deal. A factory's smoke harms people downwind, which is a negative externality. A neighbor's beautiful garden pleases everyone who walks by, which is a positive one. In 1952 the economist James Meade used the example of an apple orchard next to a beekeeper, where the bees pollinate the blossoms and the blossoms feed the bees, and neither one is paid for the help. Later, Steven Cheung found that in Washington State the orchard owners and beekeepers actually made contracts with each other, a reminder that people sometimes solve such problems on their own.
 
-In 1920 the economist Arthur Pigou argued that a tax on the polluter can make the price of a product reflect its true cost to society. Many modern carbon taxes follow the idea. Without such a tax, the price of a product leaves out the harm done to others, so people buy too much of it. Externalities help explain why markets, left alone, don't always give the best result, and why some things, like clean air, need rules or prices to be protected.
+In 1920 the economist Arthur Pigou argued in The Economics of Welfare that a tax on the polluter can make the price of a product reflect its true cost to society. Without such a tax, the price leaves out the harm done to others, so people buy too much of it. Many modern carbon taxes follow the idea. Sweden introduced one in 1991 that is now over 100 dollars per ton of carbon dioxide, one of the highest in the world. A related approach, cap and trade, sets a limit on the total pollution and lets firms buy and sell permits. The United States used it for the sulfur dioxide that causes acid rain, beginning in 1990, and the cuts came at a cost well below early predictions.
+
+Externalities help explain why markets, left alone, do not always give the best result, and why some things, like clean air, need rules or prices to be protected. The hard part is measuring the damage. Official United States estimates of the harm done by one extra ton of carbon dioxide have ranged from about 50 to about 190 dollars, depending on the assumptions, and the range shows how much the answer depends on choices about the future.
+
+Positive externalities are just as real. When you get a vaccine, you protect others as well as yourself, and education benefits the people around the student. Because the person who creates such a benefit does not collect it, there is too little of it, which is why governments often subsidize vaccines and schooling.
 
 # Public goods and free riders
-@src Samuelson, 1954
+@src Samuelson, 1954; Fehr and Gächter, American Economic Review, 2000; Coase, 1974
+@conf solid
 
-Some things, like street lighting, clean air or national defense, benefit everyone, whether or not they pay. That creates a free-rider problem: if you can use it either way, why pay? Voluntary contributions tend to fall short.
+Some things, such as street lighting, clean air or national defense, benefit everyone whether or not they pay. Economists call them public goods. In 1954 Paul Samuelson gave the definition: a pure public good is one that nobody can easily be kept from using, and whose use by one person does not reduce what is left for others. That creates a free-rider problem. If you can enjoy it either way, why pay? When everyone thinks this way, voluntary contributions fall short.
 
-That's the reason economists give for why governments usually pay for such goods with taxes, to make sure that everyone chips in. Street lighting is a classic case, since you can't easily stop a passer-by from using the light. Public radio and open-source software face the same problem and rely on donations from the people who care. It's a useful way to see why a few things, which markets can't easily provide, are paid for in common.
+Experiments show it clearly. In a public goods game, each person in a group of four is given 20 tokens and can put any of them into a common pot, which the experimenter then increases and shares out equally among all four. Everyone is better off if all contribute, but each person does best by keeping their own tokens. In round after round, people start by giving about half, and the giving drops steadily as they see that others hold back. In a well known study by Ernst Fehr and Simon Gächter in 2000, letting players punish free riders, at a small cost to themselves, raised contributions to near the maximum.
+
+That is the reason economists give for why governments usually pay for such goods with taxes, so that everyone chips in. Lighthouses are the textbook example, though Ronald Coase showed in 1974 that many British lighthouses had in fact been built and paid for privately, with fees collected from ships at nearby ports. Public radio and open-source software face the same problem and rely on donations from the people who care. The software library OpenSSL, which protects much of the traffic on the internet, was kept up by a tiny team with very little money when its Heartbleed flaw was discovered in 2014.
+
+Knowledge is a public good too, because a mathematical proof can be used by everyone without being used up. It is a useful way to see why a few things that markets cannot easily provide are paid for in common.
 
 # The Coase theorem
-@src Coase, 1960
+@src Coase, The Problem of Social Cost, 1960; Coase, The Nature of the Firm, 1937
+@conf solid
 
-Ronald Coase argued in a 1960 paper that if people can bargain easily with each other, they'll reach an efficient arrangement no matter who starts out holding the legal rights. For example, a factory and its neighbors could settle the problem of smoke by negotiation, without a government rule.
+Ronald Coase argued in a 1960 paper, The Problem of Social Cost, that if people can bargain easily with each other, they will reach an efficient arrangement no matter who starts out holding the legal rights. The economist George Stigler later gave the idea its name. Take a factory whose smoke dirties its neighbors' laundry. Suppose the smoke is worth 100 dollars a day to the factory, and it costs the neighbors 60 dollars a day in cleaning. If the factory has the right to smoke, the neighbors would have to pay more than 100 to stop it, so they will not, and the smoke continues. If the neighbors have the right to clean air, the factory will pay them, say, 80, which is more than their 60 loss and less than its 100 gain, and the smoke continues. Either way the smoke continues, because it is worth more than the harm. Only who pays differs.
 
-In real life, the costs of getting everyone together and agreeing are often too high, so the theorem works best for small groups. Coase himself stressed that, and he thought the real lesson was that we should look at how costly it is to make deals. The idea has been influential in law as well as economics. It suggests that a good first step to a dispute is to ask whether the people involved could simply talk and make a deal.
+In real life the costs of getting everyone together and agreeing are often too high, so the theorem works best for small groups. A factory and one neighbor can make a deal. A factory and 100,000 residents cannot. Coase himself stressed this. He thought that the real lesson was that we should look at how costly it is to make deals, which he called transaction costs. He had applied the same thought in 1937 to explain why companies exist at all, since organizing work inside a firm can be cheaper than negotiating every task in the market. He received the Nobel Prize in 1991.
+
+The idea has been influential in law as well as economics. It suggests that the right question in a dispute is who can fix the problem most cheaply, and whether the people involved could simply talk and make a deal. Markets for pollution permits rely on it, since once permits can be traded, the pollution is cut where it is cheapest to do so, whoever holds the permits at the start.
 
 # Price elasticity
-@src Marshall, 1890
+@src Marshall, Principles of Economics, 1890; Hughes, Knittel and Sperling, 2008; World Bank, 1999
+@conf solid
 
-Price elasticity is how much demand changes when the price changes. For things people need and can't easily replace, like gasoline in the short run, demand barely drops when the price goes up. That's low elasticity.
+Price elasticity is how much demand changes when the price changes. The economist Alfred Marshall introduced the term in 1890. It is measured as the percentage change in the amount bought divided by the percentage change in the price. For things that people need and cannot easily replace, like gasoline in the short run, demand barely drops when the price goes up. That is called low, or inelastic, demand. Studies of gasoline in the short run have usually found that a 10 percent rise in price cuts purchases by only 1 to 3 percent, and by less in recent years.
 
-For things with lots of substitutes, like one brand of soda, a small price rise sends buyers elsewhere. That's high elasticity. Businesses and governments use it to predict how changes in price will play out. A tax on cigarettes, for example, raises more revenue if smokers don't cut back much, and reduces smoking more if they do. It's a handy idea for understanding why some price increases cause an uproar and others pass unnoticed.
+Over several years, people can buy more efficient cars or move closer to work, so long-run demand is more elastic, and that is one reason why American cars got smaller and more efficient after the oil price shocks of the 1970s.
+
+For things with lots of substitutes, like one brand of soda, a small price rise sends buyers elsewhere. That is high, or elastic, demand. Studies of taxes on sugary drinks have found that a 10 percent price rise cuts purchases by roughly 10 percent or somewhat more. Businesses and governments use elasticity to predict what a price change will do. If demand is inelastic, raising the price raises total revenue. If it is elastic, raising the price lowers it, since the lost sales outweigh the extra money earned on each sale.
+
+Cigarettes are a case in point, because demand for them is inelastic for adults, with a 10 percent price rise reducing smoking by around 3 to 5 percent in rich countries. So a cigarette tax raises large revenue. Young people are more sensitive to price, so it also cuts youth smoking more. It is a handy idea for understanding why some price increases cause an uproar and others pass unnoticed.
 
 # GDP and what it misses
-@src Kuznets, 1934
+@src Kuznets, National Income 1929-32, 1934; Kennedy, 1968; UN Human Development Reports
+@conf solid
 
-Gross domestic product measures the total value of goods and services a country produces. Simon Kuznets, who developed the measure in the 1930s, warned in a 1934 report to Congress that the welfare of a nation can scarcely be inferred from a measurement of national income.
+Gross domestic product measures the total value of the goods and services a country produces in a year. It was developed in the 1930s by Simon Kuznets, who prepared the first official estimates of national income for the United States Congress. In his 1934 report he warned that the welfare of a nation can scarcely be inferred from a measurement of national income. The Commerce Department later called GDP one of the great inventions of the twentieth century, and it became the main yardstick of economic success.
 
-GDP counts cleaning up after a disaster as growth, but it doesn't count unpaid housework, leisure or the health of the environment. A country can grow richer while its people become sicker or lonelier. That doesn't make GDP useless. It's a good measure of the size of an economy. But it's a poor measure of how well people are living, which is why researchers also look at health, education and happiness.
+What it counts and what it leaves out can be strange. It counts cleaning up after a hurricane as growth, and it counts the money spent on cigarettes, locks and prisons. It does not count unpaid housework, child care by parents, volunteer work, leisure or the health of the environment. Estimates of the value of unpaid household work run from about a fifth to a third of measured output. A country can also grow richer while its people become sicker or lonelier. In 2021 the United States had a far larger economy per person than Japan or Spain, yet a life expectancy of about 76 years, seven or eight years less than in those two countries.
+
+That does not make GDP useless. It is a good measure of the size of an economy and of how it is changing from year to year, and it goes along with many good things, including longer lives and more education. But it is a poor measure of how well people are living. In 1968 Robert Kennedy said in a speech that the gross national product counts ambulances, locks and jails, but not the health of children, the quality of their education or the joy of their play. That is why researchers also look at health, education and happiness, in measures such as the United Nations Human Development Index, begun in 1990, and the Gross National Happiness that Bhutan has used since the 1970s.
 
 # The Gini coefficient
-@src Gini, 1912
+@src Gini, 1912; OECD Income Distribution Database; World Bank Gini estimates; Palma, 2011
+@conf solid
 
-The Gini coefficient is a single number that measures how unequal an income distribution is, from 0, where everyone has the same, to 1, where one person has everything. The Italian statistician Corrado Gini introduced it in 1912.
+The Gini coefficient is a single number that measures how unequal an income distribution is, from 0, where everyone has the same, to 1, where one person has everything. The Italian statistician Corrado Gini introduced it in 1912. It is built on a picture called the Lorenz curve, which plots the share of total income held by the poorest tenth of people, the poorest fifth and so on. If income were shared equally, the curve would be a straight diagonal line. The Gini coefficient is the size of the gap between the real curve and that line, as a fraction of the whole area under the line.
 
-It's handy for comparing countries. Scandinavian countries are around 0.25 to 0.28, and some other countries are above 0.6. It doesn't show where in the distribution the inequality lies, so two countries with the same number can look quite different. And it says nothing about how rich a country is overall. It's a rough but useful summary, and it's best used alongside other facts about how people live.
+It is handy for comparing countries. After taxes and benefits, the Nordic countries and Slovakia are around 0.25 to 0.28, the United States is around 0.39, and South Africa, which is near the top of the world rankings, is above 0.6. Wealth is far more unequal than income. In most countries the Gini coefficient for wealth is well above 0.7, and in the United States it is around 0.8. One lesson from the numbers is that countries often look more alike before taxes than after them. The big differences come from how much taxes and benefits narrow the gap.
+
+It has weaknesses. It does not show where in the distribution the inequality lies, so two countries with the same number can look quite different, one with a very rich top and the other with a very poor bottom. Economists such as Gabriel Palma have proposed other measures, such as the share of income going to the top 10 percent divided by the share going to the bottom 40 percent, which show where the gap is. Gini numbers also depend on the definition. Income before or after taxes, per person or per household, give different values, so only like should be compared with like.
+
+And it says nothing about how rich a country is overall. A poor country and a rich one can have the same coefficient. It is a rough but useful summary, and it is best used alongside other facts about how people live.
 
 # The minimum wage debate and natural experiments
-@src Card & Krueger, 1994; Nobel Prize in Economics, 2021
+@src Card and Krueger, AER, 1994; Neumark and Wascher, 2000; CBO, 2019; Nobel Prize in Economics, 2021
 @conf mixed
 
-Does raising the minimum wage cost jobs? In 1994 the economists David Card and Alan Krueger compared fast-food restaurants in New Jersey, which had raised its minimum wage, with neighboring Pennsylvania, which hadn't. They found no loss of jobs in New Jersey. Other studies have found different results, so the debate continues.
+Does raising the minimum wage cost jobs? In 1994 the economists David Card and Alan Krueger compared fast-food restaurants in New Jersey, which had raised its minimum wage from 4.25 to 5.05 dollars in April 1992, with those in neighboring eastern Pennsylvania, which had not. They surveyed about 400 restaurants before and after the change. They found no loss of jobs in New Jersey, and if anything a slight gain. The standard theory had predicted job losses, so the result caused an uproar. Other researchers, such as David Neumark and William Wascher, used payroll records and found some losses. The debate has continued for three decades.
 
-Economists can't usually run controlled experiments on whole economies. But sometimes events create something close: a lottery for the military draft, a state border where laws differ or a sudden change in a rule. These are called natural experiments. In 2021 David Card, Joshua Angrist and Guido Imbens shared the Nobel Prize in economics for developing ways to learn about cause and effect from them.
+A balanced reading is that the effects are usually small, and they depend on the size of the increase. In 2019 the Congressional Budget Office estimated that raising the federal minimum to 15 dollars an hour by 2025 would lift pay for about 17 million workers, but would cost about 1.3 million jobs, with a range running from almost none to 3.7 million. A modest rise in a low-wage area may do little harm, and a very large one in a poor region could do more.
+
+Economists cannot usually run controlled experiments on whole economies. But sometimes events create something close, which is called a natural experiment. In 1854 John Snow compared London households that were supplied with water by two companies, one drawing from a sewage-polluted stretch of the Thames and the other from cleaner water upstream, and the death rate from cholera was several times higher among the customers of the first. The Vietnam draft lottery of 1969 assigned men to military service by chance, which let Joshua Angrist show that veterans later earned less than similar men who had not served.
+
+In 2021 David Card, Joshua Angrist and Guido Imbens shared the Nobel Prize in economics for developing ways to learn about cause and effect from such events. Alan Krueger had died in 2019, and the prize is not awarded after death.
 
 # Nudges
-@src Thaler & Sunstein, 2008; Maier et al., 2022
+@src Thaler and Sunstein, 2008; Madrian and Shea, 2001; Maier et al., PNAS, 2022; DellaVigna and Linos, 2022
 @conf mixed
 
-A nudge is a small change in how choices are presented that steers people toward a better decision, without forbidding anything, such as making organ donation or saving for retirement the default. Richard Thaler and Cass Sunstein popularized the idea in their 2008 book.
+A nudge is a small change in how choices are presented that steers people toward a better decision without forbidding anything. The classic example is a default. When a form assumes that you want to be an organ donor, and you must opt out if you do not, far more people end up as donors. A 2003 study by Eric Johnson and Daniel Goldstein found that in European countries where donation was the default, nearly all citizens were registered, while in countries such as Germany, where people had to opt in, the figure was only about 12 percent. Richard Thaler and Cass Sunstein popularized the idea in their 2008 book Nudge.
 
-A 2022 review found that, once publication bias is accounted for, the average effect shrinks to nearly zero, though some well-designed nudges clearly work. The lesson is that it's not enough to find a clever idea. It needs to be tested, again and again. Defaults seem to be among the strongest and most dependable, since doing nothing is easy. Other kinds of nudges, such as reminders and slogans, are less certain.
+Defaults also help with saving for retirement. In 2001 Brigitte Madrian and Dennis Shea studied a company that began to enroll new employees in its 401(k) plan automatically, and participation among them rose from about 37 percent to about 86 percent. A program called Save More Tomorrow, designed by Thaler and Shlomo Benartzi, asked workers to commit in advance to put part of their future raises into savings, and their savings rates rose from about 3.5 percent to about 13.6 percent over 40 months.
+
+The picture is less rosy for nudges as a whole. A 2022 review by Maier and colleagues found that, once publication bias is accounted for, the average effect shrinks to nearly zero, though they could not rule out that some nudges clearly work. In the same year, Stefano DellaVigna and Elizabeth Linos compared published academic studies with trials run by government nudge units. The published studies showed an average gain of about 8.7 percentage points, and the nudge unit trials only about 1.4. Studies with big results were more likely to be written up.
+
+The lesson is that it is not enough to find a clever idea. It needs to be tested, again and again. Defaults seem to be among the strongest and most dependable, since doing nothing is easy. Other kinds of nudges, such as reminders and slogans, are less certain.
 
 # Veblen goods
 @src Veblen, 1899; Leibenstein, 1950; Bagwell & Bernheim, 1996
