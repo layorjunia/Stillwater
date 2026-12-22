@@ -73,18 +73,18 @@ The pattern has consequences. In a study that followed couples over time, a wife
 The useful insight is that each person sees only the other's half. The one who pushes feels ignored: "You will not even talk to me." The one who withdraws feels attacked: "Every conversation is a complaint." Each is often trying to protect the relationship. You can break the loop by naming it, by agreeing to pause and come back at a set time, and by letting the pursuer make smaller, softer requests while the withdrawer says what they need before stepping out.
 
 # Spending five dollars on someone else
-@src Dunn, Aknin & Norton, Science (2008); a 2022 replication
+@src Dunn, Aknin & Norton, Science (2008); Aknin et al., JPSP, 2020
 @conf mixed
 
 Does money buy more happiness when you give it away? In 2008 Elizabeth Dunn, Lara Aknin and Michael Norton published a short paper in Science that said yes, with several kinds of evidence. In one experiment, researchers on a university campus handed people either a $5 bill or a $20 bill and told them to spend it by the end of the day. Half were told to spend it on themselves and half on someone else. That evening, those who had spent on someone else reported being happier than those who spent on themselves.
 
 The paper had other parts. A national survey of 632 Americans found that those who reported spending more on others were happier. Another study followed employees who got a profit-sharing bonus. The size of the bonus had no effect on long-term happiness. What predicted happiness was the share of the bonus given to others. The authors concluded that the relative share spent on others, and not the amount, was what mattered.
 
-The experiment was small, with about 46 people in the original. The survey and bonus results are correlations, and happier people may simply give more. National Geographic made this point when it covered the study.
+The experiment was small, with about 46 people in the original. The survey and bonus results are correlations, and happier people may simply give more. 
 
-A 2022 close replication of the experiment reported a significant effect in the original direction in an additional analysis using a more direct measure of happiness. The wording of the report suggests the main analysis did not clearly show it. So the safest reading is that the effect is real in some studies but less sturdy than the first headlines suggested.
+In 2020 Lara Aknin and many colleagues published registered replications with far larger samples. In one, 712 students were assigned to make a purchase for themselves or for a stranger in need, and those who spent on the stranger reported greater happiness. In another, 1,950 adults recalled a time they had spent money on themselves or on someone else, and no difference appeared. A third, with 5,199 people, found that recalling spending on others went with greater happiness, but the differences were small. So the safest reading is that the effect is real but smaller than the first headlines suggested, and that it depends on how the study is done.
 
-There is a cheap way to test it for yourself. Spend a small amount on someone else this week, a coffee for a colleague or a snack for a neighbor, and notice how your mood is that evening. It may help, and it costs less than most self-help books.
+There is a cheap way to test it for yourself. Spend a small amount on someone else this week, a coffee for a colleague or a snack for a neighbor, and notice how your mood is that evening. The replications suggest any effect is small, so treat it as a cheap experiment and not a promise.
 
 # Do moods spread through a feed?
 @src Kramer, Guillory & Hancock, Proceedings of the National Academy of Sciences (2014)

@@ -15,14 +15,14 @@ The authors called this a focusing illusion. When you judge a whole while your a
 Kahneman and colleagues extended the idea in a 2006 Science paper, "Would you be happier if you were richer? A focusing illusion." The same pattern applies when you imagine a new job, a move, a car or a raise. The change is vivid, and the unchanged remainder of your days is not. A useful test is to ask what an ordinary Tuesday would look like after the change, and how many of the hours would be the same as now.
 
 # Dream, then meet the obstacle
-@src Oettingen & Gollwitzer (2019), goal attainment research on mental contrasting and WOOP
+@src Oettingen & Gollwitzer, 2019; Oettingen & Mayer, JPSP, 2002; Stadler et al., Am J Prev Med, 2009
 @conf mixed
 
-Most people think about a goal by picturing it coming true. The psychologist Gabriele Oettingen has spent years studying what that does. Her research group argues that one-sided positive fantasies are less effective for getting people to act than a different habit called mental contrasting. You imagine the wish coming true, and then you turn your attention to what in your present life stands in the way.
+Most people think about a goal by picturing it coming true. The psychologist Gabriele Oettingen has spent years studying what that does. In studies of job-seeking graduates, undergraduates facing an exam and patients recovering from hip replacement surgery, Oettingen and Doris Mayer found that people who fantasized more positively about the future made less effort and did worse, measured weeks to two years later. Her research group argues that such one-sided positive fantasies are less effective for getting people to act than a different habit called mental contrasting. You imagine the wish coming true, and then you turn your attention to what in your present life stands in the way.
 
 According to Oettingen and Gollwitzer, only mental contrasting, and not a one-sided picture of the future or a one-sided look at reality, adjusts how committed people are to the level of their actual expectations. If you believe the goal is within reach, the contrast firms up your commitment. If you do not, it helps you ease off and let the goal go, which is also useful.
 
-A practical version has four steps, abbreviated WOOP. You name a Wish, picture the best Outcome, name the main Obstacle inside you, and make a Plan in the form of an if-then sentence for when the obstacle shows up. Adding that last step is called mental contrasting with implementation intentions. In one trial, adults trained in the method were twice as physically active over four months as adults who only received information.
+A practical version has four steps, abbreviated WOOP. You name a Wish, picture the best Outcome, name the main Obstacle inside you, and make a Plan in the form of an if-then sentence for when the obstacle shows up. Adding that last step is called mental contrasting with implementation intentions. In one trial of 256 women aged 30 to 50 in Germany, those trained in the method were twice as physically active over four months, nearly an hour more a week, as women who only received information.
 
 Much of the research comes from the group that developed the method, so independent tests matter. Still, it is a sound exercise to try. Write the wish in one line, the best result you can imagine, the single thing in you most likely to get in the way, and an if-then plan.
 

@@ -22,7 +22,7 @@ Two prefixes mean many, one from each language. Poly- is Greek, from polys, and 
 
 Two more prefixes mean all. Omni- is Latin, from omnis. An omnivore eats all kinds of food, and omnipotent means all-powerful. The word omnibus means for all, and it was shortened to bus after the first city coaches were put on the roads in the 1820s. Pan- is the Greek partner. A panorama is a view of everything, a word coined in 1787 for a huge circular painting of a city, and a pandemic affects all the people, from the Greek for people. The Pantheon in Rome was named for all the gods.
 
-Pan- makes some wonderful words. Pandemonium was coined by John Milton in Paradise Lost in 1667 for the capital of hell, a place where all the demons live. A panacea is a cure for all ills, and Pangaea was the name given by the scientist Alfred Wegener to the supercontinent that once contained all the land of the Earth. The pairs work in just the same way, and each language has its own.
+Pan- makes some wonderful words. Pandemonium was coined by John Milton in Paradise Lost in 1667 for the capital of hell, a place where all the demons live. A panacea is a cure for all ills, and Pangaea was the name given by the scientist Alfred Wegener to the supercontinent that once contained all the land of the Earth. Many ideas have a Greek form and a Latin form side by side, as in polyglot and multilingual, which mean nearly the same thing, or pandemic and omnipresent, which both reach everywhere.
 
 # Big and small: macro-, micro-, mega-
 @src Oxford English Dictionary etymologies; BIPM SI prefixes; IEC, 1998
@@ -82,13 +82,13 @@ Re- means again or back, and you can add it to almost any verb. To return is to 
 @src Oxford English Dictionary etymologies; Online Etymology Dictionary
 @conf solid
 
-Prefixes can take sides. Anti- is Greek for against or opposite. An antibody is a protein your body makes to fight an invader, an antidote is something given against a poison, and an antonym is a word with a name opposite to another. An antibiotic is against life, meaning the life of bacteria. The Antarctic is the region opposite the Arctic, and Arctic comes from the Greek for bear, since the Great Bear constellation sits in the northern sky.
+Prefixes can take sides. Anti- is Greek for against or opposite. An antibody is a protein your body makes to fight an invader, an antidote is something given against a poison, and an antonym is a word with a name opposite to another. An antibiotic is against life, meaning the life of bacteria. Before a vowel, anti- loses its last letter, which is why antonym and Antarctic begin with ant-. The Antarctic is the region opposite the Arctic, and Arctic comes from the Greek for bear, since the Great Bear constellation sits in the northern sky.
 
 Contra- is the Latin version of against. To contradict is to speak against what someone says, and to contrast is to stand things against each other to show the difference. Contraband is goods brought in against the ban, in other words smuggled. The word country comes from a medieval Latin phrase for the land that lay opposite or spread out before the viewer.
 
 Pro- has several meanings, from both Latin and Greek: forward, in front of and in favor of. Progress is a step forward, to promote is to move something forward, and to be proactive is to act ahead of events. A program was a written notice posted before an event, from the Greek for to write before. A proponent speaks in favor of something. The in favor of sense is the opposite of con, as in the old phrase pros and cons, which comes from the Latin for for and against.
 
-So the next time you see a word beginning with one of these, ask which side it is on. Often the prefix tells you whether the thing helps, blocks, or merely comes first.
+Do not confuse anti- with ante-, the Latin prefix for before, as in antecedent, something that goes before, and antebellum, before the war. So the next time you see a word beginning with one of these, ask which side it is on. Often the prefix tells you whether the thing helps, blocks, or merely comes first.
 
 # Together and both: con-, syn-, ambi-
 @src Oxford English Dictionary etymologies; Online Etymology Dictionary; Bleuler, 1910
@@ -144,7 +144,7 @@ The ending -phobia means fear. Claustrophobia is the fear of closed spaces, xeno
 @src Oxford English Dictionary etymologies; Online Etymology Dictionary; Young, 1958
 @conf solid
 
-Some endings build words for you. The Greek ending -ology means the study of, from logos, which means word or reason. Biology is the study of life, geology is the study of the earth, and psychology is the study of the mind. Etymology is the study of the true sense of words, and entomology is the study of insects, whose name comes from the Greek for cut up, because of their segmented bodies. The ending -cracy comes from the Greek kratos, meaning rule or power. Democracy is rule by the people, aristocracy is rule by the best, and bureaucracy is rule by desks, from the French word bureau, which first meant a cloth covering for a desk. In 1958 the British sociologist Michael Young coined meritocracy, rule by merit, for a book that was meant as a warning about a society that decides everything by test scores.
+Some endings build words for you. The Greek ending -ology means the study of, from logos, which means word or reason. Biology is the study of life, geology is the study of the earth, and psychology is the study of the mind. Etymology is the study of the true sense of words, and entomology is the study of insects, whose name comes from the Greek for cut up, because of their segmented bodies. The ending -cracy comes from the Greek kratos, meaning rule or power. Democracy is rule by the people, aristocracy is rule by the best, and bureaucracy is rule by desks, from the French word bureau, which first meant a cloth covering for a desk. In 1958 the British sociologist Michael Young popularized meritocracy, rule by merit, a word that Alan Fox had used in print two years earlier, in a book that was meant as a warning about a society that decides everything by test scores.
 
 The English ending -less means without. To be careless is to be without care, and something endless goes on without end. It is related to the word lose. The Latin ending -ous means full of. Famous, dangerous and glorious are full of fame, danger and glory.
 

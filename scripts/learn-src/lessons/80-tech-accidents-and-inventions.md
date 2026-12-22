@@ -167,7 +167,7 @@ He was not the first. An American, John Loud, had patented a ballpoint in 1888 t
 
 The war gave it its first large order. The British engineer Frederick George Miles licensed the design, and his company made the pen for Royal Air Force aircrew, who used it as the Biro. Ballpoints worked better than fountain pens in aircraft, where, as usually explained, the lower air pressure at altitude made fountain pens leak. The pen did not win a war in any direct sense, of course. It was a useful tool for crews who had to write in the air, and the title is a flourish.
 
-After the war Marcel Bich, a Frenchman, licensed the design and turned it into a very cheap, disposable pen. The Bic Cristal was launched in December 1950, and he later shortened his surname to Bic, in 1953. It is reportedly the best-selling pen in the world. In Britain, biro is still a common word for a ballpoint. In Argentina, September 29, Bíró's birthday, is the Day of the Inventor. The change that mattered was small: a rolling ball moved the problem from how fast ink flows to how a ball turns.
+After the war Marcel Bich, a Frenchman, bought the patent rights for about two million dollars and turned the design into a very cheap, disposable pen. The Bic Cristal was launched in December 1950, and his company, formed in 1953, took the shortened name Bic. It is reportedly the best-selling pen in the world. In Britain, biro is still a common word for a ballpoint. In Argentina, September 29, Bíró's birthday, is the Day of the Inventor. The change that mattered was small: a rolling ball moved the problem from how fast ink flows to how a ball turns.
 
 # The first electronic television
 @src Farnsworth, 1927; RCA patent interference, 1934 to 1936; Schwartz, The Last Lone Inventor, 2002

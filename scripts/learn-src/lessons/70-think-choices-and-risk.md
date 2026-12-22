@@ -23,7 +23,7 @@ In 2008 Joyce Berg, Robert Forsythe, Forrest Nelson and Thomas Rietz reviewed th
 
 Prediction markets do fail. They can be moved by a few large traders, and thin trading makes prices unreliable. In 2016 betting markets in Britain favored Remain in the Brexit vote right up to the count, so a market is only as good as the information and the biases of those in it. They are also small in the case of Iowa, which limits what any one person can stake.
 
-The idea to keep is that combining many independent judgments with a real cost for being wrong is a strong way to forecast, as long as people are not all making the same mistake. It is the idea behind the phrase wisdom of crowds, and it is why the average of many guesses tends to beat most individual guessers. When you want a number for something uncertain, ask several people independently, and do not let them hear each other first.
+The idea to keep is that combining many independent judgments with a real cost for being wrong is a strong way to forecast, as long as people are not all making the same mistake. It is the idea behind the phrase wisdom of crowds, and it is why the average of many guesses tends to beat most individual guessers. In 1906 Francis Galton studied a contest at a country fair in Plymouth in which about 800 people guessed the weight of an ox, and the median guess, 1,207 pounds, was within 1 percent of the true weight of 1,198 pounds. When you want a number for something uncertain, ask several people independently, and do not let them hear each other first.
 
 # How firefighters decide
 @src Klein, Sources of Power, 1998; Kahneman and Klein, American Psychologist, 2009

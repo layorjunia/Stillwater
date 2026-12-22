@@ -41,7 +41,7 @@ The skill is small and learnable. When someone tells you good news, ask a questi
 @src Bolger, Zuckerman & Kessler, Journal of Personality and Social Psychology, 2000
 @conf mixed
 
-Help from someone close should lower stress. In 2000 Niall Bolger, Adam Zuckerman and Ronald Kessler tested that in couples where one partner was preparing for the New York State bar exam, a huge hurdle that many lawyers fear. Both partners filled out daily questionnaires for about five weeks around the exam, and the researchers compared what the partners reported giving with what the examinee reported receiving.
+Help from someone close should lower stress. In 2000 Niall Bolger, Adam Zuckerman and Ronald Kessler tested that in couples where one partner was preparing for the New York State bar exam, a huge hurdle that many lawyers fear. Both partners filled out daily questionnaires in the weeks around the exam, and the researchers compared what the partners reported giving with what the examinee reported receiving.
 
 On the days when the partner said they had given emotional support but the examinee had not noticed it, the examinee's anxiety and low mood went down the most. Days when the examinee reported receiving emotional support did not look as good. They were often days with higher anxiety and depressed mood. The authors called the helpful kind invisible support.
 

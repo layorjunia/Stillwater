@@ -126,7 +126,7 @@ Radical acceptance means fully acknowledging what is, with your mind and with yo
 
 Linehan teaches it as a practice and not as a feeling, because one cannot simply decide to accept something and be done. The steps are to notice when you are fighting the facts, to remind yourself that reality is what it is, and that there are causes behind it, even when they are painful. You then accept with your body as well as your mind, which is why she suggests relaxing your hands, resting them open, and allowing a faint, half smile. When the old thoughts return, as they will, you turn your mind back to acceptance again, as often as it takes.
 
-She has said that the idea came partly from her own struggles and partly from Zen practice. It will not take the pain away. Grief remains grief. But acceptance changes what the pain can do to you, and it opens up the choices that are still available. As she puts it in her teaching, pain is hard enough, and acceptance is a way of not paying twice.
+She has said that the idea came partly from her own struggles and partly from Zen practice. It will not take the pain away. Grief remains grief. But acceptance changes what the pain can do to you, and it opens up the choices that are still available. In her formula, acceptance leaves the pain where it is but removes the second cost, the suffering that comes from fighting what happened.
 
 # Wise mind
 @src Linehan, 1993

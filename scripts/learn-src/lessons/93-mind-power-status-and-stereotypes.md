@@ -56,7 +56,7 @@ Their idea was that success in such a job suggests a lack of warmth and concern 
 
 That points to the source of the penalty. It seems to come from a broken expectation and not from success as such, since the dislike shrank when the expectation was met by other information. The theory fits a broader one, role congruity theory, put forward by Alice Eagly and Steven Karau in 2002, which says that prejudice arises when a group's stereotyped roles clash with the demands of a leadership role.
 
-Not every kind of behavior draws the penalty. In 2016 a meta-analysis by Melissa Williams and Larissa Tiedens reported that women were penalized for explicit dominance, such as direct demands and commands, but not for implicit dominance, such as nonverbal assertiveness. These are mostly ratings by volunteers reading vignettes, so they measure how people react on paper, and a rating of likability is not a hiring decision.
+Not every kind of behavior draws the penalty. In 2016 a meta-analysis by Melissa Williams and Larissa Tiedens reported that women were penalized for explicit dominance, such as direct demands and commands, but not for implicit dominance, such as nonverbal assertiveness. Across all kinds of dominance the effect on likability was small, the effect on hireability was larger, and ratings of competence did not differ between women and men. These are mostly ratings by volunteers reading vignettes, so they measure how people react on paper, and a rating on paper is not a real hiring decision.
 
 The use is mostly for evaluators. When you form an impression of a colleague that is built on words such as cold, pushy or abrasive, it is worth asking whether you would use the same word for someone else who did the same thing.
 

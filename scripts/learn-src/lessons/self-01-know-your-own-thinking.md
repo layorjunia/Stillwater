@@ -25,7 +25,7 @@ Their description of how people really choose has two steps. First, a learner re
 
 The model also says how long people stay with an item. They keep going while it feels as though they are making progress, and they stop when the rate of learning falls below some level. Metcalfe and Kornell called the feeling behind this a judgment of the rate of learning. It is a sensible rule: an item far out of reach shows no gain for a long time, and time spent on it is taken from items that would have moved.
 
-The evidence is mixed in one respect. Later work found that the two accounts often predict the same behavior, because people usually spend longer on hard items under either one. The models differ mostly in which items come first.
+The 2003 experiments put numbers on it. People given free choice spent most of their time on medium-difficulty items, and when the experimenters assigned the study time, performance was best when most of it went to those medium items. Easy items showed steep early gains that then leveled off, while medium items gained less at first and kept gaining for longer.
 
 For your own use, sort material into three piles before a session: what you have, what you nearly have, and what is out of reach. When time is short, spend the first stretch on the middle pile and let those gains prepare you for the hardest items, which you return to afterward.
 

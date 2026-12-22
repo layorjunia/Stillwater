@@ -215,7 +215,7 @@ The pattern is not limited to films. In 1998 Read and Barbara van Leeuwen asked 
 
 The same thing appears in records of real behavior. Katherine Milkman, Todd Rogers and Max Bazerman studied four months of rentals from an online DVD service. Within the same customer, "should" discs such as documentaries were kept longer than "want" discs such as action films. A likely reading is that people ordered the worthy film for a future evening, and when the evening came they chose something lighter. The gap shrank as customers gained experience with the service, which the authors took as a sign that people can learn to allow for their own present bias.
 
-The research does not say that the plan is always right and the tired evening self is wrong. The abstract of the 1999 paper ends by asking whether choosing together or one at a time better reflects what people really want, and the data do not settle it.
+The research does not say that the plan is always right and the tired evening self is wrong. Whether choosing together or one at a time better reflects what people really want is a question the data do not settle.
 
 What the finding does give you is a way to plan. Make decisions about long-term goals when you are thinking about the long term, and then make the plan the convenient path. Cook on Sunday so that on Wednesday night the easy choice is the right one. Shop when you are not hungry. And plan for the evening you will actually have, with a lighter option included, because a plan that only a rested self could follow will be dropped.
 

@@ -322,7 +322,7 @@ Many people also believe that oil and gas are made from dinosaur bodies. They ar
 
 Coal has a different origin. It is made from plants, from the great swampy forests that were buried and compressed, and most of the world's coal formed in the Carboniferous period, roughly 360 to 300 million years ago. That is some 70 million years before the first dinosaurs appeared.
 
-The myth has been helped along by advertising, since the oil company Sinclair has used a green dinosaur as its logo since the 1930s. The reality is both less dramatic and more interesting. The fuel that drives the modern world is the stored light of ancient sunshine, captured by sea algae and swamp plants, and much of the coal was laid down long before any dinosaur existed.
+The myth has been helped along by advertising, since the oil company Sinclair adopted a green dinosaur as its mascot in 1930 to suggest the great age of petroleum, and many people took that to mean that oil came from dinosaurs. The reality is both less dramatic and more interesting. The fuel that drives the modern world is the stored light of ancient sunshine, captured by sea algae and swamp plants.
 
 # Were the dinosaurs cold-blooded?
 @series sci

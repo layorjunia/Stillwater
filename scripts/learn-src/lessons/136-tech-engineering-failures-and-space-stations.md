@@ -104,7 +104,7 @@ Skylab had a large amount of room. The total pressurized volume was about 12,400
 
 NASA had hoped to use the Space Shuttle to boost it into a higher orbit. That plan was dropped when it became clear that the shuttle would not be ready by 1979. The station's orbit decayed, and on July 11, 1979, Skylab reentered the atmosphere and broke up, scattering debris across the Indian Ocean and parts of Western Australia. No one was hurt. It had been the second space station in the world, after the Soviet Salyut 1.
 
-A picture of a space station is usually a purpose-built structure. Skylab was a rocket stage that had been converted, which shows how much of the spaceflight of its era was improvisation. The repairs by its first crew, with a sunshade pushed out through a port, showed that people in orbit could fix problems that automatic systems could not.
+A picture of a space station is usually a purpose-built structure. Skylab was a rocket stage that had been converted, as part of the Apollo Applications Program, which reused hardware built for the Moon landings. The repairs by its first crew, with a sunshade pushed out through a port, showed that people in orbit could fix problems that automatic systems could not.
 
 # The station that stayed up for fifteen years
 @series tech

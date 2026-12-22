@@ -35,7 +35,7 @@ Those who were asked to pay mocked him, and à la Silhouette became a phrase for
 
 At that time, portraits in profile cut out of black paper were becoming popular. They were a low-cost alternative to painted miniatures, and a skilled cutter could produce a bust in a few minutes. People who saw them as cheap portraits attached the minister's name to them. Dictionaries disagree on when the word was first used for these portraits, with dates running from the late 1700s into the early 1800s. In the United States, cut-paper portraits were especially popular from about 1790 to 1840. Over time the word widened to mean any dark shape seen against a lighter background, such as a figure against a sunset, and in fashion it came to mean the overall outline of a garment.
 
-The explanation has limits. A popular story says that Silhouette himself cut profiles and decorated his château with them, but a French biographical dictionary of 1834 does not mention it, and the technique is older than his time in office. The safe account is that the name was attached to the art as an insult, not earned by it. The word's later career, from insult to neutral term, is a common one for names given in mockery.
+The explanation has limits. A popular story says that Silhouette himself cut profiles and decorated his château with them, though cut-paper profiles were already a known craft before his time in office. The safe account is that the name was attached to the art as an insult, not earned by it. The word's later career, from insult to neutral term, is a common one for names given in mockery.
 
 # Mesmerize
 @src Franklin et al., commission report, 1784; Pattie, Mesmer and Animal Magnetism, 1994; Braid, 1843

@@ -95,7 +95,7 @@ The researchers who work on this argue that the key factor is how and when words
 
 A related line of work suggests that the distance affects decisions as well as feelings. In a 2014 study led by Albert Costa, people facing a classic moral dilemma, in which one person must be sacrificed to save five, chose the sacrifice more often when the dilemma was presented in a foreign language than in their native one. The usual interpretation is that the foreign language reduces the emotional pull of the harm.
 
-Therapists who work with bilingual clients have reported that painful subjects can be easier to discuss in the second language, because they feel more remote, and that the first language can bring feelings back that the second did not. A person who swears casually in a language learned as an adult may also be underestimating how hard the words land on native speakers. And if a conversation in a second language seems cooler than it would be in the first, the difference may be real, and it says something about where the emotion lives, not about how much it matters.
+Therapists who work with bilingual clients have reported that painful subjects can be easier to discuss in the second language, because they feel more remote, and that the first language can bring feelings back that the second did not. If a conversation in a second language seems cooler than it would be in the first, the difference may be real, and it says something about where the emotion lives, not about how much it matters.
 
 # How close is too close?
 @src Hall, The Hidden Dimension, 1966; Sorokowska et al., J. Cross-Cultural Psychology, 2017; Kennedy et al., 2009
