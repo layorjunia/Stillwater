@@ -26,7 +26,7 @@ How much it eats was long guessed at about four tons of krill a day. In 2021 Mat
 
 For most of history these animals were out of reach, since they are fast swimmers and their carcasses tend to sink. That changed in the 1860s, when the Norwegian Svend Foyn put an explosive harpoon on a steam-powered catcher boat, and in the twentieth century whalers killed hundreds of thousands of blue whales. The International Whaling Commission protected the species worldwide in 1966. Today NOAA puts the world population at roughly 10,000 to 25,000. Recovery is uneven: whales off California seem to have come back close to their old numbers, while the Antarctic population is still a small fraction of what it was.
 
-Popular figures need care. The heart is often said to be the size of a small car, but one preserved heart, from a whale that died in Newfoundland in 2014, weighed roughly 190 kilograms. Whale watchers can recognize a blue whale by its blow, a tall, narrow column that can rise about 9 meters (30 feet), and by a tiny dorsal fin set far back on a long, mottled blue-gray body.
+Popular figures need care. The heart is often said to be the size of a small car, but one preserved heart, from a whale that died in Newfoundland in 2014, weighed roughly 180 to 190 kilograms. Whale watchers can recognize a blue whale by its blow, a tall, narrow column that can rise about 9 meters (30 feet), and by a tiny dorsal fin set far back on a long, mottled blue-gray body.
 
 # The dog's long history
 @src Bergström et al., 2020; Hare et al., 2002; Axelsson et al., 2013
@@ -146,7 +146,7 @@ Hardness is not the same as toughness. A diamond can resist scratching but can s
 @src USGS Water Science School; WHO/UNICEF JMP report, 2023
 @conf solid
 
-About 97 percent of Earth's water is in the oceans, and it is salty. The remaining 3 percent or so is fresh. Of that, roughly two thirds is locked up as ice in glaciers and ice sheets, mostly in Antarctica and Greenland, and almost all the rest is groundwater. Lakes, rivers and swamps together hold only about 1 percent of the fresh water, and the amount of water in the atmosphere at any time is even smaller. The result is that less than 1 percent of all the water on Earth is liquid fresh water that people can easily get to, and even that is unevenly spread.
+About 97 percent of Earth's water is in the oceans, and it is salty. The remaining 3 percent or so is fresh. Of that, roughly two thirds is locked up as ice in glaciers and ice sheets, mostly in Antarctica and Greenland, and almost all the rest is groundwater. Lakes, rivers and swamps together hold only about 0.3 percent of the fresh water, and the amount of water in the atmosphere at any time is even smaller. The result is that less than 1 percent of all the water on Earth is liquid fresh water that people can easily get to, and even that is unevenly spread.
 
 The United States Geological Survey drew a famous picture to show it. Gather all of the planet's water into one ball, and it would be about 1,400 kilometers across, which is about the distance from London to Rome and much smaller than the Moon. Gather just the fresh liquid water in lakes and rivers into a ball, and it would be about 56 kilometers across, a speck beside Earth.
 
@@ -264,7 +264,7 @@ Earth spins once a day, and anything that moves across its surface over a long d
 
 The effect is real and important at large scales, but it is far too weak to decide which way water swirls down a sink or toilet. The deflection depends on the speed and the distance traveled, and a drain is too small and too quick. The spin there comes from the shape of the basin and from tiny leftover motion in the water. In 1962 the engineer Ascher Shapiro showed that if a large tank of water is left still for a day before it drains, it does spin in the way predicted, but this takes extraordinary care. The tourist shows on the equator that claim to show the opposite directions of water on either side are tricks.
 
-In the First World War, British gunners at the Battle of the Falkland Islands in 1914 are said to have found that their shells landed to the left of the target, since the sights had been set for the Northern Hemisphere. The old story about the drains is a popular myth, and you can happily ignore it.
+The deflection is strongest near the poles and falls to zero at the equator, which is why tropical storms almost never form within about 5 degrees of the equator, where there is too little deflection to start the spin.
 
 # El Niño
 @src NOAA Climate Prediction Center; Bjerknes, 1969; Walker, 1924
@@ -292,11 +292,11 @@ Because the scale is logarithmic, a change of one unit means ten times more or f
 @src Semmelweis, 1847; FDA final rule on antibacterial soaps, 2016
 @conf solid
 
-A soap molecule has two different ends. One end, a charged head, is attracted to water. The other, a long tail made of carbon and hydrogen, is attracted to grease and repelled by water. Water alone cannot lift oil from your skin, because oil and water do not mix. When you wash with soap, the tails stick into the oil and dirt, and the heads face outward into the water, so that the dirt ends up wrapped in tiny balls called micelles, which water can carry away. Soap itself has been made for thousands of years, by boiling fat with ashes or lye. Clay tablets from ancient Babylon, about 2800 BC, describe it.
+A soap molecule has two different ends. One end, a charged head, is attracted to water. The other, a long tail made of carbon and hydrogen, is attracted to grease and repelled by water. Water alone cannot lift oil from your skin, because oil and water do not mix. When you wash with soap, the tails stick into the oil and dirt, and the heads face outward into the water, so that the dirt ends up wrapped in tiny balls called micelles, which water can carry away. Soap itself has been made for thousands of years, by boiling fat with ashes or lye. The earliest evidence of soap-like materials comes from ancient Babylon, about 2800 BC, and a Sumerian clay tablet from about 2500 BC describes heating oil with wood ash for washing wool.
 
 Soap can also pull apart some viruses. Coronaviruses, the flu virus and many others are wrapped in a fatty envelope that holds them together. The soap molecules push into that envelope and break it up, much as they break up grease, and the virus falls apart. Scrubbing for about twenty seconds gives the soap time to work, and friction helps to lift germs off the skin, which the water then rinses away.
 
-It does not matter whether the soap is labeled antibacterial. In 2016 the United States Food and Drug Administration banned several common antibacterial chemicals from consumer soaps after manufacturers failed to show that they worked better than plain soap and water. In 1847 the Hungarian doctor Ignaz Semmelweis noticed that mothers in a Vienna hospital died much less often when doctors washed their hands in chlorine solution before delivering babies, which cut deaths from about one in ten to about one in fifty. It is a simple chemical trick that has saved countless lives.
+It does not matter whether the soap is labeled antibacterial. In 2016 the United States Food and Drug Administration ruled that 19 antibacterial ingredients, including triclosan and triclocarban, could no longer be used in consumer soaps after manufacturers failed to show that they worked better than plain soap and water. In 1847 the Hungarian doctor Ignaz Semmelweis noticed that mothers in a Vienna hospital died much less often when doctors washed their hands in chlorine solution before delivering babies, and the clinic's death rate fell from 18.3 percent in April 1847 to 2.2 percent in June. 
 
 # Salt melts ice
 @src Colligative properties of solutions; road salt environmental studies
@@ -364,7 +364,7 @@ Its great advantage is that it is a thermoset. Once it has cured, it does not me
 
 Baekeland did not come to plastics as a beginner. In 1899 he sold a photographic paper he had invented, called Velox, to Eastman Kodak for about 750,000 dollars, a fortune at that time, and used the wealth to build a laboratory behind his home in Yonkers, New York.
 
-Bakelite started the age of plastics, and its descendants are now everywhere. A widely cited study in 2017 estimated that people had made about 8.3 billion metric tons of plastic since the 1950s, and that only about 9 percent of it had been recycled. Production is now several hundred million metric tons a year, and dealing with the waste is one of the great environmental problems of our time.
+Bakelite started the age of plastics, and its descendants are now everywhere. A widely cited study in 2017 estimated that people had made about 8.3 billion metric tons of plastic since the 1950s, and that of the 6.3 billion tons that had become waste by 2015, only about 9 percent had been recycled while 79 percent sat in landfills or the natural environment. Production is now several hundred million metric tons a year, and dealing with the waste is one of the great environmental problems of our time.
 
 # Forever chemicals
 @src US EPA PFAS Strategic Roadmap; CDC NHANES; Cousins et al., Environmental Science and Technology, 2022
@@ -412,5 +412,5 @@ Salt speeds up rusting, because dissolved ions make water a better conductor, wh
 
 Corrosion costs the world a great deal. A 2016 study by the engineering association NACE estimated the cost at about 2.5 trillion dollars a year, or roughly 3.4 percent of the world's economic output. Paint, oil and plastic coatings keep water and air away from the iron. Galvanizing coats steel with zinc, which not only covers it but corrodes first, protecting the steel even where it is scratched.
 
-An old iron pillar in Delhi, from about the year 400, has barely rusted in 1,600 years, apparently because of a protective layer that forms on its phosphorus-rich iron. A small scratch left alone can eventually become a big problem, and the lesson is to deal with it early.
+An old iron pillar in Delhi, from about the year 400, has barely rusted in 1,600 years, apparently because of a protective layer that forms on its phosphorus-rich iron.
 

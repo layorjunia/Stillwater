@@ -2,16 +2,16 @@
 @conf solid
 
 # The brand in the brain
-@src McClure et al., Neuron, 2004; Koenigs and Tranel, 2007; Plassmann et al., PNAS, 2008
+@src McClure et al., Neuron, 2004; Koenigs and Tranel, 2008; Plassmann et al., PNAS, 2008
 @conf solid
 
 Pepsi began running its Pepsi Challenge in 1975, offering taste tests in malls and other public places, and the contest has posed one puzzle ever since: Coke and Pepsi are close to identical in chemical makeup, yet many people feel strongly attached to one of them. In 2004 Samuel McClure, Read Montague and their colleagues at Baylor College of Medicine tried to find out where that attachment lives. They had people taste both drinks, in behavioral tests and in a brain scanner, under two conditions. In one the drinks arrived anonymously. In the other the brand was shown first.
 
 With the drinks anonymous, choices split roughly evenly, and a region called the ventromedial prefrontal cortex, which is tied to valuing rewards, tracked how much each person liked what they tasted. When people knew they were getting Coke, about three quarters said they preferred it. Knowing the Pepsi brand did not have the same pull. The authors reported that brand knowledge for one of the drinks had a dramatic influence on both stated preferences and brain responses, and the Coke label drew in areas involved in memory and in bringing past experience to bear on a choice, including the hippocampus and the dorsolateral prefrontal cortex. The label seems to bring stored associations into the judgment of a single sip.
 
-Patients offer a second line of evidence. In a study published in 2007, Michael Koenigs and Daniel Tranel at the University of Iowa found that, in a blind test, both healthy adults and people with damage to the ventromedial prefrontal cortex preferred Pepsi. When brand names were shown, the healthy adults shifted toward Coke, a pattern the authors called the Pepsi paradox. The patients did not shift. The effect is not limited to soda. In 2008 Hilke Plassmann and colleagues reported that the same wine, presented with a higher price, drew more activity in a region tied to experienced pleasantness and was rated as more pleasant.
+Patients offer a second line of evidence. In a study published in 2008, Michael Koenigs and Daniel Tranel at the University of Iowa found that, in a blind test, both healthy adults and people with damage to the ventromedial prefrontal cortex preferred Pepsi. When brand names were shown, the healthy adults shifted toward Coke, a pattern the authors called the Pepsi paradox. The patients did not shift. The effect is not limited to soda. In 2008 Hilke Plassmann and colleagues reported that the same wine, presented with a higher price, drew more activity in a region tied to experienced pleasantness and was rated as more pleasant.
 
-The limits are worth stating. Scanner studies of that era used small groups, and a scan shows where activity rises, not what causes a feeling. The Coke result cannot say for certain whether the label changed the taste itself or only the report of it.
+A scan shows where activity rises, not what causes a feeling, so the Coke result cannot say for certain whether the label changed the taste itself or only the report of it.
 
 None of this means that brand preference is fake. The pleasure is real, because expectation is part of the experience. It does mean that when you say you prefer a brand, you may be describing its history in your head as much as the contents of the glass. A blind test, with a friend pouring cola or coffee beside a store brand, costs almost nothing and shows how much of your liking belongs to the product.
 

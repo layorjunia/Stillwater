@@ -58,7 +58,7 @@ In 1987 E. Tory Higgins proposed that you carry several pictures of yourself. Th
 
 The central prediction is a split. A gap between actual and ideal, the sense of not having become what you hoped, should bring dejection: sadness, disappointment and low energy. A gap between actual and ought, the sense of failing a duty or letting someone down, should bring agitation: nervousness, anxiety and fear of punishment. In 1987 Strauman and Higgins tested this by activating the mismatches. People with ideal discrepancies became more dejected, with sadness and lower arousal, while people with ought discrepancies became more agitated, with nervousness and higher arousal.
 
-Later work has not kept the split clean. A meta-analysis that tested the specificity claim found that actual-ideal discrepancy had stronger effects than actual-ought discrepancy for both depression and anxiety, so the idea that each gap maps onto its own emotion was not supported. What does survive is the broader point that the distance between how you see yourself and a standard you hold goes along with distress.
+Later work has not kept the split clean. A 2019 meta-analysis of 70 studies by Mason and colleagues found that actual-ideal discrepancy had stronger effects than actual-ought discrepancy for both depression and anxiety, so the idea that each gap maps onto its own emotion was not supported. What does survive is the broader point that the distance between how you see yourself and a standard you hold goes along with distress.
 
 You can use that without the full theory. When you feel low and cannot say why, ask which comparison you are making. Is it a hope or a duty, and whose voice holds the standard, yours or someone else's? Naming a standard and its owner is often the first step to deciding whether to keep it.
 
@@ -75,13 +75,13 @@ Focus is partly a lasting tendency of the person and partly set by the situation
 This is a broad theory with a large literature, and the effects vary across tasks and measures. It is best taken as a vocabulary for asking what kind of goal you are holding, not as a personality test that sorts people into two types.
 
 # Riding out an urge
-@src Bowen & Marlatt, Psychology of Addictive Behaviors (2009); later studies
+@src Bowen & Marlatt, Psychology of Addictive Behaviors, 2009
 @conf mixed
 
 Urge surfing is a technique from Alan Marlatt's work on relapse prevention. The idea is to treat a craving as a wave that rises, peaks and falls, and to watch it with attention instead of fighting it or giving in. You notice where in the body the urge is felt, describe the sensations, stay with each change in them, and breathe, until the wave passes.
 
-In 2009 Sarah Bowen and Marlatt tested a brief version with college student smokers who had been deprived of nicotine. Participants were randomly assigned to receive brief mindfulness instructions based on urge surfing or to a no-instruction control group. The groups did not differ significantly in their reported urges, but the mindfulness group smoked significantly fewer cigarettes over the following seven days. The authors concluded that the drop was not explained by lower urges or by changes in negative mood, and they called the findings preliminary.
+In 2009 Sarah Bowen and Marlatt tested a brief version with 123 college student smokers who were interested in changing their smoking, using a procedure designed to bring on urges to smoke. Participants were randomly assigned to receive brief mindfulness instructions based on urge surfing or to a no-instruction control group. The groups did not differ significantly in their reported urges, but the mindfulness group smoked significantly fewer cigarettes over the following seven days. The authors suggested that mindfulness may not reduce urges at first but may change the response to them, and they called the findings preliminary.
 
-Later studies point the same direction on behavior and not clearly on feeling. A later experiment found that a mindfulness audio clip helped smokers surf their urge when they were exposed to cigarette cues, and they smoked less over the next seven days. A 2023 study found that urges were not lower afterward in the mindfulness group than in controls. Together these suggest that the technique may change what a person does with an urge without making the urge smaller.
+That is a modest result: one lab study with a seven day follow-up, which cannot show that the effect lasts or that it helps people who are working hard to quit. It does fit the idea behind the technique, which is that an urge can be watched without being obeyed.
 
 That is the practical point. The aim is not to make the craving vanish but to stay present while it is there, so that it becomes something you observe and not something you obey. If you are trying to break a habit, you can test it on yourself: when the pull comes, set a few minutes aside, pay attention to the sensation as it changes, and notice whether you still act on it afterward.

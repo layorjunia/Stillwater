@@ -40,7 +40,7 @@ The evolutionary biologist and baseball fan Stephen Jay Gould argued in the 1980
 
 Gould's reasoning was about limits. The top end of human performance is capped by what bodies and eyes can do, while the bottom end keeps rising as coaching, scouting, training and a larger pool of players squeeze out the weakest. In the early game a few stars stood far above a crowd of mediocre hitters. Today the best are about as good as ever, but the average player has moved up toward them, which clips the extreme upper tail where .400 lives. By his reckoning, the best recent hitters stand about as far above their contemporaries as the old .400 hitters stood above theirs.
 
-His account has been argued over. Baseball analysts still disagree about how much weight night games, relief pitching and other changes deserve, and the argument is a statistical one, not a proof. But the shrinking spread can be seen in the records, and it makes a prediction that holds elsewhere. Whenever a whole field gets better, being far ahead of the field becomes rarer, even while the very best are better than ever.
+The shrinking spread can be seen in the records, and it makes a prediction that holds elsewhere. Whenever a whole field gets better, being far ahead of the field becomes rarer, even while the very best are better than ever.
 
 The practical lesson is how to judge excellence. A raw number from one era says little about another, so ask how far a performance sits above its own field. It also means that when everyone in a field is highly trained, outcomes depend more on small edges and on luck, so the winner is less clearly the best.
 

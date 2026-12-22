@@ -18,7 +18,7 @@ Sheila Heen has said that a common mistake is treating the question as whether y
 @src Cacioppo & Petty, Journal of Personality and Social Psychology (1982); Cacioppo, Petty & Kao (1984)
 @conf solid
 
-Some people enjoy a hard puzzle and some prefer to avoid it. In 1982 John Cacioppo and Richard Petty gave this difference a name, the need for cognition, and built a questionnaire to measure it. They chose the items by looking for statements that separated university faculty from assembly-line workers, and the first version had 34 items. A shorter 18-item version appeared in 1984 and is the one used most often today, with answers on a five-point scale.
+Some people enjoy a hard puzzle and some prefer to avoid it. In 1982 John Cacioppo and Richard Petty gave this difference a name, the need for cognition, and built a questionnaire to measure it. They chose the items by looking for statements that separated university faculty from assembly-line workers, and the first version had 34 items. A shorter 18-item version appeared in 1984 and is the one used most often today. Sample items are "I would prefer complex to simple problems" and, scored in reverse, "Thinking is not my idea of fun."
 
 Need for cognition is about motivation and not ability. A person high in it is not necessarily smarter. They are more inclined to seek out, work through and enjoy effortful thinking. People who score high are more likely to think carefully about information that bears on an issue when forming their opinions, and people who score low tend to rely more on shortcuts, such as who is speaking or how confident they sound.
 

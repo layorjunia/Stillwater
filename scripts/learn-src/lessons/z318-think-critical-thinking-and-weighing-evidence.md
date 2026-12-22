@@ -65,7 +65,7 @@ The method works because anything a site says about itself is self-description. 
 
 Mike Caulfield, a digital literacy researcher, turned the habit into four moves known as SIFT. Stop and notice your reaction before you share anything. Investigate the source by opening a new tab and searching its name. Find better coverage by seeing what reliable outlets say about the same claim. Trace the claim, quote or image back to where it began. Fact-checkers in the study often used an encyclopedia entry on the organization as a quick first look, and then checked who funds it. A later field study in high school classrooms reported that a few lessons in the habit measurably improved how students judged sources.
 
-The limits are worth knowing. Lateral reading tells you who stands behind a claim, not whether the claim is true. It is slower on breaking news, when few reliable people have yet written anything. And it fails if you search using the source's own slogans, which lead you straight back to its friends. Use the organization's name with a word like "funding" or "criticism." A minute spent reading about a source usually tells you more than an hour spent reading the source.
+Lateral reading tells you who stands behind a claim, not whether the claim is true. It is slower on breaking news, when few reliable people have yet written anything. And it fails if you search using the source's own slogans, which lead you straight back to its friends. Use the organization's name with a word like "funding" or "criticism." A minute spent reading about a source usually tells you more than an hour spent reading the source.
 
 # Who paid for the study
 @src Lundh and colleagues, Cochrane review, 2017; Kearns, Schmidt and Glantz, JAMA Internal Medicine, 2016

@@ -11,7 +11,7 @@ The brain scans refute it. Imaging shows activity across the whole brain over th
 
 The brain is also costly to run. It makes up about two percent of body weight and uses roughly twenty percent of the body's energy at rest, according to the estimate in a 2002 paper by Marcus Raichle and Debra Gusnard. Evolution rarely supports an organ that expensive if nine tenths of it does nothing.
 
-There is a grain of truth in the myth. At any one instant a minority of neurons is firing strongly, and which cells are active changes from moment to moment as you move from reading to listening to remembering. It would also be a seizure if all of them fired at the same time. But over a day, all the regions are used, and the better ideas about untapped potential are about practice and learning, not about unused tissue. The 10 percent claim is a good example of a statement that sounds like science, comes with a famous name attached, and does not survive a look at the evidence.
+There is a grain of truth in the myth. At any one instant a minority of neurons is firing strongly, and which cells are active changes from moment to moment as you move from reading to listening to remembering. It would also be a seizure if all of them fired at the same time. But over a day, all the regions are used, and the better ideas about untapped potential are about practice and learning, not about unused tissue.
 
 # The myth of the left-brained person
 @src Nielsen et al., PLoS ONE, 2013; Sperry, Nobel Prize, 1981
@@ -169,7 +169,7 @@ Bisiach and Luzzatti then asked whether the problem was only in what the patient
 
 Neglect is common soon after right-sided strokes, affecting a large share of patients in the first days, and it is more often severe and lasting after right-sided damage than left. It has been linked to damage in the right parietal lobe and neighboring regions that help direct attention. It is not blindness: a patient with neglect can see the left side if cued to look, and may fail as soon as the cue stops.
 
-Some treatments exist. In 1998 Yves Rossetti and colleagues reported that wearing prism glasses that shift the view to the right for a short period, while pointing at targets, improved neglect for a time after the glasses were taken off. Such results are modest and not always lasting.
+Some treatments exist. In 1998 Yves Rossetti and colleagues reported that wearing prism glasses that shift the view to the right for a short period, while pointing at targets, improved neglect for at least two hours after the glasses were taken off. Such results are modest and not always lasting.
 
 What the Milan finding teaches is that attention is not just a spotlight turned on the world. It also works on the images that we hold in mind, and a person can lose access to half of their own inner picture without realizing that anything is missing. It is a good reason to remember that having no awareness of a gap is different from having no gap.
 

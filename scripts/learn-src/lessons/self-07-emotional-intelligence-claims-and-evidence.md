@@ -10,7 +10,7 @@ Emotional intelligence means different things in the research literature, and mi
 
 A second camp, led by K. V. Petrides and Adrian Furnham in 2000 and 2001, defined trait emotional intelligence as a set of emotional self-perceptions located at the lower levels of the personality hierarchy. It is measured with a questionnaire, the TEIQue. The distinction began with format: a test of maximal performance on one side and a self-report on the other. When you rate how well you handle stress, the score reflects how you see yourself, not what you can do in a hard moment.
 
-A third use of the term, spread by popular books, bundles emotional skills together with traits such as optimism, motivation, self-esteem and self-management. In a 2008 paper titled "Emotional Intelligence: New Ability or Eclectic Traits?", Mayer, Salovey and Caruso argued that such mixtures are a collection of traits and not a new ability. The authors of the MSCEIT receive royalties from the test, which that paper discloses, so it is fair to read their argument with that in mind.
+A third use of the term, spread by popular books, bundles emotional skills together with traits such as optimism, motivation, self-esteem and self-management. In a 2008 paper titled "Emotional Intelligence: New Ability or Eclectic Traits?", Mayer, Salovey and Caruso argued that such mixtures are a collection of traits and not a new ability.
 
 The practical lesson is to ask which kind of emotional intelligence anyone is talking about. A self-report score tells you about a person's self-image and temperament. A performance score tells you what the person managed on a set of tasks. They are different things, and a claim made for one does not automatically carry over to the other.
 

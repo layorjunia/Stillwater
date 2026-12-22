@@ -178,11 +178,11 @@ The biologist Stephen Jay Gould argued in his 1996 book Full House that life is 
 
 Bacteria reproduce so fast that they can evolve resistance to a drug within years. When antibiotics are used, they kill the vulnerable bacteria and leave behind any rare mutants that happen to resist them, which then multiply into the space that is freed. The resistance genes can also move between species, because bacteria pass small rings of DNA called plasmids to one another. It is natural selection at work in a very short time, and in a very practical setting. Alexander Fleming, who discovered penicillin in 1928, warned in his 1945 Nobel lecture that careless use would produce resistant microbes. Resistant staph infections appeared within a few years of penicillin's use, and MRSA, resistant to methicillin, was found in 1961.
 
-The scale of the problem is large. A major study published in the Lancet in 2022 estimated that bacterial infections that resisted antibiotics directly caused 1.27 million deaths worldwide in 2019, and were linked to nearly 5 million. Medicines are also given widely to livestock, which adds to the pressure.
+The scale of the problem is large. A major study published in the Lancet in 2022 estimated that bacterial infections that resisted antibiotics directly caused 1.27 million deaths worldwide in 2019, and were linked to nearly 5 million. One combination of germ and drug, methicillin-resistant Staphylococcus aureus, was behind more than 100,000 of the deaths directly attributed to resistance. Medicines are also given widely to livestock, which adds to the pressure.
 
 Using antibiotics only when they are truly needed slows the process. They do nothing against colds and flu, which are caused by viruses, so taking them for those only adds to the problem. For years people were told always to finish the course. More recently some researchers have argued that for many infections shorter courses work as well, and that the real rule is to follow the doctor's instructions and never to save leftover pills. Hospitals fight resistance with hand washing and by isolating carriers.
 
-New antibiotics are hard to develop, and for decades few new classes reached the market, though research is picking up, and computer methods have lately helped find promising molecules. The old drugs are precious, and keeping them effective is a shared responsibility.
+New antibiotics are hard to develop, and for decades few new classes reached the market, though research is picking up, and computer methods have lately helped find promising molecules.
 
 # Darwin's finches
 @src Grant and Grant, 2002; Lamichhaney et al., Science, 2018; Lack, 1947
@@ -256,7 +256,7 @@ Viruses are far smaller, often tens to hundreds of times smaller than bacteria. 
 
 The difference matters for treatment. Antibiotics attack features of bacterial cells, so they do nothing against a virus. More than 200 kinds of virus can cause a common cold, and taking antibiotics for one only adds to the problem of resistance. Against viruses we use vaccines, which have eradicated smallpox, and antiviral drugs for some infections, including HIV, herpes, influenza and hepatitis C.
 
-Your body is home to a great many bacteria. A 2016 estimate was that an average adult carries about 38 trillion bacterial cells, about as many as the roughly 30 trillion human cells, and that all of them together weigh about 200 grams. Most of them live in the gut, and most do you no harm.
+Your body is home to a great many bacteria. A 2016 estimate was that a 70 kilogram adult man carries about 38 trillion bacterial cells, about as many as the roughly 30 trillion human cells, and that all of them together weigh about 200 grams. Most of them live in the gut, and most do you no harm.
 
 # Penicillin
 @src Fleming, 1929; Florey, Chain and Heatley, 1940; Nobel Prize in Physiology or Medicine, 1945
@@ -300,7 +300,7 @@ The number is a rough guide. In 1995 Daniel Pauly and Villy Christensen examined
 
 The idea explains much. It is why there are far fewer lions than zebras, and fewer zebras than grasses, and why food chains rarely have more than four or five links, since too little energy is left for another level of predators. It also helps explain why eating plants directly makes more efficient use of land than eating animals that have eaten plants. A cow, for instance, returns only a few percent of the energy in its feed as food for people.
 
-Like many simple rules, it is an approximation. But it explains a great deal about how nature is arranged.
+Run the rule through a savanna: if the grass captures 10,000 units of energy, about 1,000 end up in the zebras that graze it and about 100 in the lions that hunt the zebras. A fourth level would get about 10 and a fifth about 1, which is why food chains run out of room.
 
 # The Great Dying
 @src Burgess, Bowring and Shen, PNAS, 2014; Stanley, PNAS, 2016; Penn et al., Science, 2018
@@ -335,12 +335,12 @@ In 2023 a team led by the ecologist Justine Karst, with Melanie Jones and Jason 
 Simard and others disagree, and say there is evidence the review underplayed. The debate is live, and it is a fine example of how an appealing idea can run ahead of the science, and why it is worth asking how well something has been shown.
 
 # Phototropism
-@src Darwin and Darwin, The Power of Movement in Plants, 1880; Went, 1928; Christie et al., Science, 1999
+@src Darwin and Darwin, The Power of Movement in Plants, 1880; Went, 1928; Christie et al., Science, 1998
 @conf solid
 
 Have you ever noticed a houseplant leaning toward a window? That bending is called phototropism, from the Greek for turning toward light. In 1880 Charles Darwin and his son Francis, then at Down House in Kent, studied it in their book The Power of Movement in Plants. They grew seedlings of canary grass and oats in the dark and lit them from one side. When they covered the very tip of a seedling with a tiny cap of foil or opaque paint, it did not bend. When they covered the lower part but left the tip bare, it bent as usual. They concluded that the tip senses the light, and that some kind of influence travels from the tip down to the lower part, which does the bending.
 
-Over the next decades, other scientists identified that influence. In 1913 Peter Boysen-Jensen showed that it could pass through a thin block of gelatin but not through a sheet of mica. In 1928 the Dutch scientist Frits Went cut off tips, stood them on small blocks of agar jelly, and then placed the blocks off-center on decapitated seedlings. The seedlings curved even in darkness, which showed that a chemical was involved. He named it auxin, from the Greek for to increase, and it was the first plant hormone to be found. The chemical was later identified as indole-3-acetic acid.
+Over the next decades, other scientists identified that influence. In 1913 Peter Boysen-Jensen showed that it could pass through a thin block of gelatin but not through a sheet of mica. In 1928 the Dutch scientist Frits Went cut off tips, stood them on small blocks of agar jelly, and then placed the blocks off-center on decapitated seedlings. The seedlings curved even in darkness, which showed that a chemical was involved. The substance came to be called auxin, from the Greek for to increase, and it was the first plant hormone to be found. The chemical was later identified as indole-3-acetic acid.
 
 The details turned out to be a little different from what Darwin supposed. The light is detected by receptors called phototropins, which respond to blue light, and were identified in the 1990s. Light makes auxin move toward the shaded side of the stem. There, the extra auxin makes cells expand more, so the shaded side grows faster than the lit side and the stem curves toward the light.
 
@@ -422,7 +422,7 @@ Turritopsis dohrnii is a jellyfish only about 4 or 5 millimeters across, smaller
 
 When medusae in the lab were starved, injured or otherwise stressed, the bell shrank, the tentacles pulled in, and the animal sank, attached to the bottom and turned into a cyst-like blob. From the blob grew a new polyp colony, which can bud new medusae again. The animal in that 1996 paper was then called Turritopsis nutricula, and the Mediterranean species is now generally named T. dohrnii. The process relies on transdifferentiation, in which a specialized cell, such as a muscle cell, changes into a different cell type. Because the polyp grows from the same cells, it is a genetic clone of the medusa it came from.
 
-In 2022 a Spanish team at the University of Oviedo compared the genome of T. dohrnii with that of a close relative that does not reverse its development. They reported differences in genes involved in copying and repairing DNA and in protecting the ends of chromosomes, which suggests how the jellyfish might cope with the damage that builds up in aging cells. A genome comparison like this points to candidates and does not prove cause.
+In 2022 a Spanish team at the University of Oviedo compared the genome of T. dohrnii with that of a close relative that does not reverse its development. They reported differences in genes involved in copying and repairing DNA and in protecting the ends of chromosomes, which suggests how the jellyfish might cope with the damage that builds up in aging cells. They also saw genes that keep cells in a flexible, stem-cell-like state switch on during the reversal. A genome comparison like this points to candidates and does not prove cause.
 
 Immortal needs careful reading. It means the animal has no fixed lifespan and can go back to a young stage instead of dying of old age. It does not mean it cannot die. In the sea most of these jellyfish are eaten, starve or die of disease, and the reversal has been seen mostly in laboratory animals rather than in the wild. Whether the new polyp counts as the same animal is partly a matter of definition, since it grew from the old one's cells but is a different body.
 
@@ -434,7 +434,7 @@ The value of the jellyfish is as a model. It shows that a fully developed animal
 
 Crows are good at telling people apart, and a Seattle experiment showed how good. In 2006 John Marzluff and colleagues at the University of Washington caught wild American crows on campus while wearing a particular rubber mask, banded their legs, and let them go. Afterward the team walked set routes through the same sites, sometimes in that mask and sometimes in a different, neutral mask, and counted how many crows scolded with harsh calls or dived at the walker. The crows reacted strongly to the mask worn during the trapping and hardly at all to the other, and the reaction followed the mask when different people wore it, so the birds were responding to the face and not to one person.
 
-The memory lasted. The team's 2010 paper reported that the scolding continued for years. Meanwhile it spread. In a 2012 study Cornell, Marzluff and Pecoraro found that crows that had never been trapped began scolding the mask too, after hearing and watching others do it, and young crows learned it as well. Far more crows ended up scolding than had ever been caught, which means the knowledge was being passed from bird to bird.
+The memory lasted. The team's 2010 paper reported that the scolding continued for years. Meanwhile it spread. In a 2012 study Cornell, Marzluff and Pecoraro found that crows that had never been trapped began scolding the mask too, after hearing and watching others do it, and young crows learned it as well. At one site over five years, scolding doubled in frequency and spread at least 1.2 kilometers from where the birds were trapped, far beyond the 7 to 15 crows caught at each site, so the knowledge was being passed from bird to bird.
 
 A brain-imaging follow-up in 2012 reported that when crows exposed to such a mask saw it again, regions linked to fear in mammals, including the amygdala, became more active.
 

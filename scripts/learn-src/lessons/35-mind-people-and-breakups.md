@@ -135,7 +135,7 @@ In 2012 David Sbarra, Hillary Smith and Matthias Mehl asked whether this quality
 
 The participants were then followed for nine months. Those whose talk was rated as more self-compassionate at the start were less troubled by intrusive thoughts and feelings about the divorce in their daily lives, and this benefit lasted up to nine months. It held after the researchers accounted for a number of other things that might explain recovery.
 
-The study has real limits. It was observational, so it cannot show that self-compassion caused the better recovery, since people who were already coping well may simply have sounded kinder to themselves. The number of people was modest. A later study, by Chau and colleagues in 2022, reported that the observer-rated measure, and not a self-report questionnaire, was linked to less distress at the final assessment, so the picture depends on how the trait is measured.
+The study has real limits. It was observational, so it cannot show that self-compassion caused the better recovery, since people who were already coping well may simply have sounded kinder to themselves. The number of people was modest. The authors themselves noted that the findings would need to be replicated before they could be relied on.
 
 Still, the result is consistent with a broader body of research, and it comes with a practical angle. Self-compassion is not treated as a fixed trait. Training programs, such as an eight-week course developed by Neff and Christopher Germer, have raised people's scores in a randomized trial. Whether that speeds up recovery from a separation has not been shown here, but speaking to yourself in the way that you would to a friend in the same position is a skill, and skills can be practiced.
 
@@ -217,7 +217,7 @@ The lower a person's blood sugar was, the more pins they used. After the three w
 
 That explanation is the weak point. It rests on an earlier idea, advanced by Roy Baumeister and colleagues in the 2000s, that willpower draws on glucose. The wider field of ego depletion, the belief that self-control is a limited store that gets used up, has not held up well. A coordinated test in 2016, led by Martin Hagger, with 23 laboratories and about 2,100 participants, found an effect close to zero. Experiments in which people only rinsed their mouths with a sugar solution, without swallowing it, were also reported to improve performance, which suggests that part of the effect is a signal and not a fuel. So the link between low glucose and anger may be real while the reason is something other than an empty tank.
 
-Other research points the same way for ordinary hunger. A 2022 diary study of adults, led by Viren Swami, reported that people felt more anger and irritability, and less pleasure, when they were hungrier. That is a self-report, not a proof, but it matches the voodoo doll result.
+Other research points the same way for ordinary hunger. A 2022 study led by Viren Swami followed 64 adults for 21 days, asking them five times a day how they felt, and reported that they felt more anger and irritability, and less pleasure, when they were hungrier. That is a self-report, not a proof, but it matches the voodoo doll result.
 
 The voodoo doll is a rough measure, since pins in private are not harm done to anyone. The finding is correlational. It is best read as a modest nudge: people tend to be touchier when they are hungry, and knowing that costs nothing. A snack before a tense conversation is a cheap thing to try. People with diabetes have their own reasons to watch blood sugar, which are a matter for their doctors.
 
@@ -261,7 +261,7 @@ It has also been challenged on grounds that are more than quibbles. The central 
 
 The better evidence for peer influence comes from situations where friends are assigned by chance. A study in 2011 by Scott Carrell, Mark Hoekstra and James West of US Air Force Academy cadets, who were placed into squadrons at random, reported that a cadet's fitness was linked to the fitness of those around them, though the effect was modest. Random assignment of college roommates has shown peer effects on grades and on drinking.
 
-So the careful reading is that the people around us do shape what we do, but the sums in the 2007 paper are not trustworthy. A reasonable use of the idea is to choose surroundings with some care, without expecting habits to jump between people like a cold.
+So the careful reading is that the people around us do shape what we do, but the exact sizes of the effects in the 2007 paper cannot be taken at face value. A reasonable use of the idea is to choose surroundings with some care, without expecting habits to jump between people like a cold.
 
 # The monkey and the cucumber
 @src Brosnan and de Waal, Nature, 2003; Roma et al., J. Comparative Psychology, 2006; Blake et al., Nature, 2015

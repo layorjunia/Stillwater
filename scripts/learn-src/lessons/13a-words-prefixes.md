@@ -76,7 +76,7 @@ Time has its own prefixes. Pre- means before, and it is one of the most useful. 
 
 Post- means after. To postpone is to put something off until later, and a postscript, or P.S., is written after the main letter. A postmortem is after death, and posterity means the people who come after us. The abbreviations a.m. and p.m. are Latin too, and stand for ante meridiem, before midday, and post meridiem, after midday.
 
-Re- means again or back, and you can add it to almost any verb. To return is to turn back, to review is to see again, and to rebuild is to build again. Retro- is Latin for backward. Retrospect is looking back, and a retroactive law applies to things that happened before it was passed. A retrograde motion is a backward one, and the planets Mars and Mercury seem to do it, when the Earth overtakes them and they appear to reverse direction against the stars for a few weeks. To retrofit is to add new equipment to something old, and retro on its own now means in the style of the past.
+Re- means again or back, and you can add it to almost any verb. To return is to turn back, to review is to see again, and to rebuild is to build again. Retro- is Latin for backward. Retrospect is looking back, and a retroactive law applies to things that happened before it was passed. A retrograde motion is a backward one, and Mars seems to do it when the Earth overtakes it and it appears to reverse direction against the stars for about two months. To retrofit is to add new equipment to something old, and retro on its own now means in the style of the past.
 
 # For and against: anti-, contra-, pro-
 @src Oxford English Dictionary etymologies; Online Etymology Dictionary

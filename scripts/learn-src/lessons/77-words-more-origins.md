@@ -95,7 +95,7 @@ His career was mixed. Early in 1862 he led a successful expedition that took Roa
 
 The reversal of his name is a good example of what linguists call folk etymology, in which speakers reshape an unfamiliar form into one that makes sense. Burnsides meant nothing to most people, because it was a surname, but side-burns was a description of where the hair was. Once the new form fit the face, the old one dropped away, and few people now know that the word began as a name.
 
-Burnside was not the only soldier to lend his name to the wardrobe. The cardigan comes from the seventh Earl of Cardigan, who led the Charge of the Light Brigade in 1854, and the raglan sleeve from Lord Raglan, the British commander in the Crimean War. Facial hair also had its eponyms. The whiskers called Dundrearies came from Lord Dundreary, a comic character in the play Our American Cousin, which was a hit in the late 1850s. Fashions seem to travel quickest when they can be named for someone whom people have heard of.
+Burnside was not the only soldier to lend his name to the wardrobe. The cardigan comes from the seventh Earl of Cardigan, who led the Charge of the Light Brigade in 1854, and the raglan sleeve from Lord Raglan, the British commander in the Crimean War. Facial hair also had its eponyms. The whiskers called Dundrearies came from Lord Dundreary, a comic character in the play Our American Cousin, which was a hit in the late 1850s.
 
 # Teddy bear
 @src Library of Congress; Berryman cartoon, Washington Post, 1902; Steiff archives
@@ -107,7 +107,7 @@ The cartoonist Clifford Berryman turned it into a drawing in the Washington Post
 
 Morris Michtom, who kept a candy and novelty shop in Brooklyn, saw the cartoon. He and his wife Rose made a stuffed cub and put it in the window with a sign reading Teddy's bear, and it sold at once. He went on to found the Ideal Novelty and Toy Company. Family tradition says he asked the president for permission to use his name, but that is a part of the story that rests on later family accounts. In Germany, the Steiff company made a jointed stuffed bear from a design by Richard Steiff in 1902. At the Leipzig toy fair in March 1903 an American buyer, Hermann Berg, ordered 3,000 of them, and the bear became a craze in the United States.
 
-Roosevelt was often called Teddy in the press, a nickname that he reportedly disliked. The toy took the name anyway, and by the middle of the decade bears were being sold across the country. It is an unusual case of a nickname that one man disliked becoming the common word for a child's companion. The teddy bear is still sold under that name more than a century later, long after the hunt, the cartoon and the argument about what really happened under the willow tree have faded.
+Roosevelt was often called Teddy in the press, a nickname that he reportedly disliked. The toy took the name anyway, and by the middle of the decade bears were being sold across the country. The teddy bear is still sold under that name more than a century later, long after the hunt, the cartoon and the argument about what really happened under the willow tree have faded.
 
 # Units named for people
 @src Bureau International des Poids et Mesures; International Electrical Congress, 1881

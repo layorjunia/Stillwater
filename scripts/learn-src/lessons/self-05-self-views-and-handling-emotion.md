@@ -10,7 +10,7 @@ In 1985 the psychologist Patricia Linville proposed that people differ in how ma
 
 Her early studies supported the idea. In 1985 she reported that people lower in self-complexity had larger swings in mood over a two-week period. In 1987 she found that among people under high stress, those with higher self-complexity were less prone to depression, perceived stress, physical symptoms, and illnesses such as flu.
 
-Later work has been less tidy. One two-week study replicated the buffering effect but also found null or even negative links between complexity and well-being. Another found that the stress interaction was explained entirely by how many personality traits people ticked on the checklist, not by how separate their self-aspects were. A 2004 review by Koch and Shepperd concluded that the results are inconsistent, apparently because researchers measure self-complexity in different ways.
+Later work has been less tidy. A 2004 review by Koch and Shepperd concluded that the results are inconsistent, apparently because researchers define and measure self-complexity in different ways, though they suggested that careful measurement may still show a positive link with coping.
 
 The cautious conclusion is not that you should collect roles for their own sake. It is that a life with several separate sources of meaning, such as work, friends, family, a craft, and a place you belong, gives you somewhere else to stand when one of them goes badly. Whether that works as a measurable buffer, and for whom, is still being sorted out.
 
@@ -27,14 +27,14 @@ A 1992 study by Swann, Stein-Seroussi and Giesler looked at whom people want to 
 That last result suggests the pull toward being verified takes some effort to follow, and that comfort alone can pull the other way. It also explains why kind words do not always land, and why people sometimes stay where they are treated as they expect. If you notice yourself discounting praise, ask whether it is inaccurate or only unfamiliar, and try holding it as one more piece of evidence.
 
 # Setting up your own excuse
-@src Berglas & Jones, Journal of Personality and Social Psychology (1978); Schwinger et al. (2014)
+@src Berglas & Jones, JPSP, 1978; Tucker, Vuchinich & Sobell, 1981; Schwinger et al., J Educ Psychol, 2014
 @conf mixed
 
 Before an important test, a student stays out late and barely studies. If the grade is poor, there is an excuse ready. If the grade is good, the student looks even more talented. Psychologists call this self-handicapping: creating an obstacle in advance so that failure can be blamed on it and not on ability. Steven Berglas and Edward Jones introduced the idea in 1978.
 
-Their experiment gave college students a choice between a drug said to impair performance and one said to improve it, after problem-solving work and before a promised retest. The students in one group had received success they could not account for, because it did not depend on anything they had done, so they could not be sure of repeating it. The men in that group were alone in preferring the performance-inhibiting drug. The effect did not appear for women. A second experiment repeated the men's preference and showed that the success feedback was critical. Later studies with alcohol gave mixed results: one found no significant effect of this kind of success, and another found similar results among heavy drinkers.
+Their experiment gave college students a choice between a drug said to impair performance and one said to improve it, after problem-solving work and before a promised retest. The students in one group had received success they could not account for, because it did not depend on anything they had done, so they could not be sure of repeating it. The men in that group were alone in preferring the performance-inhibiting drug. The effect did not appear for women. A second experiment repeated the men's preference and showed that the success feedback was critical. Later work with alcohol was mixed. In a 1981 study of 96 men, Tucker, Vuchinich and Sobell found that people generally did not drink to handicap themselves when they could study for the retest instead, but did so when no study option was offered.
 
-The cost shows up in later research. In a meta-analysis by Schwinger and colleagues in 2014, academic self-handicapping had a moderate negative association with achievement, with a correlation of about negative 0.23. Longitudinal work suggests the cost builds over time, and self-handicapping goes along with lower well-being and lower self-esteem.
+The cost shows up in later research. In a meta-analysis by Schwinger and colleagues in 2014, academic self-handicapping was negatively associated with achievement, with a mean correlation of about negative 0.23 across 36 field studies and 25,550 students. The link was stronger or weaker depending on the school level and on which self-handicapping scale was used, and the authors concluded that efforts to raise achievement should also aim to prevent self-handicapping.
 
 The trade is plain. The excuse protects how you look at the price of how you do. If you catch yourself leaving the real preparation to the last minute, try the opposite. Prepare early, and treat a poor result as information about what to practice, not as a verdict on you.
 

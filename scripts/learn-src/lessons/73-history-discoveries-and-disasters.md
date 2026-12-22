@@ -123,7 +123,7 @@ The results went into two volumes. Little Domesday covers Norfolk, Suffolk and E
 
 The name Domesday comes from Richard FitzNeal, who wrote in about 1179 that the book was called that because its judgments could not be set aside, any more than the verdict of the Last Judgment. Medieval courts did invoke its evidence, and it has been cited in later legal cases.
 
-The Domesday Book is held at the National Archives in Kew. Historians use it as a source on landholding, farming and population in the eleventh century. One caution is the dating. The colophon says the book was completed in 1086, but the historian Carol Symes has suggested that it may have been finished anywhere from 1098 to 1114. A survey on this scale was very unusual in medieval Europe, and it shows how thoroughly the Normans meant to know what they had taken.
+The Domesday Book is held at the National Archives in Kew. Historians use it as a source on landholding, farming and population in the eleventh century. One caution is the dating. The colophon says the book was completed in 1086, but the historian David Roffe believes that the book was completed, if not started, under William II, who reigned from 1087 to 1100. A survey on this scale was very unusual in medieval Europe, and it shows how thoroughly the Normans meant to know what they had taken.
 
 # The Dead Sea Scrolls
 @src Vermes, The Complete Dead Sea Scrolls in English, 1997; Qumran excavations, de Vaux, 1951 to 1956

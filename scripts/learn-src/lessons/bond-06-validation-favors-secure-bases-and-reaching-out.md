@@ -60,4 +60,4 @@ The model's best-known idea is complementarity, the tendency for one person's be
 
 Seen this way, many conversations are loops. If one person acts controlling, the other tends to yield, which invites more control. If one turns cold, the other often turns cold, which invites more coldness. The model suggests that a loop of this kind can be changed from either side by changing your own position on the circle, since your behavior is part of what you will get back.
 
-The model has its limits. Wiggins (1979) found that the traits Leary had listed did not sit at equal 45 degree spacing around the circle, which led to revised measures, and tests of complementarity have given mixed results. It is best used as a map for asking where you and the other person are standing and what you are each inviting, and not as a rule that predicts how any one person will respond.
+The model has its limits. Tests of complementarity have given mixed results. It is best used as a map for asking where you and the other person are standing and what you are each inviting, and not as a rule that predicts how any one person will respond.

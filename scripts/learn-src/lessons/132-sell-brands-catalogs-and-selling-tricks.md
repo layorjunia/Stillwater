@@ -91,15 +91,15 @@ The story is a corrective to the idea that a business is built young. Sanders ha
 @src Fuller Brush Company, 1906; Green River, Wyoming, ordinance, 1931; Fuller Brush Co. v. Green River, 1932
 @conf solid
 
-Alfred Fuller, a Nova Scotia native who moved to the Boston area as a young man, began by making brushes in a basement shop in Somerville, Massachusetts. He then moved to Hartford, Connecticut, and founded the Fuller Brush Company there in 1906. He did not sell through shops. He hired salesmen who went from house to house with a case of samples, took orders and delivered later. Some of his products, such as hairbrushes, carried a lifetime guarantee, which was unusual then, and the salesmen were known for handing out a small free brush at the door.
+Alfred Fuller, a Nova Scotia native who moved to the Boston area as a young man, began by making brushes in a basement shop in Somerville, Massachusetts. He then moved to Hartford, Connecticut, and founded the Fuller Brush Company there in 1906. He did not sell through shops. He hired salesmen who went from house to house with a case of samples, took orders and delivered later. Some of his products, such as hairbrushes, carried a lifetime guarantee, and the salesmen were known for handing out a small free brush at the door.
 
-The Fuller Brush Man became a figure in American folklore. Cartoons showed him with a foot in the door, and a 1948 film, The Fuller Brush Man, starred Red Skelton. The phrase came to stand for any persistent salesman, which was a little unfair to a firm built on guarantees. At a time when many families, especially in rural areas, lived far from a good shop, a salesman who came to the house was a convenience as well as a nuisance.
+The Fuller Brush Man became a figure in American folklore. Cartoons showed him with a foot in the door, and a 1948 film, The Fuller Brush Man, starred Red Skelton. The phrase came to stand for any persistent salesman. At a time when many families, especially in rural areas, lived far from a good shop, a salesman who came to the house was a convenience as well as a nuisance.
 
 Door-to-door selling also produced a legal conflict. In 1931 Green River, Wyoming, passed an ordinance that made it illegal to sell door to door without the household's prior permission, and it became the first of what are now called Green River ordinances. In 1932 the Fuller Brush Company challenged the law in federal court on constitutional grounds, in Fuller Brush Co. v. Town of Green River, and lost. Similar rules spread through the country, and they are common today.
 
 Later cases drew a line. In 1951, in Breard v. Alexandria, the Supreme Court upheld a Green River style law in Louisiana as applied to a door-to-door magazine salesman, treating commercial solicitation as something local governments may regulate. Religious and political canvassing is protected more strongly, and in 2002 the Court struck down a village's permit requirement for it in Watchtower Bible and Tract Society v. Stratton.
 
-The Fuller business itself changed with the market. Consolidated Foods, now Sara Lee, bought it in 1968. By the mid-1980s it had added a mail-order catalog and outlet stores, and by the early 1990s the old door-to-door sales force had largely given way to other ways of selling. The plan of bringing the product to the buyer's home lasted for most of a century and left behind the laws that now govern who may knock.
+The Fuller business itself changed with the market. Consolidated Foods, now Sara Lee, bought it in 1968. By the mid-1980s it had added a mail-order catalog and outlet stores, and by the early 1990s the old door-to-door sales force had largely given way to other ways of selling.
 
 # The store that was a catalog
 @series sell

@@ -112,7 +112,7 @@ The idea was to sell a wide range of goods at fixed low prices, in a shop where 
 
 In 1913 Woolworth completed his headquarters in New York, the Woolworth Building, designed by Cass Gilbert. It is about 792 feet tall, and it was the tallest building in the world until 1930. It was paid for entirely in cash, a sign of how much money the small items had earned.
 
-Woolworth's also has a place in the civil rights movement. On February 1, 1960, four Black students sat down at the segregated lunch counter of the Woolworth's store in Greensboro, North Carolina, and were refused service. Their action started months of sit-ins and boycotts across the South, and put pressure on the company, which had stores in many cities.
+Woolworth's also has a place in the civil rights movement. The stores had added lunch counters after the success of the counters in the first British store, in Liverpool. On February 1, 1960, four Black students sat down at the segregated lunch counter of the Woolworth's store in Greensboro, North Carolina, and were refused service. Their action started months of sit-ins and boycotts across the South, and put pressure on the company, which had stores in many cities.
 
 The business changed with the market. Woolworth bought the Kinney Shoe Corporation in 1963, and in 1974 the Foot Locker chain began as a sporting goods store. The company closed its remaining American department stores on July 17, 1997, and moved its focus to sporting goods. The story is of a store that failed in three months and, within forty years, paid cash for the tallest building in the world.
 
@@ -172,7 +172,7 @@ The figure was not yet the gentleman people know. A commercial artist, Andrew S.
 
 Obici took an interest in the boy's family. He paid for Antonio's college education, and for that of four of his brothers and sisters, and he also paid for Antonio's medical school. Gentile became a doctor in Newport News, Virginia, where he died of a heart attack in 1939. The company has also given its mascot a full name, Bartholomew Richard Fitzgerald-Smythe.
 
-The character has outlasted the era that shaped him. In January 2020 Planters released a Super Bowl advertisement in which Mr. Peanut died in an accident involving the Nutmobile, and it showed his funeral. At the funeral the tears of another mascot, the Kool-Aid Man, fell on the ground, and a younger Mr. Peanut, Baby Nut, grew from the soil. The Baby Nut campaign ended in February 2021, and Mr. Peanut returned to adulthood.
+The character has outlasted the era that shaped him. In January 2020 Planters released a teaser in which Mr. Peanut died in an accident involving the Nutmobile, and its Super Bowl advertisement in February showed his funeral. At the funeral the tears of another mascot, the Kool-Aid Man, fell on the ground, and a younger Mr. Peanut, Baby Nut, grew from the soil. The Baby Nut campaign ended in February 2021, and Mr. Peanut returned to adulthood.
 
 The story is a reminder of how brand characters get built. A simple outline that a child can draw, a few accessories that make it distinctive and a name that sounds like a person are enough to turn a product with no face into a figure that people can recognize, remember and even mourn.
 

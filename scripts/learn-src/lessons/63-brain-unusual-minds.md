@@ -59,7 +59,7 @@ His best known feats are panoramas of cities drawn from memory. He takes a helic
 
 Psychiatrists call such a person a savant, someone with a disability and a remarkable skill. Darold Treffert, who studied savants for decades, estimated that perhaps one in ten people with autism has some savant ability, and that about half of all savants are autistic, with the rest having other developmental conditions or brain injuries. The abilities usually cluster in a few areas, such as music, art, calendar calculation, mathematics and mechanics, and they tend to rest on memory for very detailed information.
 
-How it works is not understood. A common proposal is that some people with autism attend to local detail more than to the overall shape, and keep what they take in with a very faithful record. It is not exactly a camera. The drawings select, and they come from a person who has drawn constantly for years. What the case shows is that talent and deficit can sit in one mind, and that a mind can be remarkable without being simple to explain.
+How it works is not understood. A common proposal is the weak central coherence idea of the psychologist Uta Frith, from the late 1980s, which holds that many autistic people attend to the small parts of a scene before its overall shape, and that this suits storing fine detail. It is not exactly a camera. The drawings select, and they come from a person who has drawn constantly for years. What the case shows is that talent and deficit can sit in one mind, and that a mind can be remarkable without being simple to explain.
 
 # A memory that doesn't forget
 @src Parker, Cahill and McGaugh, Neurocase, 2006; LePort et al., 2012; Patihis et al., PNAS, 2013

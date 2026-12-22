@@ -84,7 +84,7 @@ Other studies used the same approach. In 2010 Schwitzgebel and Joshua Rust used 
 
 There are several ways to read the pattern. One is that moral knowledge and moral behavior are separate skills, much as a nutrition expert may still eat badly. A second reading, which Schwitzgebel has discussed, is that reasoning often works as a defense lawyer for what we already feel like doing, and a person trained to build arguments can build better defenses. A third reading is that ethicists may behave better in ways these studies did not measure, since they sampled small everyday habits, not the big moral choices of a life.
 
-The result should be held with the right weight. The studies are few and the measures are crude. But they point the same way, and they fit a wider finding in psychology that stated attitudes predict behavior only weakly. The practical lesson is that knowing what is right does little unless it is turned into arrangements. Decide in advance, set up the donation or the reminder, and make the right action the easy one. Do not count on thinking hard in the moment.
+The studies point the same way, and they fit a wider finding in psychology that stated attitudes predict behavior only weakly. The practical lesson is that knowing what is right does little unless it is turned into arrangements. Decide in advance, set up the donation or the reminder, and make the right action the easy one. Do not count on thinking hard in the moment.
 
 # Death is nothing to us
 @src Epicurus, Letter to Menoeceus, about 300 BC; Lucretius, On the Nature of Things, Book 3; Nagel, Death, 1970

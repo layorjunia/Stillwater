@@ -32,7 +32,7 @@ For your own use, sort material into three piles before a session: what you have
 # Why failure teaches less than we hope
 @src Eskreis-Winkler & Fishbach, Psychological Science, 2019
 
-"We learn from our mistakes" is one of the most repeated lines about success. In 2019 Lauren Eskreis-Winkler and Ayelet Fishbach published five studies, with 1,674 people in all, that tested it and found something close to the reverse. People who were told they had failed learned less from the feedback than people who were told they had succeeded. This held across professional, language and social tasks, and it held when learning from failure was made easier than learning from success and when people were paid for learning.
+"We learn from our mistakes" is one of the most repeated lines about success. In 2019 Lauren Eskreis-Winkler and Ayelet Fishbach published five studies, with 1,674 people in all, that tested it and found something close to the reverse. People answered two-choice questions and were then told they were right or wrong, which revealed the correct answer either way, yet on a later test they learned less from being told they were wrong. This held across professional, language and social tasks, and it held when learning from failure was made easier than learning from success and when people were paid for learning.
 
 The reason was not that failure is confusing. It was that failure hurts. People who received failure feedback tuned out, and they remembered fewer of the answers they had actually chosen. When the researchers had people watch someone else succeed or fail, the difference vanished, and people learned about equally from both. The information was just as usable. What kept people from taking it in was the threat to their own ego.
 
