@@ -153,6 +153,7 @@ It is wrong. Ich bin ein Berliner is standard German for I am a Berliner, meanin
 In addition, the pastry was not called a Berliner in Berlin, and it is not now. In the city the doughnut is known by another name, Pfannkuchen, and in other parts of Germany it has many names. A person in Berlin would not have thought of the pastry at once. The story is told because it is a funny one, and is flattering to people who like to catch a great man in a mistake.
 
 # The housing project that never won a prize
+@series history
 @src Bristol, The Pruitt-Igoe Myth, 1991; Freidrichs documentary, 2011; Jencks, 1977
 @conf mixed
 
@@ -167,6 +168,7 @@ The case against blaming the design was made by Katharine Bristol in a 1991 arti
 Other historians give the design more weight. The planner Oscar Newman argued in 1972 that the long open galleries and shared grounds, which belonged to no one in particular, were hard to watch over and invited crime. The balance among these causes is still argued, but accounts that put the shape of the buildings alone first have mostly fallen away. Before accepting a building as proof that an idea in architecture fails, ask three things: who lived there, who paid to maintain it, and what was happening to the city around it. Those questions explain more than the style of the facade.
 
 # The soldiers who were not spat upon
+@series history
 @src Lembcke, The Spitting Image, 1998; Greene, Homecoming, 1989
 @conf mixed
 
@@ -181,6 +183,7 @@ Lembcke argued that the image of the spat-on soldier rose after the war was lost
 He did not claim that no one was ever spat on, and an absence of documents cannot prove that. Many veterans remember it sincerely, and a few may be right. Memory researchers have long shown that vivid recollections can pick up details from stories heard later, so a sincere memory is not the same as a record. What the evidence supports is narrower than the legend: it was not the common experience the legend describes, and many veterans came home to indifference. When a story rests only on recollection, look for something written at the time.
 
 # The protest where no bras were burned
+@series history
 @src Miss America protest, Atlantic City, September 7, 1968; accounts by New York Radical Women
 @conf solid
 
@@ -195,6 +198,7 @@ The label did real work. It turned a protest about the pageant's racism, its com
 What this case shows is how a reporter's comparison, written to fit a recent image, can replace an event. If a vivid detail seems too perfect, find out what the participants wrote and handed out at the time. In this case the organizers' leaflet and their later accounts are available, and they are the place to check.
 
 # Did America ever love the Apollo program?
+@series history
 @src Launius, 2003 paper on spaceflight polls; Gallup and Harris polls
 @conf solid
 
@@ -209,6 +213,7 @@ Kennedy's own reasons had been about the Cold War. A tape of a White House meeti
 The memory is not invented. The landing was a mass event watched by an audience estimated in the hundreds of millions worldwide, and the pride was real. But pride in a result differs from agreement to pay for it. Polls also asked different questions in different years, and some asked about the goal rather than the cost, so comparisons are rough. When a past event is remembered as unanimous, look for the polls and protests from the time. Memory tends to merge the cheering at the finish with the doubts at the start.
 
 # The drink that was not Kool-Aid
+@series history
 @src Jonestown, November 18, 1978; Moore, Jonestown Institute; Guyana medical examiner's findings
 @conf solid
 

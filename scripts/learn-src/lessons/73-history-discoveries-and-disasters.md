@@ -5,7 +5,7 @@
 @src NASA, Apollo 13 Review Board Report, 1970
 @conf solid
 
-Apollo 13 left for the Moon on April 11, 1970. About 56 hours into the flight, at 10:08 on the evening of April 13 Eastern time, an oxygen tank in the service module blew up while the ship was around 330,000 kilometers, about 200,000 miles, from Earth. The astronauts were Jim Lovell, Jack Swigert and Fred Haise. Swigert radioed, "Okay, Houston, we've had a problem here," and Lovell repeated the message thirteen seconds later. The familiar version, "Houston, we have a problem," comes from the 1995 film.
+Apollo 13 left for the Moon on April 11, 1970. About 56 hours into the flight, at 10:08 on the evening of April 13 Eastern time, an oxygen tank in the service module blew up while the ship was around 330,000 kilometers, about 200,000 miles, from Earth. The astronauts were Jim Lovell, Jack Swigert and Fred Haise. Swigert radioed, "Okay, Houston, we've had a problem here," and Lovell repeated the message less than half a minute later. The familiar version, "Houston, we have a problem," comes from the 1995 film.
 
 The review board traced the failure to Oxygen Tank 2. In a ground test in March 1970, the tank's heater thermostats, which were rated for 28 volts, were exposed to 65 volts, and the heaters probably overheated and damaged the Teflon insulation on the wires of the stirring fans inside. When Swigert switched on the fans at Mission Control's request, an electric arc set the tank on fire, and the pressure blew off a panel on the service module. Two of the three fuel cells died, and the command module lost its main source of power and oxygen.
 
@@ -83,7 +83,7 @@ The United States took over in 1904, paying $40 million for the French equipment
 
 The decisive step, though, was medical. William Gorgas led a campaign against mosquitoes by draining standing water, screening buildings and fumigating, and after about two years yellow fever and malaria were nearly eliminated from the canal zone. Carlos Finlay had proposed in 1881 that mosquitoes carry yellow fever, and a US Army commission under Walter Reed confirmed it in Cuba in 1900, so the knowledge that the French lacked existed by the time the Americans came.
 
-The work cost about 5,600 lives, mostly West Indian laborers, and nearly $500 million. The canal opened on August 15, 1914, and shortened the route between New York and San Francisco by roughly 8,000 miles. The sequence shows how a project can fail twice for different reasons, once from a wrong plan and once from not knowing what was killing the workers.
+The work cost about 5,600 lives, mostly West Indian laborers, and hundreds of millions of dollars. The canal opened on August 15, 1914, and shortened the route between New York and San Francisco by roughly 8,000 miles. The sequence shows how a project can fail twice for different reasons, once from a wrong plan and once from not knowing what was killing the workers.
 
 # The golden spike
 @src Ambrose, Nothing Like It in the World, 2000

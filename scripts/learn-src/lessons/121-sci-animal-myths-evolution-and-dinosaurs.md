@@ -28,6 +28,7 @@ Pencils were a genuine hazard. Graphite conducts electricity, and a snapped tip 
 NASA reportedly ordered 400 Fisher pens in 1967 at a discount, a little under three dollars each, and astronauts first used them on Apollo 7 in October 1968. The Soviet space program bought the pens too, starting around 1969. Neither side spent millions on a pen, and both ended up with the same one. Related myths credit NASA with inventing Tang, which General Foods made in 1957, Velcro, which the Swiss engineer George de Mestral developed in the 1940s and 1950s, and Teflon, which a DuPont chemist discovered in 1938. Memory foam did come from NASA-funded research in the 1960s. When a story makes one side foolish and the other clever, check what the problem actually was.
 
 # Why the far side of the Moon is not dark
+@series sci
 @src Luna 3, 1959; Chang'e 4, 2019; Chang'e 6, 2024; lunar science references
 @conf solid
 
@@ -53,6 +54,7 @@ The second myth is about sound. Most people were taught that frogs say ribbit. O
 Real frogs sound different from species to species, because the call is a mating signal that has to tell a female of the right species where a male is. The American bullfrog gives a deep jug-o-rum, the spring peeper a single high peep that in a chorus of thousands rings like sleigh bells, the wood frog a clucking like ducks, and the coqui of Puerto Rico says its own name, ko-KEE. Only the males call. Because the calls are so distinct, frogs are easier to identify by ear than by sight, and FrogWatch USA, a program of the Association of Zoos and Aquariums, trains volunteers to count frogs by their calls.
 
 # Four fish with unfair reputations
+@series sci
 @src Goldfish learning studies; Queiroz and Magurran, 2005; Samad, 1997; Spotte, 2002
 @conf mixed
 
@@ -65,6 +67,7 @@ The pacu is a close relative of the piranha, but its teeth are flat crushers and
 The candiru is a thin, small catfish of the Amazon basin, and it really is a parasite. It slips into the gill chamber of a larger fish, anchors itself with small spines, and feeds on blood. The tale that it swims up a man's urethra goes back to travelers' accounts in the 1800s. The one case taken seriously by medical writers was reported in 1997 by a Brazilian urologist, Anoar Samad, in Manaus, and it has been disputed ever since. In 2002 the biologist Stephen Spotte reviewed the evidence in a book on candiru and found it unconvincing. Each of the four reputations is a vivid story that was easier to repeat than to check.
 
 # The pink sweat of the hippopotamus
+@series sci
 @src Saikawa and colleagues, Nature, 2004; hippopotamus biology
 @conf solid
 
@@ -77,6 +80,7 @@ What the secretion does is still inferred from laboratory tests. In the tests th
 The pink milk is a different matter, and it is an internet legend. Hippo milk is whitish, and no researcher has reported a pink one. A hippo calf can nurse underwater while holding its breath. As a final point of context, the closest living relatives of the hippopotamus are not pigs, which it resembles, but whales and dolphins, and the two lines separated more than 50 million years ago. A red fluid that looks like a clue to something dramatic turned out to be an unusual and specific piece of skin chemistry.
 
 # Porcupines and skunks do not do what the stories say
+@series sci
 @src Cho, Karp and Langer, PNAS, 2012; skunk spray chemistry; hydrogen peroxide remedy
 @conf solid
 
@@ -89,6 +93,7 @@ A skunk throws its spray from two glands near the base of the tail, and it can a
 Tomato juice does not remove the smell. A thiol stays a thiol, and the juice changes nothing in it. What happens is that the nose adapts to a steady smell and stops reporting it, which is called olfactory fatigue, and the juice gets the credit. The spray also holds compounds called thioacetates that slowly turn into thiols when wet, so the smell can return when a dog gets damp. What works is chemistry that changes the thiols. A well-known recipe from a chemist is a quart of 3 percent hydrogen peroxide, a quarter cup of baking soda and a teaspoon or two of liquid dish soap, mixed fresh. The peroxide oxidizes thiols into compounds with little or no smell. It should never be kept in a sealed bottle, since it releases oxygen gas, and it can bleach fur. A vet is the right person when the animal was sprayed in the face.
 
 # Three more animal tales that are not true
+@series sci
 @src Bugs Bunny, 1940; Todd, 1962; McComb, Baker and Moss, Biology Letters, 2006; Uenoyama and colleagues, 2021
 @conf solid
 
@@ -101,6 +106,7 @@ Old elephants do not walk to a secret graveyard to die. Ivory hunters and advent
 What is true is that elephants take a strong interest in the dead. In 2006, Karen McComb, Lucy Baker and Cynthia Moss reported in Biology Letters that wild elephants in Amboseli, Kenya, spent more time investigating elephant skulls and ivory than other objects such as a buffalo skull or a piece of wood, touching them with trunks and feet. Each of the three tales begins with something real, such as a carrot nibbled, a plant that does work on many cats, or a herd lingering over bones, and then inflates it.
 
 # The eagle that sounds like a hawk
+@series sci
 @src Cornell Lab of Ornithology bird guides; red-tailed hawk and bald eagle vocalizations
 @conf solid
 

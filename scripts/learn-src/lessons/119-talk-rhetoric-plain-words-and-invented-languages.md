@@ -2,22 +2,30 @@
 @conf solid
 
 # The method of the midwife
-@src Plato, Theaetetus; Socratic method
+@src Plato, Theaetetus; Vlastos on the Socratic elenchus; Frede on aporia
+@conf mixed
 
-The ancient Greek philosopher Socrates is said to have taught by asking questions and not by giving answers. His way of talking with people is now called the Socratic method. He would start with something that a person believed, such as what courage is, and ask for a definition. Then he would test it with more questions until the person saw a contradiction, or had to admit that he did not know.
+Socrates, who lived in Athens from about 470 to 399 BC, wrote nothing, and the method named for him is known from his pupils. In Plato's early dialogues he asks a question such as what courage is. A person gives a definition, and Socrates tests it with further questions, drawn from things that the person already accepts, until the answer contradicts itself. This cross-examination is called the elenchus. Most of these dialogues end in aporia, a state of puzzlement, with no answer. Philosophers disagree about whether it only clears away false beliefs or can lead to true ones. Gregory Vlastos set out the elenchus as a five-step argument that ends by showing a claim false, and Michael Frede objected that refuting one claim does not prove its rival.
 
-In Plato's dialogue Theaetetus, Socrates compares what he does to the work of a midwife. His mother was one. He says that he cannot himself give birth to wisdom, but he can help others deliver their own ideas, and he can tell whether the offspring is healthy or not. The Greek word for it, maieutic, comes from the word for midwifery.
+In the Theaetetus, which is set in 399 BC just before his trial and was probably written in the 360s BC, Plato has Socrates describe his work as midwifery, in Greek maieutike. His mother, Phaenarete, was a midwife. A midwife, he says, is past childbearing herself, can tell who is pregnant, and can ease or hasten labor with drugs and charms. Socrates is barren of wisdom, but he can help others deliver their own ideas. His art is to see whether what is born is a real child or a wind-egg, a false thing that looks like an egg but is empty. In the dialogue a young mathematician, Theaetetus, tries three definitions of knowledge, as perception, as true belief, and as true belief with an account. Each fails, and the dialogue ends without an answer, but Socrates says that the young man will at least no longer think that he knows what he does not.
 
-The method begins with common beliefs and checks whether they agree with one another. It has been changed over the centuries, and versions are used today in law schools and in many classes. Its lesson for conversation is plain. A good question can do more than a statement. When people reach a conclusion through their own reasoning, it tends to stay with them.
+There is a caution. Plato's Socrates is a fictionalized version of the real man, so we cannot be sure that the historical Socrates used the midwife image or the method as Plato describes. The Theaetetus also belongs to Plato's later dialogues, which use a more constructive style of argument than the early ones.
+
+The method has had a long life. It is used in Socratic seminars, in cognitive therapy, where it is known as Socratic questioning, and in law school classes, which many people know from the film The Paper Chase. Its risk is that it can shame the student if used harshly. Its use is plain. A question that asks for a definition, or for a case that does not fit, makes a person think, and a conclusion that a person has reached through his own reasoning is the one that he is likely to keep.
 
 # The rule that sarcasm needs a label
-@src christianforums.com, 2005; Jerry Schwarz, Usenet, 1983
+@src Poe, 2005; Schwarz, Usenet, 1983; Kruger, Epley, Parker and Ng, 2005
+@conf solid
 
-In 2005 a user of an online forum named Nathan Poe made a remark in a debate about creationism that has become known as Poe's law. Without a winking smiley or some other plain sign of humor, he said, it is impossible to parody an extreme view in a way that no one will mistake for the real thing.
+In 2005 a user of an online forum named Nathan Poe took part in a debate about creationism on christianforums.com. In a reply about the use of a winking smiley, he wrote that without a winking smiley or some other blatant display of humor, it is impossible to parody a creationist in a way that someone will not mistake for the real thing. The remark spread, and it became known as Poe's law. It is an adage and not a scientific law, and it has been widened to cover any extreme view, since a parody of fanaticism and a sincere statement of it can read the same.
 
-The idea is older than his post. As early as 1983 a user of Usenet, Jerry Schwarz, advised people to avoid sarcasm online, since without the tone of voice and body language of a face to face talk, it was easily misunderstood. He noted that a sideways smile, a colon, a hyphen and a closing parenthesis, was becoming widely used to mark a joke.
+The idea is older than his post. In 1982 Scott Fahlman, at Carnegie Mellon University, suggested that the characters colon, hyphen and closing parenthesis be used on a message board to mark jokes. In 1983 a Usenet user, Jerry Schwarz, advised people to avoid sarcasm online, since satire without a marker such as a smiley may be taken seriously, no matter how obvious it is to the writer. The problem was clear from the first years of online talk. Without a voice, a face or timing, tone does not travel.
 
-The law has a double edge. Satire can be taken as sincere. People who do mean extreme things can also claim afterward that they were only joking, if they get too much criticism. The practical lesson is that in writing, where we lose the voice, the face and the timing, it is more likely than we think that our meaning will be lost, and a sign of our intent may be needed.
+Psychology supports the point. In 2005, the same year as Poe's remark, Justin Kruger, Nicholas Epley and colleagues published five experiments in the Journal of Personality and Social Psychology under the title Egocentrism over e-mail. They found that people believe that they communicate over e-mail more effectively than they do. The authors trace this to egocentrism. A writer hears the message in the tone that was intended, such as sarcasm or humor, and has trouble realizing that a reader will not hear it in the same way.
+
+The effect is easy to see in the news. In 2012 the website of the Chinese state newspaper People's Daily published a long picture gallery about an article from the American satire site The Onion, which had named the North Korean leader Kim Jong Un the sexiest man alive, and treated it as real.
+
+The law has a second edge. When a statement is ambiguous, a person who meant it can say afterward that it was only a joke. The practical rule is for writers: if the irony matters, make it visible, with a tag such as /s, or a plain sentence, because writing loses the cues that speech supplies.
 
 # The smiley that was proposed in a message
 @series tech
@@ -90,6 +98,7 @@ It was based on ideas in a book that he wrote with I. A. Richards in 1923, The M
 Basic English itself did not take off. But the idea survives. The Voice of America built a simplified broadcast form, called Special English, for news for learners. A form of controlled language, called Simplified Technical English, is used to write aircraft manuals. The belief behind it was that clarity comes from a small, well-chosen set of words.
 
 # The alphabet that a playwright left money for
+@series words
 @src George Bernard Shaw's will, 1950; Read, Shaw Alphabet edition of Androcles and the Lion, 1962
 
 When George Bernard Shaw died in November 1950, his will told his executors to spend part of what remained on a new alphabet for English. He had complained for decades that English is written in a muddle. Standard British speech has about forty-four distinct sounds, and the Latin alphabet gives them twenty-six letters, so one letter does several jobs and one sound can be spelled many ways. Shaw asked for an alphabet of at least forty letters, one for each sound, and he wanted it to avoid the look of the Latin letters so that no one would mistake it for bad spelling.
@@ -101,6 +110,7 @@ The finished script is now called Shavian, and the logic of it is easy to see on
 In 1962 Penguin printed Shaw's play Androcles and the Lion with the Shavian text beside ordinary spelling, so that readers could learn by comparing. The script never spread. Anyone who already reads has to unlearn a lifetime of habit, and every book, sign and keyboard was already in Latin letters. There is also a quieter problem. A one-letter-per-sound spelling has to pick an accent, and Read's version followed British standard pronunciation, so an American, a Scot and a Londoner would not spell the same word alike. Shavian was added to Unicode, the computer standard for text, in 2003, so enthusiasts can type it today. Its lasting use is as a clear picture of what English sounds are.
 
 # The man who put America in the dictionary
+@series words
 @src Noah Webster, Dissertations on the English Language, 1789; An American Dictionary, 1828
 
 Noah Webster was a Connecticut schoolteacher who decided that the United States needed its own books and its own standard of English. After the Revolution, schools mostly taught from English textbooks, and he disliked the idea of a new country learning its own language from the old one. Between 1783 and 1785 he published a three-part Grammatical Institute of the English Language, and the first part, a spelling book, became the one that mattered. Its blue paper cover gave it the nickname Blue-Backed Speller, and it was reprinted for about a hundred years, in the tens of millions of copies. For generations, most American children learned the alphabet and the sounds of syllables from it.
@@ -112,6 +122,7 @@ The great work came in 1828, when he published An American Dictionary of the Eng
 The weakest part was word history. Webster searched the roots of words across about two dozen languages, but he worked before the comparative method was widely known, and many of his derivations are wrong. After his death in 1843, the brothers George and Charles Merriam of Springfield, Massachusetts bought the rights to his dictionary, and the Merriam-Webster company descends from that purchase. Several unrelated dictionaries also carry his name, so Webster on a cover does not by itself mean the book descends from his. The useful point is that many differences between American and British spelling are not accidents of geography. They are one old choice between two forms, made on purpose by one stubborn man.
 
 # The towers that sent news faster than a horse
+@series tech
 @src Claude Chappe and the French optical telegraph, 1790s to 1850s; word telegraph, 1790s
 
 The word telegraph is older than electric wires. It was first used for a French machine of the 1790s, built by the inventor Claude Chappe and his brothers. Each station was a post on a hilltop or church tower, topped with a crossbar that had a movable arm at each end. The operator turned cranks to set the bar and arms in one of 196 possible shapes, and the next station, several miles away, read the shape through a telescope and copied it onto its own post. A signal could therefore travel along a chain of stations without anyone carrying a letter. The Greek roots of the word mean far writing.
@@ -123,6 +134,7 @@ The first long line ran from Paris to Lille, about 140 miles, and it was working
 The system had hard limits. It stopped at night and in fog, rain or snow, and one blocked tower stopped the whole line. The electric telegraph, which worked in any weather and could be used by anyone willing to pay, replaced it in France during the 1840s and 1850s. The towers still show a rule that applies today. A message can cross a country fast if every relay can be trusted, and the relays are also where the message can be stolen.
 
 # A language of one hundred and twenty words
+@series words
 @src Sonja Lang, Toki Pona: The Language of Good, 2014; Toki Pona Dictionary, 2021
 
 Toki Pona is a language built to have as few words as possible. Its creator, Sonja Lang, a Canadian translator and linguist, began it in 2001 as a way to simplify her own thinking, and she set out the rules in the 2014 book Toki Pona: The Language of Good. The name is a description of the language. Toki means speech, and pona means good, and also simple. That book teaches about 120 words, and the dictionary she published in 2021 lists 137 core words, with some less common ones beside them. The sound system is just as small, with nine consonants (p, t, k, s, m, n, l, j, w) and five vowels (a, e, i, o, u), fourteen sounds in all.
@@ -136,6 +148,7 @@ The design rests on two ideas. One comes from Taoist writing, which prizes simpl
 It was never meant as a world language, and it is used mostly in online groups. The number of fluent speakers is small, probably in the hundreds, with a larger number who know some of it. Its main use for an outsider is as a test. If you try to say what you mean with a hundred words and cannot, you can see which extra words were doing the work, and what they added.
 
 # The language made for a television series
+@series words
 @src David J. Peterson, The Art of Language Invention, 2015; HBO, Game of Thrones, 2011
 
 George R. R. Martin's novels, the source of the television series Game of Thrones, gave the nomad horse lords called the Dothraki only a few dozen words and phrases, among them khal for a king, khaleesi for a khal's wife, and khalasar for his band. When HBO prepared the series, it wanted a language that actors could speak on screen for hours, with consistent grammar and a believable sound, and it turned to the Language Creation Society, a group of people who invent languages as a hobby and a craft. Dozens of invented-language makers applied, and the commission went to David J. Peterson, a young linguist from California.

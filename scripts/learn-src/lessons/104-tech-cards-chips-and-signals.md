@@ -2,11 +2,16 @@
 @conf solid
 
 # The loom that read cards
-@src Jacquard, patent of 1804; Babbage, about 1830
+@src Jacquard, patent of 1804; Babbage and Lovelace, 1830s to 1843; Hollerith, 1890
+@conf solid
 
-In the early 1800s the French weaver Joseph Marie Jacquard built a loom that could weave complicated patterns by itself. A chain of stiff cards with holes punched in them passed through the machine. Each card matched one row of the design, and the holes told the loom which threads to lift. To weave a different pattern, the weaver only had to change the cards.
+In 1804 the French weaver Joseph Marie Jacquard patented a loom that could weave complicated patterns by itself. Earlier inventors had already tried to automate the work. Basile Bouchon used a roll of punched paper in 1725, Jean-Baptiste Falcon used a chain of punched cards in 1728, and Jacques Vaucanson built a mechanism in about 1740. Jacquard combined these ideas into a machine that worked well enough to spread. Punched cards were laced together in a continuous chain, and each card stood for one row of the cloth. Where the card had a hole, a rod passed through and its hook rose and lifted its thread. Where the card was solid, the rod was pushed aside and the thread stayed down.
 
-It was a way to store instructions outside the machine. Some weavers feared for their jobs, and in Lyon they attacked the looms, but it spread. About 1830 the English mathematician Charles Babbage took up the idea of punched cards, to control his planned Analytical Engine, a design for a general-purpose calculating machine. Cards continued to feed computers until the 1970s, and the first programs were stacks of them.
+To weave a different pattern, the weaver only had to change the chain of cards. The loom stayed the same, and the pattern lived in the cards. A famous portrait of Jacquard, woven in silk in 1839, took 24,000 cards. It was a way to store instructions outside the machine, and that separation, a general mechanism and a changeable program, is the central idea of the computer.
+
+The loom was not welcomed everywhere. In Lyon, the center of French silk weaving, many weavers saw it as a threat to their jobs, and Jacquard is said to have been threatened and his looms attacked. It spread nonetheless, because it made fine patterns cheaper. The English mathematician Charles Babbage knew the machines well and owned one of the woven portraits. In the 1830s he designed the Analytical Engine, a general-purpose calculating machine, to take its instructions from punched cards in the manner of the loom. In notes published in 1843, Ada Lovelace compared the engine to the loom, saying that it wove algebraic patterns as the loom wove flowers and leaves.
+
+Cards then entered data processing. For the 1890 United States census, Herman Hollerith used punched cards and a tabulating machine to count the population, and his company was an ancestor of IBM. The 80-column card that IBM introduced in 1928 became a standard, and the width is often cited as the reason that many text screens defaulted to 80 characters. Punched cards remained in use in computing into the mid-1980s, and the first programs that most programmers ever wrote were stacks of them. The loom was not a computer, but it showed that a pattern can be written down as holes and read by a machine.
 
 # The census that was counted by machine
 @src Census Bureau; Hollerith, 1890

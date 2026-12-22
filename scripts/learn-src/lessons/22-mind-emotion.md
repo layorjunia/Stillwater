@@ -219,6 +219,7 @@ The two researchers, with the decision scientist Barbara Mellers acting as a neu
 Several cautions apply. All of this is correlation, since richer people differ from poorer ones in many ways, including health and job security. The scale is logarithmic, so the same percentage rise counts the same at any level: going from $50,000 to $100,000 is worth about the same as going from $100,000 to $200,000, and each step costs much more in dollars. And the findings describe averages over large groups, not what a raise will do for a given person. Money appears to help, and the evidence puts its effect at modest size, partly working through control over how a person spends their days.
 
 # Buying time
+@series mind
 @src Whillans et al., PNAS, 2017
 
 When people have a little spare money, they usually buy things. In 2017 Ashley Whillans, Elizabeth Dunn, Paul Smeets, Rene Bekkers and Michael Norton asked whether it might be better to buy time, by paying someone else to do a chore that you dislike, such as cleaning, cooking or shopping. They published the results in the Proceedings of the National Academy of Sciences. The team surveyed more than six thousand adults in the United States, Canada, Denmark and the Netherlands about how they spent their money and how satisfied they were with their lives.

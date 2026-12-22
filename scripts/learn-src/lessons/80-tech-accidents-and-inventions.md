@@ -2,114 +2,194 @@
 @conf solid
 
 # The pan that wouldn't stick
-@src Plunkett, DuPont records, 1938
+@src Plunkett, 1938; Kinetic Chemicals patent, 1941; Grégoire, Tefal, 1954
+@conf solid
 
-In April 1938 a young chemist at DuPont, Roy Plunkett, was working on refrigerants. He had a cylinder of a gas, tetrafluoroethylene, and when he opened the valve, nothing came out. The cylinder was not empty. It weighed as much as before. Puzzled, he cut the cylinder open, and found a white, waxy powder inside. The gas had polymerized on its own.
+On the morning of April 6, 1938, Roy Plunkett, a research chemist at DuPont's Jackson Laboratory in Deepwater, New Jersey, was hunting for a new refrigerant. He and his assistant, Jack Rebok, had a pressurized cylinder of tetrafluoroethylene, a gas made only of carbon and fluorine. Rebok opened the valve and nothing came out, yet the cylinder was too heavy to be empty. When they unscrewed the valve and then sawed the cylinder open, they found a white, waxy powder coating the inside. Plunkett kept the powder instead of throwing the cylinder away, and testing it was the real discovery.
 
-The powder was extremely slippery, and it was not harmed by acids, heat or solvents. It was named Teflon. Its first big use was in the Manhattan Project, where it lined pipes that carried corrosive gases. Only later, in the 1950s, was it used for frying pans, after a French engineer, Marc Grégoire, applied it to his fishing tackle, and his wife suggested using it on her pans. A failure in the lab gave us the nonstick pan.
+The gas had polymerized, meaning its small molecules had linked into very long chains, probably helped by the pressure and by iron in the cylinder walls. The result was polytetrafluoroethylene, usually shortened to PTFE. Its carbon-fluorine bonds are among the strongest in organic chemistry, and the fluorine atoms form a tight sheath around the carbon backbone, so almost nothing reacts with it or clings to it. It melts at about 327 degrees Celsius (620 Fahrenheit), shrugs off acids and solvents, and has one of the lowest friction coefficients of any solid. Kinetic Chemicals, the DuPont affiliate that made refrigerants, patented the material in 1941 and registered the name Teflon in 1945.
+
+The first uses were industrial. During the Manhattan Project, PTFE coated valves and seals in the K-25 plant at Oak Ridge, Tennessee, which handled uranium hexafluoride, a gas so corrosive that few materials survived it. Cookware came later. In 1954 a French engineer, Marc Grégoire, who had already used the material on fishing gear, was urged by his wife to try it on her pans, and the Tefal brand grew from that. The first American PTFE-coated pan, the Happy Pan, is dated to 1961. Making the coating stay on metal was a separate problem, because a surface that nothing sticks to also resists sticking to the pan, and early coatings scratched and wore.
+
+Some caution belongs with the story. If a PTFE pan is heated empty to very high temperatures, the coating can give off fumes that sicken people and are especially dangerous to pet birds. PFOA, a chemical once used in making fluoropolymers, became an environmental concern and was phased out by major manufacturers. For daily use the practical points are small: moderate heat, no empty preheating on a high burner, and wooden or silicone tools to protect the surface. The deeper lesson of the cylinder is about attention. A result that contradicts expectation, a heavy cylinder that releases no gas, is information, and Plunkett treated it that way.
 
 # The candy bar and the microwave
-@src Raytheon records; Spencer, 1945
+@src Spencer, Raytheon patent filed 1945; EIA household survey, 2015
+@conf solid
 
-Percy Spencer was an engineer at the American company Raytheon, working on magnetrons, the tubes that produce microwaves for radar. He had only a primary school education, but became one of the best engineers of his time. One day around 1945, as he stood near a magnetron, he noticed that a candy bar in his pocket had melted.
+Percy Spencer had one of the least likely careers in American engineering. Born in 1894 in Howland, Maine, he lost his father as a toddler, left grammar school around age twelve to work in a spool mill, and taught himself electricity and radio, later sharpening his skills in the Navy. By the Second World War he was at Raytheon, working on the magnetron, the vacuum tube that generates microwaves for radar. His redesign of how magnetrons were built, with stamped parts in place of machined ones, is widely credited with raising output to about 2,600 a day, though sources disagree on where production started.
 
-He was curious. He tried popcorn kernels, which popped, and then an egg, which exploded in the face of a colleague. Raytheon patented a microwave cooking device, and in 1947 sold the first Radarange. It was nearly six feet tall, weighed about seven hundred pounds, and cost thousands of dollars. Smaller ones, for homes, came out in the late 1960s. Today, more than ninety percent of American homes have one.
+Around 1945, the story goes, he was standing near an active radar set when a candy bar in his pocket melted. The tale is legend as much as record, and its details change with each retelling, but the chain of tests that followed is the credible part. Spencer was not the first to notice that microwaves heat things, only the first to investigate it. He tried popcorn kernels, which popped, and then an egg, which burst in a colleague's face. He then fed a magnetron's output into a closed metal box, which was the first true microwave oven. Raytheon filed a patent application for a microwave cooking oven on October 8, 1945. Spencer is reported to have received a small gratuity, about two dollars, as employee inventors often did.
+
+The physics is direct. A magnetron produces radiation at about 2.45 gigahertz. Water, fat and sugar molecules are polar, so they rock back and forth as the field reverses billions of times a second, and the friction between them becomes heat. Microwaves reach only a short way into food, a few centimeters, and heat deeper regions mostly by conduction. That is why microwaved food heats unevenly, why turntables and standing time exist, and why ice, whose molecules are locked in place, heats poorly while meltwater heats fast. It also explains the egg: steam builds up inside the shell faster than it can escape.
+
+The first commercial oven, the Radarange of 1947, was about six feet tall, weighed about 750 pounds and cost roughly $5,000, so it went to restaurants and ships. The first countertop home model, built by Amana, a Raytheon division, appeared in 1967 at $495. By 2015 the Energy Information Administration reported microwaves in 96 percent of American households. Good use follows the physics: stir halfway, let food sit afterward, cover it to hold steam, and never heat an egg in its shell or a tightly sealed container.
 
 # Burrs on a dog
-@src de Mestral, patent, 1955
+@src de Mestral, Swiss patent granted 1955; history of the hook and loop fastener
+@conf solid
 
-In 1941 a Swiss engineer named George de Mestral went for a walk in the Alps with his dog. When he got home, he found that the dog's fur, and his own trousers, were covered with burrs, the seed pods of the burdock plant. He was curious about how they stuck so firmly, and looked at one under a microscope.
+In 1941 a Swiss engineer named George de Mestral came back from a hunting trip in the mountains with his dog. Both of them were covered in burrs, the seed cases of the burdock plant, and picking them off was a chore. De Mestral put one under a microscope and saw that its surface was covered in tiny stiff hooks with curved tips, which caught on any loop they met, whether in cloth or in the dog's fur. The idea was to copy that two-part grip, with one strip of hooks and one strip of loops.
 
-He saw that each burr was covered in tiny hooks, which caught on loops in the fabric. It took him almost fifteen years to develop a way of making a fastener that used the same principle, with one strip of tiny hooks, and one of tiny loops. He patented it in 1955, and called it Velcro, from the French velours, velvet, and crochet, hook. It was used in space suits, in shoes and in many other places. It's a famous example of nature giving an idea to engineers.
+The idea was the easy part. Turning it into a product took about ten years, by one account, with about eight years spent on mechanizing the weaving of the hooks and a further year on building a loom that could trim the loops into hooks. His first strips were made of cotton, which frayed and wore out quickly, so he moved to nylon and later added polyester to strengthen the filament. He filed for a Swiss patent in 1951, and it was granted in 1955. He named the product Velcro, a blend of the French words velours, meaning velvet, and crochet, meaning hook.
+
+Sales started slowly. Early hook and loop tape looked cheap and was thought impractical for clothing, and it gained ground through a mix of fashion shows, including one at the Waldorf-Astoria in 1959, and other uses where its benefits were obvious. Aerospace was an early break, since it let astronauts get in and out of space suits and kept objects from floating about in weightlessness. NASA is popularly credited with inventing it, which is wrong. The patent expired in 1978 and many copies followed. Velcro is a brand name, and the generic term is hook and loop fastener.
+
+The story is often used as an example of biomimicry, which means borrowing from living structures, and it is a good one, with a caveat. The burr supplied the principle, but the engineering was the work: a decade of designing machinery so that millions of hooks could be woven reliably. It also explains why the fastener has the faults it does. The hooks bend after many uses and collect lint and hair, and each time that happens the grip weakens. When you next see one, look at the strip with a magnifier and you will see the burr's design in miniature.
 
 # A weak glue and a hymnbook
-@src Fry, 3M records; Nayak & Ketteringham, Breakthroughs!, 1986
+@src Silver and Fry, 3M; Nayak and Ketteringham, Breakthroughs!, 1986
+@conf solid
 
-In 1968 Spencer Silver, a chemist at 3M, was trying to make a very strong adhesive. He failed. He made a glue that was weak. It stuck to things, but could be peeled off without leaving a mark, and be used again. He thought it was interesting, but no one could think of a use for it. He promoted it inside the company for years.
+In 1968 Spencer Silver, a chemist at 3M in Minnesota, was trying to make an adhesive stronger than any the company sold. He got the opposite. His acrylate polymer formed tiny spheres, called microspheres, and where ordinary glue forms a smooth film that touches a surface everywhere, these spheres touched only at their tips. The result stuck lightly, could be peeled away cleanly, and could be pressed on again. By the standards of adhesives it was a failure, since an adhesive was supposed to hold. A patent for the microsphere adhesive was granted later, but for years nobody knew what to do with it.
 
-In 1974 another 3M employee, Art Fry, who sang in a church choir, was annoyed that the slips of paper that he used as bookmarks in his hymnbook kept falling out. He remembered Silver's glue, and put a little on the paper. The notes stayed put, and could be removed without damage. They were launched as Post-it Notes in 1980. Silver's glue had been a solution in search of a problem, until Fry found one.
+Silver did not drop it. He gave talks inside 3M for several years, trying to find someone who could use it. In 1974 a colleague, Art Fry, who attended one of those talks, connected it to a problem of his own. As Fry has told the story, his paper bookmarks kept falling out of the hymnbook when he sang in a church choir. A bookmark that clung to the page, and could be moved without tearing it, was exactly what the glue could do. The company also gave technical staff some freedom to work on projects of their own choosing, a policy often described as 15 percent time, which helps explain how such a side project survived.
+
+The product was not an instant hit. 3M test-marketed it in 1977 under the name Press 'n Peel in four cities, and the results were disappointing. In 1978 the company gave free samples to offices in Boise, Idaho, and more than 90 percent of the people who tried them said they would buy them. The product was renamed Post-it Notes and launched across the United States in 1980, then in Canada and Europe in 1981. The experience showed that the notes were hard to understand from a description. People had to hold one to see what it was for. Fry and his colleagues also had to solve a manufacturing problem, which was how to coat the paper so that the adhesive stayed on the note and did not rub off on the surface.
+
+Silver and Fry were inducted into the National Inventors Hall of Fame in 2010. The gap between the discovery and the product, from 1968 to 1980, is the point of the story. A solution can wait years for a problem, and it is found only when someone with a use meets someone with the material. The same idea works on a smaller scale: a result that fails your original goal may still be good at something you did not set out to do.
 
 # The broken flask
-@src Bénédictus, 1903
+@src Bénédictus, French patent, 1909; Société du Verre Triplex, 1911
+@conf solid
 
-In 1903 a French chemist, Édouard Bénédictus, was in his laboratory, when he knocked a glass flask off a shelf. It fell to the floor and cracked, but didn't shatter. It stayed in the shape of a flask, with the pieces held together. He asked his assistant what had been in it. It had held a solution of cellulose nitrate, a plastic, which had dried to form a thin coating on the inside.
+Édouard Bénédictus, a French chemist who was also a painter and designer, was working in his laboratory in 1903 when he knocked a glass flask off a shelf. It hit the floor and cracked into a web of lines, but it stayed in one piece. The flask had been coated inside by a dried film of cellulose nitrate, a plastic that is also called celluloid or collodion, and in the usual version of the story it had held a solution of it. The film had glued the fragments in place. Bénédictus noted it and did nothing for several years, so the episode did not lead directly to the invention.
 
-Bénédictus thought of the injuries from broken windshields, and he realized that this could be used to make safety glass. He patented a laminated glass, with a layer of plastic between two sheets of glass, in 1909. It was first used in gas masks in the First World War. It was adopted in cars in the 1920s, and is now required in windshields. A clumsy moment helped to save many lives.
+The connection came in 1909, when he read about a car accident in which two women were badly cut by flying glass. The idea of a sandwich, with a transparent plastic layer between two sheets of glass, followed. He registered French patent 405,881 on November 25, 1909, and in 1911 formed the Société du Verre Triplex, a name that points to the three layers. Laminated glass works because the plastic holds the pieces. When the glass breaks, the fragments stay stuck to the interlayer, so the pane cracks in a spiderweb pattern but stays in the frame, which differs from tempered glass, the kind used in side windows, which crumbles into small blunt pieces.
+
+Bénédictus was not the only person working on the problem. John Crewe Wood had already patented a windshield design in 1905. Laminated glass was widely used in the eyepieces of gas masks in the First World War, and car makers took it up through the 1920s and 1930s. Britain required safety glass in windshields from 1930. The cellulose nitrate layer had a flaw, which was that it yellowed with age. Polyvinyl butyral, invented in 1927 by Matheson and Skirrow, did not discolor, and within a few years of its adoption in the mid-1930s it had largely replaced the older interlayers in the United States.
+
+The same technology now covers far more than cars. Laminated panes are used in storm windows, glass floors, bank counters and buildings where noise or break-ins are a concern. The story of the flask is often told as pure luck, but the order of events matters. A cracked flask in 1903 produced no invention. A news item in 1909 gave an old observation a purpose. If you keep a note of an odd result, it may be the news story you read later that tells you what it was good for.
 
 # The rubber that Goodyear cooked
-@src Goodyear, Gum-Elastic and Its Varieties, 1853
-
-Natural rubber was a disappointment. In heat, it became soft and sticky, and in cold, it grew brittle. Many people tried to make it more useful. Charles Goodyear, an American inventor who was repeatedly in debt, and went to jail more than once for unpaid bills, devoted years to experiments.
-
-In 1839, according to his own account, he accidentally dropped a mixture of rubber and sulfur on a hot stove. It charred, like leather, but stayed flexible. He found the right temperature and time for heating, a process that is now called vulcanization, after Vulcan, the Roman god of fire. It made rubber durable and elastic. It led to tires, hoses, belts and shoe soles. Goodyear never became rich. He died deep in debt in 1860.
-
-# The sweet taste on his hands
-@src Fahlberg & Remsen, Berichte der deutschen chemischen Gesellschaft, 1879
-
-In 1879 Constantin Fahlberg, a Russian chemist who worked in the laboratory of Ira Remsen at Johns Hopkins University in Baltimore, was studying coal tar compounds. One evening, he sat down to dinner and noticed that the bread tasted unusually sweet. He realized that it was his hands. He had not washed them properly after the day's work.
-
-He went back to the laboratory, and tasted what was in his beakers, which was not wise, and found the sweet one. It was saccharin, the first artificial sweetener, about three hundred times sweeter than sugar. Fahlberg patented it, and made a fortune, without giving credit to Remsen, which angered him. It came into wide use during sugar shortages in the First World War. Questions about its safety were raised for years, and it's now regarded as safe.
-
-# The spring that walked
-@src James Industries; Fortune, 1945
-
-In 1943 Richard James, a naval engineer in Philadelphia, was working on a spring for ships, to keep sensitive instruments steady in rough seas. One of the springs fell off a shelf, and rather than lying where it landed, it flipped over end after end, and walked down to the floor. He took it home to show his wife, Betty, who said that children would like it.
-
-She found a name in the dictionary, Slinky, meaning sleek and graceful. They borrowed about five hundred dollars to make four hundred. In November 1945, at a department store in Philadelphia, Gimbels, the display was a slope with a Slinky walking down it. They sold all the Slinkies in ninety minutes. It has since sold hundreds of millions. It's a toy that was invented by chance, and with the price kept low for many years.
-
-# The wallpaper cleaner
-@src Rainwater, Kutol Products; Smithsonian
-
-Play-Doh began as a product for cleaning coal soot from wallpaper. In the 1930s the Cincinnati company Kutol Products made a soft, putty-like compound that was rolled over the walls. It worked well when homes were heated by coal. But after the Second World War, when oil and gas replaced coal, sales fell.
-
-In the early 1950s a nursery school teacher, who was the sister-in-law of the company's owner, found that children liked to model with the wallpaper cleaner. A nontoxic version was developed, with colors added. It was marketed in 1956, as Play-Doh. Within a few years, it was a huge success, and it's sold billions of cans. The product is a case of finding a new use for something that no longer worked in its old one.
-
-# Pie tins in the air
-@src Wham-O; Stancil, The Frisbee Book, 2011
-
-In the late nineteenth century, a bakery in Bridgeport, Connecticut, the Frisbie Pie Company, sold pies in round metal tins, stamped with the name Frisbie. College students in New England had a habit of throwing the empty tins to each other, shouting frisbie as a warning. After the Second World War, a Californian, Walter Frederick Morrison, made a plastic version, based on a flying disc that he and his future wife had tossed on a beach.
-
-He sold the disc under the name Pluto Platter, after the interest in flying saucers. In 1957 the toy company Wham-O bought the rights, and changed the name to Frisbee, which alluded to the tins. It has sold in the hundreds of millions, and gave rise to sports such as ultimate and disc golf. The name came from a pie.
-
-# The first photograph
-@src Niépce, 1826 or 1827; Daguerre, 1839
-
-The earliest surviving photograph was taken by a French inventor, Nicéphore Niépce, in about 1826 or 1827, from an upstairs window of his estate at Le Gras. He used a pewter plate coated with bitumen, a type of asphalt, which hardens in light, and exposed it in a camera for many hours, perhaps eight or more. The image, called View from the Window at Le Gras, shows rooftops, in a blurry way.
-
-Niépce teamed up with Louis Daguerre, a painter and showman. Niépce died in 1833, and Daguerre developed a faster, clearer process, using a silvered copper plate. He announced the daguerreotype in 1839, and the French government bought the rights, and gave them to the world. Exposure times fell to a few minutes. The first photo of a person, probably by accident, shows a man having his boots shined on a Paris street, in 1838.
-
-# Telescopes and spectacles
-@src Van Helden, The Invention of the Telescope, 1977; Rosen, 1956
-
-Spectacles were probably invented in Italy around 1286. Nobody knows who the inventor was. A monk in Pisa wrote in 1306 that they had been invented about twenty years before, and that he'd met the man who invented them. They were convex lenses, to help old people to read, and they spread quickly across Europe.
-
-The telescope came more than three hundred years later. In 1608 a Dutch spectacle maker, Hans Lipperhey, applied for a patent on a device that made distant objects seem near. The authorities refused, because other people claimed the same idea. Galileo heard of it in 1609, built his own, and turned it on the sky. He saw the mountains of the Moon, the moons of Jupiter, and the phases of Venus. A device meant for ships and soldiers changed astronomy.
-
-# The shopping cart
-@src Goldman, Oklahoma Historical Society; Smithsonian
-
-Before 1937, shoppers carried baskets. In that year, Sylvan Goldman, who owned a chain of grocery stores in Oklahoma City, noticed that customers stopped buying when their baskets got heavy. He looked at a folding chair, and had an idea. He asked a mechanic to attach wheels to the legs and a wire basket to the seat. The first carts were made.
-
-Shoppers didn't want to use them. Men thought them unmanly, and women thought them like a baby carriage. Goldman hired people, models, to push the carts around the store, to demonstrate that it was normal. It worked. Sales rose, since people bought more. Carts spread, and Goldman became a millionaire. In the 1940s, a design that nested was introduced, so that carts could be stored in a smaller space.
-
-# The pen that won the war
-@src Bíró; Smithsonian National Air and Space Museum
-
-László Bíró was a Hungarian journalist. He was annoyed by fountain pens, which leaked, and smudged. At a newspaper printing plant, he saw that the ink used for printing dried quickly. He thought it might work in a pen, but it was too thick to flow. His brother, a chemist, helped him to make a pen with a small ball at the tip, which picked up thick ink from a reservoir and rolled it onto the paper. They patented it in 1938.
-
-Bíró fled the Nazis, and moved to Argentina in 1940. The British Royal Air Force bought thousands of his pens during the war, since they worked at high altitudes where fountain pens leaked. Later the French Baron Bich simplified the manufacture. His company, Bic, sold the pen at a very low price. The ballpoint is still the best-selling pen. Bíró's birthday, September 29, is the Day of the Inventor in Argentina.
-
-# The first electronic television
-@src Schwartz, The Last Lone Inventor, 2002
-
-Philo Farnsworth was a farm boy from Idaho. At the age of fourteen, plowing a field, he realized that an image could be captured in horizontal lines, like the rows of a plowed field, and be sent as an electronic signal. He explained it to his chemistry teacher, who kept his sketch. At twenty-one, in a laboratory in San Francisco, he succeeded. On September 7, 1927, he sent an electronic image of a straight line.
-
-A struggle over patents followed with a large company, RCA. The teacher's sketch, which he produced, helped Farnsworth to win. By the time that television became popular after the Second World War, his patents had nearly run out, and he gained little. In his later years, he turned to nuclear fusion. He appeared once on television, on a game show, in 1957. The mechanical television of John Logie Baird, in Britain, came first, in 1926, but the electronic form won.
-
-# Was QWERTY made to slow typists?
-@src Liebowitz & Margolis, Journal of Law and Economics, 1990; Yasuoka & Yasuoka, 2011
+@src Goodyear, Gum-Elastic and Its Varieties, 1853; Hancock, British patent, 1843
 @conf mixed
 
-The keyboard layout used on most computers, called QWERTY after the first six letters on the top row, is awkward. Common letters are placed far from the strongest fingers. A popular story says that it was designed on purpose to slow down typists, so that the mechanical typewriter wouldn't jam. The story was widely repeated, and used as an example of how a poor standard can lock itself in.
+Natural rubber was a disappointment. In the 1830s a craze for rubber shoes, coats and hoses swept the United States, and the goods melted into a sticky mess in summer and went stiff in winter. The Roxbury Rubber Company in Massachusetts had thousands of its products returned because the rubber had rotted. Charles Goodyear, a hardware merchant from Connecticut who was repeatedly jailed for debt, spent years trying to make rubber stable. He had tried treating it with acids and other additives, and the results were partial and often failed with time.
 
-Historians now doubt it. The typewriter was invented by Christopher Latham Sholes, in Milwaukee, in the 1860s. The layout evolved over several years, and there's evidence that it was shaped by the needs of telegraph operators, who transcribed messages. It was sold by Remington in 1873. Rival layouts, such as Dvorak, have not been shown to be much faster. The truth is still debated, but the neat story may be too neat.
+The breakthrough came around 1839, when he heated rubber mixed with sulfur. In the usual story, a lump fell onto a hot stove and charred like leather but did not melt. Accounts differ on whether it was a stove or a frying pan, and the scene comes from Goodyear and his biographers, so the details should be treated as tradition. What was real was the result: heated with sulfur, rubber became firm and elastic over a wide range of temperatures. Goodyear spent years more working out the right amount of sulfur, heat and time. His United States patent was issued in 1844. William Brockedon, a friend of the English inventor Thomas Hancock, suggested the name vulcanization, after Vulcan, the Roman god of fire.
+
+The chemistry explains the change. Raw rubber consists of long, tangled molecular chains that slide past one another when warm, which makes it soft and sticky, and lock up when cold. Heating it with sulfur creates cross-links, which are short sulfur bridges between the chains. The chains can still stretch, but they are tied together and spring back, and that holds across a much wider range of temperatures. With far more sulfur, the result is hard rubber. Vulcanized rubber went on to tires, hoses, belts, shoe soles and insulation.
+
+Goodyear's own fortune never matched his invention. Hancock received a British patent in 1843, before Goodyear's was issued in the United States, and the priority was disputed for years. Goodyear won a patent suit in 1852, in which Daniel Webster argued his side, and he was jailed again in 1855 over debts incurred at a Paris exhibition. He died in New York on July 1, 1860, with nearly $200,000 in debt. The Goodyear Tire and Rubber Company, founded in 1898, was named in his honor and had no family link to him. The scorched lump meant something to him only because he had spent years learning how rubber failed.
+
+# The sweet taste on his hands
+@src Fahlberg and Remsen, 1879; National Toxicology Program, 2000; EPA, 2010
+@conf solid
+
+In 1879 a chemist named Constantin Fahlberg, born in Russia, was working in Ira Remsen's laboratory at Johns Hopkins University in Baltimore on coal tar derivatives. One evening at dinner, as the story goes, he noticed that his bread tasted strangely sweet. The sweetness was on his hands, and he traced it back to a compound he had made that day. Chemists of the period often tasted their products, which was risky, and Fahlberg went back and tasted the contents of his beakers until he found the one. It was benzoic sulfinide, which became known as saccharin, the first artificial sweetener.
+
+Saccharin is several hundred times sweeter than sugar, with one source putting it at about 500 times, and at high concentrations it leaves a bitter or metallic aftertaste. The body does not use it for energy, so it adds no calories. Remsen and Fahlberg published the work together, but in 1884 Fahlberg took out patents in several countries in his own name and began production near Magdeburg in Germany in 1886. Remsen was furious, and is reported to have called Fahlberg a scoundrel. Remsen went on to become president of Johns Hopkins, and Fahlberg became wealthy.
+
+Saccharin came into wide use during sugar shortages in the First World War, and later as a sweetener for people with diabetes. Its safety became a public argument in the 1970s, when studies found that very high doses caused bladder tumors in male rats. In 1977 the Food and Drug Administration tried to ban it, and public opposition led Congress instead to require a warning label. Later research found the rat result depended on a mechanism that does not operate in humans: microcrystals form in the rats' urine and injure the bladder lining, and the repair causes cells to overgrow into tumors. Studies of people have found no clear link to bladder cancer.
+
+The regulatory record moved to match. In 2000 the National Toxicology Program removed saccharin from its list of carcinogens, and the warning label requirement ended. The Environmental Protection Agency took it off its list of hazardous substances in December 2010, and the International Agency for Research on Cancer moved it from a group of possible carcinogens to a group of agents not classifiable. For a reader, the case teaches two separate things. A finding in animals at enormous doses does not automatically apply to people, and the mechanism matters. And the priority fight between a professor and his assistant is a reminder that credit and discovery are decided in different places. Saccharin is the main ingredient of the pink packets of Sweet'N Low.
+
+# The spring that walked
+@src James Industries; Slinky history, 1943 to 1998; Gimbels launch, 1945
+@conf solid
+
+In 1943 Richard James, a mechanical engineer working with the Navy, was testing tension springs meant to steady delicate instruments on ships in rough seas. One of the springs fell from a shelf, and instead of landing in a heap it stepped end over end down to the floor. James spent the next year testing different steel wires to find one that would walk reliably. His wife, Betty, was skeptical until neighborhood children showed interest in it. She picked the name Slinky, from a word she found in the dictionary meaning sleek and graceful.
+
+The first Slinky was two and a half inches tall, made of 98 coils of Swedish steel, and sold for $1. The couple are reported to have borrowed about $500 to have the first 400 made. In November 1945, the Tuesday after Thanksgiving, James set up an inclined plane in the toy section of Gimbels, a department store in Philadelphia, and demonstrated it. The first 400 sold in 90 minutes. About 300 million Slinkys were sold in the first sixty years.
+
+The physics is more interesting than it seems. A Slinky is a spring wound so loosely that, once the top coils tip over the edge of a stair, gravity pulls the leading end down while the stored elastic energy and momentum carry the trailing coils over. It will not walk on a flat table, because there is no slope to turn into motion. Another famous trick is to hold a Slinky by its top and let go. The bottom does not move at first and appears to hover, while the top collapses downward. The reason is that the news that the top has been released travels down the spring as a wave at a finite speed, so the bottom coils do not start to fall until the collapse reaches them.
+
+The business story had a harder turn. In 1960 Richard James left for Bolivia to work as a missionary with Wycliffe Bible Translators, and he was reportedly involved in a religious group that received large amounts of company money. Betty divorced him and took over, serving as president of James Industries from 1960 to 1998. She moved the company to Hollidaysburg, Pennsylvania, in 1964, and kept the price low so that children from less wealthy families could still buy one. The firm was sold to Poof Products in 1998. The toy is often called an accident, but it took a year of testing wires to turn a falling spring into a reliable product.
+
+# The wallpaper cleaner
+@src Kutol Products and Rainbow Crafts histories; General Mills; Hasbro
+@conf solid
+
+Play-Doh began as a cleaning product. In the 1930s Noah McVicker, who worked for Kutol Products, a soap maker in Cincinnati, developed a soft putty at the request of the Kroger grocery chain. Its job was to clean coal soot from wallpaper. Wallpaper of that time usually could not be washed, so the putty was rolled across the wall and lifted the grime. Hasbro, which makes Play-Doh today, describes the compound as mostly water, salt and flour. It worked well in homes heated with coal.
+
+After the Second World War, homes switched to gas and oil, and wallpaper became washable, and the product began to lose its market. Kutol was in trouble. Joe McVicker, Noah's nephew, joined the company with the aim of saving it. Kay Zufall, a nursery school teacher who was Joe's sister-in-law, found that her students enjoyed the putty as a craft material, and she persuaded Noah and Joe to sell it as a toy. The McVickers wanted to call it Rainbow Modeling Compound. Zufall and her husband proposed the name Play-Doh.
+
+In 1956 the McVickers formed Rainbow Crafts Company to sell the product, and department stores such as Macy's and Marshall Field's opened accounts that year. Sales reached nearly $3 million in 1958. General Mills bought Rainbow Crafts in 1965 for $3 million, the business merged with the toy maker Kenner in 1971, Tonka bought both in 1987, and Hasbro bought Tonka in 1991. By 2005 more than two billion cans had been sold since 1955, in 75 countries, at around 95 million cans a year.
+
+The material is simple dough chemistry. Flour supplies starch and protein, salt keeps the dough from spoiling and holds moisture, and water makes it pliable. It dries out in open air as the water evaporates, which is why the lid matters, and it contains wheat, which is relevant for children with a wheat allergy. A homemade version of flour, salt and water behaves in much the same way, though it will not keep as long. The story is a case of an old product finding a new use, but it also shows that the new use came from someone watching what children were already doing with the thing.
+
+# Pie tins in the air
+@src Wham-O, 1957; Morrison and Franscioni plastic discs, 1948; Headrick, 1976
+@conf mixed
+
+Before it was a toy, the Frisbee was a pie tin, or so the story goes. The Frisbie Baking Company, also called the Frisbie Pie Company, of Bridgeport, Connecticut, sold pies in tins stamped with its name, and students at Yale are said to have taken to throwing the empty tins to one another, calling out a warning as they flew. The tale is hard to document from the time and rests largely on later recollections. The company and the tins were real, and the name of the toy probably came from them.
+
+The man behind the plastic disc was Walter Frederick Morrison, a Californian. After Thanksgiving dinner in 1937 he and his future wife, Lucile, tossed a popcorn can lid back and forth, and later they found that strangers on a beach near Los Angeles would offer money for a cake pan they were tossing. After the war he and a partner, Warren Franscioni, were making plastic discs by 1948, a time when flying saucers were in the news. A redesigned version, the Pluto Platter, is dated to 1955. Plastic made the disc durable and cheap, and it flew better than metal.
+
+In January 1957 Morrison sold the rights to Wham-O, a California toy company run by Richard Knerr and Arthur Melin. In June 1957 they gave the disc the brand name Frisbee, taken from the pie tins that college students were reported to be throwing. Wham-O's designer Ed Headrick later redesigned the disc with raised ridges on top, in the mid-1960s, which made it fly more steadily. Frisbee is a Wham-O trademark, and the generic term is flying disc.
+
+Two sports grew out of it. Ultimate began in the late 1960s, with Joel Silver and Jared Kass among its founders, and the Ultimate Players Association was formed in the 1970s. Disc golf has an older prehistory, since in 1926 in Bladworth, Saskatchewan, schoolchildren played a game with tin lids, but Headrick standardized the modern game in 1976 with the pole hole target. A disc flies because of two effects. The spin gives it gyroscopic stability, so it does not tumble, and the curved top acts as a wing and produces lift. A flick of the wrist that adds spin matters more than force.
+
+# The first photograph
+@src Niépce, 1827; Gernsheim, 1952; Daguerre, 1839; Getty Conservation Institute, 2002
+@conf solid
+
+The oldest surviving photograph made in a camera is a hazy view of rooftops and farm buildings, taken by the French inventor Nicéphore Niépce from an upstairs window of his family estate, Le Gras, at Saint-Loup-de-Varennes. It is now dated to the summer of 1827, though its modern discoverer first placed it a year earlier. Niépce used a pewter plate about 16 by 20 centimeters, coated with bitumen of Judea, a natural asphalt that hardens where light strikes it. After the exposure in a camera obscura, he washed away the unhardened bitumen with lavender oil and white petroleum, and the contrast between the hardened coating and the bare metal formed the picture. He called the process heliography, which means sun writing.
+
+The exposure took a very long time. The traditional estimate is about eight hours, drawn from the fact that sunlight appears to strike buildings on opposite sides of the courtyard, but a modern researcher who recreated Niépce's methods concluded that it must have run for several days. The plate dropped out of sight for decades. The historians Helmut and Alison Gernsheim tracked it down in 1952, and it now belongs to the Harry Ransom Center at the University of Texas at Austin, where it sits in an oxygen-free case designed after a study by the Getty Conservation Institute in 2002 and 2003.
+
+Niépce began corresponding with Louis Daguerre, a painter and stage designer, in 1829. Niépce died in 1833, and his son Isidore inherited his rights. Daguerre used silver-plated copper sensitized with iodine and developed the hidden image with mercury vapor, which cut exposures from hours to several minutes, and later to about 15 to 30 seconds in good light once bromine or chlorine was added. The process was announced in 1839. On August 19 of that year the French government bought the rights, gave lifetime pensions to Daguerre and Isidore Niépce, and presented the daguerreotype to the world as a gift, except in England and Wales, where a patent was held by Richard Beard. A daguerreotype was a single mirror-like plate, which could be copied only by photographing it again.
+
+The first people to appear in a photograph did so almost by accident. Daguerre's view of the Boulevard du Temple in Paris, made in 1837 or 1838, took several minutes to expose, so the busy traffic left no trace. In the usual account, a man having his boots polished stood still long enough to register, which makes him one of the first people reliably shown in a dated photograph. Early photographs show only what held still, which is why they look so empty. Seeing it that way changes how you read them.
+
+# Telescopes and spectacles
+@src Giordano da Pisa, sermon, 1306; Lippershey, 1608; Galileo, Sidereus Nuncius, 1610
+@conf solid
+
+Spectacles were made in northern Italy in the late thirteenth century, and the date is usually given as about 1286. Nobody knows the inventor's name. The best evidence is a sermon preached in Florence in 1306 by a friar, Giordano da Pisa, who said that it was not yet twenty years since the art of making spectacles had been found, and that he had spoken with the man who first made them. Those early lenses were convex, which magnify, so they helped older people whose near vision had faded to keep reading. Lenses for nearsightedness came later. For more than three hundred years spectacle makers ground lenses across Europe, yet no documented telescope appears before 1608.
+
+The telescope appears suddenly in the Netherlands. On October 2, 1608, Hans Lippershey, a spectacle maker in Middelburg, applied to the States General for a patent on an instrument for seeing things far away as if they were nearby. The patent was refused, because knowledge of the device already seemed to be widespread. A few weeks later another instrument maker, Jacob Metius, applied as well. The government did pay Lippershey to make copies. His version magnified only about three times, but within months the Dutch perspective glass was being sold across Europe.
+
+Galileo heard of it in Venice in 1609 and built his own in Padua. His first magnified three times, then eight, and later ones reached twenty times or more. It used a convex lens at the front and a concave lens at the eye, which gives an upright image. He first sold it as a practical tool, demonstrating one to Venetian officials from a tower as a way to spot ships far out at sea. Then he pointed it at the sky. In 1609 and 1610 he saw hills and valleys on the Moon, four moons circling Jupiter, sunspots and the phases of Venus, and he published the findings in March 1610 in a short book, Sidereus Nuncius.
+
+The phases of Venus mattered most. A planet that circles the Sun, and lies sometimes between us and it, must show a full set of phases, as Galileo's drawings did, and this was hard to fit into the old Earth-centered model. They did not by themselves prove that the Earth moves, since other arrangements were possible. Johannes Kepler described a design with two convex lenses in 1611, which gave a wider view. Why it took so long to put two lenses together is not settled, but the telescope came from the craft of lens grinding, not from theory.
+
+# The shopping cart
+@src Goldman, 1937; Watson patent, 1949; Oklahoma Historical Society
+@conf solid
+
+Sylvan Goldman owned Humpty Dumpty, a chain of supermarkets in Oklahoma. The self-service grocery was still fairly new, since Clarence Saunders had opened the first Piggly Wiggly in Memphis in 1916, and customers carried hand baskets. In 1936 Goldman looked for a way to let people carry more. The usual account is that he noticed shoppers stopped adding things once their baskets became heavy. He based the answer on a wooden folding chair. With a mechanic named Fred Young, he built a metal frame on wheels that held two wire baskets, and he called it a folding basket carrier. The carts debuted on June 4, 1937.
+
+At first, almost nobody would use them. Some men considered pushing a cart effeminate, and some women thought it looked like pushing a baby carriage. Goldman responded as a marketer, not an engineer. He hired models to push the carts around the store and employed greeters to explain what they were for. Seeing other people use them made the carts look normal, and they caught on. Goldman became a multimillionaire.
+
+His first design had a drawback: it did not stack. Orla Watson, working with a Kansas City grocer named Fred Taylor, developed a nesting cart in 1946, with a swinging rear door that let one cart slide inside another, so that a long line of them took far less room and could be collected from a parking lot more easily. Goldman produced his own Nest-Kart in 1948, which led to a legal dispute. He gave up his rights in 1949, and Watson received the patent that August. The standard cart still works on that principle, and the flap you push as it nests is a descendant of Watson's door.
+
+The story is often told as one of invention, but the new part was social. The basic parts were old ones, a seat, wheels and a basket, and the harder job was changing customers' habits, not building the cart. Shoppers adopted it only when it ceased to look odd. It also shows how a retail tool and a store design depend on each other. A supermarket where people walk long aisles and fill a trolley is not the same business as a counter where a clerk fetches what you ask for.
+
+# The pen that won the war
+@src Bíró, British patent, 1938; Argentine patent, 1943; Bich, Bic Cristal, 1950
+@conf solid
+
+László Bíró was a Hungarian newspaper editor who lost time refilling fountain pens and cleaning smudged pages. He noticed that the ink used in newspaper printing dried almost at once, and he wanted a pen that could use something similar. The difficulty was that such ink is too thick to run down a nib. The answer was a small ball held in a socket at the tip. As the ball rolls across the paper, it picks up ink from a reservoir behind it and leaves a line, and it also seals the reservoir, keeping the ink from drying inside. His brother György, a dentist with some knowledge of chemistry, helped to make a suitable paste. Bíró filed a British patent on June 15, 1938.
+
+He was not the first. An American, John Loud, had patented a ballpoint in 1888 to mark rough surfaces such as leather and packaging, but it was too coarse for writing letters, and the patent lapsed. Bíró's contribution was a mechanism and an ink that worked together. In 1940 or 1941, with his brother and a friend, Juan Jorge Meyne, he left Europe for Argentina, and they filed a new patent there in 1943. The pen was sold in Argentina as the Birome, from the names Bíró and Meyne.
+
+The war gave it its first large order. The British engineer Frederick George Miles licensed the design, and his company made the pen for Royal Air Force aircrew, who used it as the Biro. Ballpoints worked better than fountain pens in aircraft, where, as usually explained, the lower air pressure at altitude made fountain pens leak. The pen did not win a war in any direct sense, of course. It was a useful tool for crews who had to write in the air, and the title is a flourish.
+
+After the war Marcel Bich, a Frenchman, licensed the design and turned it into a very cheap, disposable pen. The Bic Cristal was launched in December 1950, and he later shortened his surname to Bic, in 1953. It is reportedly the best-selling pen in the world. In Britain, biro is still a common word for a ballpoint. In Argentina, September 29, Bíró's birthday, is the Day of the Inventor. The change that mattered was small: a rolling ball moved the problem from how fast ink flows to how a ball turns.
+
+# The first electronic television
+@src Farnsworth, 1927; RCA patent interference, 1934 to 1936; Schwartz, The Last Lone Inventor, 2002
+@conf solid
+
+Philo Farnsworth was born in Beaver, Utah, in 1906, and his family moved to a farm near Rigby, Idaho, in 1918. In the summer of 1921, at about fourteen, he was plowing a field in straight parallel rows, and the idea came to him that an image could be broken into lines and sent as an electrical signal in the same way. He sketched it on blackboards for his chemistry teacher, Justin Tolman. The alternative at that time was mechanical television, in which a spinning disc with holes scanned the scene, which limited the sharpness of the picture. Farnsworth's idea had no moving parts. In his image dissector, light from the scene knocks electrons from a sensitive surface, and magnetic fields sweep the electron image past a small opening, so it can be read line by line.
+
+Backed by two investors, George Everson and Leslie Gorrell, he set up a laboratory at 202 Green Street in San Francisco. On September 7, 1927, when he was twenty-one, the apparatus sent its first image, a simple straight line, to a receiver in another room. His wife Pem recalled him saying that there it was, electronic television. His first television patent was granted on August 26, 1930. The mechanical television of the Scottish inventor John Logie Baird had been shown publicly in London in 1926, but electronic systems could be made sharper, and they won.
+
+A long fight over priority followed with the Radio Corporation of America, whose engineer Vladimir Zworykin had filed a patent in 1923. The patent office awarded priority for the image dissector to Farnsworth, in a ruling dated 1934 or early 1935 depending on the source, and RCA lost its appeal in 1936. Tolman helped by producing a sketch of the blackboard drawing that Farnsworth had shown him in 1922. In September 1939 RCA agreed to a license for about one million dollars. The war then paused consumer television, and by the time the postwar boom came, his main patents were near expiry, so he reportedly gained little from them.
+
+Farnsworth spent his later years on nuclear fusion. His fusor, which injects ions into a chamber, never became a power source, though it works as a small neutron source. On July 3, 1957, he was the mystery guest on the television game show I've Got a Secret. The panel failed to guess that he had invented electronic television, and he won $80. The line-by-line scan that he imagined from the rows of a field is still how television images are organized, as rows of picture elements sent in order.
+
+# Was QWERTY made to slow typists?
+@src Liebowitz and Margolis, 1990; Yasuoka and Yasuoka, 2011; David, 1985
+@conf mixed
+
+The keyboard used on most computers is named QWERTY after the first six letters on its top row. A popular story says that it was designed to slow typists down so that the typebars of early machines would not jam. The economist Paul David used QWERTY in a 1985 paper, Clio and the Economics of QWERTY, as a case of a standard that history locked in, and the tale has been repeated as a lesson on how a poor choice can stay put. The history of the keyboard is more complicated than that.
+
+The typewriter came from Christopher Latham Sholes, a newspaper editor and printer in Wisconsin. He and his partners, Carlos Glidden and Samuel Soulé, applied for a patent in 1867 and received it in 1868. The first model had two rows of keys in alphabetical order. In November 1868 Sholes rearranged the second half of the alphabet, and by April 1870 he had four rows that were close to the modern layout, with the vowels moved to the top. In 1873 his business partner James Densmore sold the manufacturing rights to E. Remington and Sons, whose mechanics finalized the layout within a few months. The jamming explanation is possible, since separating common letter pairs reduces clashes. But a design that cut clashes would let people type faster, not slower, and the claim that it was meant to slow them is hard to support.
+
+A different explanation was proposed in 2011 by the Japanese researchers Yasuoka and Yasuoka. Their hypothesis is that the arrangement of the letters grew out of feedback from telegraph operators, who transcribed Morse code messages and noticed which letter pairs, such as E and R, came together often in English. It is a hypothesis, and not all historians accept it. Another well-known story, that the top row holds all the letters of the word typewriter so that salesmen could type it quickly and impress customers, is unsubstantiated.
+
+What of the better layouts? August Dvorak patented his own simplified arrangement in 1936 and claimed large gains in speed. In 1990 the economists Stan Liebowitz and Stephen Margolis argued that the careful studies are inconclusive about whether Dvorak or other layouts offer real benefits, and that many studies claiming big gains were flawed, including some run by Dvorak. So the neat tale of a superior layout shut out by inertia may be too tidy. The dispute is not fully settled, though, and a modest advantage for some layouts remains possible.
+
