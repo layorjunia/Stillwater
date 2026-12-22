@@ -2,110 +2,156 @@
 @conf solid
 
 # How a great scholar's name became an insult
-@src Richard Stanyhurst; Oxford English Dictionary; history of the dunce cap
+@src Oxford English Dictionary; Richard Stanyhurst, 1500s; Richard Layton to Thomas Cromwell, 1535
+@conf solid
 
-The word dunce means a person who is slow to learn. It began as the name of a great thinker. John Duns Scotus was a Scottish theologian and philosopher of the late thirteenth and early fourteenth centuries, and for a long time his works were studied with respect. Writers in the sixteenth century, such as Richard Stanyhurst, explained dunce as coming from his name.
+John Duns Scotus was born around 1265 or 1266 in the Scottish town of Duns, in what is now the Borders, and he died in Cologne in 1308. A Franciscan friar and priest, he taught at Oxford, Paris and Cologne, and his contemporaries gave him the title Doctor Subtilis, the subtle doctor, for the fineness of his arguments. He defended the idea that being is a single concept that applies to God and to creatures, and he proposed haecceity, the quality of thisness that makes an individual thing the particular thing it is. He also argued that God could have kept Mary from original sin and that it was fitting to do so, a case that later helped shape Catholic teaching. The Church beatified him in 1993.
 
-In the 1500s the followers of Scotus, called Scotists, argued against the new learning of the Renaissance humanists. The humanists and reformers mocked them. The terms Dunsmen, duns and dunce became insults, and meant a person who was incapable of scholarship. The Oxford English Dictionary records the word in the mid-sixteenth century, for a follower of Duns Scotus, a pedant, and a fool.
+His followers, called Scotists, formed a major school of thought, and in Catholic Europe Scotism was at its height around 1600, when several universities had chairs devoted to it. But in the sixteenth century the humanists of the Renaissance, who wanted fresh study of classical texts and had little patience with scholastic logic, and the Protestant reformers who joined them, made the Scotists a favorite target. The Oxford English Dictionary records dunce in the mid-1500s for a follower of Scotus, a pedant and a fool, and the writer Richard Stanyhurst, who lived from 1547 to 1618, explained the word in just this way. His reputation in England also suffered in the Reformation, perhaps because he was a Franciscan.
 
-The dunce cap, the tall pointed hat that was placed on slow pupils, has a similar story. Scotus is said to have believed that a cone-shaped cap would funnel knowledge into the brain, and for centuries such a hat was a sign of an intelligent man. The first picture of the punishment hat is in a 1727 edition of a book. A scholar's name, and his hat, became the signs of a fool.
+The campaign was concrete. When King Henry VIII's commissioners visited Oxford in 1535, Richard Layton wrote to Thomas Cromwell that the court of New College was full of pages torn from the works of Scotus, with the wind blowing them into every corner.
+
+The dunce cap came later and its tie to Scotus is less sure. A popular story says that he believed a cone-shaped hat would funnel knowledge into the head, but no early source for this has been found. The phrase dunce's cap is recorded by 1791, and Charles Dickens used it in The Old Curiosity Shop in 1840. Schools in Europe and North America put the cap on slow or unruly children through the nineteenth century, and a 1927 editorial in the Educational Research Bulletin said that the rod and the cap had not been very successful. Some North American schools still allowed it in the 1950s.
+
+The word is a reminder that insults often outlast the argument behind them. Scotism was not stupid. Its ideas about individuality and about freedom of the will are still discussed by philosophers today. Words tend to keep the verdict of whoever won a quarrel, not the merits of the case.
 
 # The heat that Pasteur did not invent
 @series history
-@src Louis Pasteur, 1860s; Lazzaro Spallanzani, 1768; Tamonin-nikki
+@src Pasteur, 1864; Spallanzani, 1768; Appert, 1810; history of pasteurization
+@conf solid
 
-Pasteurization is named for Louis Pasteur, the French scientist who showed in the 1860s that gentle heating could kill the unwanted microbes in wine and keep it from spoiling. The process was later applied to milk and to fruit juices. It heats a food to a temperature below boiling, usually below 100 degrees Celsius, to destroy the germs that cause disease and decay, though most bacterial spores survive.
+Pasteurization takes its name from Louis Pasteur, who in 1864, on a summer vacation at Arbois in eastern France, found that briefly heating young wine to about 50 to 60 degrees Celsius (122 to 140 degrees Fahrenheit) killed the microbes that made it turn sour, without spoiling its aging. The method was first used for wine and beer, and later it was applied to milk and fruit juices. Pasteurization is not sterilization. It lowers the number of living microbes to a safe level and leaves behind most bacterial spores, which is why even pasteurized milk goes off in time.
 
-But the idea of heating drinks to preserve them was older than Pasteur. People in China are known to have heated wine for preservation by 1117, and the diary of a series of Japanese monks, the Tamonin-nikki, written between 1478 and 1618, describes the practice. In 1768 the Italian priest and scientist Lazzaro Spallanzani showed that a broth could be made sterile by heating.
+But heating drinks to preserve them was far older. Wine heated for preservation is recorded in China in AD 1117. In Japan, a diary kept by a series of monks, the Tamonin-nikki, mentions heating wine in entries dated between the late 1400s and the early 1600s. In 1768 the Italian priest and naturalist Lazzaro Spallanzani boiled meat broth for an hour, sealed the flask at once, and found that it stayed clear and free of microorganisms. He wanted to answer those who thought that life arose spontaneously in broth. Then in 1795 the French military offered a prize of 12,000 francs for a way to keep food for armies, and Nicolas Appert answered it by sealing food in jars and boiling them. He collected the prize in 1810 and published a book the same year.
 
-What Pasteur added was an explanation. He showed that microbes were the cause of spoilage, and that a mild heat could remove them without ruining the wine. Today the process is used in the dairy industry and many others, and newer methods, such as high pressure and pulses of electricity, are used to pasteurize without heat. A word that bears one man's name records a practice that many others had used.
+What Pasteur added was the reason. By showing that living microbes cause fermentation and spoilage, he turned a trade practice into a method with a theory behind it, and the theory told him how little heat was needed. Too much would harm the wine, so the aim was the lowest heat that did the job. The word thus honors the man who explained a practice, not the first to try it.
+
+The most important use came with milk, because raw milk can carry tuberculosis, brucellosis, diphtheria and scarlet fever, as well as bacteria such as Salmonella and Listeria. Franz von Soxhlet urged pasteurizing milk in 1886. New York City made it mandatory in 1910. The first US state to require it for dairy products did so in 1947, and the federal government required it for milk in interstate commerce in 1973. The usual standards today are about 63 degrees Celsius (145 degrees Fahrenheit) for 30 minutes, or about 72 degrees (161 degrees) for 15 seconds, and refrigerated milk treated in the quick way keeps for around two weeks. Ultra-high-temperature milk, heated to about 135 degrees for a second or two, is effectively sterile and can sit unrefrigerated in sealed packs for months.
 
 # From pirates to long speeches
 @series words
-@src Oxford English Dictionary; history of the Senate filibuster
+@src Oxford English Dictionary; Plutarch on Cato; US Senate history of cloture; Strom Thurmond, 1957
+@conf solid
 
-In a legislature, a filibuster is the use of long speeches and other delaying tactics to prevent a vote on a bill. It is called talking a bill to death. The word has an odd history, because it began as a name for pirates. It comes ultimately from the Dutch word vrijbuiter, which means a freebooter, a pillaging adventurer. The Oxford English Dictionary finds its only known early use in a 1587 book that described flibutors who robbed supply convoys.
+A filibuster, in a legislature, is the use of long speeches and other delaying moves to keep a bill from coming to a vote. The word began as a name for sea raiders. It goes back to the Dutch vrijbuiter, a freebooter. The Oxford English Dictionary finds an early English use in a book of 1587 that speaks of flibutors robbing supply convoys. It came back into English in the late eighteenth century by way of the French flibustier. Then in the early 1850s it was borrowed once more, from the Spanish filibustero, a lawless plunderer, and applied to Americans who raised private armies to seize land in Latin America. The best known was William Walker, who made himself president of Nicaragua in 1856 and was executed in Honduras in 1860.
 
-In the late eighteenth century the word came back into English through the French flibustier. In the early 1850s it was borrowed again, from the Spanish filibustero, meaning a lawless plunderer. It was applied to adventurers such as William Walker, an American who led private military expeditions in Latin America.
+By the middle and later nineteenth century the word had moved into American politics, meaning to hold up a legislative body by obstruction. The tactic itself is much older. The earliest known user is the Roman senator Cato the Younger. In the summer of 60 BC the general Julius Caesar returned from Spain and wanted both a triumph and the right to stand for consul without entering the city, which a triumph forbade. Cato spoke until the day ran out, so the request could not be put to a vote, and Caesar gave up the triumph and entered Rome to run.
 
-Over the middle and late nineteenth century it came to be used in American English for obstructing progress in a legislative body. The first known practitioner of the tactic was in ancient Rome. He was the senator Cato the Younger, who spoke at length to block a vote. A word for raiding ships came to mean raiding the time of a debate.
+In the United States Senate the filibuster is not in the Constitution. It became possible after an 1806 rule change removed a motion that could cut off debate, and it was first used in 1837. For most of the nineteenth century there was no way to end debate except by agreement. In 1917 the Senate adopted cloture, which let two-thirds of the senators end it. In 1975 the threshold was lowered to three-fifths of senators, which means 60 of 100.
+
+Some filibusters are remembered for their length. On August 28 and 29, 1957, Strom Thurmond spoke for 24 hours and 18 minutes against the Civil Rights Act of 1957, a record for a single speech at the time, and the bill passed anyway. In June 1964 a cloture vote ended the long Senate filibuster against the Civil Rights Act of 1964.
+
+The word has traveled from ships that raided supply convoys to speeches that raid a legislature's time. What it names is a tool of the minority, and whether it protects a position worth protecting or blocks a majority from acting depends on the case.
 
 # The tomb that gave us a word
 @series history
-@src Mausoleum at Halicarnassus, 353 to 351 BC; Antipater of Sidon
+@src Pliny the Elder, Natural History; Antipater of Sidon; Charles Newton, 1850s; British Museum
+@conf solid
 
-The Mausoleum at Halicarnassus was a tomb built between 353 and 351 BC in the city of Halicarnassus, now Bodrum in Turkey. It was built for Mausolus, a local ruler in the Persian Empire, and his sister and wife, Artemisia II. The architects were two Greeks, Satyros of Paros and Pythius of Priene.
+The Mausoleum at Halicarnassus was a monumental tomb built between about 353 and 351 BC in Halicarnassus, now the Turkish resort city of Bodrum. It was made for Mausolus, who ruled Caria, a region in southwestern Anatolia, from 377 BC until his death in 353 BC. He governed under the Persian Empire and moved his capital to Halicarnassus. His sister and wife, Artemisia II, ruled after him and lived only about two more years. The project seems to have been planned before Mausolus died, and the Roman writer Pliny the Elder reported that the craftsmen chose to finish it after their patron was gone.
 
-It was about 45 meters, or 148 feet, high, and its four sides were decorated with carved reliefs, each by a different famous Greek sculptor. In all it held some 400 statues. It was thought so beautiful that Antipater of Sidon included it among his list of the Seven Wonders of the Ancient World.
+It stood about 45 meters, or 148 feet, high, though Pliny's own figures work out to about 43 meters, so the exact height is not certain. The architects were Satyros of Paros and Pythius of Priene. Pliny says four celebrated Greek sculptors each decorated one side: Scopas on the north, Bryaxis on the east, Timotheus on the south and Leochares on the west. The tomb held some 400 freestanding statues. Pliny also describes a stepped pyramid for a roof, of 24 steps, topped with a statue of a four-horse chariot.
 
-The building stood for about 1,600 years, and was brought down by earthquakes between the twelfth and fifteenth centuries. It was the last of the six lost wonders to fall. The name of the tomb is still with us, since any grand tomb above ground is now called a mausoleum. The man who ruled for a quarter of a century is remembered mainly for a grave.
+Antipater of Sidon, a Greek poet who wrote in the second century BC, put the monument in his list of the Seven Wonders of the World. It lasted for centuries. Earthquakes between the twelfth and fifteenth centuries brought it down, and by 1404 little but the base could be recognized. In 1494 the Knights of St John used its stones to strengthen the castle at Bodrum, and more was broken up in 1522. In the 1850s the British archaeologist Charles Newton shipped sculptures and blocks from the site to the British Museum in London, where pieces of its sculpture can still be seen.
+
+Our picture of the building is therefore a reconstruction, based on Pliny's description, on fragments, and on the remains of the foundation. Architects have proposed several rival designs that fit the same evidence.
+
+The word mausoleion first meant a building belonging to Mausolus, and over time it was applied to any large tomb above the ground. In Rome the first emperor, Augustus, built one of his own. It is a small irony that a man who held power for about 24 years is remembered mainly for his grave, and for one that was finished after he was gone.
 
 # The youth who loved his reflection
 @series words
-@src Ovid, Metamorphoses; Greek myth of Narcissus and Nemesis
+@src Ovid, Metamorphoses, book 3; Conon, Narrations; Pausanias; Freud, 1914
+@conf solid
 
-In Greek mythology, Narcissus was a handsome young man who rejected everyone who loved him, including the nymph Echo. In the best known version, told by the Roman poet Ovid, the goddess Nemesis made him fall in love with his own reflection in a pool. He stayed by the water, unable to look away, until he died. In the place where he died, a flower grew, which is called the narcissus.
+In the best known telling, by the Roman poet Ovid in his Metamorphoses, completed around AD 8, Narcissus is the son of the river god Cephissus and the nymph Liriope. The seer Tiresias tells his mother that the boy will live a long life if he never comes to know himself. Narcissus grows up so beautiful that many desire him, and he scorns them all, among them the nymph Echo, who can only repeat the last words spoken to her and wastes away until only a voice remains. Another rejected lover prays that Narcissus may someday love and fail to win what he loves, and Nemesis, the goddess of retribution, hears the prayer.
 
-The story was popular. It appears in nearly fifty wall paintings at Pompeii, and in mosaics and on carved tombs. The name of the youth gave us the word narcissism, which now means an excessive love of oneself.
+At a clear pool Narcissus stops to drink and falls in love with the face that he sees. For a long time he does not understand that it is his own. Ovid has him realize it in a line that has been quoted ever since, in which he says that he is the one he sees. Knowing does not free him. He stays beside the water until he dies, and where his body lay the poet finds a flower with white petals around a yellow center.
 
-The goddess who punished him has also given us a word. Nemesis in Greek means distribution, from a verb meaning to give what is due. She was the goddess of retribution for hubris, which means arrogance before the gods. She was at first a distributor of fortune, good or bad, in due proportion to what each person deserved. In English, a nemesis is now an enemy who seems fated to bring us down. The two words are linked in a single story about the price of vanity.
+There are other versions. The mythographer Conon has a male suitor, Ameinias, who is spurned, kills himself at Narcissus's door and calls down vengeance. Pausanias, in the second century AD, tells of a Narcissus who loved his twin sister and found comfort in his reflection after she died because it reminded him of her, and he doubted that the flower came from the story at all. Pliny the Elder, who died in AD 79, held that the plant's name came from the Greek word narke, numbness, because of its heavy scent, and not from the youth. The tale was popular: Narcissus appears in almost fifty wall paintings at Pompeii.
+
+The name Nemesis comes from a Greek verb meaning to give what is due. In Hesiod she is a daughter of Night, and her task was to answer arrogance with a fitting punishment. English still uses nemesis for an enemy who seems fated to bring one down.
+
+The word narcissism entered psychology in the late 1890s, when Havelock Ellis and Paul Näcke used it for treating one's own body as a lover would, and Sigmund Freud's 1914 essay On Narcissism made it a central term for love turned toward the self. In everyday speech it now means vanity. Clinicians reserve narcissistic personality disorder for a long-lasting pattern with strict criteria that impairs a person's life, and a vain remark does not amount to it. Ovid's Narcissus is not strictly vain. He is deceived by an image and ruined by being unable to turn away from it.
 
 # The acrobat who gave us a garment
 @series history
-@src Jules Léotard, 1838 to 1870
+@src Jules Léotard, 1838 to 1870; Victoria and Albert Museum notes; history of the leotard
+@conf solid
 
-Jules Léotard was born in Toulouse, France, in 1838. His father ran a swimming pool and taught gymnastics, and the young man practiced over the water. He studied law and passed his exams, but at 18 he began to try out trapeze bars, ropes and rings suspended over the pool, and then joined a circus in Paris, the Cirque Napoléon.
+Jules Léotard was born on August 1, 1838, in Toulouse, where his father taught gymnastics and ran a swimming pool. The boy practiced over the water, on bars, ropes and rings hung above the pool, so that a missed grip ended in a splash. He was meant for the law and passed his law examinations, but the apparatus drew him away, and he went on to perform in the circus.
 
-On November 12, 1859, he performed the first flying trapeze routine, swinging from one bar to another, on three bars. In 1861 he appeared in London, at the Alhambra music hall. His act did not stress the danger. It was admired for its ease and grace, and it inspired wonder. A song of 1867, The Daring Young Man on the Flying Trapeze, was based on him.
+On November 12, 1859, at the Cirque Napoléon in Paris, he performed what is regarded as the first flying trapeze routine, using three trapezes and letting go of one bar to catch the next in the air. In 1861 he took the act to London, to the Alhambra music hall in Leicester Square. Part of its appeal was that he made the danger look easy. The popular song The Daring Young Man on the Flying Trapeze, which George Leybourne made famous in 1867, was inspired by him.
 
-He also designed a costume, a one-piece knitted garment that was tight, so that it would not catch on the equipment, and would let him move freely. It showed off his body, and it took his name. The leotard is worn by gymnasts and dancers. Léotard died of an illness in 1870, at the age of 32, but his name lives on in the clothing.
+He is remembered, though, for what he wore. He chose a one-piece knitted garment that fit closely. Its fit gave freedom of movement, left no loose cloth to catch on the equipment, and showed off his build. He called it a maillot, which is the general French word for different kinds of tight-fitting shirt. The English name leotard was attached to it only after his death: the first known use is from 1886, sixteen years after he died.
+
+Léotard died on August 16, 1870, in Toulouse, at the age of 32, of an infectious disease, which some accounts say was smallpox. The garment outlived him. In the early twentieth century circus performers and stage dancers wore versions of it, in the 1950s it was common in dance classes, and in the 1970s and 1980s it became fashion as aerobics took off, helped by exercise videos such as Jane Fonda's. Today it is standard for gymnasts, ballet dancers and figure skaters. The word honors a performer who solved a practical problem of movement, and who never used the word himself.
 
 # The road builder who gave us two words
 @series words
-@src John Loudon McAdam, 1756 to 1836
+@src John Loudon McAdam, 1820s; Edgar Purnell Hooley, tarmac patent, 1902; Bristol Turnpike Trust
+@conf solid
 
-John Loudon McAdam was a Scottish engineer who was born in Ayr in 1756. At fourteen he moved to New York, where he made his fortune as a merchant, and he returned to Scotland in 1783. He later became interested in roads, which in those days were rough tracks that turned to mud.
+John Loudon McAdam was born in Ayr, Scotland, on September 23, 1756. In 1770 he went to New York, where he worked in his uncle's counting house and became a merchant, and during the American Revolution a prize agent, who handled the sale of captured ships and cargoes. The work made him rich. He returned to Scotland in 1783, bought an estate in Ayrshire and became a trustee of the local turnpike, a toll road, which is where his interest in roads began. Family tradition holds that the name had once been McGregor and was changed to McAdam for political reasons in the time of James VI, when the MacGregors were under a ban.
 
-He invented a way of building a road with a smooth, hard surface. It used carefully chosen stones of mixed sizes, packed in a set structure, so that the road was firm, durable and not muddy. His method was called macadamisation, and a road built in this way was a macadam road. It spread across Britain and the rest of the world.
+He moved to Bristol in 1802, became general surveyor for the Bristol Corporation in 1804 and in 1816 surveyor to the Bristol Turnpike Trust. Roads of the time were rutted tracks that turned to mud. McAdam rebuilt them with layers of crushed stone bound with gravel, and gave the surface a camber, a gentle convexity so that rain ran off to the side and did not soak the foundation. He held that a road should be raised above the ground around it and kept dry. His method was called macadamization, and a road of this kind was a macadam road. It spread across Britain and abroad.
 
-Later a major improvement was made. A road builder added tar, first coal tar, to bind the stones of the surface together. The product was called tar macadam, shortened to tarmac. A name that is used at airports for a paved surface is thus a short form of the name of a Scottish road builder. His family name, which had been McGregor, had been changed to McAdam in the reign of James VI for political reasons.
+Macadam roads had a fault. They were prone to rutting and gave off dust, a problem that grew as motor traffic arrived. In 1901 a Welsh inventor, Edgar Purnell Hooley, noticed near an ironworks at Denby in Derbyshire a smooth stretch of road where a barrel of tar had spilled and the mess had been covered with furnace slag. The surface had set hard, with no ruts and no dust. He patented a process in 1902 for mixing tar with the crushed stone, laying it and compacting it with a steamroller, and in 1903 he formed the Tar Macadam Syndicate and registered Tarmac as a trademark. McAdam himself had never favored tar as a binder, and preferred materials that drained freely.
+
+So tarmac is short for tar macadam. Today the word is used for any paved surface, especially an airport apron, though the pavement is usually made with bitumen from petroleum and not the coal tar of Hooley's day. Two words thus preserve one man's name: one for the method he devised, and one for a later improvement that he had not chosen himself.
 
 # Who did and did not invent the flush toilet
 @series history
-@src Sir John Harington; Alexander Cumming, 1775; Thomas Crapper
+@src Harington, A New Discourse of a Stale Subject, 1596; Cumming, 1775; Bramah, 1778; Crapper
+@conf solid
 
-Thomas Crapper is often said to have invented the flush toilet. He did not. A forerunner of the modern flush toilet was built by an Elizabethan courtier, Sir John Harington, in the sixteenth century. In 1775 a Scottish mechanic, Alexander Cumming, designed and patented a toilet with an S-trap, the bent pipe that keeps sewer gas from coming back, and with a flushing mechanism.
+Thomas Crapper is the name most people attach to the flush toilet, and he did not invent it. He was a London plumber and manufacturer, baptized in Thorne, Yorkshire, in 1836 and dead in 1910, whose firm made and sold sanitary fittings. He held nine patents, three of them for improvements to water closets, such as the floating ballcock that shuts off the water as a cistern fills. None of them covered the flush toilet itself.
 
-Crapper was a London plumber of the late nineteenth century. He did much to make the flush toilet popular, and held nine patents, including one for the floating ballcock, which shuts off the water as the tank fills. He ran a successful business and put his name on his products.
+The idea is far older than he is. The Minoans had flushable pedestal toilets in the second millennium BC, which have been excavated at Knossos on Crete and at Akrotiri. The modern line begins in 1596, when the courtier Sir John Harington published A New Discourse of a Stale Subject, Called the Metamorphosis of Ajax, which described the water closet at his house in Kelston, Somerset. It had a tank, a valve to release the water and a wash-down action to empty the bowl, and he installed one for his godmother, Queen Elizabeth I, at Richmond Palace. The Ajax of the title is a pun on jakes, an old word for a privy.
 
-The word crap is not related to his name, though the coincidence has helped the myth. Many inventions are named for a person who improved or promoted the device, and not the first to think of it. Harington, Cumming and Crapper each added something, over three centuries. The history of the toilet is a good case of how an invention is the work of many hands.
+Two later inventors solved practical problems. In 1775 Alexander Cumming, a Scottish mechanic, patented the S-trap, a bend in the drain that holds standing water and seals the bowl against sewer air. It is still used. In 1778 Joseph Bramah, who found that Cumming's version tended to freeze in London houses, replaced its sliding valve with a hinged flap and patented a float valve for the tank, which makes his arguably the first practical flush toilet that did not need a hand to work it.
+
+Flush toilets spread slowly. They were widely sold only from the mid-nineteenth century, as cities grew and sewers were built, and George Jennings showed them at the Great Exhibition of 1851. Crapper's part came late: he was a leading manufacturer who popularized sanitary plumbing in homes, and the siphon cistern he sold came from the inventor Albert Giblin.
+
+The word crap does not come from his name. It is of Middle English origin, probably from Dutch and Old French words for chaff or refuse, and its first recorded use for bodily waste dates from 1846, when Crapper was about ten. A popular story says that American soldiers in Britain in the First World War saw his name on cisterns and carried the word home, but that is a folk explanation and is not established. Credit for an invention comes in at least three kinds: who had the idea, who made it work, and who made it common. Harington, Cumming and Bramah did the first two, and Crapper helped with the third.
 
 # What Al Gore said about the internet
 @series tech
-@src Al Gore, interview, March 1999; High Performance Computing Act, 1991
+@src Al Gore on CNN Late Edition, March 9, 1999; High Performance Computing Act, 1991; Cerf and Kahn, 2000
+@conf solid
 
-Al Gore is often quoted as having claimed that he invented the internet. He never said that. In an interview in 1999 he said that during his service in the United States Congress, he took the initiative in creating the Internet. It was a clumsy phrase, and it was widely mocked, but it referred to his work in politics.
+On March 9, 1999, Vice President Al Gore appeared on CNN's Late Edition with Wolf Blitzer. Asked why Democrats should back him over his rival for the nomination, Bill Bradley, he said that during his time in Congress he took the initiative in creating the Internet. The sentence was clumsy, and it was soon repeated as a claim that he had invented the Internet, which he did not say. The writers Philip Agre and Eric Boehlert later argued that early news stories helped turn the paraphrase into a legend, and the line became a standard joke for comedians.
 
-As a senator, he was the original drafter of the High Performance Computing and Communication Act of 1991. It gave large funding to supercomputing centers. That led to upgrades of a major part of the network, which was already in existence in the early 1990s, called NSFNet. It also helped the development of a program called NCSA Mosaic, a browser that made the World Wide Web popular.
+What did he actually do? Gore, then a senator from Tennessee, introduced the Supercomputer Network Study Act on June 24, 1986, which called for a study of linking the country's supercomputers. His High Performance Computing Act was signed by President George H. W. Bush in December 1991. It set aside about 600 million dollars for high-performance computing and for a national research and education network. It also helped to pay for the National Center for Supercomputing Applications at the University of Illinois, where a team that included Marc Andreessen created the Mosaic browser in 1993, which many credit with starting the Web boom of the 1990s.
 
-The people who invented the underlying technology were others. Vint Cerf and Robert Kahn designed the protocols that allow networks to talk to each other, and both of them have said that Gore was a leader in the policy that helped it to grow. The truth is that he did not invent it, and did not claim to. He was one of the politicians who understood early what it could become.
+The technical inventing was done by others. Vint Cerf and Robert Kahn designed the protocols, known as TCP/IP, that let separate networks exchange data, and described them in a paper in 1974. Tim Berners-Lee, at the CERN laboratory in Switzerland, proposed the World Wide Web in 1989. In the fall of 2000 Cerf and Kahn issued a statement saying that they did not believe Gore had meant to claim that he invented the Internet, and that his initiatives as a senator had a significant, beneficial effect on its development.
+
+So the accurate summary has three parts. The words he used claimed a political role and not a technical one. That role was real, in funding and legislation that helped the research networks grow into a public system. And the popular version, that he said he invented it, is a paraphrase that does not match the interview. A habit worth keeping is to look up the original sentence and the question that prompted it. Here the question was why voters should choose him over a rival, and the answer was a boast about his record, not about engineering.
 
 # The mass that does not increase
 @series sci
-@src Special relativity; invariant mass; Einstein's equation
+@src Okun, Physics Today, 1989; Einstein, letter to Lincoln Barnett, 1948; special relativity
+@conf solid
 
-It is often said that as an object approaches the speed of light, its mass increases without limit, and that this is why nothing can go faster. The idea is a common way of describing relativity. But modern physicists mostly avoid it. In special relativity, mass has two meanings. The invariant mass, also called rest mass, is the same for all observers in all frames of reference.
+A familiar explanation of why nothing can outrun light says that as an object speeds up its mass grows without limit, until pushing it harder gains nothing. Physicists now mostly avoid it. In special relativity, mass now means invariant mass, also called rest mass: a number that every observer measures the same, whatever their speed. An electron's mass is the same in a laboratory as in an accelerator at nearly the speed of light.
 
-What grows with speed is the energy and the momentum of a body. The relativistic mass, which depends on the observer's speed, is just another way of talking about its total energy. Writers on the subject now prefer to speak of the energy. The equation that is famous, E equals mc squared, is in full written with a factor, called gamma, that depends on speed. For an object at rest, gamma is one, and the familiar form results.
+What changes with speed is energy and momentum. The full relation says that the square of the energy equals the square of the momentum times c, plus the square of the rest mass times c squared. For a body at rest it reduces to E equals mc squared. For a moving one, the energy is gamma times mc squared, where gamma is one divided by the square root of one minus v squared over c squared. Gamma is about 2.3 at 90 percent of the speed of light, about 7.1 at 99 percent and about 22 at 99.9 percent, and it grows without limit as the speed nears that of light. That is the real reason nothing with mass can reach that speed: it would take unlimited energy.
 
-The old way of speaking has some truth in it. The inertia of an object, its resistance to being pushed, does grow as it speeds up, and a particle of light has no rest mass but adds to the inertia of a system that contains it. But saying that mass increases can give a wrong picture, in which the object itself changes. The better statement is that its energy and momentum grow.
+The older idea is called relativistic mass, which is simply the total energy divided by c squared. In a 1948 letter to Lincoln Barnett, Einstein wrote that it was better to use only the rest mass and to describe motion through energy and momentum. In 1989 the physicist Lev Okun argued in Physics Today, in an article called The Concept of Mass, that relativistic mass is archaic and confusing, and particle physicists do not use it. It misleads partly because it is not a single number: pushing a fast body along its line of motion takes gamma cubed times m for each unit of acceleration, but pushing it sideways takes only gamma times m.
+
+Some truth remains in the old picture. Light has no rest mass, yet it carries energy and so adds to the mass and weight of anything that holds it, and a sealed box of trapped light is heavier than the empty box. Heat works the same way: warming a kilogram of water by 80 degrees Celsius adds about 335,000 joules, a gain of about four billionths of a gram. Most of the mass of everyday matter is energy of this kind, since the three quarks in a proton account for only about one percent of its mass and the rest is the energy of the forces that bind them.
+
+So when a source says that mass increases with speed, translate it: the rest mass stays the same, and the energy and momentum grow.
 
 # Can you sink in quicksand?
 @series sci
-@src Physics of quicksand; soil liquefaction
+@src Khaldoun et al., Nature, 2005; soil liquefaction physics; Archimedes' principle
+@conf solid
 
-In adventure films, a person who steps into quicksand is dragged under, and disappears. It is a staple of fiction. In real life a person cannot be completely submerged in quicksand. It is a mixture of fine sand, silt or clay and water. It forms in loose sand that is saturated with water, when the sand is suddenly disturbed, and the water cannot escape.
+In adventure films a person who steps into quicksand is pulled under and vanishes. In real life a person cannot be completely submerged in it. Quicksand is not a special kind of sand but a mixture of fine sand, silt or clay with water. It forms when loose, water-saturated sand is suddenly disturbed and the water cannot escape, or where water flows upward through the ground, as from an artesian spring. The mixture then loses its strength and cannot hold up weight. The quick in the name is the old sense of living or moving.
 
-The sand then acts like a liquid, and cannot support weight. But a liquid has buoyancy. By Archimedes' principle, an object sinks only to the level at which its weight equals that of the mixture it pushes aside. Because the mixture is denser than water, and a human body is less dense than the mixture, a person floats, and sinks no further than the waist or chest.
+Quicksand also behaves oddly. It is a shear-thinning fluid: left alone it can look and feel solid, but a change in stress of less than one percent can make its viscosity drop suddenly. When it is disturbed, water and sand separate, and the sand settles into dense regions. A foot therefore sinks easily at first, and then it is hard to pull out, because a quick pull needs pressure to draw water back in and liquefy the sand again. A 2005 study by Khaldoun and colleagues in Nature reported that pulling a foot out at one centimeter per second takes about as much force as lifting a car.
 
-Quicksand is also strange in another way. It is a fluid that thins when disturbed. A small change in the stress on it can cause a sudden drop in its thickness, and then, when a person struggles, the water and the sand separate, so that the sand packs tightly around the legs. That makes it hard to pull out. The real danger is of being trapped by the legs, especially near the shore, where a rising tide can drown a person who is stuck.
+A person does not go under because of density. Quicksand weighs about 2 grams per cubic centimeter, roughly twice as much as water, while a human body is about 1. By Archimedes' principle, a floating body sinks until the weight of the fluid it displaces equals its own weight, which here means that about half of the body is below the surface, so a person floats at about the waist or chest. Struggling to get out and sinking deeper are not the same thing, since the sand grips as the legs are pulled and does not pull down.
+
+The real danger is being stuck. A person caught by the legs cannot easily move, and may be harmed by exposure, by animals, or by a rising tide if the quicksand is near the shore. Slow movement is said to help, since it gives water time to seep back around the leg, and leaning back to float face up spreads the weight. Pulling hard is what makes the sand grip. If a person is stuck, help from outside is the dependable answer.
+

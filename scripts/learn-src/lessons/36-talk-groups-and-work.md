@@ -144,21 +144,34 @@ There are limits, and they matter. The groups were small, they were students, an
 The usable lesson is about how to meet. A group gains from members who say what they actually think and give reasons, and who answer the reasons of others and not just the person. Real disagreement, handled with respect, is an input to good decisions, not an obstacle to them.
 
 # Groups that take turns are smarter
-@src Woolley et al., Science, 2010
 @series think
+@src Woolley et al., Science, 2010; Edmondson, Administrative Science Quarterly, 1999
 @conf mixed
 
-Is there such a thing as a group's intelligence, apart from the intelligence of its members? In 2010 Anita Woolley and her colleagues gave nearly seven hundred people a range of tasks, working in groups of two to five. The groups that did well on one task tended to do well on the others, which suggested a general factor, like IQ for groups.
+Is there such a thing as a group's intelligence, apart from the intelligence of its members? In 2010 Anita Woolley, Christopher Chabris, Alex Pentland, Nada Hashmi and Thomas Malone reported two studies in Science with 699 people working in groups of two to five on a range of tasks that included brainstorming, solving visual puzzles and negotiating. Groups that did well on one task tended to do well on the others. That pattern is what produces a general intelligence factor in individuals, and the authors called the group version the collective intelligence factor, or c.
 
-The score didn't depend much on how smart the individual members were. It was higher in groups where the members were good at reading each other's feelings, where the talking was shared fairly evenly, and where there were more women. Later work has questioned how far the results hold up, and some studies find that the members' own abilities matter more. But the finding about even turn-taking is intriguing. A group does better when everyone gets to speak.
+What predicted it was surprising. The c factor was not strongly related to the average or the maximum intelligence of the members. It was related to three other things. One was the average social sensitivity of members, measured with a test in which people judge a person's mental state from a photograph of the eyes. Another was the equality of conversational turn-taking, meaning that no one or two people dominated the talk. The third was the proportion of women in the group, which may be partly explained by the fact that women on average score higher on the social sensitivity test.
+
+There are things to hold back on. The groups were not assigned to take turns. The researchers measured how conversation went, so even turn-taking might be a result of a group being good at the task as much as a cause. The tasks were lab exercises done by strangers over a short time. Later studies have both supported and qualified the result. Some, including work with groups that met online, found that social sensitivity predicted group performance in much the same way, while other studies found that the members' individual abilities mattered more than the first paper suggested. The broad idea is intriguing, but the details are not settled.
+
+It fits other research on how teams work. In 1999 Amy Edmondson studied 51 work teams in a manufacturing company and found that teams where people felt safe to speak up, to ask questions and to admit mistakes, learned better and performed better. A group cannot use what it does not hear.
+
+For a meeting, this suggests a few habits. Notice who has not spoken and ask them directly. Go around the table before opening the floor, and keep any one person from taking most of the time. The aim is that the group has all of its members' information and not just that of the loudest.
 
 # When the crowd talks, it gets less wise
-@src Lorenz, Rauhut, Schweitzer & Helbing, PNAS, 2011
 @series think
+@src Lorenz, Rauhut, Schweitzer and Helbing, PNAS, 2011; Galton, Nature, 1907
+@conf solid
 
-The wisdom of crowds says that the average of many independent guesses is often very good. The key word is independent. In 2011 Jan Lorenz and his colleagues asked people factual questions, such as the length of a border or the number of murders in a city. Some people answered alone, and others saw what the rest of the group had guessed, and could revise.
+In 1907 Francis Galton reported in Nature on a weight-judging contest at a country fair, where visitors guessed the weight of an ox. The median of the guesses came within about one percent of the true weight, and Galton argued that the crowd's judgment could beat that of experts. It became a standard example of the wisdom of crowds, in which the average of many separate judgments can be very good. James Surowiecki, in a 2004 book, named the conditions: diverse opinions, independence, decentralization and a way to combine the answers. The word independence carries much of the weight. If each person's error is random, the errors cancel when averaged. If they all lean the same way, they do not.
 
-When people saw each other's answers, the guesses became more alike, but not more accurate. The crowd lost its diversity, and so it lost the errors that canceled each other out. People also felt more confident, though they were no more right. It is a warning about group discussions and polls. If people hear others' views before they form their own, the group can end up confidently wrong. It can help to collect people's ideas privately before sharing them.
+In 2011 Jan Lorenz, Heiko Rauhut, Frank Schweitzer and Dirk Helbing tested what happens when people hear each other. They asked 144 people factual questions, such as the length of a national border or the number of murders in a year. People answered alone and then revised their answers over five rounds. Some saw nothing about the others, some saw the average of the group's answers, and some saw all of them. Even this mild social influence weakened the crowd. The authors identified three effects. The estimates drew closer together without becoming more accurate, which they called the social influence effect. The truth was pushed toward the edge of the range of estimates, so that the group's spread was less useful as a guide to where the truth lay. And people became more confident after converging, although they were no more correct.
+
+In effect, a group that influences itself becomes a smaller number of independent opinions, and sometimes only one. A strong early guess pulls the rest of the group toward it, and the errors that were supposed to cancel now point the same way.
+
+There are limits. The study isolated the effect of seeing others' numbers. Real discussion that passes on facts and reasons can help a group, particularly when some members know things that others do not. The risk is with the exchange of bare opinions, and with groups where people defer to rank or to whoever speaks first.
+
+A simple remedy is to collect judgments privately before anyone shares them. Write down estimates or votes first, then reveal them together, and only then discuss. The Delphi method, developed at the RAND Corporation in the 1950s, builds on the same idea by gathering experts' judgments anonymously in rounds. Independence is easy to lose and hard to restore, so it is worth protecting at the start.
 
 # Standing meetings
 @src Bluedorn, Turban & Love, Journal of Applied Psychology, 1999

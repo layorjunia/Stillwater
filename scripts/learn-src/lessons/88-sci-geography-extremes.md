@@ -120,72 +120,122 @@ The flood of 31 January to 1 February 1953 showed how much was at stake. A North
 Safety standards in the Netherlands are set in advance. For the most densely populated areas the design standard is reported to be a flood about once in 10,000 years. The Dutch way of living below the sea is less about a single feat of engineering than about a permanent, paid-for, locally governed habit of maintenance, because the sea does not stop pressing.
 
 # The biggest island
-@src Danish Meteorological Institute; Greenland Ice Sheet studies
-
-Greenland is the largest island in the world, with an area of about 2.2 million square kilometers. It belongs to Denmark, but governs itself. It has only about fifty-six thousand people, most of whom live on the southwest coast. About eighty percent of the island is covered by an ice sheet, which is up to three kilometers thick.
-
-The ice sheet holds enough water to raise the level of the world's oceans by about seven meters if it all melted. It has been losing mass at an increasing rate, in recent decades, by hundreds of billions of tons a year. Much of the ice is more than a hundred thousand years old, and cores drilled from it give a record of past climates. The name, Greenland, was given by Erik the Red, to attract settlers.
-
-# Islands by the thousand
-@src Statistics Indonesia; Geospatial Information Authority of Japan
-
-Indonesia is made up of more than seventeen thousand islands, about six thousand of which are inhabited. It's the largest archipelago in the world. It stretches for about five thousand kilometers from east to west, a distance as great as that from London to Baghdad. The country has hundreds of languages and the fourth largest population in the world.
-
-Japan has even more islands than most people think. In 2023 the country counted 14,125, after a recount that used better methods. Earlier, the figure was 6,852. The four main islands hold almost all of the population. Both countries lie on the Pacific Ring of Fire, where many volcanoes and earthquakes occur. The difference between the two counts of Japan's islands shows that a definition of an island is needed for a count.
-
-# Eleven time zones, and twelve
-@src Time and Date; Russian Federal Agency for Technical Regulation
-
-Russia is the largest country in the world, and spans eleven time zones. When it's morning in Kaliningrad, it's already evening in Kamchatka, at the other end of the country. It would be natural to think that it has the most time zones of any country. In fact, France does, if you count its overseas territories.
-
-France has twelve, or thirteen if you include a claim in Antarctica, because of islands and territories, such as French Polynesia, Réunion and French Guiana, spread across the world's oceans. The United States has eleven, if you include its territories. China, which is about as big as the United States, uses only one, set to Beijing time, which means that the Sun rises at about ten in the morning in the far west.
-
-# Fifty-four countries
-@src United Nations
-
-Africa is the second-largest continent, and has fifty-four countries recognized by the United Nations, more than any other. Most of them became independent in the twentieth century, mainly between the 1950s and the 1970s. The borders were drawn by European powers, notably at the Berlin Conference of 1884 to 1885, which divided up the continent without consulting its people.
-
-Africa has about one and a half billion people, about eighteen percent of the world's population, and is the youngest continent, with a median age of around nineteen. More than two thousand languages are spoken. Nigeria is the most populous country, and Algeria the largest by area. The smallest country is the Seychelles, an island nation. The continent is growing fast, and by 2050, may have a quarter of the world's people.
-
-# The smallest country
-@src Holy See Press Office; Vatican Museums
-
-Vatican City is the smallest country in the world, with an area of about forty-four hectares, or a bit over a hundred acres. It's smaller than most golf courses. It lies inside the city of Rome, and has a population of around eight hundred. It's the seat of the Catholic Church, and is ruled by the Pope. It became independent under a treaty with Italy in 1929.
-
-It has its own post office, radio station, newspaper, bank, pharmacy and a small army, the Swiss Guard, whose members have been recruited from Switzerland since 1506. The country has no income tax, and has more than a thousand visitors for every resident. Monaco, the next smallest, is a little more than four times larger. The Vatican Museums hold one of the greatest collections of art in the world, including the Sistine Chapel.
-
-# Which river is longest?
-@src Contos & Tripcevich, Area, 2014
+@src Danish Meteorological Institute; Wikipedia on Greenland; GRIP and GISP2 ice core studies
 @conf mixed
 
-The Nile and the Amazon are the two candidates for the longest river in the world. The Nile is usually given as about 6,650 kilometers, and the Amazon as about 6,400. But the figures are disputed. The answer depends on where you say a river begins, and how you measure its winding course. The source of a river can be hard to define. There are many headwaters, and the lengths change with the seasons.
+Greenland is the largest island in the world that is not a continent, with an area of about 2.17 million square kilometers, 836,000 square miles, and only about 57,000 people. Because it is drawn near the top of the standard Mercator map, it looks as large as Africa, but Africa is about fourteen times larger. Most of its people live along the west coast, and the capital, Nuuk, is the largest town. Greenland is an autonomous territory in the Kingdom of Denmark: it had home rule from 1979, and a self-government law took effect on June 21, 2009, which gave it control over most domestic affairs.
 
-In 2007 a Brazilian team claimed that the Amazon was longer, at about 6,990 kilometers, by taking a different source in the Peruvian Andes. Other studies disagree. The Amazon is by far the largest by volume. It discharges about a fifth of all the fresh water that rivers deliver to the oceans, more than the next seven rivers together.
+About 81 percent of the island, some 1.76 million square kilometers, is covered by the ice sheet, which holds about 2.85 million cubic kilometers of ice. At its thickest it is more than three kilometers, about two miles, deep, and its average thickness is about 1.6 kilometers, roughly a mile. If it all melted, global sea level would rise by about 7 meters, 23 feet. Complete melting would take centuries or longer, but the ice sheet has been shrinking, and satellite measurements put its loss in recent years at the order of 200 to 300 billion tons of ice a year, with large swings from year to year that depend on summer melt and snowfall.
+
+The ice is also an archive. Cores drilled through the sheet in the early 1990s reach back more than 100,000 years, and they show that during the last ice age the climate changed abruptly many times, with warmings of several degrees within decades. That finding changed how scientists think about the climate system, since it showed that large shifts can happen quickly.
+
+The name is credited to Erik the Red, who, according to the Icelandic sagas, was outlawed from Iceland, explored this coast, and called the land Greenland to attract settlers. Norse settlement began in 986. The southern coast does have green patches in summer, though the interior is ice. The size of the island is real but misleading: most of it is ice, and the people live on a thin fringe of ice-free land around it. What Greenland holds is a store of water that affects coastlines everywhere, and a record of climates that no other place preserves so well.
+
+# Islands by the thousand
+@src Statistics Indonesia; Geospatial Information Authority of Japan, 2023 recount
+@conf mixed
+
+Indonesia is called the world's largest archipelagic state, and the usual count of its islands is more than 17,000, of which roughly 6,000 are inhabited. The chain stretches more than 5,000 kilometers from west to east, and the country has over 290 million people, the fourth largest population in the world, who speak more than 700 languages. The island figure is rounded because no single number is fixed. Official counts have risen as surveys improved, and some features are above water only at low tide, so the total depends on the date and on the method.
+
+Japan shows the problem clearly. For decades its official count was 6,852 islands. In 2023 the government recounted using digital maps, and the total rose to 14,125, more than double. No land had been created. What changed was how well it could be measured. Counts of this kind set a minimum size, and Japan's is reported to be a natural piece of land surrounded by water and about 100 meters or more around, so many small islets that earlier maps had missed were now included.
+
+Most of those islands are tiny and empty: only about 430 of them are inhabited. Japan's 123 million people are concentrated on a few large ones. Honshu alone holds about 81 percent, Kyushu 10 percent, Hokkaido 4.1 percent, Shikoku 2.8 percent and Okinawa Prefecture 1.2 percent, so the long tail of all the other islands holds less than one percent.
+
+Both countries lie on the Pacific Ring of Fire, where tectonic plates meet. Japan has 108 active volcanoes, about a tenth of the world's active volcanoes, and the same forces that cause earthquakes there and in Indonesia also build island arcs. The number of islands is not even fixed by nature, because volcanic ones can appear or vanish. Nishinoshima, in the Ogasawara chain south of Tokyo, grew greatly after eruptions that began in 2013. Krakatoa in Indonesia largely destroyed itself in 1883, and a new island, Anak Krakatau, emerged from the same site in the 1920s. The practical lesson is that a count of islands is a count under a definition. When you meet such a figure, ask what minimum size was used, how tides were treated, and what maps were used.
+
+# Eleven time zones, and twelve
+@src Time and Date; Wikipedia on Time zones by country; Russian time zone laws of 2011 and 2014
+@conf solid
+
+Russia spans eleven time zones, from Kaliningrad on the Baltic, two hours ahead of UTC, to Kamchatka, twelve hours ahead, so ten hours separate them. When it is breakfast in Kaliningrad, it is evening in Kamchatka. The count has not always been steady: Russia cut it to nine in 2011 and went back to eleven in 2014.
+
+It would be natural to think that the largest country has the most zones, but the record belongs to France. Metropolitan France is on one, one hour ahead of UTC, and the overseas territories add more, for twelve in all, or thirteen if the French claim in Antarctica, Adélie Land, is counted. They run from French Polynesia, ten hours behind UTC, and the Marquesas Islands, nine and a half hours behind, which is a half-hour zone, through French Guiana, three hours behind, to Réunion, four hours ahead, New Caledonia, eleven hours ahead, and Wallis and Futuna, twelve hours ahead. The United States also has eleven if its territories, such as Puerto Rico, Guam and American Samoa, are included. A large count therefore comes from scattered territory, and size on its own does not produce it.
+
+China goes the other way. It is about as large as the United States, but it uses one zone, UTC plus 8, Beijing time. The country used five zones before 1949 and then adopted one. For people in the far west the effect is large, because the sun there keeps a schedule nearly three hours behind the capital's. In Kashgar in midwinter the sun rises at roughly ten in the morning by official time. In the Xinjiang region many residents also follow an unofficial local Xinjiang Time, two hours behind Beijing, for daily life, so two clocks are in use side by side.
+
+The point is that time zones are decisions made by governments, and not features of the sky. A zone is supposed to be about 15 degrees of longitude wide, which is one hour of the sun's apparent motion, but boundaries and offsets are set by law, for trade, politics and convenience, and a country may choose to ignore its own geography. When you read that a country has a number of time zones, it is worth asking whether the number counts territory far from the capital.
+
+# Fifty-four countries
+@src United Nations; Wikipedia on Berlin Conference and World population; UN World Population Prospects, 2024
+@conf solid
+
+Africa has 54 countries that are members of the United Nations, more than any other continent. Western Sahara, whose status is disputed, is not among them. Most of the 54 are young. Ethiopia and Liberia were independent through the colonial period, but most of the others won independence from European rule between the 1950s and the 1970s, and in 1960 alone 17 countries became independent. The newest, South Sudan, separated from Sudan in 2011.
+
+The borders have a particular story. The Berlin Conference met from November 1884 to February 1885, with fourteen delegations from Europe, the United States and the Ottoman Empire and none from Africa. It agreed on rules for claiming territory: a power had to hold treaties with local leaders, fly its flag, and set up an administration and police. It also confirmed King Leopold II's hold on the Congo basin. It is often said that the conference drew the map of Africa, but historians stress that it drew few borders itself, and most were settled by treaties among the colonial powers over the following two decades. What the rules did was speed a rush: by 1914 about 90 percent of the continent was under European control.
+
+Africa has about 1.5 billion people, which the UN's 2024 estimates put at about 18.6 percent of the world's population, and it is the youngest continent, with a median age of about 19. The UN projects about 2.5 billion by 2050, roughly a quarter of the world. About two thousand languages are spoken there, roughly three in ten of the world's languages. Nigeria is the most populous country, Algeria is the largest by area, and the Seychelles, an island nation in the Indian Ocean, is the smallest.
+
+The range inside the list is large. Algeria is about 5,000 times the area of the Seychelles, and the countries differ as much in climate, language and history as the countries of any other region. The useful habit is to treat Africa as a continent of 54 states, each with its own past, and not as a single place with a single story.
+
+# The smallest country
+@src Holy See Press Office; Wikipedia on Vatican City; Lateran Treaty, 1929
+@conf solid
+
+Vatican City is the smallest country in the world, with an area of about 0.49 square kilometers, roughly 120 acres, by one common figure, and 44 hectares, about 109 acres, by another. Fewer than 900 people live there. It lies inside the city of Rome and is the seat of the Catholic Church. The state was created by the Lateran Treaty with Italy, signed on February 11, 1929, and in force from June 7 of that year, which ended a dispute between the papacy and the Italian state that had lasted since Rome was taken in 1870.
+
+Its status is more complicated than the word country suggests. Vatican City is a state, while the Holy See, the central government of the Catholic Church, is a separate body under international law. It is the Holy See that holds permanent observer status at the United Nations, with all the rights of a member except a vote in the General Assembly. Vatican City is one of the few widely recognized independent states that are not members of the UN. The pope is the head of both.
+
+It runs like a small state. It has its own post office and stamps, a radio station that was founded in 1931 with the help of Guglielmo Marconi, a newspaper, L'Osservatore Romano, a pharmacy, a bank and a railway station with a short stretch of track. The pope's guard is the Pontifical Swiss Guard, which has recruited from Switzerland since 1506 and has about 135 members. It is often described as the world's smallest army, though its work is protection and ceremony.
+
+The next smallest country, Monaco, is about four to five times larger, at roughly two square kilometers. The Vatican Museums hold one of the great collections of art, including Michelangelo's ceiling in the Sistine Chapel, painted from 1508 to 1512, and they draw several million visitors a year, many times the number of residents. The smallness is useful to understand: Vatican City is not a country that happens to contain a church, but a church's headquarters given the legal form of a state, so that the pope could act without being subject to any other government.
+
+# Which river is longest?
+@src Contos and Tripcevich, Area, 2014; Liu et al., 2009; Britannica
+@conf mixed
+
+The Nile and the Amazon are the two candidates, and the honest answer is that the figures depend on decisions that no one has settled. Britannica gives the Nile as about 6,650 kilometers (4,130 miles) and the Amazon as about 6,400 (3,976). A 2009 study by Liu and colleagues, using other measurement methods, got 7,088 for the Nile and 6,575 for the Amazon. In both pairs of figures the Nile comes out ahead.
+
+The disputes come from a few choices. One is the source. A river has many headwaters, and the one farthest from the mouth is not always obvious. The Amazon's source is usually placed at the Carhuasanta stream on Nevado Mismi in the Peruvian Andes, which was known more than a decade before 2007, and a 2014 paper by Contos and Tripcevich argued that the most distant source lies in a different branch, in the Mantaro drainage. Another choice is the mouth. The Amazon's mouth is a broad estuary that mixes with the Pará River, and whether the course south of Marajó Island counts as part of the Amazon or as the separate Tocantins changes its length.
+
+In 2007 and 2008 some scientists claimed that the Amazon is the longer river, by measuring it together with the Pará estuary and the longest tidal channel connected to it. A BBC report in June 2007 put the margin at about 100 kilometers. Satellite measurement from the Mismi source gives no more than about 6,400 kilometers without those additions. Scale also matters: the more detail a map shows, the more bends it records, and channel choices in braided stretches and meanders that shift over the years change the totals too.
+
+By volume the question is not close. The Amazon delivers about a fifth of all the fresh water that rivers carry to the oceans, more than the next several largest rivers put together. A fair summary is that the Nile is conventionally listed as the longest and the Amazon is by far the largest. Longest is a convention that depends on where you start and where you stop, so a figure for a river's length is best read together with the rules used to produce it.
 
 # The roof of the navigable world
-@src Dejoux & Iltis, Lake Titicaca: A Synthesis of Limnological Knowledge, 1992
+@src Dejoux and Iltis, Lake Titicaca: A Synthesis of Limnological Knowledge, 1992; Wikipedia on Lake Titicaca
+@conf solid
 
-Lake Titicaca lies on the border between Peru and Bolivia, in the Andes, at an altitude of about 3,800 meters, or over twelve thousand feet. It's the highest large lake in the world that can be navigated by commercial ships. It's also the largest lake in South America by volume, and covers about eight thousand square kilometers.
+Lake Titicaca lies on the border of Peru and Bolivia on the high Andean plateau, at an elevation of 3,812 meters, 12,507 feet. It covers about 8,372 square kilometers and holds about 896 cubic kilometers of water, with an average depth of about 107 meters and a maximum of about 280 meters. It is often described as the largest lake in South America by volume. It is also often called the highest navigable lake in the world, a claim that refers to lakes used by commercial craft. Higher lakes exist, among them Lake Puma Yumco in Tibet, at about 5,030 meters the highest large lake, so the claim depends on the word commercial.
 
-The Inca believed that the Sun was born on one of its islands. The Uros people live on floating islands that they make from the totora reeds that grow in the lake. They renew the top layer constantly, as the bottom rots. The lake is home to a giant frog, the Titicaca water frog, which has a lot of loose skin that allows it to breathe underwater, in the thin air.
+In Inca religion, as usually reported, the sun god was born on the Island of the Sun, Isla del Sol, one of the lake's islands. The Uros people build floating islands from layers of cut totora, a buoyant reed that grows in the shallows. The reed rots at the bottom, so they keep adding fresh reed on top, which renews the island over time. A typical island is about 15 meters on a side and can be moved to deeper water or to another part of the lake. In 2011 about 1,200 Uros lived on some 60 such islands, and a storm in 1986 devastated them, after which many rebuilt closer to shore.
+
+The lake is also the home of the Titicaca water frog, a very large aquatic frog that lives almost entirely in the lake and is threatened. Its skin hangs in loose folds, which give it more surface for taking oxygen directly from the water. That matters at this height, where the thin air and the cold water hold little oxygen. Other native species have fared worse. The Titicaca orestias, a small native fish, is likely extinct, last seen in 1938, after predation and competition from introduced fish.
+
+The lake faces other pressures. Levels have fallen since 2000, from shorter rainy seasons and glacier melt: between April and November 2009 the level dropped 81 centimeters, the lowest since 1949. Growing cities in the watershed sometimes outpace their waste treatment, and a 2011 UN report found high cadmium, arsenic and lead in parts of the lake. In 2012 the Global Nature Fund named it Threatened Lake of the Year. Its fame as the roof of the navigable world is true as far as it goes, and it sits beside a fragile basin that millions of people depend on.
 
 # Why Greenland looks so large
-@src Mercator, 1569; Monmonier, Rhumb Lines and Map Wars, 2004
+@src Mercator, 1569; Monmonier, Rhumb Lines and Map Wars, 2004; Wikipedia on Greenland
+@conf solid
 
-On many world maps, Greenland looks about as big as Africa. In reality, Africa is about fourteen times larger. The difference is a result of the map projection. In 1569 the Flemish geographer Gerardus Mercator created a map that was designed for sailors. On it, a straight line of constant compass direction is a straight line. This was very useful for navigation.
+On many world maps Greenland looks about as big as Africa. In fact Africa is about fourteen times larger: Africa covers about 30.4 million square kilometers, and Greenland about 2.17 million. The difference comes from the map projection. In 1569 the Flemish geographer Gerardus Mercator published a world map made for sailors. On it, a line of constant compass direction, which sailors call a rhumb line, is a straight line, so a navigator can draw a course with a ruler and follow it with a compass. That was a great help at sea, and the projection still has that use.
 
-To achieve it, the map has to stretch the areas toward the poles, and the stretching gets larger the farther they are from the equator. So Greenland, Canada and Russia look huge, and Africa and South America look small. There's no way to show a sphere on a flat map without distortion. Many alternative maps, such as the Gall-Peters, have been proposed, but all of them distort something.
+To achieve it, the map has to stretch east-west distances more and more toward the poles, and to keep angles correct it stretches north-south distances by the same factor. At a latitude of 60 degrees every distance is doubled and every area is four times too large. At 70 degrees the areas are about eight and a half times too large, and Greenland, which lies between about 60 and 83 degrees north, is stretched by roughly ten times near its middle and far more at its northern tip. Africa straddles the equator, where the distortion is least, so it is drawn closest to its true size. Canada and Russia are inflated in the same way as Greenland.
+
+No flat map of a sphere can be free of distortion. Carl Friedrich Gauss proved in 1827 that a curved surface like a sphere cannot be flattened without stretching or tearing it, and every projection chooses what to give up. Mercator keeps angles and gives up area. The Gall-Peters projection, described by James Gall in 1855 and promoted by Arno Peters from 1973, keeps area correct but stretches shapes, so that continents near the equator look long and thin, and many cartographers have criticized it for that. Compromise projections such as the Robinson and the Winkel Tripel give up a little of everything. Online maps from services such as Google use a version of Mercator, called Web Mercator, because its angles stay true as you zoom in on a street.
+
+The practical lesson is to remember that a world map is a decision. When size matters, such as comparing countries, check the numbers for area, not the picture. When direction or local shape matters, such as navigating a city, the map that distorts size is the right one.
 
 # Where the sun rises over the Pacific
-@src Panama Canal Authority
+@src Panama Canal Authority; Wikipedia on the Panama Canal; coordinates of Colón and Panama City
+@conf mixed
 
-Panama is a country of surprises. Most people picture it as a thin strip of land between the Atlantic on the east, and the Pacific on the west. But because the isthmus twists, running east and west instead of north and south, the Atlantic entrance of the canal is farther west than the Pacific entrance. A ship traveling through the canal from the Atlantic to the Pacific goes southeast.
+Most people picture Panama as a strip of land running north to south, with the Atlantic on the east and the Pacific on the west. In fact the isthmus is shaped like a sideways S and runs mostly east to west, so the Caribbean coast lies to the north and the Pacific coast to the south. As a result the canal runs northwest to southeast. The Atlantic entrance, at Colón, is about 40 kilometers west of the Pacific entrance, at Panama City, since Colón is at about 79.9 degrees west and Panama City at about 79.5 degrees west. A ship passing from the Atlantic to the Pacific ends up farther east than where it began, which surprises those who expect it to travel west.
 
-It's often said that Panama is a place where you can see the Sun rise over the Pacific, and set over the Atlantic. At the Pacific end of the canal, the bridge, the Bridge of the Americas, is about forty-three kilometers east of the Atlantic end, at Colón. The canal is about eighty kilometers long. A passage takes about eight to ten hours, with locks that lift ships twenty-six meters.
+The canal is 82 kilometers, 51 miles, long. Ships do not cross at sea level: locks lift them up to Gatun Lake, 26 meters, 85 feet, above the sea, and lower them again on the other side. In 2017 ships took an average of about 11.4 hours between the two outer locks. A French company began the work on January 1, 1881, and suspended it in 1889 after it went bankrupt, with more than 22,000 deaths during those years, mostly from disease. The United States took over in 1904 and finished in 1914, with about 5,600 more deaths, and the canal opened formally on August 15, 1914. A third, larger set of locks began commercial operation on June 26, 2016.
+
+You will often read that Panama is a place where the sun rises over the Pacific and sets over the Atlantic. The geometry shows why people say it. Because the isthmus lies east to west, the Pacific coast faces south and the Caribbean coast faces north, and each coast curves, so at some places and times the sun's rising point is over Pacific water and its setting point over the Caribbean. But the point where the sun rises moves through a range of about 47 degrees across the year, from the northeast in June to the southeast in December. Whether the sun rises over water therefore depends on the season and on where you stand, which makes the claim a curiosity that holds in some spots and months, and not a rule about the country.
+
+A better habit is to check coordinates before trusting a compass direction. The names Atlantic and Pacific suggest east and west, but on this isthmus the Pacific end is the eastern one.
 
 # Eight billion people
-@src United Nations, World Population Prospects, 2022
+@src United Nations, World Population Prospects, 2022 and 2024; Wikipedia on World population
+@conf mixed
 
-On November 15, 2022, the United Nations declared that the world's population had reached eight billion. The figure is an estimate. It had taken twelve years to rise from seven billion, in 2011. In 1800 there were about a billion people. It took more than a century to double, and the population then grew very fast in the twentieth century, due to advances in health, and falling death rates, especially among children.
+The United Nations dated the arrival of the world's eight billionth person to November 15, 2022. The date is symbolic, because it rests on estimates with margins of error, and many countries lack complete counts. For most of history the number grew slowly. The UN's milestones are about 1 billion in 1804, 2 billion in 1927, 3 billion in 1960, 4 billion in 1974, 5 billion in 1987, 6 billion in 1999, 7 billion in 2011 and 8 billion in 2022. It took 123 years to go from one billion to two, and the most recent billion took about 11.
 
-The rate of growth is now slowing. Families are smaller in most places, and the UN expects that the population will peak at about ten billion, around the 2080s, and then begin to fall. In 2023, India passed China as the most populous country. Half of the world's people live in just seven countries. The fastest growth is in Africa, and many countries in Europe and East Asia are shrinking.
+The twentieth-century surge came mainly from falling death rates, especially among children, as vaccines, clean water, better food and antibiotics spread. Births per woman were high at first, nearly five on average in 1950, and the surge took place while families were still large and the deaths among their children were falling. Fertility has since fallen in most of the world and is now a little over two children per woman.
+
+The rate of growth is therefore slowing. The UN projects about 9.7 billion people in 2050 and a peak a little over 10 billion in the 2080s, followed by a slow decline. These are medium-variant projections, the UN's central guess, and they are revised as fertility falls faster or slower than expected: the 2019 revision had 10.9 billion for the year 2100, while the 2024 table has 10.18 billion. The projections are best read as a range, not a prediction.
+
+The distribution is changing as well. In April 2023, by UN estimates, India passed China as the most populous country, at about 1.43 billion people against about 1.41 billion. China's official count fell in 2022, its first fall in about six decades. The ten most populous countries hold about 57 percent of all people, and Asia holds about 60 percent. Africa had about 17 percent of the world's people in 2020 and is projected to have about a quarter by 2050, making it the fastest-growing region, while many countries in Europe and East Asia are shrinking. The shape of the change is not an explosion that never ends, but a peak, with growth moving from Asia toward Africa.
+

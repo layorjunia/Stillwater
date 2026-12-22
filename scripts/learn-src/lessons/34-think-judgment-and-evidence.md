@@ -128,100 +128,198 @@ Results are not irrelevant. If a surgeon's patients die far more often than othe
 Good outcomes can follow poor decisions, and bad ones follow good decisions, because chance has a part in nearly everything. A useful habit is to write down the reasoning at the time of a decision, and to review later what was known and what was luck as two separate questions. The question to ask is whether the choice was reasonable, given what was known then.
 
 # Doubling a tiny risk
-@src Gigerenzer et al., Psychological Science in the Public Interest, 2007
+@src Gigerenzer et al., Psychological Science in the Public Interest, 2007; Furedi, Human Reproduction Update, 1999
+@conf solid
 
-In October 1995 British health authorities warned that a type of contraceptive pill, called third generation, doubled the risk of blood clots compared with older pills. The news was widely reported. Many women stopped taking it. In the following year, the numbers of conceptions and abortions rose, and so did births.
+In October 1995 the United Kingdom's Committee on Safety of Medicines warned that contraceptive pills containing the hormones gestodene or desogestrel, often called third generation pills, carried a higher risk of venous thromboembolism, which means a blood clot in a vein. A letter to doctors followed on October 18, and the news was reported widely under a simple message: the risk doubled. The figures behind it, as Gerd Gigerenzer and colleagues later set out, were about one case of thrombosis in 7,000 women a year taking the older pill and about two in 7,000 taking the newer one. Doubling is true. It also means one extra case for every 7,000 women over a year.
 
-The warning was about relative risk. Doubling a very small risk gives a still small risk, and the extra clots were a handful of cases per ten thousand women, while an unplanned pregnancy is a much more common event. Later studies suggested that the increase in risk was smaller than first thought. Gerd Gigerenzer and others argue that health information should be given in absolute terms, such as how many people out of a thousand, and not as percentages of change.
+The warning had costs of its own. Many women switched brands or stopped using contraception. In a 1999 analysis, Ann Furedi linked the scare to a substantial rise in unintended pregnancies, especially among younger women. Use of the pill among under-16s in the data she examined fell from 40 percent to 27 percent in a year, and the estimated cost to the National Health Service was about 21 million pounds for maternity care and at least 46 million pounds for abortion services. Pregnancy itself raises the risk of blood clots, so for some women the choice that felt safer was not. Later analyses suggested that the added risk of the newer pills was somewhat smaller than the first reports.
+
+The mistake is in the form of the number. A relative risk says how many times bigger one risk is than another, and it says nothing about how big the risk was to begin with. Doubling a risk of one in 7,000 gives two in 7,000. Doubling a risk of one in two would make it certain. Headlines favor relative figures because they sound large, and it is rare for them to state the starting point.
+
+Gigerenzer argues that health information should use absolute numbers, such as how many people out of a thousand or ten thousand, and should be given for both sides of a choice. For the pill, a fair statement would give the extra clots, the clots that come with pregnancy, and the effects of unplanned pregnancy together.
+
+The question to ask of any risk story is twice as likely to what, out of how many people. Once you have a starting number, a scary multiplier can shrink to something you can weigh against the alternatives.
 
 # Doctors and the mammogram question
-@src Gigerenzer et al., Psychological Science in the Public Interest, 2007
+@src Gigerenzer et al., Psychological Science in the Public Interest, 2007; Casscells et al., 1978
+@conf solid
 
-Here is a question that was put to 160 gynecologists. About one percent of women who are screened have breast cancer. A mammogram will find about nine in ten of those who do. It also gives a false alarm in about nine percent of those who don't. A woman has a positive result. What's the chance that she has cancer?
+Here is a question that Gerd Gigerenzer and colleagues put to a group of 160 gynecologists. About 1 percent of women who are screened have breast cancer. A mammogram finds about nine in ten of the women who do. It also gives a false alarm in about 9 percent of women who do not have cancer. A woman gets a positive result. How likely is it that she has cancer? Work it out before reading on.
 
-The correct answer is about one in ten. The most common answer from the doctors was ninety percent. When the same information was given as natural frequencies, such as ten women out of a thousand have cancer, nine of them test positive, and about eighty-nine out of the rest also test positive, most could see that the answer is about nine out of ninety-eight. The way that numbers are presented changes how well even experts reason about them.
+The answer is about one in ten. Picture 1,000 women. Ten of them have cancer, and nine of those ten test positive. Of the 990 without cancer, about 89 also test positive. That makes 98 positive results, of which 9 are real, so around 9 percent. Many of the doctors in the study gave answers far too high, with figures of eighty to ninety percent common. They had mixed up two different things: how often the test is positive in people with cancer, and how often people with a positive test have cancer.
+
+The mistake has a long history in medicine. In a 1978 study by Ward Casscells and colleagues, staff and students at Harvard teaching hospitals were given a similar puzzle about a test with a 5 percent false positive rate for a disease that 1 in 1,000 people have. Only 11 of 60 gave the right answer of about 2 percent, and the most common answer was 95 percent. Daniel Kahneman and Amos Tversky had named the tendency in 1973: base rate neglect, in which a vivid piece of information about the case at hand pushes out the background rate of the condition.
+
+The formal rule for the calculation was worked out by Thomas Bayes, an English minister, in an essay published in 1763, two years after his death. Probabilities and percentages make it hard to follow. Gigerenzer and Ulrich Hoffrage showed in 1995 that stating the same facts as counts of people, which they called natural frequencies, makes it far easier, for doctors and for laypeople. Physicians given the mammogram problem as counts did much better than those given percentages.
+
+In real life the numbers depend on age, the test and the population, and a positive screening result is a reason for follow-up tests, not a diagnosis. Still, the habit carries over. When you are told a result, ask how many people like you who test positive actually have the condition. That figure is the one that counts.
 
 # The studies that didn't repeat
-@src Open Science Collaboration, Science, 2015
-
-In 2015 a large group of researchers, called the Open Science Collaboration, tried to repeat one hundred published psychology studies. They followed the original methods as closely as they could, and used larger samples. Of the original studies, ninety-seven percent had reported statistically significant results. Of the repeats, only about thirty-six percent did.
-
-The size of the effects also dropped, to about half of what was first reported. The result set off a period of reform in psychology, with changes such as preregistering plans, sharing data and publishing replications. It doesn't mean that psychology is worthless, and many findings held up well. It does mean that a single exciting study is not enough, and that it's wise to wait for the result to be repeated.
-
-# The song that made people younger
-@src Simmons, Nelson & Simonsohn, Psychological Science, 2011
-
-In 2011 Joseph Simmons, Leif Nelson and Uri Simonsohn reported an experiment in which people who listened to the Beatles song "When I'm Sixty-Four" became nearly a year and a half younger than those who listened to a control song. The finding was statistically significant, and it was also impossible.
-
-The authors had done it on purpose. They wanted to show how researchers can get a false result from ordinary choices, such as stopping data collection when the result looks good, trying a few different ways of analyzing the data, or dropping a condition. Each choice seems reasonable, but together they can make a false finding more likely than not. The paper helped lead to the practice of stating your analysis in advance, so that the same data can't be made to say anything.
-
-# The file drawer
-@src Rosenthal, Psychological Bulletin, 1979; Franco, Malhotra & Simonovits, Science, 2014
-
-Imagine twenty teams test a treatment that doesn't work. By chance, one of them gets a positive result, and publishes it. The other nineteen put their results in a drawer. Anyone reading the published literature sees one study and one success. In 1979 Robert Rosenthal called this the file drawer problem.
-
-In 2014 Annie Franco and her colleagues tracked a group of studies from the start, using records of experiments that had been funded. They found that studies with strong results were much more likely to be written up and published than studies with null results, and that many null results were never even written up. It's a reason why published findings can overstate the truth, and it's why registered trials are valuable.
-
-# When a measure becomes a target
-@src Goodhart, 1975; Strathern, 1997
-
-In the 1970s the economist Charles Goodhart observed that a statistical measure tends to lose its usefulness once it is used for control. The anthropologist Marilyn Strathern later put it in a form that is now well known. When a measure becomes a target, it ceases to be a good measure.
-
-The reason is that people adapt. If schools are judged by test scores, they may teach to the test. If hospitals are judged by waiting times, they may find ways to make the clocks look better. If a company rewards the number of calls handled, calls will get shorter. The measure and the real goal drift apart. It's why it helps to use several measures, and to ask whether a number is still telling you what you care about.
-
-# The silver medal
-@src Medvec, Madey & Gilovich, JPSP, 1995
-
-Who is happier, an Olympic silver medalist or a bronze medalist? Logically it should be silver. In 1995 Victoria Medvec, Scott Madey and Thomas Gilovich analyzed video of athletes at the 1992 Summer Olympics, and had people rate their expressions as they received their medals.
-
-Bronze medalists looked happier than silver medalists. The researchers suggested that the reason is who each athlete compares with. The silver medalist thinks about the gold that they just missed. The bronze medalist thinks about how close they came to finishing with nothing. What we feel often depends less on what we got than on what we imagine could have happened.
-
-# How does a zipper work?
-@src Rozenblit & Keil, Cognitive Science, 2002
-
-Rate how well you understand how a zipper works, or a flush toilet, or a cylinder lock. Most people give themselves a middling to high score. Now write out the explanation, step by step. In 2002 Leonid Rozenblit and Frank Keil did just that, and found that people's ratings of their understanding dropped, often sharply, after they tried to explain.
-
-They called this the illusion of explanatory depth. We feel that we understand things because we're familiar with them and can use them, and we mistake that for knowing how they work. Trying to explain brings the gaps to the surface. It's a handy test of your own understanding, and a good reason to be gentle with others who have strong opinions about things they have never had to explain.
-
-# Explaining a policy
-@src Fernbach et al., Psychological Science, 2013
+@src Open Science Collaboration, Science, 2015; Gilbert et al., Science, 2016; Camerer et al., 2018
 @conf mixed
 
-In 2013 Philip Fernbach and his colleagues asked people about political policies, such as a merit-based pay system for teachers, or a sanction on Iran. People gave their views and rated how well they understood the issue. Then some were asked to explain in detail how the policy would work, and others to give reasons why they supported it.
+In 2015 a large group of researchers called the Open Science Collaboration reported an attempt to repeat 100 published studies from three psychology journals. The teams used the original materials where they could, and designs with enough participants to detect the original effect. Of the original studies, 97 percent had reported a statistically significant result. In the repeats, 36 percent did. The size of the effects in the repeats was about half of what had first been reported. Forty-seven percent of the original effect sizes fell within the range of uncertainty of the repeat, and the researchers judged 39 percent of the effects to have replicated.
 
-Those who tried to explain how the policy worked rated their own understanding lower, and their opinions became less extreme. Giving reasons did not do the same. The idea is that having to explain exposes the illusion that we know. Some later attempts to repeat the effect have found it smaller or less consistent. But it points to a good question to ask, in a debate or in your own head. Instead of asking why do you believe that, ask how would it work?
+It came after a run of troubling events in the early 2010s, including a 2011 paper by Daryl Bem in a top journal that claimed evidence of precognition, which others could not reproduce, and papers showing how easily flexible analysis can produce false findings. The project gave the worry a number, and it set off reform in the field. Researchers began to preregister their plans before collecting data, to share materials and data, and to publish replications and studies with null results.
+
+What the number means is debated. A 2016 comment in Science by Daniel Gilbert and colleagues argued that the project's statistics did not support its pessimistic conclusion. The Collaboration's authors replied that their data allowed both optimistic and pessimistic readings and that neither was yet justified. A failed repeat does not prove that the first study was wrong, since samples, settings and chance all differ. A 2018 effort to repeat 21 social science experiments published in Nature and Science found that about 13 held up, with effects again about half as large on average, which suggests that the problem is not confined to one field.
+
+Plenty of findings did hold up. Large multi-site tests have confirmed several classic effects, such as anchoring, in which a number you hear sways a later estimate. That is why the lesson is not that psychology is worthless. It is that a single exciting result, especially a small study with a surprising claim, is a starting point.
+
+When you read a headline about a new finding, ask whether anyone has repeated it, how many people were in the study, and whether the plan was registered in advance. The finding is worth trusting once it has survived a second try.
+
+# The song that made people younger
+@src Simmons, Nelson and Simonsohn, Psychological Science, 2011; Gelman and Loken, 2013
+@conf solid
+
+In 2011 Joseph Simmons, Leif Nelson and Uri Simonsohn published an experiment in which students who listened to the Beatles song When I'm Sixty-Four became about a year and a half younger than students who listened to a control song, Kalimba. The result was statistically significant. It was also impossible, since nothing that you hear can change your age. The authors had done it on purpose, and the paper was a demonstration of how easily a false finding can be produced.
+
+Their point was that researchers have what they called degrees of freedom that are rarely disclosed. How many participants to run, and when to stop collecting data. Which of several measures to report. Whether to adjust for other variables, such as a person's gender or their father's age, which the song study used. Which experimental conditions to include and which to drop. Each choice can look reasonable, and a researcher who tries a few and reports the version that works has given chance many chances to produce a result. The usual threshold of p below .05 is supposed to mean that a false positive happens about 5 percent of the time. In the authors' computer simulations, using combinations of these ordinary choices pushed the rate of false positives to more than 60 percent. Andrew Gelman and Eric Loken later called this the garden of forking paths, to stress that the problem does not require anyone to set out to cheat.
+
+The paper proposed a low-cost fix, with six requirements for authors and four guidelines for reviewers. Authors should decide the rule for stopping data collection before starting and report it, and should collect at least 20 observations per condition or explain why not. They should list every variable collected and every condition run, and show results with and without any exclusions or added controls. The paper became one of the most cited in psychology and was part of the push toward preregistration, in which a plan for the analysis is posted before the data come in.
+
+Real researchers seldom do anything as extreme as the song study. A 2012 survey of more than 2,000 psychologists by Leslie John and colleagues found, though, that a substantial share admitted to at least one of these practices, such as not reporting every measure they had collected.
+
+The takeaway is about how to read a statistic. A p-value is meaningful only against a plan, and a significant result from an analysis chosen after seeing the data is much weaker than it looks.
+
+# The file drawer
+@src Rosenthal, Psychological Bulletin, 1979; Franco, Malhotra and Simonovits, Science, 2014; Turner et al., 2022
+@conf solid
+
+Imagine twenty teams of researchers testing a treatment that does not work. With the usual threshold for significance, each team has a 5 percent chance of a false positive, so the chance that at least one of the twenty gets a positive result is about 64 percent. That team writes up its finding and publishes it. The other nineteen put their results in a drawer. Anyone reading the published literature sees one study and one success. In 1979 the psychologist Robert Rosenthal described this as the file drawer problem, in which journals fill with the studies that came out significant, partly by chance, while the null results sit in laboratory drawers. He proposed a rough check, the fail-safe number, which asks how many unpublished null studies it would take to cancel out a published effect.
+
+In 2014 Annie Franco, Neil Malhotra and Gabor Simonovits measured the problem directly. They followed 221 survey experiments that had been approved and run through a program, TESS, that funded studies on nationally representative samples of American adults, so the full set of finished studies was known. Strong results were 40 percentage points more likely to be published than null results, and 60 percentage points more likely to be written up at all. The bias was located at the writing stage: researchers did not write up null findings, often assuming that no journal would take them.
+
+Medicine shows the cost. Erick Turner and colleagues compared records the US Food and Drug Administration held on trials of antidepressants with what reached the journals. For 74 trials of twelve older antidepressants, negative trials were published in a form consistent with the FDA's negative verdict only about 11 percent of the time, and the published effects were larger than the FDA's. In their 2022 update, for newer drugs, the figure for negative trials was 47 percent, and the inflation of the effect size was about half as large. That is progress, but still a gap.
+
+The remedy is registration. Since 2005 leading medical journals have required that a trial be registered in advance as a condition of publication, and US law since 2007 requires many trials to register and report their results. When the plan and the result are both public, a missing study leaves a trace.
+
+For a reader, the lesson is that the published record is not a random sample of what was done. A single positive study is less informative than a body of registered trials, and a claim that rests only on published successes deserves a question about what is in the drawer.
+
+# When a measure becomes a target
+@src Goodhart, 1975; Strathern, 1997; Georgia Bureau of Investigation, 2011
+@conf solid
+
+In 1975 the British economist Charles Goodhart, writing about the way the United Kingdom managed its money supply, observed that any statistical regularity tends to collapse once pressure is placed upon it for control purposes. The regularity had been a useful guide to the economy because nobody was steering by it. Once the government began to set targets for the money supply, behavior changed, and the link broke. The anthropologist Marilyn Strathern, in a 1997 paper on audit in British universities, gave the idea the form it is known by: when a measure becomes a target, it ceases to be a good measure. The social psychologist Donald Campbell stated a close relative, often called Campbell's law, saying that the more a quantitative indicator is used for decisions, the more it is subject to pressures that corrupt it and distort the process it was meant to monitor.
+
+The reason is that people adapt. A measure is only a stand-in for what you care about. When rewards or penalties hang on the stand-in, effort moves toward the number, and the correlation between the number and the real goal weakens. If a company rewards the number of calls handled, calls get shorter. If a hospital is judged by waiting times, its managers have an incentive to manage the waiting figure, and not only the waiting.
+
+The Atlanta public schools show the extreme version. After the Atlanta Journal-Constitution found statistically unlikely test score gains in 2009, a state investigation reported in July 2011 that cheating had occurred in 44 of the 56 schools it examined, and it implicated 178 educators in correcting students' answers. Teachers who confessed described heavy pressure to meet district targets, with their evaluations and jobs at risk. In April 2015, eleven of twelve defendants were convicted of racketeering. The test scores were meant to measure how much children were learning. Once careers depended on them, they measured something else.
+
+Not every target fails, and many are useful for a time. The risk grows with how much hangs on the number, how easy it is to move without changing the underlying thing, and how long it is used. Several defenses are known. Use more than one measure, so that gaming one shows up in another. Check the number against something that is harder to fake. Rotate or revise metrics, and keep some measures out of the reward system so that they stay honest.
+
+When you see a score, a ranking or a target, ask what it stands in for, who is rewarded for moving it, and whether it is still telling you what you care about.
+
+# The silver medal
+@src Medvec, Madey and Gilovich, JPSP, 1995; Matsumoto and Willingham, JPSP, 2006
+@conf mixed
+
+Which medalist is happier, the one with silver or the one with bronze? Silver is the better result, and almost anyone would choose it. Yet in 1995 Victoria Medvec, Scott Madey and Thomas Gilovich reported in the Journal of Personality and Social Psychology that bronze medalists at the 1992 Summer Olympics looked happier than silver medalists. Observers who did not know which medal each athlete had won rated their expressions on a scale from agony to ecstasy, both at the end of each athlete's event and later on the medal stand. Bronze medalists came out higher at both moments. The authors added evidence from a second event, the 1994 Empire State Games, a state-level competition in New York.
+
+Their explanation is counterfactual thinking, which is imagining how things could have turned out. Feelings depend on how easily a better or worse alternative comes to mind. For the silver medalist the obvious alternative is gold, which was just within reach. For the bronze medalist the obvious alternative is fourth place and no medal at all, which makes third feel like a narrow escape. Daniel Kahneman and Amos Tversky had shown a similar thing in 1982 with two travelers who both miss their flights, one by five minutes and one by half an hour. Most people judge the first to be more upset, even though both end up in the same place, because the near miss makes the alternative so easy to picture.
+
+There are reasons for caution. A simple fact of how medals are decided may carry part of the effect. In many sports the bronze medalist has just won the last contest, a match for third place, while the silver medalist has just lost the final. In 2006 David Matsumoto and Bob Willingham coded the facial expressions of 84 judo medalists from 35 countries at the 2004 Athens Games and found that expressions in the moments after a match tracked the situation that had produced them, which fits the idea that who has just won or lost matters. Expressions are also only a display, an imperfect guide to what an athlete feels.
+
+The finding is not that bronze is better than silver. It is that satisfaction is measured against a reference point, and not against the objective result. The same idea sits at the center of prospect theory, which Kahneman and Tversky published in 1979: outcomes are felt as gains or losses relative to where you stand in your mind.
+
+The reference point is partly a choice. Asking what the alternative really was, and whether it was within reach, can change how a result feels.
+
+# How does a zipper work?
+@src Rozenblit and Keil, Cognitive Science, 2002; Sloman and Fernbach, 2017
+@conf solid
+
+Rate, from low to high, how well you understand how a zipper works. Or a flush toilet, or a cylinder lock. Most people give themselves a middling to high score. Now write out the explanation, step by step. In 2002 Leonid Rozenblit and Frank Keil published a series of twelve studies that did just that. People's ratings of their own understanding fell, often sharply, once they tried to explain. The authors called it the illusion of explanatory depth.
+
+The illusion was strongest for explanations of how things work. It was much weaker when people were rating knowledge of facts, such as the capital of a country, or of procedures, such as how to bake a batch of cookies. It was greatest for objects whose workings seem to be on display, with visible parts that we see and use every day. We confuse being familiar with the thing, and knowing how to operate it, with knowing the mechanism inside.
+
+The mechanism of a zipper, as it happens, is simple and easy to forget. Each row of teeth has a small bump and a matching hollow, and the teeth on the two sides are staggered so that they can lock together like interleaved fingers. The slider is a Y-shaped channel. As it moves up, a wedge inside it forces the two rows apart. As it moves down, the narrowing channel presses them together so that bumps drop into hollows. If you could not have said that before reading it, you have just experienced the point of the study.
+
+Part of the reason for the illusion seems to be that much of what we know does not live in our heads. The world is available to look at and other people are available to ask, so the mind does not need to store the details. Steven Sloman and Philip Fernbach, in their book The Knowledge Illusion in 2017, call this a community of knowledge: we know enough to use a thing, and rely on others and on the environment for the rest. That is usually a reasonable way to live. It becomes a problem when we feel certain about something, and hold strong views about it, without having tested whether we can explain it.
+
+The test is cheap. Before relying on a feeling of understanding, try to explain the thing aloud or on paper, in steps, from cause to effect. The gaps show up quickly, and they are useful to find. It also gives a reason to be kind to other people who are confident about things that they have never had to explain.
+
+# Explaining a policy
+@src Fernbach et al., Psychological Science, 2013; Crawford and Ruscio, Psychological Science, 2021
+@conf mixed
+
+The illusion that you understand how things work does not stop at zippers. In 2013 Philip Fernbach, Todd Rogers, Craig Fox and Steven Sloman asked people about political policies, such as a merit-based pay system for teachers or sanctions on Iran. People gave their positions and rated how well they understood the policy. Then some were asked to explain in detail how the policy would work, step by step, from cause to effect, while others were asked to list reasons for their view. Those who had to explain mechanisms rated their own understanding lower, and their positions became more moderate. Listing reasons did not do the same. In a further experiment, explaining also reduced how much people were willing to donate to a related advocacy group.
+
+The idea is that giving reasons draws on values and slogans, which are easy to supply, while explaining how a policy works demands a chain of causes, and the chain exposes holes. A tax on sugary drinks, for example, raises the shelf price, which changes some purchases, but what people buy instead, who pays the tax and what happens to the revenue all matter, and few people can say how they fit together until they try.
+
+The result has not held up well. In 2021 Jarret Crawford and John Ruscio ran three preregistered, close attempts to repeat the experiments, with samples of 306, 405 and 343 people. They did not find the effect on political positions or on favoritism toward one's own group. What did replicate was the drop in how well people felt they understood the policy after explaining it. So the part of the finding that is solid is the exposure of the illusion. The part that is not is the claim that this makes people more moderate.
+
+That is a smaller claim, but not a trivial one. Recognizing that you cannot explain something is a form of honesty, and it may be a first step toward being open to other views, even if one try at explaining does not change anyone's vote.
+
+The practical move is a change of question. In a debate, or in your own head, asking why do you believe that tends to produce slogans and loyalty. Asking how would that work, who does what, and what happens next gets at the causal story itself. It is a question you can ask of a policy you like as well as of one you do not.
 
 # Defending a choice you never made
-@src Johansson, Hall, Sikström & Olsson, Science, 2005
+@src Johansson, Hall, Sikstrom and Olsson, Science, 2005; Nisbett and Wilson, 1977
+@conf solid
 
-In 2005 Petter Johansson and his colleagues showed people pairs of photographs of faces and asked them to choose the more attractive one. Then the experimenter handed over the chosen photo and asked the person to say why they preferred it. On some trials, the experimenter secretly swapped it for the other photo, using a bit of sleight of hand.
+In 2005 Petter Johansson and his colleagues showed people pairs of photographs of female faces and asked them to choose the one that they found more attractive. After each choice the experimenter handed over the photo that had been picked and asked the person to explain why they preferred it. On a few trials, with a bit of sleight of hand using a double-card trick, the experimenter secretly swapped the photo, so that the person was holding the one they had rejected.
 
-Only about a quarter of these swaps were noticed. Most people accepted the face they hadn't chosen, and gave reasons for liking it, such as saying that they liked her smile. The effect is called choice blindness. It suggests that we don't always have access to the reasons for our choices, and that we are good at making them up afterward. What we say about why we did something may be an explanation and not a record.
+Most swaps went unnoticed. The authors reported that people often failed to detect clear mismatches between what they had intended and what they were shown, and that they went on to give reasons for the choice they had not made, such as saying that they liked her smile or that she looked more radiant. The effect is called choice blindness. In later work, in 2010, Lars Hall and colleagues took the idea to a supermarket and had shoppers taste jam and smell tea, with the same result of many people accepting and defending a swapped choice. A 2013 study in Sweden did something similar with a political survey, flipping some of people's answers before asking them to talk about their views, and many accepted the changed answer and argued for it.
+
+The finding fits an older one. In 1977 Richard Nisbett and Timothy Wilson reviewed experiments in which people explained their choices and reactions. Their conclusion was that we often have little access to the processes that produce our behavior, and we explain it by applying plausible theories. In one of their studies, shoppers chose among identical pairs of stockings laid out in a row and favored the one on the right, and when asked why, they cited the fabric and the weave, and almost none mentioned position.
+
+There are limits. Choice blindness appears when the options are similar and the preference is weak, as with two pleasant faces. It does not show that reasons are always made up, or that people have no idea of what they like. What it shows is that sincere, fluent and detailed confidence in an explanation is a poor sign that the explanation is the true cause.
+
+The practical lesson is to treat an account of why you did something as a hypothesis. For choices that matter, a record made at the time, such as a list of what you wanted and why, is better evidence than a story reconstructed later. And when others explain their own behavior, they are probably sincere, and they may be wrong without knowing it.
 
 # The winner's curse
-@src Bazerman & Samuelson, Journal of Conflict Resolution, 1983
+@src Bazerman and Samuelson, J Conflict Resolution, 1983; Capen, Clapp and Campbell, 1971
+@conf solid
 
-In the 1980s Max Bazerman and William Samuelson ran auctions in classrooms. They put jars of coins on display, such as 800 pennies, and students bid for them. The coins were worth eight dollars. Each student had their own estimate of the amount, some of them too high and some too low.
+In the early 1980s Max Bazerman and William Samuelson ran auctions in business school classrooms. They displayed a jar of coins, such as 800 pennies worth 8 dollars, and let students bid for it, with the winner keeping the jar. Each student made a private estimate of its value. The estimates were scattered, some too low and some too high, and on average they ran low. But the winner of each auction was nearly always the student with the highest estimate. The average winning bid was reported to be above 10 dollars, so the winners paid more than the jar was worth. This is the winner's curse.
 
-The winner was nearly always the person with the highest estimate. As a result, the winning bid averaged more than ten dollars, so the winners lost money. This is the winner's curse. In any auction where an item has the same unknown value for everyone, the highest bidder is probably the one who has overestimated the most. Oil companies had seen the same effect in real auctions for drilling rights. The remedy is to bid less than your own estimate, and to bid lower when there are more bidders.
+It follows from a simple fact about samples. Suppose an item has the same true value for everyone, but nobody knows it, and each bidder has an unbiased estimate with some random error. The highest of those estimates is, on average, above the truth, because the person who wins is the one whose error happened to be the most optimistic. The more bidders there are, the bigger that top error tends to be. A bidder who bids what they think the item is worth will therefore lose money, on average, when they win.
+
+The idea first came from the oil business. In 1971 three petroleum engineers at Atlantic Richfield, Edward Capen, Robert Clapp and William Campbell, wrote that companies bidding for offshore drilling leases had been seeing unexpectedly low returns year after year, which they attributed to this effect. Experiments by economists such as John Kagel and Dan Levin found that inexperienced bidders in laboratory auctions fall into the curse over and over, while experienced ones learn to adjust.
+
+The remedy is to treat winning as information. If you win, you were the most optimistic person in the room, so you should bid less than your own estimate, and bid less when there are more rivals. This applies only where the value is common to everyone and uncertain, as with a drilling lease or a company being acquired. It does not apply to private value, such as how much you would enjoy a painting on your wall, where your own taste sets the worth.
+
+Outside auctions the same logic shows up wherever you pick the best-looking option out of many noisy ones, which is why the top-ranked choice often disappoints. When many other people looked at the same thing and passed, that is information too, and it is worth asking what they might have known.
 
 # Clever Hans
-@src Pfungst, Clever Hans, 1907
+@src Pfungst, Clever Hans, 1907; Rosenthal and Fode, 1963
+@conf solid
 
-In the early 1900s a horse in Berlin, called Clever Hans, became famous. His owner said that he could do arithmetic. Asked to add three and four, Hans would tap his hoof seven times. A commission of experts investigated and found no sign of fraud, and the owner seemed to be honest.
+In the early 1900s a horse in Berlin named Hans became famous across Europe. His owner, Wilhelm von Osten, a mathematics teacher, said that Hans could do arithmetic. Asked to add three and four, the horse tapped seven times with a hoof. In 1904 a panel of 13 people, chaired by the philosopher and psychologist Carl Stumpf, studied him. Its members included a veterinarian, a circus manager, a cavalry officer, teachers and the director of the Berlin zoo. It concluded that no tricks were involved. Hans could even answer when von Osten was not the one asking.
 
-The psychologist Oskar Pfungst then tested him more carefully. Hans could only answer correctly when the questioner knew the answer and could be seen. Without that, he failed. The horse was reading small, unconscious movements in the questioner's face and posture, which told him when to stop tapping. The case is a classic lesson about experimenter effects. It's the reason why good studies are blinded, so that the people running them can't pass on cues without knowing it.
+Stumpf passed the testing to his student Oskar Pfungst, who varied the conditions one at a time. When Hans could see a questioner who knew the answer, he was right about 89 percent of the time, 50 of 56 questions. When he could not see the questioner, he was right 6 percent of the time, 2 of 35. The horse was reading the person asking. As the taps neared the correct number, the questioner's posture and face showed rising tension, and a slight upward movement of the head, usually without the questioner noticing, came with the right final tap. Hans had learned that when the tension broke, he should stop. Pfungst published the work in 1907.
+
+Nothing here required dishonesty. The owner, the questioners and the commission all sincerely believed that nothing was being signaled. And Hans was not a dull animal. He was extremely perceptive about small movements, which is a clever thing in its own way, just not arithmetic.
+
+The same effect applies to people running experiments. In 1963 Robert Rosenthal and Kermit Fode had students run rats through a maze, telling some that their rats were bred to be maze-bright and others that theirs were maze-dull. In fact the rats were assigned at random, yet the rats described as bright performed better, apparently because of how the students handled and trained them. In a 2011 study with scent detection dogs, handlers were told that some rooms held a target odor, when none did, and the dogs alerted more at the spots marked as suspicious, as though they were reading their handlers.
+
+This is why good studies are blinded, so that the people who run them and the people who judge the results do not know which condition each subject is in. The same rule explains the double-blind drug trial. When someone who knows the right answer is in the room, and the subject can see them, the question to ask is whether they are passing on cues without meaning to.
 
 # Twelve sailors and the scurvy
 @src Lind, A Treatise of the Scurvy, 1753
+@conf solid
 
-In 1747 the Scottish naval surgeon James Lind took twelve sailors with scurvy on a ship at sea. He divided them into six pairs, and gave each pair a different treatment. The treatments were cider, a mixture of acids, vinegar, seawater, a paste of spices, and two oranges and a lemon a day.
+In May 1747 James Lind, a Scottish naval surgeon aboard HMS Salisbury, took twelve sailors with scurvy and divided them into six pairs. They were housed together and given the same basic diet, and each pair got a different added treatment. One pair received a quart of cider a day. A second got 25 drops of elixir of vitriol, a spiced sulfuric acid tonic. A third got six spoonfuls of vinegar, and a fourth half a pint of seawater. The fifth pair got two oranges and a lemon a day, and the sixth a spicy paste together with barley water.
 
-The two sailors who got the citrus fruit recovered quickly, and one was fit for duty within about a week. The others improved little. It was a small trial, and it didn't cure the practice of the navy overnight, but it is often called one of the first controlled trials. Lind kept the groups alike in other ways and compared the treatments side by side. It's the basic idea behind a modern experiment.
+The citrus did not last, since the supply of fruit ran out after six days. By then one of the two men on citrus was fit for duty and the other had nearly recovered. Of the rest, only the cider pair showed any clear improvement. Lind published his account in A Treatise of the Scurvy in 1753, dedicated to Lord Anson, whose voyage around the world from 1740 to 1744 had lost most of its men, mainly to disease and above all to scurvy.
+
+What made the trial unusual was the design. The men had the same illness, were kept in the same place on the same food, and differed in only one respect, which was the treatment. The treatments were compared side by side, so that a difference in outcome could be attributed to the one thing that had been changed. That is the core idea of a controlled experiment, and the trial is often called one of the first controlled clinical trials. It was small, the men were not assigned at random, and nobody was blinded, so it falls short of modern standards.
+
+It also did not change practice quickly. Earlier surgeons, such as John Woodall in the early 1600s, had recommended citrus, and the advice had not spread. Lind himself believed that scurvy had several causes, and he promoted a boiled concentrate of juice, called a rob, which loses much of its vitamin C in the heat. The Royal Navy did not issue lemon juice to the whole fleet until 1795, nearly half a century later, after a test voyage in 1794 on HMS Suffolk of 23 weeks with no serious outbreak. The cause, a shortage of vitamin C, was not identified until the early 1930s.
+
+The lesson is about the gap between evidence and action. A clean comparison can be right and still be ignored for decades, and a good test needs both a sound design and people willing to act on it.
 
 # The law of small numbers
-@src Tversky & Kahneman, Psychological Bulletin, 1971
+@src Tversky and Kahneman, Psychological Bulletin, 1971; Kahneman and Tversky, 1972; Wainer, 2007
+@conf solid
 
-In 1971 Amos Tversky and Daniel Kahneman asked people, including trained scientists, questions about samples. They found that people expect even small samples to look like the population they come from. A handful of results is expected to show the same pattern as a big set.
+In 1971 Amos Tversky and Daniel Kahneman published a paper with a deliberate joke in its title, Belief in the Law of Small Numbers. The real law of large numbers says that the bigger a sample, the closer its average gets to the truth. Tversky and Kahneman argued that people act as if the law applied to small samples too, so that a handful of cases is expected to look just like the whole population. Their subjects included trained scientists. A study of twenty people can easily show something that is not there, or miss something that is, because chance has far more room to produce odd patterns in a small group.
 
-They called it the belief in the law of small numbers, a joke on the real law of large numbers. In small samples, chance produces many odd results. A study of twenty people can easily show something that isn't there, or miss something that is. The scientists in the study also set sample sizes too small, and they were too confident in results from small studies. It's a good reason to be wary of any conclusion based on a few cases.
+A companion problem from 1972 shows how deep the habit goes. A town has two hospitals, a larger one with about 45 births a day and a smaller with about 15. About half of all babies are boys, but the exact share varies from day to day. Over a year, which hospital recorded more days on which more than 60 percent of the babies born were boys, the larger, the smaller, or about the same? The correct answer is the smaller one, because small samples swing more. Yet 56 percent of the people asked said about the same, and the rest were split evenly between the two. Tversky and Kahneman concluded that even researchers with statistical training often failed to take sample size into account when judging their own results.
+
+The effect has real costs. Howard Wainer, in an essay in 2007 called The Most Dangerous Equation, points to the lowest rates of kidney cancer in the United States being found in sparsely populated rural counties, and also the highest. Small counties have the extreme rates at both ends because they have few people. In the same way, small schools turn up at the top of lists of high achievers, which has led to costly efforts to make schools smaller, and they turn up at the bottom as well.
+
+The statistics behind it are old. Abraham de Moivre showed in the 1730s that the variation of an average shrinks with the square root of the number of cases. That has a practical meaning: to cut your uncertainty in half, you need four times as many cases. A simpler picture is the coin. Five heads in a row has a chance of one in 32, about 3 percent, so among a hundred people who each flip five times, about three will see it and may think they have found something.
+
+When you see a striking pattern, ask how many cases it rests on, and be wary of both extremes in a list of small groups.
+

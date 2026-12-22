@@ -72,102 +72,194 @@ What is firmly known is narrower than the headlines. Listeners can judge the sam
 One practical check applies to listeners. When you find yourself doubting a person's competence from their voice, ask what the words actually said, or read the same points in writing. A speaker's voice tells you something about their body and their background, and very little about whether the argument is sound.
 
 # The words that show who is on top
-@src Kacewicz et al., Journal of Language and Social Psychology, 2014
+@src Kacewicz, Pennebaker, Davis, Jeon and Graesser, J. Language and Social Psychology, 2014
+@conf mixed
 
-In his research on language, James Pennebaker noticed something odd about small words such as pronouns. In 2014 Ewa Kacewicz and her colleagues analyzed the language that people used in emails, and in tasks in which people of different status worked together. They found that people with lower status used the word "I" more. People of higher status used it less, and used more "we."
+The small words in a sentence, such as I, we, you, the and of, make up a large share of everything people say and write, and we choose them almost without noticing. The psychologist James Pennebaker, at the University of Texas at Austin, spent years counting them. His argument is that these function words reveal how people are thinking and relating to others, in a way the topic of a conversation does not, because speakers do not control them the way they control what they want to say. He built a text analysis program, Linguistic Inquiry and Word Count, to count them.
 
-You might think that the powerful would talk about themselves more. But the pattern was consistent. Using "I" shows that attention is turned inward, a bit like being self-conscious, while higher-status people tend to look outward at others and at the task. The words are used without thought, and it suggests a different way of reading a conversation. The small words can reveal more than the big ones.
+In 2014 Ewa Kacewicz, Pennebaker and their colleagues published a paper called "Pronoun use reflects standings in social hierarchies." It drew on several studies of language and rank, including people working together in groups and real emails exchanged between people of different status. The consistent finding was that people of lower status used the word "I" and its relatives, such as me and my, more often, and people of higher status used them less. Some of the studies also found higher-status people using "we" and "you" more. That does not match the common guess that the powerful talk about themselves more.
+
+Pennebaker's reading is that "I" is a marker of attention turned toward the self. A person who feels evaluated or uncertain monitors their own performance, and that self-focus leaks into word choice. A person in a position of authority is more likely to be looking at the task, the group and the other person. A second, plainer explanation is that people lower in a hierarchy are more often asked to report on their own work, so they have more reason to say "I did" and fewer to speak for the whole group.
+
+The limits are worth stating. These are tendencies across many words and many people, not a way to read an individual: one sentence from one person says almost nothing about their rank. The pattern also depends on the setting, since a letter, an email and a conversation each pull pronouns in different ways. And similar links between "I" and other traits tend to be small in size, so the pronoun is a faint signal and not a diagnosis.
+
+The change of view is a modest one. When you listen to a meeting, or reread your own emails, give some attention to the small words as well as the content, and ask whose perspective they point to. The question is not who sounds important, but where each speaker's attention seems to be.
 
 # A language invented by children
-@src Senghas & Coppola, Psychological Science, 2001
+@src Senghas and Coppola, Psychological Science, 2001; Senghas, Kita and Ozyurek, Science, 2004
+@conf solid
 
-Until the late 1970s, deaf children in Nicaragua had no schools, and most lived at home with their families, using improvised gestures. When schools for the deaf opened in Managua in the late 1970s, hundreds of children were brought together for the first time. They didn't have a shared language, and they began to invent one on the playground.
+Before the late 1970s, most deaf children in Nicaragua had no schools to attend. They lived at home with their families and communicated through improvised gestures, a different private system in each household. In 1977 a special-education center opened in the San Judas neighborhood of Managua with about 50 deaf children, and it grew to about 100 by 1979. A vocational school followed in 1980, and by 1983 more than 400 pupils were enrolled across the two. For the first time, deaf children without a shared language were together every day, and out of their efforts to communicate a new sign language emerged.
 
-Over the next few years, the signs became more systematic, and each new cohort of children took them further. Ann Senghas and her colleagues, studying the language as it developed, found that younger children added grammar, such as ways of showing the direction of movement, that the first group hadn't used. Nicaraguan Sign Language is one of the few cases of a new language being born in front of scientists. It suggests that children are built to create language.
+Linguists began to study it in the 1980s, and Ann Senghas and her colleagues have followed it since 1990. The key feature of the case is that the signers can be sorted into groups by when they joined the community, which works like a series of snapshots of the language at different ages. In a 2001 paper Senghas and Marie Coppola compared the cohorts on spatial modulation, which means using the space around the signer to mark relationships between things in a sentence. It was much more common among people who had begun to learn the language younger. Over less than two decades, each new cohort made the language more systematic, and the changes came from children aged ten and younger when they joined.
+
+A 2004 paper in Science, by Senghas, Sotaro Kita and Asli Özyürek, looked at how events were expressed. The children of the first cohort broke complex events into basic elements and combined them in sequence into structured expressions. They did not follow the patterns of the gestures that hearing people in the surrounding community make while they speak. Later cohorts built on this and moved the signing further from a gestural form toward a full language.
+
+The authors concluded that children bring learning mechanisms that give language its basic structure, and that a group of young children interacting every day can collectively create one. That is why the case is often cited. It is one of the few times that linguists have watched a language take shape.
+
+There are limits. The children were not starting from nothing, since they had home signs, and the case cannot by itself separate an inborn capacity from the effect of a crowd of young people who need to communicate daily. It does show, though, that when the need and the community are present, the systematizing is done by the youngest learners.
 
 # The window for learning a language
-@src Johnson & Newport, Cognitive Psychology, 1989
+@src Johnson and Newport, Cognitive Psychology, 1989; Hartshorne, Tenenbaum and Pinker, Cognition, 2018
+@conf mixed
 
-Is it easier to learn a language when you're young? In 1989 Jacqueline Johnson and Elissa Newport tested 46 native speakers of Chinese and Korean who'd come to the US at various ages, and who'd been living there for at least five years. They gave them a test of English grammar. People who arrived before about age 7 did as well as native speakers. For those who'd arrived later, the older they were when they arrived, the worse they did.
+Is it easier to learn a language when you are young? In 1989 Jacqueline Johnson and Elissa Newport tested 46 native speakers of Korean or Chinese who had come to the United States at ages ranging from 3 to 39 and who had lived there for between 3 and 26 years. Everyone listened to English sentences and judged whether each was grammatical, with sentences covering many different rules of English grammar. People who had arrived between ages 3 and 7 scored about as well as native speakers, or close to it. Among those who had arrived before puberty, the later the arrival, the lower the score, in a pattern close to a straight line. Among people who arrived after puberty, scores were generally low and varied widely, with no clear link to age of arrival.
 
-The decline continued steadily through the teenage years. It was one of the best-known tests of a critical period for language. Later research suggests that the picture is more complicated, since adults learn more quickly at first, and the age effects are gradual. But it's clear that, for mastering accent and grammar, there's an advantage in starting early, and still it's possible to learn at any age.
+The researchers checked whether something else could explain the pattern. The number of years in the country, motivation, self-consciousness and identification with American culture did not account for it. They concluded that the idea of a critical period for language, which had mostly been studied in first-language acquisition, extends to second languages.
+
+The picture has since been refined. In 2018 Joshua Hartshorne, Joshua Tenenbaum and Steven Pinker analyzed the answers of 669,498 people who took an online English grammar quiz. They found that the ability to learn grammar was preserved until about age 17.4 and then declined steadily, which placed the end of the critical period later than earlier work had suggested. Their sample was a self-selected one of people who chose to take a quiz online, and it measured grammar and not accent or vocabulary. Also, whether the decline is a sharp cutoff or a gradual slope remains debated, and the term sensitive period is often used to stress the gradual version.
+
+Two things from classroom and everyday experience help to put the results in proportion. Older learners often make faster progress at the start, since they know how to study and how languages work, so the early advantage of children shows up in the end point and not in the first months. And many adults reach a high level in a second language. The studies are about the very top of the range, where fully native-like grammar and accent are the target.
+
+The practical reading is that there is no age at which learning a language stops being possible, and there is a real advantage in starting early if the aim is native-like grammar and pronunciation. For a child, early exposure is cheap and pays off. For an adult, the sensible expectation is steady effort over years.
 
 # Babies are statisticians
-@src Saffran, Aslin & Newport, Science, 1996
+@src Saffran, Aslin and Newport, Science, 1996; Hauser, Newport and Aslin, Cognition, 2001
+@conf solid
 
-Spoken language doesn't have gaps between words. When you listen to a language you don't know, it sounds like a continuous stream. So how do babies find the words? In 1996 Jenny Saffran, Richard Aslin and Elissa Newport played eight-month-old infants a stream of nonsense syllables for just two minutes. Certain syllables always went together, such as "bi-da-ku," and others didn't.
+Spoken language has no gaps between words. If you listen to a language you do not know, it sounds like a continuous stream, and the pauses you hear in your own language are mostly an illusion created by knowing the words. So how does a baby find the words in the first place? In 1996 Jenny Saffran, Richard Aslin and Elissa Newport tested a possibility. Maybe infants notice which sounds tend to go together.
 
-Afterward, the babies paid more attention to new combinations that broke the pattern than to those that kept it, which showed that they'd learned which syllables belonged together. They did it after only two minutes, with nothing to look at. It's called statistical learning, and it shows that even babies detect patterns in sounds. It's part of how an infant, in the first year, begins to carve speech into words.
+They made up a tiny artificial language with four words of three syllables each, such as bidaku, and played eight-month-old infants a two-minute recording of the words run together in a flat, even voice with no pauses. Inside a word, each syllable was always followed by the same next syllable, but between words the next syllable could be any of three. The only clue to where words began and ended was in the statistics: some syllables reliably followed each other and some did not. Afterward the infants heard the made-up words again, alongside sequences that straddled word boundaries. They listened longer to the new, pattern-breaking sequences, which showed that they had registered which syllables belong together.
+
+The result matters for two reasons. The first is the speed: two minutes of listening was enough, with nothing to look at and no one pointing at objects. The second is that the learning came from the sounds alone, without an adult teaching it. The process is now called statistical learning, and it has been shown for tones and visual patterns as well as syllables.
+
+There are limits to what it shows. The artificial language was simple, with only four words, all the same length and spoken in an even voice, and real speech has stress, pauses and varied word lengths that infants also use. Finding word boundaries is only one step, because a baby still has to learn what the words mean. And the ability is not uniquely human: in 2001 Marc Hauser, Newport and Aslin found that cotton-top tamarin monkeys could do a similar task. It is better understood as one of the tools that infants bring to language, and not the whole explanation.
+
+It also changes how to think about listening to a language you do not yet understand. Even before any word is known, the ear appears to be registering which sounds travel together, and that is the groundwork on which meanings can later be hung.
 
 # Learning a word in one try
-@src Carey & Bartlett, 1978
+@src Carey and Bartlett, 1978; Markson and Bloom, Nature, 1997; Vlach and Sandhofer, 2012
+@conf mixed
 
-How quickly can a child learn a word? In 1978 Susan Carey and Elsa Bartlett did a simple experiment with three-year-olds at a nursery school. They said to a child, "Bring me the chromium tray, not the blue one, the chromium one." The children had never heard the word chromium, and the tray was olive green. Many of them brought the olive-colored tray.
+In 1978 Susan Carey and Elsa Bartlett did a simple experiment with preschool children. A teacher asked a child, "Bring me the chromium tray, not the blue one, the chromium one." There were two trays in the room, a blue one and an olive green one. The children had never heard the word chromium, and in this setting it had to refer to the olive tray. Most children brought it. Carey and Bartlett coined the term fast mapping for this kind of quick, rough connection between a new word and its meaning, formed after a single encounter.
 
-A week later, many of the children still remembered that chromium has something to do with the color olive, after just one exposure. It was called fast mapping, and it shows that children make a quick hypothesis about a new word from context, and keep it. Children learn about ten words a day through preschool years, and this speed is part of the way they do it.
+A week later, after a brief reminder of the object and its label, most of the children still linked chromium to olive green. In daily life, a child who hears a new word in a clear context seems able to form a hypothesis about it on the spot, a guess about its meaning and which kind of word it is, such as a color word, and to keep it. The experiment became a standard picture of how children can learn so many words so fast. Estimates of children's vocabulary growth run to several new words a day through the preschool and school years, and fast mapping is one of the proposed reasons.
+
+The picture has been qualified. In 1997 Ellen Markson and Paul Bloom found that children and adults remembered a new word a week or a month after one exposure about as well as they remembered a new fact that had nothing to do with words. That suggests that fast mapping may come from general memory and not from a special word-learning system. Others, including Heibeck and Markman in 1987, argued that features of the situation did a lot of the work, and Horst and Samuelson in 2008 reported that 24-month-olds showed fast mapping but poor retention. In 2012 Vlach and Sandhofer removed memory supports that earlier studies had provided, and word retention was low. So one encounter may start a mapping, but it does not usually secure it.
+
+What children seem to do is something closer to a good first guess that is firmed up by hearing the word again. A word heard once is a sketch, and the details are filled in over later encounters, as the child sees it used in different settings.
+
+The practical point applies to older learners too. A single meeting with a new word can start the process, but it will fade unless you meet the word again soon, so seeing it in two or three different contexts over the next few days is what turns a guess into knowledge.
 
 # Pictures with spoken words
-@src Mayer, Multimedia Learning, 2009
+@src Mayer, Multimedia Learning, 2009; Mayer and Moreno, 1998; Kalyuga et al., 2003
+@conf solid
 
-Richard Mayer has run dozens of experiments on how people learn from words and pictures, and he's drawn some practical rules. People learn better from words and pictures together than from words alone. They learn better when the words are spoken than when they're written on the same screen as the animation, because the eyes have too much to do while the ears are free. And they learn worse when a narrator reads exactly what's on the slide.
+Richard Mayer, a psychologist at the University of California, Santa Barbara, has spent decades running experiments on how people learn from words and pictures. The lessons were usually short computer animations explaining how lightning forms or how a car's brakes work, followed by tests of what the students remembered and could apply to new problems. His theory rests on three assumptions: people take in pictures and spoken words through partly separate channels, each channel can hold only a little at once, and learning requires effort to connect what comes in. From that he drew practical rules.
 
-It's called the redundancy principle. If you're giving a presentation, use images and a few words, and say the rest. Don't fill your slides with text and read it aloud, since your audience will read faster than you speak, and will stop listening. A slide should support what you say, and not repeat it.
+The first is that people learn better from words and pictures together than from words alone. The second concerns the channels. In 1998 Mayer and Roxana Moreno showed students an animation with the explanation either spoken or written on the screen. Students who heard the words learned more than students who read them. The reason offered is that written text and animation compete for the eyes, while the ears are free. The third rule is the redundancy principle, developed in experiments by Mayer and by John Sweller and his colleagues. When a narrator speaks the explanation and the same words also appear on the screen, learning tends to be worse than with narration alone, because the learner spends effort comparing two copies of the same message.
+
+These rules have conditions. Mayer himself notes exceptions, such as when the words on screen are short, when learners are not fluent in the spoken language, or when the pace is set by the learner. The expertise reversal effect, described by Slava Kalyuga and colleagues in 2003, adds that support which helps beginners can be unhelpful for people who already know the topic. And most of the experiments were brief lessons for university students, tested soon afterward, so they are not the same as a semester of classroom teaching.
+
+The practical conclusion for anyone giving a talk is clear. Put a picture, a diagram or a few key words on the slide, and say the rest aloud. A slide full of sentences that the speaker then reads sets up the redundancy problem, and since people read faster than anyone speaks, the audience gets ahead of the speaker and stops listening. If people need the detailed text, give it to them as a handout to read at their own pace. The slide should support what you say, and not repeat it.
 
 # You can ask more people than you think
-@src Flynn & Lake, JPSP, 2008; Bohns, 2016
+@src Flynn and Lake, J. Personality and Social Psychology, 2008; Bohns, 2016
+@conf solid
 
-Most people dislike asking others for help, partly because they think that others will say no. In 2008 Francis Flynn and Vanessa Lake asked people to approach strangers and ask for favors, such as borrowing a cell phone or filling out a questionnaire. Before they went, they'd asked the participants to guess how many strangers they'd have to approach to get a set number of yeses. They underestimated how many people would agree, and by a lot.
+Many people put off asking for help because they expect a no. In 2008 Francis Flynn and Vanessa Lake tested that expectation in six studies. In the first ones, participants predicted how many people would agree to a request and then went out and made the requests, in experiments and in natural settings with strangers. The people who made the requests underestimated how many would agree, by as much as 50 percent. They had expected a lot of refusals and got far fewer.
 
-The reason is that the person who is asking thinks about the risk of rejection, and the person being asked feels social pressure to say yes, since saying no is awkward. Vanessa Bohns later called it underestimating compliance. It's a good thing to remember when you hesitate to ask. People are generally more willing to help than we expect, and saying no feels harder to them than it looks to us.
+The later studies searched for the cause. In studies 4 and 5, the researchers asked people to take the perspective of either the person making a request or the person being asked, and the gap appeared depending on whose view was taken. Study 6 pointed to the reason. People who were seeking help were less likely than the people being asked to think about the social cost of saying no, and they focused instead on the effort or inconvenience of saying yes. The asker pictures the stranger's trouble. The person who is asked is also picturing the awkwardness of refusing someone to their face, and that awkwardness pushes them toward yes.
+
+Vanessa Bohns, who worked on the question after Flynn and Lake, reviewed the research that followed in 2016 and named the result the underestimation-of-compliance effect. Its basic claim is that we misjudge our influence over others, and that we misjudge it in the same direction each time: we think that we are easier to refuse than we are.
+
+The finding has limits. The requests in these studies were modest ones, like filling in a questionnaire, and a stranger saying yes to a small favor is not the same as a friend agreeing to a large commitment. Agreement also does not mean enthusiasm. Some people say yes because no is uncomfortable, and they may feel put upon afterward. That is a reason to ask thoughtfully, and not a reason to ask less.
+
+The change in view is a practical one. When you hesitate to ask for something reasonable, assume that a yes is likelier than your gut says. Remember that the hardest thing for the other person may be the refusal, and make it easy for them by being specific about what you are asking and by saying that no is fine if it does not suit them.
 
 # Copying the other person at the table
-@src Maddux, Mullen & Galinsky, JESP, 2008
+@src Maddux, Mullen and Galinsky, J. Experimental Social Psychology, 2008; Chartrand and Bargh, 1999
+@conf mixed
 
-In 2008 William Maddux, Elizabeth Mullen and Adam Galinsky tested whether mimicking the other person helps in a negotiation. In one experiment, business students were asked to negotiate a sale. Some were told to subtly copy the other person's posture and gestures, about 10 to 15 seconds after the other person did, and the others were told not to. The people who mimicked were much more likely to reach a deal.
+People copy each other without noticing. In 1999 Tanya Chartrand and John Bargh described the chameleon effect: in conversation, people tend to pick up the postures, gestures and mannerisms of the person they are with, and people who are mimicked tend to like the other person more and find the interaction smoother. In 2008 William Maddux, Elizabeth Mullen and Adam Galinsky asked whether mimicry used on purpose could help in a negotiation.
 
-The mimickers also got more for themselves, and the other person was not aware of the mimicry. The researchers suggest that mimicry builds trust and rapport, so that the other person is more open to finding mutually good solutions. It works best when it's subtle and natural. If it's obvious, it looks mocking, so it's more a matter of staying attuned to the other person than of copying them.
+In one experiment, business students negotiated a sale. Some were told to subtly copy the other person's posture and gestures, after a delay of about 10 to 15 seconds, so that it would not look like a reflection. The others were not told to do so. The authors reported that those who mimicked were far more likely to reach a deal, and that the people they were negotiating with did not notice. The title of the paper summarizes the claim: "Chameleons Bake Bigger Pies and Take Bigger Pieces." That is, the mimickers helped to create more total value and also claimed more of it for themselves.
+
+The explanation proposed is that mimicry builds rapport and trust, so the other person becomes more open to solutions that work for both sides. That fits the earlier finding that being mimicked makes people feel closer. The interesting twist is that the effect depends on the other person not realizing what is going on.
+
+There are reasons to be careful. This was a small experiment with students in a classroom exercise, and the size of effects from single studies like this one is uncertain. Deliberate copying also carries a risk. In virtual-reality studies by Jeremy Bailenson and colleagues, mimicry helped only while it went unnoticed, and people who spotted it judged the mimicker more negatively. A forced imitation looks like mockery.
+
+The better use of the finding is a modest one. Rapport is something that develops when people are paying attention to each other, and it often shows up as a shared pace, tone and posture without anyone planning it. The way to get there is to stay attuned to the other person, and not to copy them. If you catch yourself leaning the same way and speaking at the same speed, it is probably a sign that the conversation is going well.
 
 # What great listeners do
-@src Itzchakov, Kluger & Castro, Personality and Social Psychology Bulletin, 2017
+@src Itzchakov, Kluger and Castro, Personality and Social Psychology Bulletin, 2017
+@conf solid
 
-In 2017 Guy Itzchakov, Avraham Kluger and Dotan Castro asked people to talk about a topic on which they had a strong opinion, such as an issue about which they felt passionate, while a listener either paid good attention or acted distracted. The people who were listened to well afterward had a less extreme view, and were more aware of the ambiguity in their own opinions.
+Most of us assume that the way to change a person's mind is to argue, and that if you let someone vent about a strong opinion without pushing back, they will dig in. In 2017 Guy Itzchakov, Avraham Kluger and Dotan Castro tested that assumption in four laboratory experiments. People spoke about topics on which they held attitudes, and the researchers varied how they were listened to, in a different way in each experiment. In the good-listening condition, the listener was attentive, empathic and non-judgmental. In the comparison conditions the listening was poorer.
 
-Being listened to made them feel safe enough to look at their own thinking. It's the opposite of what many of us expect, that if you let people say their piece without arguing, they'll dig in. In fact, a good listener, who seems interested and doesn't interrupt, can help a person to think more clearly. The most persuasive thing you can do with someone who disagrees may be to listen.
+The people who had been listened to well came away with attitudes that were less extreme. They also became more aware of the contradictions in their own views, which the authors call attitude ambivalence, a mixture of for and against that is usually hidden when people are defending a position. A further finding was that being listened to well weakened the link between noticing contradictions and feeling conflicted about them, so people could notice the mixed feelings without being threatened by them. The effects were stronger for people who were more socially anxious and for those who began with more mixed views.
+
+The authors' explanation is that good listening lowers social anxiety and, with it, defensiveness. When you feel judged, you protect your position, and when you feel heard, you can afford to look at your own thinking more honestly. That runs against the common instinct that a listener who does not argue is simply allowing the speaker to harden.
+
+The limits are worth stating. These were laboratory conversations among adults, and the outcome was a change in how extreme and how mixed the speaker's own views were, which is not the same as moving toward the listener's view. The listeners in the good condition did not agree with the speakers or try to persuade them. What they did was listen. Whether the effect holds for angry, high-stakes disagreements is not shown by these experiments.
+
+For practice, the point is to separate listening from arguing. With someone who disagrees, give them room to say the whole thing, ask questions that show you are following, avoid interrupting and avoid rushing in with a rebuttal. You may gain less by winning a point than by helping the other person look at their position without feeling that they have to defend it.
 
 # Why video calls tire us out
-@src Bailenson, Technology, Mind, and Behavior, 2021
+@src Bailenson, Technology, Mind, and Behavior, 2021; Shockley et al., J. Applied Psychology, 2021
 @conf mixed
 
-During the pandemic, many people reported that video calls were exhausting. In 2021 Jeremy Bailenson at Stanford wrote an influential analysis suggesting four reasons. First, there is excessive close-up eye contact, since in a grid of faces everyone seems to be staring at you, and faces appear larger than in life. Second, seeing yourself constantly is tiring, like having a mirror in front of you all day.
+During the pandemic, many people said that video calls wore them out in a way that phone calls and meetings in person did not. In 2021 Jeremy Bailenson, who runs a virtual reality laboratory at Stanford, published an essay titled "Nonverbal Overload" that proposed four causes. First, there is a great deal of close-up eye contact. In a grid of faces, everyone appears to be looking at you, and the faces are often larger than a person would be at a normal conversation distance. Second, you see yourself all day, as if a mirror were held up while you work. Third, video calls reduce movement, because you must stay in view of the camera. Fourth, the mental load rises, because the cues we send and read without effort in person, such as a nod or a glance, have to be produced on purpose.
 
-Third, video calls reduce movement, since you have to stay in view of the camera. And fourth, they raise the mental load, as we have to work harder to send and receive the nonverbal cues that come naturally in person. Some of his claims have been tested and some haven't, but studies of users find that the experience is real. Turning off your own view, shrinking the window and taking audio-only calls can help.
+The essay was a theoretical argument, and not a set of experiments. Since then researchers have begun to test parts of it. A team led by Géraldine Fauville, with Bailenson among the authors, built the Zoom Exhaustion and Fatigue Scale to measure the experience. In a Journal of Applied Psychology study, Kristen Shockley and colleagues followed 103 employees for four weeks, with 1,408 daily observations. Camera use in virtual meetings was linked to higher fatigue that day, and the greater fatigue was linked to people speaking up and engaging less in meetings.
+
+That result supports the idea that the camera matters, but it does not tell us which of the four mechanisms is responsible. Bailenson's claims have been tested unevenly, and some have hardly been tested at all. Fatigue also depends on how many meetings you have, how long they run and how much attention they need, none of which the camera explains.
+
+What is solid is that the experience is real and that some of it is under your control. Options that follow from the research and from Bailenson's suggestions are to hide your own image once the call has started, shrink the window so that faces appear smaller, switch the camera off for some meetings, and take calls by audio only when you can, perhaps while walking. Short breaks between calls matter too. These are changes that reduce known sources of load, and not treatments for any condition, and they are worth trying one at a time to see which ones help you.
 
 # Why speaking up is hard
-@src Milliken, Morrison & Hewlin, Journal of Management Studies, 2003
+@src Milliken, Morrison and Hewlin, J. Management Studies, 2003; Edmondson, Administrative Science Quarterly, 1999
+@conf solid
 
-In 2003 Frances Milliken, Elizabeth Morrison and Patricia Hewlin interviewed 40 full-time employees in a range of organizations about whether there'd been a time when they hadn't spoken up about something important at work. Remarkably, 85 percent said they had. The top reasons were fear of being seen as negative, of damaging a relationship, and a sense that it wouldn't make a difference.
+In 2003 Frances Milliken, Elizabeth Morrison and Patricia Hewlin interviewed 40 full-time employees from a range of organizations. They asked whether there had ever been a time when they felt unable to raise an issue or concern at work. By their account, 85 percent of the employees said yes. The issues were real ones, such as pay, a boss's behavior or a coworker's poor performance, and the people involved had judged them worth raising. The most common reasons for staying silent were fear of being seen in a negative light, fear of damaging a relationship, and a belief that speaking up would not change anything.
 
-The employees had concerns that they thought would be useful, about pay, a boss's behavior or a safety issue, and still stayed silent. They called it organizational silence. It costs teams a great deal, since the information never reaches those who could act on it. A leader can help by inviting dissent, by thanking people who bring bad news, and by acting on what they hear.
+The authors called the pattern employee silence. Its cost lies in the information that does not travel: the people who see a problem first are often not the ones with the power to fix it, so a silent employee means a problem that stays hidden until it grows. The fears described in the interviews are not irrational. Employees were weighing real risks to how they would be seen and to their relationships, against benefits that seemed small and uncertain.
+
+A second line of research looks at what makes it safer. In 1999 Amy Edmondson studied work teams and defined psychological safety as team members believing that they can take risks without being shamed by the others. In her earlier work on hospital units, she found that in units where people believed that they would not be punished for reporting mistakes, more errors were detected and reported. The usual reading is that those teams did not make more mistakes but reported more of them. The finding is a useful correction to the idea that a quiet team is a healthy one.
+
+There are limits. Interviews with 40 people show what employees say they feared, and not how often speaking up would really have been punished. Psychological safety is also not a cure for everything. Research summarized in later reviews suggests that more is not always better, since a team that is comfortable can drift into complacency.
+
+For someone leading a group, the research points to small, concrete acts: ask directly for objections and dissenting views, thank the person who brings bad news, and show that you act on what you hear. For someone deciding whether to speak, a useful question is whether the information would be valuable to the people who can act on it, and whether there is a way to raise it that protects the relationship.
 
 # The tone of the voice in a quarrel
-@src Gottman et al., Journal of Marriage and the Family, 1998
+@src Gottman et al., J. Marriage and the Family, 1998; Carrere and Gottman, Family Process, 1999
 @conf mixed
 
-John Gottman has said that he can often tell, after listening to just a few minutes of a couple talking, whether they're likely to stay together. In studies, the pattern of the first few minutes of a hard conversation did predict the later outcome, though the accuracy that has been claimed for these predictions has been criticized.
+The psychologist John Gottman has spent decades videotaping couples as they discuss something that they disagree about, and then coding every moment of the tape. In a 1998 paper, Gottman, James Coan, Sybil Carrere and Catherine Swanson used such recordings of newlyweds to predict marital happiness and stability. In a 1999 study by Carrere and Gottman, 124 newlywed couples had a conflict conversation and were followed for six years to see who divorced. The researchers scored the conversations with the Specific Affect Coding System, which reads emotion from words, facial expression and tone of voice, in five three-minute blocks. The affect in the first three minutes predicted later divorce for both husbands and wives.
 
-The most important signals were in the tone. Contempt, with a sneer or a sarcastic voice, was the worst. Warmth, humor and appreciation were good signs. The words may be the same, "You forgot to call," but the tone decides whether it's a complaint or an attack. It suggests that, in a close relationship, it matters how you say things as much as what you say. A kind tone can carry a hard message.
+The signals in the tone mattered. Contempt, which shows itself in a sneer, an eye roll or a sarcastic voice, is the one that Gottman has described as the most corrosive. Warmth, humor and appreciation, even in the middle of a disagreement, were signs of couples who stayed together. The words can be identical, "You forgot to call," while the tone makes it either a complaint about a missed call or an attack on the person.
+
+The claims about prediction have been challenged. Richard Heyman and Amy Smith Slep argued in 2001 that claims of divorce prediction as accurate as 90 percent come from statistical models fitted to the same couples whose outcomes were already known, often with small samples and without testing on fresh couples. They also pointed out that, with divorce being a minority outcome, a model that sounds accurate may still produce many false alarms. Gottman's institute has disputed the criticism. The fair summary is that the first minutes of a hard conversation carry information, but the neat accuracy figures should not be trusted.
+
+None of that undermines the main point about tone. It is plausible and supported by the coding studies that how something is said carries as much weight as what is said, and that contempt is more damaging than irritation. Gottman's practical advice is to start a difficult conversation gently, complaining about a specific thing that happened and not about the other person's character.
+
+The thing to take away is the distinction. A request, a criticism and an insult can use the same words. In a close relationship it helps to listen to your own tone before you speak, and to ask whether it would be received as a complaint about something that happened or as a verdict on who the other person is.
 
 # Why a call beats a text
-@src Schroeder & Epley, 2015; Kumar & Epley, 2021
+@src Kumar and Epley, J. Experimental Psychology: General, 2021; Schroeder and Epley, Psychological Science, 2015
+@conf solid
 
-The research on voice and text suggests that, for personal messages, a voice often does better than writing. In 2021 Amit Kumar and Nicholas Epley asked people to reconnect with an old friend with whom they'd lost touch, some by phone or video, and some by writing. Before they started, people predicted that a call would be more awkward than a text. In fact, those who made the call felt more connected afterward, and found it no more awkward than expected.
+Most people choose to write when they want to get in touch with someone they have not spoken to for a while, because a message feels safer than a call. In 2021 Amit Kumar and Nicholas Epley tested whether that choice is wise. In a field experiment, participants reconnected with an old friend either by phone or by email. In laboratory studies, people chatted with a stranger by video, by voice only, or by text. The conversations with a voice, whether on the phone, on video or through voice chat, built stronger social bonds than text ones did, and they were no more awkward. The authors argue that people expect voice to be awkward, and so they choose text, and that the expectation costs both sides the closeness they could have had.
 
-A voice carries tone, warmth and emotion in a way that text can't. In the earlier study by Juliana Schroeder and Epley, people who heard a job pitch spoken, instead of reading the same words, judged the speaker as more thoughtful and intelligent. We often choose to write because it feels safer, and we underrate how much a voice conveys. The next time that you want to reach out to someone, consider calling.
+An earlier set of studies explains part of the reason. In 2015 Juliana Schroeder and Epley ran four experiments in which evaluators either heard or read the same pitch from a job candidate. Evaluators who heard the pitch rated the candidate as more competent, thoughtful and intelligent, had a more favorable impression and were more interested in hiring. The effect held for professional recruiters, and it held when the words were read aloud by trained actors or by untrained adults. Adding video to the audio did not change the ratings, so it was the voice that mattered and not the sight of the person.
+
+A voice carries tone, pace, hesitation and warmth, which are the cues we use to read a mind. Written words have the same content and strip those cues away, so a reader has to guess how the writer felt, and the guess is often a flat one.
+
+There are limits. These studies were about reconnecting, impressions and conversations with strangers, and they do not show that a call is better for every purpose. Text is better when you need a record, when the information is complicated, or when the other person has no time to talk. The finding concerns the personal message, where the point is the relationship.
+
+The practical change is a small one. When you want to reach out to someone and your hand goes to the keyboard, notice that the reason may be a forecast of awkwardness that the research suggests is too pessimistic. Call, or send a voice message, and save the text for details.
 
 # The first thing people notice in a story
-@src Labov & Waletzky, 1967
+@src Labov and Waletzky, 1967; Labov, Language in the Inner City, 1972
 @conf mixed
 
-Linguists William Labov and Joshua Waletzky analyzed the structure of personal stories told in everyday conversations in 1967, and found a common pattern: an abstract that says what the story is about, an orientation of who, when and where, a complicating action, an evaluation, a resolution and a coda. The evaluation, they noted, is the part that tells us why the story is worth hearing.
+In 1967 the linguists William Labov and Joshua Waletzky published an analysis of how ordinary people tell stories about things that happened to them. Their material came from hundreds of interviews with a wide range of speakers, who were asked to describe personal experiences, some of them frightening ones. They found that fully formed stories have a common shape. Labov developed the scheme further in the early 1970s.
 
-Storytellers who left out the point were boring even if the events were interesting. It's a lesson for any talk or conversation. Tell people why you're telling it, and make it clear what's at stake. Claims that stories work by releasing oxytocin have been popular but are not well supported by the research. It's enough to know that a story with a clear point, and a person at its center, is how people have always passed on what matters.
+The shape has up to six parts. An abstract says in a sentence what the story is about. An orientation sets the scene, the people, the time and the place. The complicating action is the main sequence of events, told in the order in which they happened. The evaluation tells the listener why the story is worth hearing. The resolution says how it came out, and a coda brings the listener back to the present. Not every story has all six, and a coda in particular is often missing.
+
+The part that matters most is the evaluation. Labov's argument was that a story can contain exciting events and still fail, if the teller has not made clear what makes it worth the listener's time. A story without that is met by the response he described as withering: so what? Evaluation can be explicit, as when the teller says that it was the worst day of their life, or it can be built into the telling through emphasis, repetition and reactions.
+
+The model has limits. It is a description of stories told in one setting, mainly in American English, and not a rule. Researchers who have looked at other communities have found that storytelling styles differ, so the scheme describes one tradition and not all of them. Popular claims that a story works by triggering the release of the hormone oxytocin rest on thin evidence. A story with a clear point, and a person at its center, is enough to account for why stories work.
+
+For anyone talking, the practical advice is to know the point before you start. Say early why you are telling it and what is at stake, put the events in order, and let the listener see what it meant to you.
+

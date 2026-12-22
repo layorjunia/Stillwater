@@ -222,11 +222,18 @@ The authors drew a practical warning. If courses are judged mainly by students' 
 For a student, the same logic applies to private study. When a method feels easy, it may be producing fluency and not learning, and when a method feels frustrating, that may be a sign that it is doing its work. The safest judge is a test of what you can do without help, taken after a gap. The feeling of having understood is a poor guide, and the result of trying to explain or solve it unaided is a better one.
 
 # Doing it yourself
-@src Cohen, Scandinavian Journal of Psychology, 1981; Engelkamp & Zimmer, 1989
+@src Engelkamp and Krumnacker, 1980; Cohen, Scandinavian Journal of Psychology, 1981; Engelkamp and Zimmer, 1989
+@conf solid
 
-Suppose that you were asked to remember a list such as "break the match" and "lift the cup." Half the time you only hear the phrase, and half the time you actually do the action. Researchers found, beginning in the early 1980s, that people recall the phrases they acted out better than the phrases they only heard or read.
+Suppose that you must remember a list of short phrases such as "break the match" and "lift the cup." For some of them you only hear or read the phrase. For others you actually carry out the action. In experiments beginning around 1980, by Engelkamp and Krumnacker in Germany, and by Cohen in 1981, people remembered the phrases they had acted out better than the ones they had only heard, read or watched someone else do. This is called the enactment effect, or the subject-performed task effect.
 
-This is called the enactment effect, or the subject-performed task effect. It seems to work because movement adds another trace to memory, made of how it felt to do it, as well as how it sounded. It has been seen in many studies, including with older adults. For learning, it suggests that when the material allows it, such as a procedure or the names of objects in another language, doing something physically can give a boost over just reading about it.
+It has proved to be a durable finding. The advantage has been reported for free recall and for recognition. It has been found in children, in young and older adults, and in people with moderate dementia of the Alzheimer type. One proposal, from Engelkamp's work, is that performing an action adds a motor trace to memory, made of how the movement felt, on top of the verbal trace, so there are more ways to retrieve it.
+
+Later work narrowed down what counts. The movement itself is not the whole story, because the meaning of the movement matters. Gestures that look like what the word means, called iconic gestures, help memory, and meaningless movements do not. Watching another person perform the action gives a weaker benefit than doing it yourself. In studies of foreign vocabulary, adding gestures has helped both children and adults to remember and to use new words, and abstract words such as "change" or "difference" were also better remembered when a gesture accompanied them. Brain recording studies suggest that enactment leads to deeper processing, by tying the new word to a concept that is already known in the native language.
+
+There are limits to what this proves. The best-known demonstrations are of short action phrases and single words, which are a long way from understanding a procedure or an idea, and there is less evidence that acting things out improves complex learning. It is also not a license to wave your hands for its own sake, since the movement has to be meaningful.
+
+The practical use is for material that can be acted. If you are learning a procedure, do it with your hands rather than only reading the steps. If you are learning words in another language, say them while making a gesture that matches what they mean, and keep it up on review days. In both cases the movement gives memory another way in.
 
 # Drawing to remember
 @src Wammes, Meade & Fernandes, Quarterly Journal of Experimental Psychology, 2016

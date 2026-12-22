@@ -90,23 +90,29 @@ The practical rule is the one the experiment points to. When you correct somethi
 
 # The child who sees an insult in a smile
 @series mind
-@src Nasby, Hayden & DePaulo, 1980; Dodge and colleagues
+@src Nasby, Hayden and DePaulo, 1980; Dodge, 1980; Crick and Dodge, 1994
+@conf solid
 
-Suppose that two children are laughing as you walk by. One child thinks that they are enjoying a joke. Another thinks they are laughing at him. Psychologists call the second kind of thinking hostile attribution bias, a tendency to read hostile intent into behavior that is ambiguous or harmless.
+Suppose two children are laughing as you walk past. One child thinks that they are sharing a joke, and another is sure that they are laughing at him. Psychologists call the second kind of thinking hostile attribution bias, the tendency to read hostile intent into behavior that is ambiguous or harmless. The key word is ambiguous. The bias does not mean that a child misreads a clear insult, but that when the cues could go either way, the child settles on the hostile one.
 
-The term was coined in 1980 by Nasby, Hayden and DePaulo. They, and others such as Kenneth Dodge, had noticed that a group of children more often took ambiguous social situations to be hostile. In young children this is common and normal. But those who keep a high level of it through childhood are much more likely to be aggressive, with hitting, verbal attacks or damaging a friendship.
+The term goes back to 1980, when Walter Nasby, Brian Hayden and Bella DePaulo reported that a group of aggressive boys between the ages of 10 and 16 read hostility into social photographs more often than other boys did. The same year, Kenneth Dodge studied third to fifth graders and found that children whom their peers rejected were much more likely than others to assume hostile intent in ambiguous situations. Children with high levels of the bias were later the most aggressive. In 1994 Nicki Crick and Dodge put the finding into a model of six steps in social information processing: noticing cues, interpreting them, choosing a goal, generating responses, evaluating them and acting. Hostile attribution belongs to the second step. A mistake there then feeds every step that follows it.
 
-Researchers think that the bias is one path by which other troubles lead to aggression. Children who are teased by peers or treated harshly at home may come to expect the worst from others, and then react in kind. Programs have been designed to help children consider other explanations for what a peer did, on the idea that the problem begins in the interpretation.
+Where the bias comes from is debated, but experience seems to matter. Dodge proposed that it forms from hostile schemas shaped by harsh early experience, and teasing by peers and physical abuse have been linked to higher levels of it. For a child who has been treated harshly, expecting trouble was learned from real events. The bias is most closely tied to reactive aggression, the impulsive striking back at a perceived provocation, and less to planned aggression. Over 100 studies have linked it to aggressive behavior, though a meta-analysis found that the link was strongest when children were tested in live, staged situations, and weaker when they were shown pictures.
+
+Programs have tried to change the interpretation directly, by teaching children to name other possible explanations before reacting. They have changed the bias itself, but the lasting effect on behavior has been modest. The idea is useful for adults too. When a remark or a look could mean two things, notice which meaning you reached for first, and ask what evidence you have for it.
 
 # Why we blame them and excuse us
 @series mind
-@src Pettigrew, Personality and Social Psychology Bulletin, 1979
+@src Pettigrew, Personality and Social Psychology Bulletin, 1979; Hewstone, 1990; Duncan, 1976
+@conf mixed
 
-Suppose a member of your own group does something kind, and a member of another group does the same. Do you explain the two acts in the same way? In 1979 the psychologist Thomas Pettigrew said that people do not. He named the pattern the ultimate attribution error.
+Suppose that a member of your own group does something kind, and a member of another group does exactly the same. Do you explain the two acts in the same way? In 1979 the psychologist Thomas Pettigrew argued that people do not. In an article titled The Ultimate Attribution Error: Extending Allport's Cognitive Analysis of Prejudice, he named the pattern and built on Gordon Allport's 1954 work on prejudice.
 
-When someone from an outgroup does something bad, we tend to explain it by their character, as in that is the kind of people they are. When they do something good, we explain it away by the situation, luck, or special effort. For our own group the reverse holds. Good acts show good character, and bad acts are blamed on circumstances.
+The pattern runs in two directions. When someone from an outgroup does something bad, we tend to explain it by their character, as in that is how those people are. When someone from our own group does something bad, we explain it by the situation. For good behavior the pattern flips. A good act by one of us shows good character, and a good act by one of them has to be explained away. Pettigrew listed four ways of doing so. The person is treated as an exceptional case, the success is credited to luck or to some special advantage, the person is said to have tried harder than most, or the situation is said to have forced the outcome.
 
-The pattern strengthens prejudice, since each act that is seen seems to confirm what was already believed. The research suggests that it shows up more strongly in Western cultures than in Eastern ones, and that strong emotions such as fear and anger can make it worse. Pettigrew built on the earlier work of Gordon Allport, and his point was that stereotypes persist partly because of the way we interpret what we see.
+The evidence is partial. Pettigrew's article drew on only a few earlier studies. In a 1990 review of nineteen studies, Miles Hewstone found limited support. The strongest evidence was for the idea that people explain good and bad acts differently depending on whether the actor belongs to their own group, and for the habit of explaining away outgroup success. One of the earlier experiments, by Birt Duncan in 1976, showed white students a film of an ambiguous shove. They called it violent when a Black man did it and playful when a white man did. Fear and anger seem to strengthen the pattern. Comparisons of American and Indian participants suggest that Americans give more dispositional explanations in general, so the strength of the effect may differ by culture.
+
+The pattern helps to explain why prejudice is hard to dislodge. Each case that is seen can be fitted to what was believed already, so new evidence seems to confirm the old view. A practical check is to swap the groups in your mind. If a person from my side had done this, would I explain it the same way? Contact between groups that share goals and meet as equals, the conditions that Allport set out, gives people the chance to meet cases that do not fit the story.
 
 # More candy from a bigger scoop
 @series mind
