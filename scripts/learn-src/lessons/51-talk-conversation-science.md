@@ -142,45 +142,86 @@ The limits matter. All of this is based on self-report and on correlation, so th
 The practical point is that the same joke can be a gift or a weapon. Humor that draws people together, or that helps you carry a hard day, tends to go with doing well. Humor that cuts someone down, including yourself, tends not to. A fair question to ask of a joke is whom it leaves closer and whom it leaves smaller.
 
 # Just teasing
-@src Keltner, Capps, Kring, Young & Heerey, Psychological Bulletin, 2001
+@src Keltner, Capps, Kring, Young and Heerey, Psychological Bulletin, 2001; Goffman, 1967
+@conf solid
 
-Teasing is a mix of friendliness and aggression, and it is very common. In 2001 Dacher Keltner and his colleagues reviewed what is known about it. Teasing can be a way of bonding, showing affection through play. It can also be used to push away, to criticize or to enforce a norm.
+Teasing is common, familiar and hard to define, because the same remark can be affectionate or cruel. In 2001 Dacher Keltner and four colleagues reviewed the research in a long article in Psychological Bulletin. They defined a tease as a playful provocation in which one person makes a comment about something relevant to the target. They built the definition on the sociologist Erving Goffman's idea of face, a person's public image, and of strategic interaction, in which people manage how they come across to each other.
 
-What separates the two is the way it is done. Playful teasing is usually exaggerated, with a smile and a tone that signals that it's not meant seriously. It tends to be about things that the person can easily laugh at. Teasing about something sensitive, from someone who is not close, with no signs of play, is more likely to hurt. The same words can bond or wound, depending on the signals around them.
+The definition explains why teasing can go two ways. A provocation puts a bit of pressure on the target's face, and the playfulness is what is supposed to soften it. The playful signals, such as a smile or an exaggerated tone, are what is meant to soften it. When they are present, the tease can say that the speaker knows you well enough to joke about it and that the relationship can stand it. When they are missing or misread, the same words are simply a criticism.
+
+The review summarized what studies had found. Teasing is often triggered by violations of social norms and by conflict, so it can be a gentle way to enforce a rule. Children tease in more playful ways as they grow, especially around ages 11 and 12, and their understanding and enjoyment of it increases. Teasing is more frequent and more hostile when the teaser is higher in status, when the teaser knows the target well, or when the teaser is a man, although the authors found the gender differences smaller than commonly assumed.
+
+Those findings point to the features that matter. Status matters, because a remark from a boss or a senior person lands on a target who cannot easily answer in kind. Familiarity matters, because it tells the target how to read the signals. The topic matters, since something the target can laugh at is different from something they are sensitive about. The review does not give a rule for when teasing will be welcome, and cultures differ in what is acceptable.
+
+A practical test is to watch what the other person does. If they laugh and tease back, the signals were read as play. If they go quiet, change the subject or look away, the tease was received as a provocation, and the thing to do is stop and say so.
 
 # Speaking powerfully
-@src Erickson, Lind, Johnson & O'Barr, Journal of Experimental Social Psychology, 1978
+@src Erickson, Lind, Johnson and O'Barr, J. Experimental Social Psychology, 1978; O'Barr and Atkins, 1980
+@conf mixed
 
-In the 1970s the linguist William O'Barr and his colleagues studied how witnesses talked in court. They noticed that some used what they called powerless speech, with hedges such as "sort of," hesitations such as "um," polite forms, and rising intonation at the end of statements. Others spoke in a more direct way.
+In the 1970s the anthropologist William O'Barr and his colleagues at Duke University studied how witnesses talked in court, recording and analyzing real trials. They noticed that some witnesses spoke in a way they called powerless, which was marked by hedges such as sort of and I think, hesitation forms such as um and well, intensifiers, and a rising, questioning intonation at the end of statements. Others gave the same kind of information in a more direct style, with fewer of these features.
 
-In 1978 Bonnie Erickson and her colleagues tested the effect. Mock jurors listened to recordings of the same testimony in the two styles. The witnesses who spoke in the powerless style were seen as less convincing, less competent and less trustworthy. The pattern was linked to status and not to gender, since people of low status in court, men and women, were more likely to use it. It suggests that how we say things changes how our words are weighed.
+In 1978 Bonnie Erickson and her colleagues, including O'Barr, tested what the difference does to listeners. Psychology students heard the testimony of a male or a female witness, with the same substantive evidence delivered in either the powerful or the powerless style. In nearly every condition, the powerful style produced more acceptance of the position that the testimony supported. It also made the witness seem more credible, and the effect was stronger when the listener and the witness were the same sex. A companion study from the same group, by Conley, O'Barr and Lind in 1978, reported that witnesses in the powerful style were also rated as more convincing, trustworthy, intelligent and competent.
+
+An earlier idea held that these features belong to women's speech. The linguist Robin Lakoff had described them in 1975 as women's language. When O'Barr and Jean Atkins analyzed the trial recordings in 1980, they found that the features followed social status and experience in court more than they followed sex. Men and women who were low in status or unused to the courtroom used them more, and high-status witnesses, such as expert witnesses, used them less. They proposed calling it powerless language.
+
+The results have limits. They come from short recordings, played to students in a lab, about one kind of setting. Later research has found that hedges and hesitations are not always penalized, and that the effect depends on the setting, the listener and who is speaking. A hedge can also be honest. When a speaker really is uncertain, saying so is accurate.
+
+The usable lesson is a distinction. If you are sure, say it plainly, without filling it with fillers. If you are not sure, say so once and specifically, such as the data cover only two years, and not through a habit of sort of and a rising tone on every sentence.
 
 # How an interviewer's manner changes an applicant
-@src Word, Zanna & Cooper, Journal of Experimental Social Psychology, 1974
+@src Word, Zanna and Cooper, J. Experimental Social Psychology, 1974; Merton, 1948
+@conf solid
 
-In 1974 Carl Word, Mark Zanna and Joel Cooper ran a two-part study. In the first part, white college students interviewed job applicants who were actually part of the study, some of whom were Black and some white. The interviewers sat farther away from the Black applicants, made more speech errors, and cut the interviews shorter.
+In 1948 the sociologist Robert Merton gave the name self-fulfilling prophecy to the way in which a false belief can lead to behavior that makes it come true. In 1974 Carl Word, Mark Zanna and Joel Cooper, then at Princeton, tested a version of this in job interviews, in a pair of experiments reported in the Journal of Experimental Social Psychology.
 
-In the second part, trained interviewers treated white applicants in either of the two styles, the closer, warmer style or the more distant, less engaged one. The applicants who were treated in the distant way performed worse, and later said that they felt less comfortable. Our behavior can shape the behavior of others, in ways that confirm our expectations. This is one way that bias can create the very differences that it assumes.
+In the first experiment, white participants played interviewers and interviewed applicants who were actually part of the research team, some Black and some white, and who were trained to behave identically. The researchers measured a cluster of behaviors called immediacy, which includes physical distance, forward lean, eye contact and the orientation of the shoulders. The interviewers showed less immediacy toward the Black applicants. They sat farther away, they cut the interviews shorter, and they made more speech errors, such as stutters and false starts. The differences were in small nonverbal behaviors, of a kind that people seldom notice in themselves.
+
+In the second experiment, the researchers asked whether that treatment changes the person who receives it. They trained interviewers to use either the closer, more engaged style or the more distant, less engaged one with white applicants. Judges rated the applicants who got the distant treatment as performing less well and as more nervous. They made more speech errors, they sat farther away, and they reported a less positive mood afterward.
+
+The studies were small, they were done in a laboratory with students, and they were done a long time ago, so they show a mechanism and not the size of the effect in real hiring. They also make a narrower claim than it may seem. They do not show that interviewers hold conscious prejudice. They show that small differences in nonverbal behavior, passed from one person to another without anyone noticing, can change the performance that the first person then takes as evidence.
+
+For anyone who interviews or evaluates others, the useful question is a plain one. When someone seems to be doing badly, did I behave differently toward them than toward the person before? Keeping the same distance, eye contact and pace for every candidate removes one source of difference that no one intended.
 
 # Half of a phone call
-@src Emberson, Lupyan, Goldstein & Spivey, Psychological Science, 2010
+@src Emberson, Lupyan, Goldstein and Spivey, Psychological Science, 2010
+@conf solid
 
-Why is it so annoying to overhear someone talking on a phone? You can only hear one side. In 2010 Lauren Emberson and her colleagues tested whether this is more distracting than hearing both sides. People worked on tasks that needed attention while they heard either one side of a phone call, or a conversation between two people, or a monologue.
+Overhearing someone else's phone call is more irritating than overhearing two people talking face to face, and it is natural to blame volume or rudeness. In 2010 Lauren Emberson, Gary Lupyan, Michael Goldstein and Michael Spivey tested another one in Psychological Science. When you overhear a phone call, you hear only one side, which they called a halfalogue. Their idea was that half of a conversation is hard to ignore because it cannot be predicted.
 
-The half of a call was the most distracting. People did worse on their tasks, and they remembered more of the content of the overheard call. The researchers suggested that when we can only hear half of a conversation, we can't predict what will come next, and our minds work to fill in the gaps. This takes attention. The unpredictability is what makes it annoying.
+In the first experiment, people worked on tasks that needed attention while they overheard a halfalogue, both sides of a conversation, or a monologue. Only the halfalogue lowered their performance. The two-sided conversation and the monologue did not. The authors proposed that the content of a halfalogue is less predictable than that of a full conversation. When both people talk, each reply narrows what comes next. When you hear one side, the missing replies leave gaps, and your mind tries to fill them in, which takes attention.
+
+A second experiment checked whether the effect came from the sound itself, for example the pauses or the unusual rhythm of half a conversation. The researchers controlled for the acoustic differences between the kinds of speech, and the distraction remained. They concluded that it came from the unpredictable information in the halfalogue and not from how it sounded. That is a useful result, since it points to what the listener's mind is doing, which is to predict the speech and fail.
+
+The study has limits typical of laboratory work. The tasks were short and designed for the experiment, the participants were not in a train carriage or an open office, and it did not test whether people get used to halfalogues over time. It also does not show that the irritation people feel is the same thing as the loss in performance, although the two may share a cause.
+
+For anyone who takes calls near other people, the finding gives a reason beyond manners. In the experiment, hearing both sides of a conversation did not carry the same cost, and stepping out of the room removes the halfalogue altogether.
 
 # A deeper voice wins votes
-@src Klofstad, Anderson & Peters, Proceedings of the Royal Society B, 2012
+@src Klofstad, Anderson and Peters, Proc. Royal Society B, 2012; Klofstad, Anderson and Nowicki, 2015
 @conf mixed
 
-In 2012 Casey Klofstad and his colleagues recorded men and women saying the words "I urge you to vote for me this November." They then changed the pitch of each recording, and made one version higher and one lower. They played the pairs to voters, and asked which candidate they would choose.
+In 2012 Casey Klofstad and colleagues reported an experiment in the Proceedings of the Royal Society B. They recorded men and women saying a short sentence urging people to vote for them in November, and they used software to shift each recording to a higher pitch and a lower pitch. Participants heard the two versions of each voice and chose which one they would prefer as a leader. Both men and women chose the lower-pitched version, and they did so for both male and female speakers.
 
-Voters preferred the lower-pitched voice, for both men and women. They saw it as stronger and more competent. In a later study of real elections, candidates with deeper voices were somewhat more likely to win. The effect is small, and it may reflect stereotypes about leadership more than any real difference in ability. But it is a case where a feature of the voice that has nothing to do with the message may influence what we think of the speaker.
+A 2015 study by Klofstad, Anderson and Stephen Nowicki asked why. Its second part had 803 online participants judge pairs of lower and higher voices. The lower voices were chosen as stronger, more competent, older and more electable. Perceptions of strength and competence were the best predictors of the choice, each correlated with it at about 0.45, and perceived age was weaker, at about 0.30. In the first part of the study, 800 listeners were asked to choose between candidates described only by age and sex, and candidates in their 40s and 50s won most often, the age at which voices tend to be lowest.
+
+The effect has been looked for in real elections. In a 2016 paper in Political Psychology, Klofstad reported that an experiment with a national sample found the same preference, and that in the 2012 elections for the United States House of Representatives, candidates with lower voices won a larger share of the vote against male opponents, though against female opponents higher voices did better.
+
+The limits are important. In the 2015 study the recordings used one sentence spoken by 10 speakers, the pitch was altered by software, and the candidates were imaginary. The results are correlations between how people judged a voice and how they chose. They do not show that people with lower voices make better leaders, and the authors of the 2015 study say that this remains untested. A deep voice may simply trigger an old stereotype that strength and competence sound low.
+
+The finding is best used as a caution about one's own judgment. When you hear a candidate or a manager, the voice has a small effect on the impression, and it has nothing to do with what is being said. It helps to ask whether you would still be convinced if you read the same words in print.
 
 # Does a font change what we believe?
-@src Morris, New York Times, 2012
+@src Morris, New York Times, 2012; Reber and Schwarz, Consciousness and Cognition, 1999; Xie et al., 2018
 @conf mixed
 
-In 2012 the filmmaker Errol Morris ran a large online experiment with the New York Times. Readers took a quiz, which started with a short passage by a scientist about the chances that humans would survive for a long time. The passage was shown in one of six fonts. At the end, readers were asked whether they agreed that the writer was optimistic about the future of humanity.
+In August 2012 the filmmaker Errol Morris ran an informal experiment on the website of the New York Times. Readers took an online quiz that began with a short passage by a scientist about the chances that humans would survive over the long term. Each reader saw the passage in one of six fonts, including Baskerville, Georgia, Helvetica and Comic Sans, and was then asked whether they agreed with it. Tens of thousands of people took part. Readers who saw the passage in Baskerville agreed a little more often than readers who saw it in the other fonts, and the difference was small.
 
-The people who saw the passage in the font Baskerville were somewhat more likely to agree with it than those who saw it in the others, such as Comic Sans. The difference was small, and there are many reasons the fonts might differ. It is not a controlled study. But it fits with research showing that how easy something is to read affects whether we believe it. A clear typeface can add a little credibility.
+It was a quiz and not a laboratory study. The people who took it chose to, they used different screens and browsers, and no one could check how closely they read. A small edge for one font from a source like that is a hint and not a finding. Baskerville is a serif typeface designed by the English printer John Baskerville in the 1750s, and the result may reflect that readers associate its crisp, formal look with seriousness.
+
+The idea behind it has better support. Psychologists call it processing fluency, the ease with which something is read or understood, and they have found that people take ease as a sign of truth. In 1999 Rolf Reber and Norbert Schwarz showed people statements such as Osorno is in Chile, printed in colors that were easy or hard to read against the background, and the statements that were easy to read were more often judged true. Related work has found that people judge a recipe or an exercise routine to be harder when its instructions are printed in a difficult script.
+
+The evidence for the opposite claim, that hard-to-read type makes people learn better because it forces them to concentrate, has not held up well. A 2011 study reported that unusual fonts improved memory for classroom material, but later attempts to repeat it mostly found nothing, and a 2018 meta-analysis by Xie and colleagues concluded that the effect on learning was close to zero.
+
+So the dependable part of the story is about presentation and judgment. Clear type, good contrast and plain layout make a text feel more credible without making it any more accurate, and the same is true of what you read. A fair habit is to ask, when something seems obviously right, whether it is the argument or the formatting doing the persuading.
+

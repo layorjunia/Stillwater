@@ -146,30 +146,56 @@ Other work points the same way. In 1973 Sheldon Cohen and colleagues reported th
 Noise probably does harm in several ways. It makes speech harder to hear, so part of what a teacher says is lost, and children who cope by tuning out noise may tune out speech as well. It also disrupts attention and sleep, and it is a stressor. The studies are observational and the groups were not randomly assigned, but the pattern holds across designs and countries. That is why a quiet place to study matters, and why noise at home or school is more than an annoyance. A closed door, a quieter room and soft furnishings are cheap ways to test it.
 
 # Clutter and stress
-@src Saxbe & Repetti, Personality and Social Psychology Bulletin, 2010
+@src Saxbe and Repetti, Personality and Social Psychology Bulletin, 2010; McMains and Kastner, 2011
 @conf mixed
 
-In 2010 Darby Saxbe and Rena Repetti asked thirty couples to take a video tour of their homes. They said whatever came to mind. The researchers counted how often people described their homes with words such as cluttered, messy or unfinished, and how often with words such as restful or cozy. They also measured the people's cortisol, a stress hormone, over several days.
+In 2010 Darby Saxbe and Rena Repetti, then at the University of California, Los Angeles, published a study in Personality and Social Psychology Bulletin that used home tours. Sixty working spouses, from thirty couples, made a recorded walk through their homes and said whatever came to mind. The researchers ran the transcripts through word-counting software and tallied clutter words, words suggesting that the home was unfinished, restful words, and nature words. They combined the first two into a stressful-home score and the last two into a restorative-home score.
 
-Women who described their homes in the cluttered terms had cortisol levels that stayed high through the day, rather than falling in the evening as it usually does. They were also more depressed. This was not true of the men. The study can't show that the clutter caused the stress, since a stressed person may see more clutter. But many people find that tidying makes them feel calmer, and it's a cheap thing to try.
+Over three weekdays afterward, the participants gave repeated samples so that their cortisol could be tracked, and they rated how depressed they felt across the day. Cortisol normally peaks soon after waking and falls steadily through the day. For wives who described their homes in stressful terms, that curve was flatter, so the hormone stayed higher into the evening, a pattern that the authors associate with poorer health. These women also felt more depressed as the day went on. Wives who described restful, natural homes had steeper declines in cortisol and felt less depressed over the day. The results held after the researchers allowed for marital satisfaction and for neuroticism. The study reports the link for wives, not for husbands.
+
+A study like this cannot say which way the arrow points. A stressed, tired person may notice and talk about mess more, and a person who spends more hours at home may both see more clutter and carry more strain. The sample was small and consisted of working couples. Visual clutter has also been studied separately. A 2011 imaging study at Princeton by Stephanie McMains and Sabine Kastner reported that objects competing for attention in view compete for processing in the visual cortex, which makes it harder to focus on any one of them.
+
+The finding is best used as a prompt. If a room where you spend your evenings is full of unfinished things, clearing a small area or finishing one of the open jobs is cheap. Whether it lowers your own tension is something you can check by noticing how you feel there.
 
 # Following a scent trail
-@src Porter et al., Nature Neuroscience, 2007
+@src Porter et al., Nature Neuroscience, 2007; McGann, Science, 2017
+@conf solid
 
-Dogs follow a scent along the ground, and most people would assume that we can't. In 2007 Jess Porter and her colleagues tested it. They blindfolded and gloved a group of students, put earmuffs on them, and asked them to crawl across a field and follow a trail of chocolate scent about ten meters long.
+People are often told that smell is a weak human sense and that following a scent along the ground is a job for dogs. In 2007 Jess Porter and colleagues in Noam Sobel's laboratory at the University of California, Berkeley, tested the claim and reported it in Nature Neuroscience. Student volunteers were blindfolded and wore gloves and earmuffs, so that sight, touch and hearing could not help, and they were asked to crawl across a grass field following a trail of chocolate scent about ten meters long.
 
-Most of the students managed to follow it, and they got better with practice. They zigzagged back and forth across the line, as dogs do. They did better with both nostrils open than with one blocked, which suggests that we compare the smell between the two sides, as a way to tell direction. Our sense of smell is better than we think. We simply don't use it much.
+Most of the volunteers managed to follow the trail, and they got better with practice. They moved in a zigzag, crossing the line and doubling back, much as a dog does. The researchers then tested the role of the two nostrils. Our nostrils are only about 3.5 centimeters apart, but the study reported that tracking was better when people could compare what the two sides sensed, in a way that resembles how two ears help to locate a sound. The idea is that a scent is stronger on the side nearer the trail, and the difference tells you which way to turn.
+
+The authors also suggested that the human reputation for poor smell may partly come from how smell is tested. A typical test holds an odor in a bottle under the nose, which is not the job that a sense of smell evolved for, finding where something is. In 2017 the neuroscientist John McGann made a wider argument in Science, that the belief in weak human smell goes back to nineteenth-century writers such as Paul Broca, who he said reasoned from brain anatomy and not from tests of smell.
+
+None of this makes people into dogs. A trained dog follows a trail much faster, over longer distances and at fainter strengths, and the volunteers were following a strong, fresh scent prepared for the experiment on short ground. What the study shows is that a human nose can do the same kind of job in the same kind of way, and that it improves with practice, which makes smell look trainable like other skills.
+
+There is a small everyday use. When you are hunting for the source of a faint smell, such as something spoiled in the refrigerator, sniff in several places, compare them, and move your head from side to side. That is what the volunteers learned to do.
 
 # The speed of a caress
-@src Löken et al., Nature Neuroscience, 2009
+@src Löken et al., Nature Neuroscience, 2009; Vallbo et al., 1999
+@conf solid
 
-Some of the nerve fibers in our skin are tuned for gentle touch. They're called C-tactile fibers, and they respond best to light stroking at about the speed of a slow caress. In 2009 Line Löken and her colleagues recorded from these fibers in people, while a soft brush was drawn over the skin at different speeds.
+Most of what the skin reports is about the world: how rough a surface is, how hard it presses, where exactly it touched you. A second system, studied in human hairy skin by Swedish researchers who recorded from single nerve fibers, seems to be about something else. Its fibers are called C-tactile afferents, and they belong to the slow, unmyelinated class of nerve fibers. They conduct signals far more slowly than the fibers that tell you what touched you and where, and they respond to light touch.
 
-The fibers fired most to speeds of a few centimeters a second, and people rated those speeds as the most pleasant. Very fast or very slow strokes did less on both counts. The fibers are found mainly in hairy skin, such as the forearm and back. The finding suggests that part of the nervous system is built for pleasant social touch, and not only for sensing objects. It might be why a slow stroke on the arm feels comforting.
+In 2009 Line Löken, Johan Wessberg, India Morrison, Francis McGlone and Håkan Olausson tested what these fibers prefer. They recorded the activity of single C-tactile fibers in volunteers while a soft brush was drawn across the skin at a series of speeds, and they asked people to rate how pleasant each stroke felt. The fibers fired most vigorously at intermediate speeds, within a range of about 1 to 10 centimeters per second, which is roughly the pace of a slow caress. Very slow and very fast strokes drove them less. The pleasantness ratings followed the same curve, with intermediate speeds rated as the most pleasant. The fast-conducting myelinated touch fibers did not show that pattern.
+
+These fibers are found in hairy skin, such as the forearm, and not in the palms of the hands, which suggests that they are not mainly tools for exploring objects. The authors proposed that they form a privileged pathway for pleasant touch and that they probably signal affiliative social touch, the kind that passes between parents and children, friends and partners.
+
+That social interpretation is a proposal and not a settled fact. The measurements came from small groups of volunteers touched with a brush, and a laboratory brush cannot show how much pleasantness depends on who is doing the stroking, where, and whether it is wanted. What the study does establish is narrower and still striking: there is a set of nerve fibers in the skin whose responses match what people call pleasant, and they are tuned to a particular speed.
+
+The speed can be turned into something usable. A stroke of 3 centimeters per second would take several seconds to travel the length of a forearm, which is slower than most people stroke by habit. When comforting someone who welcomes touch, a slow, light stroke along the arm or back is closer to what these fibers respond to than a quick pat or rub.
 
 # The itch that spreads
-@src Holle, Warne, Seth, Critchley & Ward, PNAS, 2012
+@src Holle, Warne, Seth, Critchley and Ward, PNAS, 2012
+@conf solid
 
-If you've watched someone scratch, you may have felt an urge to do the same. In 2012 Henning Holle and his colleagues tested this by showing people videos of others scratching, and then measuring how much they scratched themselves. Watching a video of scratching made people scratch more than watching a video of someone doing something else.
+Most people have felt an itch start up while watching someone scratch, or while reading about lice or fleas. In 2012 Henning Holle and colleagues at the University of Sussex studied the effect in the laboratory and reported it in the Proceedings of the National Academy of Sciences. Volunteers watched video clips of a person scratching, along with control clips of a person tapping, while their brain activity was recorded with functional imaging, and they rated how itchy they felt.
 
-The brain scans showed activity in regions related to itch and to movement. Some people were more prone to the contagion than others, and those who scored higher on neuroticism, the tendency to feel anxious and tense, tended to be more affected. Contagious itch is related to contagious yawning, and it suggests that the brain responds to other people's bodily states. It's an easy experiment. Try reading about a mosquito bite.
+Contagious itch turned out to be a normal response, one experienced by most people. The scratching clips activated regions that are involved when a person actually feels an itch: the anterior insula, the primary somatosensory cortex, and frontal areas, including a region known as BA44 and the premotor cortex. Activity in the left BA44, in the premotor area and in the somatosensory cortex tracked how itchy people said they felt. The sensation was generated inside the brain, with no stimulation of the skin at all.
+
+Two findings concern who is more susceptible. The degree of contagion was related to neuroticism, a trait tied to negative emotion and anxiety, and the response of the left BA44 differed with a person's neuroticism score. It was not related to empathy, which many people would expect, since catching a feeling from someone else sounds like an empathic act. The authors suggested that habitual activation of this network of itch-related regions might contribute to psychogenic itch disorders, in which itching has no skin cause.
+
+Contagious yawning is the better-known case of one person's bodily state turning up in another, and the two are often mentioned together. The study does not show that they share a mechanism. It is a laboratory experiment with volunteers, and it shows that the effect is common and tied to a particular brain network, not how long it lasts or how much it matters outside the lab.
+
+A useful way to see it is that a sensation in the skin can be produced entirely by the brain, from a picture or a sentence. That fits the ordinary experience that paying close attention to a small itch makes it louder, and that turning attention to something else often quiets it.
+

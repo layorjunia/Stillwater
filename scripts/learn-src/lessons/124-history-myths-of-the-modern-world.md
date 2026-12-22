@@ -17,9 +17,9 @@ Napoleon is blamed because he is the most famous visitor and the story needs a v
 @src Battle of Puebla, May 5, 1862; Grito de Dolores, 1810; Mexican independence, 1821
 @conf solid
 
-Cinco de Mayo is not Mexico's Independence Day, which falls on September 16. The fifth of May marks a battle. In 1861 President Benito Juárez suspended payments on Mexico's foreign debts, and Britain, Spain and France sent forces to collect. Britain and Spain soon withdrew, but France under Napoleon III stayed, hoping to put a friendly government in Mexico. On May 5, 1862, near the city of Puebla, a French army of roughly 6,500 to 8,000 soldiers attacked a Mexican force of about 4,000 to 5,000 led by General Ignacio Zaragoza, who held fortified hills above the town. The French were widely considered the best army in Europe, and they were driven back. Zaragoza died of an illness a few months later.
+Cinco de Mayo is not Mexico's Independence Day, which falls on September 16. The fifth of May marks a battle. In 1861 President Benito Juárez suspended payments on Mexico's foreign debts, and Britain, Spain and France sent forces to collect. Britain and Spain soon withdrew, but France under Napoleon III stayed, hoping to put a friendly government in Mexico. On May 5, 1862, near the city of Puebla, a French army of about 6,000 soldiers attacked a smaller Mexican force led by General Ignacio Zaragoza, who held fortified hills above the town. The French were widely considered the best army in Europe, and they were driven back. Zaragoza died of an illness a few months later.
 
-The victory was symbolic more than decisive. A year later the French returned with about 30,000 troops, took Puebla and then Mexico City, and installed the Austrian archduke Maximilian as emperor. He ruled from 1864 to 1867. France began withdrawing its troops in 1866, and Maximilian was captured and executed by firing squad at Querétaro in June 1867. Juárez re-entered Mexico City on June 5 of that year. The battle at Puebla gave a morale boost and delayed the French advance, but the war went on for five more years.
+The victory was symbolic more than decisive. A year later the French returned with about 30,000 troops, took Puebla and then Mexico City, and installed the Austrian archduke Maximilian as emperor. He ruled from 1864 to 1867. France began withdrawing its troops in 1866, and Maximilian was captured and executed by firing squad at Querétaro in June 1867. Juárez re-entered Mexico City on July 15 of that year. The battle at Puebla gave a morale boost and delayed the French advance, but the war went on for five more years.
 
 Independence is a separate story. On September 16, 1810, the priest Miguel Hidalgo rang the church bell in the town of Dolores and called on his parishioners to rise against Spanish rule, an event known as the Grito de Dolores. The fighting that followed lasted over a decade, and independence was achieved in 1821. Mexicans mark the eve of September 16 with a public shout of the Grito from the National Palace and from town squares across the country.
 
@@ -139,53 +139,78 @@ Popular culture has helped. In the film The Godfather Part II, released in 1974,
 
 # What Prohibition actually banned
 @series history
-@src Eighteenth Amendment, 1919; Volstead Act, 1920; Twenty-first Amendment, 1933
+@src Eighteenth Amendment, 1919; Volstead Act, 1919; Twenty-first Amendment, 1933
+@conf solid
 
-Many people think that during Prohibition in the 1920s it was illegal to drink alcohol in the United States. It was not. The Eighteenth Amendment, which was ratified in 1919, and the Volstead Act, which put it into effect, banned the production, sale and transport of intoxicating liquors. Possession and drinking were never made illegal.
+Many people believe that drinking alcohol was illegal in the United States in the 1920s. Under federal law it was not. The Eighteenth Amendment, ratified on January 16, 1919, took effect one year later, on January 17, 1920, and it prohibited the production, importation, transportation and sale of intoxicating liquors for beverage purposes. Congress passed the Volstead Act, formally the National Prohibition Act, on October 28, 1919, over President Woodrow Wilson's veto, to define what counted and how it would be enforced. Neither the amendment nor the act made it a federal crime to own or drink alcohol, though some states banned possession outright.
 
-That left some gaps. People who had stocked up before the ban began in January 1920 could keep drinking what they had. Wine could be made at home for personal use, in limited amounts. Doctors could prescribe whiskey, and the use of alcohol in religious services, such as the sacramental wine, was allowed.
+The law left several gaps. Many people bought up alcohol in late 1919, before sales became illegal, and could keep drinking what they had. Section 29 of the Volstead Act allowed households to make wine and cider from fruit at home, up to 200 gallons a year, though beer was excluded. Wine for religious services, such as communion wine, was permitted. Doctors could also prescribe whiskey for medical use, and within six months more than 15,000 doctors and 57,000 pharmacists had been licensed to prescribe or sell it.
 
-The law was widely flouted. The illegal trade grew into a large business, and gave rise to organized crime and to speakeasies. Many people thought that it did more harm than good. Prohibition was ended in 1933 by the Twenty-first Amendment, the only time in American history that one amendment has repealed another. It is a good example of how a law can be remembered as stricter than its text.
+What the law did to drinking itself is still argued over. Cirrhosis death rates fell by nearly two thirds, and some research finds that consumption fell substantially. Other researchers find no lasting reduction, and some historians say that drinking was back to its earlier level within several years, while others say that it did not return until the 1960s. What is not in doubt is that a large illegal trade grew up, in bootlegging and speakeasies, and that it fed organized crime.
+
+The law's end was unusual too. In March 1933 the Cullen-Harrison Act legalized beer of 3.2 percent alcohol by weight. The Twenty-first Amendment, ratified on December 5, 1933, repealed the Eighteenth, and it remains the only time in American history that an amendment has been passed to repeal another. It was also ratified by state conventions and not by state legislatures.
+
+The lesson is about how laws are remembered. Prohibition is recalled as a ban on drinking, but its text was narrower and leakier, and that gap between the memory and the text is part of why it was so hard to enforce.
 
 # The night that America did not panic
 @series history
-@src Orson Welles, The War of the Worlds, radio broadcast, October 30, 1938
+@src Cantril, The Invasion from Mars, 1940; Pooley and Socolow, Slate, 2013; Schwartz, 2015
+@conf mixed
 
-On the night before Halloween in 1938, Orson Welles and his radio company broadcast a radio play based on H. G. Wells' novel The War of the Worlds. It was written as a series of news bulletins about an invasion from Mars. The story has become famous. It says that the broadcast caused mass panic across the United States, and that thousands of people fled their homes.
+On Sunday evening, October 30, 1938, between 8 and 9 pm Eastern time, CBS Radio broadcast an episode of Orson Welles's weekly Mercury drama series, directed and narrated by Welles, adapting H. G. Wells's novel The War of the Worlds. It was written as a series of news bulletins and interrupted dance music reporting that Martians had landed in New Jersey. The popular story says that millions of listeners believed it, that panic spread across the country and that thousands fled their homes.
 
-Historians say that this is a myth. Few people were listening. At the time, the program had a small share of the radio audience, and most listeners were tuned to a popular rival show. There were reports of frightened callers and of some confusion, but no widespread panic.
+The audience figures do not support that. A survey of about 5,000 households that night, by the Hooper ratings service, found that 2 percent said they were listening to the play, and that most were listening to other programs or to no radio at all. In the same time slot, NBC carried the far more popular Chase and Sanborn Hour with the ventriloquist Edgar Bergen, though the historian A. Brad Schwartz concluded that listeners switching over from it were only a minor factor in the reaction.
 
-The newspapers made the story big. They were competing with radio for advertising, and they were glad to show that radio could not be trusted. Their reports in the following days stressed isolated incidents, and the number of calls to emergency lines went up. Both Welles and the network, CBS, at first apologized. Later they saw that the legend helped them, and they embraced it. The myth is one of the best examples of how the press can create the news that it reports.
+The panic figures came mostly from a study by the Princeton psychologist Hadley Cantril, published in 1940 as The Invasion from Mars. He estimated that about 6 million people heard the broadcast, that 1.7 million of them thought it was a news bulletin and that 1.2 million were frightened or disturbed. In 2013 Jefferson Pooley and Michael Socolow, writing in Slate, found serious flaws in this work, including that Cantril counted people who were excited or disturbed as having been panicked. Some listeners were truly frightened, and some New Jersey newspapers and police agencies received up to 40 percent more calls than normal. But the most common reaction, calling to ask whether it was real, was a sensible one, and CBS had also broken in with announcements four times during the program that it was fiction.
+
+The newspapers made the story large. During the Depression they had lost advertising to radio, and Editor and Publisher argued that radio had yet to prove it was competent to do the news job. The papers ran at least 12,500 articles on the broadcast within three weeks. At a press conference on October 31, Welles apologized, and the Federal Communications Commission took no action against him or CBS. He later embraced the legend and told the story with relish.
+
+The usable point is to ask where a famous number came from. A dramatic figure built from interviews after the event deserves less trust than an audience count taken on the night, and a story that flatters a rival industry deserves a second look.
 
 # Why the interstate highways were really built
 @series history
-@src Federal-Aid Highway Act of 1956; Eisenhower administration
+@src Federal Aid Highway Act, 1956; Clay committee, 1955; Federal Highway Administration
+@conf solid
 
-It is often said that President Eisenhower ordered the Interstate Highway System built mainly so that cities could be evacuated if there was a nuclear war, or so that troops could be moved. It is a popular claim. It is not the whole story.
+The claim is common that President Eisenhower ordered the Interstate Highway System built mainly so that cities could be emptied in a nuclear war, or so that troops could be moved across the country. There is something in it. The system's official name is the Dwight D. Eisenhower National System of Interstate and Defense Highways, and the military argument was real. In 1919 Eisenhower, then a lieutenant colonel, took part in an Army convoy that needed 62 days to drive about 3,200 miles on the Lincoln Highway to San Francisco. In World War II, as Supreme Commander of Allied forces in Europe, he came to appreciate Germany's autobahn network as a part of national defense.
 
-There were military reasons. Eisenhower had seen the German autobahns during the Second World War, and as a young officer he had taken part in a slow army convoy across the country in 1919. The Federal-Aid Highway Act of 1956 was officially called the National System of Interstate and Defense Highways. But the main reasons were civilian. Traffic was growing, roads were poor and dangerous, and there was a demand from drivers, truckers and businesses for a fast national road network.
+But the main reasons were civilian. After the war, traffic grew faster than roads, and the roads that existed were crowded and dangerous. In the mid-1950s a committee chaired by General Lucius Clay, which Eisenhower had appointed, proposed a ten-year program costing 100 billion dollars to build about 40,000 miles of divided highway. Clay himself explained that the roads were needed for safety and to carry more automobiles, and he cited defense and economic growth as further reasons. Arguments about moving people out of cities in an atomic attack were made to Congress as well, but they were one reason among several.
 
-The cost was to be paid mainly out of a tax on fuel. The system has been used to move goods and people more than to move armies. The myth gives a heroic, military meaning to a work of ordinary public policy. In the real story, it was a response to the needs of a country that was becoming dependent on cars.
+Eisenhower signed the Federal Aid Highway Act in June 1956. The Highway Trust Fund, paid for by a tax on gasoline, financed the system, and the federal government paid 90 percent of the cost of construction. The system has grown to about 48,890 miles.
+
+Related legends have grown up around it. One holds that one mile in every five had to be straight and flat so that military aircraft could land on it. No such requirement appears in the law, and the story is an urban legend. The idea that the system was built only for evacuation is a distortion in the same way. Military motives were present but they were not the main ones.
+
+The myth gives a dramatic, military meaning to what was an ordinary, if enormous, piece of public policy. The word defense in the name gave it a hook. The text of the law and the money behind it describe a country that was becoming dependent on cars, and that wanted a faster and safer way to use them.
 
 # The citizen who did not give up his passport
 @series people
-@src W. E. B. Du Bois, 1963; U.S. State Department
+@src Du Bois, Autobiography; U.S. State Department passport records; Ghana, 1961 to 1963
+@conf mixed
 
-William Edward Burghardt Du Bois was one of the most important African American thinkers and activists of the twentieth century. He helped found the NAACP, and wrote The Souls of Black Folk, in 1903. In his old age he moved to Ghana. It is often said that he gave up his American citizenship before he died. It is not quite true.
+William Edward Burghardt Du Bois was born on February 23, 1868, in Great Barrington, Massachusetts. He earned a Harvard doctorate, was a founder of the NAACP in 1909, and wrote The Souls of Black Folk in 1903. In 1961, at the invitation of Ghana's president Kwame Nkrumah, he moved to Ghana to work on an encyclopedia of African history, and in the same year he joined the Communist Party. A popular version of what followed says that he renounced his American citizenship in protest and became a citizen of Ghana. The record is less tidy.
 
-In early 1963 he was in Ghana, and he needed to have his passport renewed. The State Department refused, because of his membership in the Communist Party and his support for the Soviet Union. After leaving the embassy, he said that he would renounce his citizenship in protest. He did take Ghanaian citizenship. But he never actually gave up his American citizenship.
+His troubles with passports began long before. After his 1951 trial on a charge of failing to register as a foreign agent, which ended in his acquittal, the government withheld his passport for years. In 1963 the United States again refused to renew it. Accounts commonly place the refusal at the American embassy in Ghana. He did take Ghanaian citizenship, and sources date this variously, from 1961 to 1963.
 
-He died in Accra on August 27, 1963, at the age of 95, on the eve of the March on Washington. His story is a case of a man who was made to feel a stranger in his own country, and who chose to leave it in spirit, though not in law. The simple claim that he renounced his citizenship hides the part that the government played in forcing his hand.
+Whether he formally gave up American citizenship is where the accounts split. Some biographies say that he lost it by swearing allegiance to a foreign state, and one archive timeline lists a renunciation in March 1963. Others state that he never renounced it. The claim is often repeated, but writers who make it do not usually cite a State Department record, an oath or a signed form. The sources do not settle the question. What can be said is narrower. The government refused to renew his passport, he became a Ghanaian citizen, and what he did about his American citizenship is described in different ways.
+
+He died in Accra on August 27, 1963, at age 95, the day before the March on Washington, where the news was announced to the crowd. He is buried at the memorial center for Pan-African culture in Accra.
+
+The point worth keeping is how a tidy story takes over from a messy record. In the popular version he chose to leave his country behind. In the documented version, the government refused him the passport that would have let him travel, and the choice was made for him. The second version is the stronger fact, and it needs no help.
 
 # Did Kennedy call himself a doughnut?
 @series words
-@src John F. Kennedy, Berlin, June 26, 1963
+@src Kennedy, Berlin, June 26, 1963; Eichhoff, 1993; Daum, Kennedy in Berlin, 2008
+@conf solid
 
-On June 26, 1963, President John F. Kennedy spoke to a huge crowd in West Berlin, and ended with the words Ich bin ein Berliner. It is often said that he made a blunder. By adding the word ein, a, he is supposed to have said I am a jelly doughnut, since a Berliner is a kind of pastry. The story says that the crowd laughed.
+On June 26, 1963, President John F. Kennedy spoke from the steps of the city hall in West Berlin to a crowd that the historian Andreas Daum estimates at 120,000, and he ended with the words Ich bin ein Berliner. A story that is often told says that this was a blunder. By adding the word ein, meaning a, he supposedly said that he was a jelly doughnut, which is also called a Berliner in some parts of Germany, and the crowd supposedly laughed.
 
-It is wrong. Ich bin ein Berliner is standard German for I am a Berliner, meaning a citizen of the city, and it is what a speaker would say. The word ein is correct here, as it often is when a speaker says that he is a member of a group. The crowd cheered.
+The grammar does not bear this out. According to the standard German grammar, the Duden, the article ein is often left out when stating origin or occupation, but practice varies by region. Jurgen Eichhoff argued in a 1993 article that ein is used in any case when the sense is figurative, which suited a president who was not born in Berlin and was saying, in effect, that he was one of them. A plain Ich bin Berliner is the natural way for a native to say it, and Kennedy's version said that he stood with the city.
 
-In addition, the pastry was not called a Berliner in Berlin, and it is not now. In the city the doughnut is known by another name, Pfannkuchen, and in other parts of Germany it has many names. A person in Berlin would not have thought of the pastry at once. The story is told because it is a funny one, and is flattering to people who like to catch a great man in a mistake.
+The pastry is the second weak point. Berliners call the jam-filled doughnut a Pfannkuchen, which literally means pancake. The word Berliner for the doughnut is used in the north, west and southwest of Germany, but not in Berlin and the dialects around it. No one in the square would have thought first of a pastry. The story seems to have appeared about two decades after the speech, probably through Len Deighton's 1983 novel Berlin Game, and a 1983 New York Times review repeated it as fact, adding that the crowd was amused.
+
+What actually happened is recorded. The crowd was quiet while the interpreter, Heinz Weber, translated and repeated the German line, and then it cheered. The laughter that did come was a few seconds later, when Kennedy joked with his interpreter, saying that he appreciated his interpreter translating his German. The phrases had been typed on a list a week before with a phonetic transcription, and Kennedy added handwritten versions to the third draft on June 25. He had practiced with Margaret Plischke, Ted Sorensen and the interpreter Robert Lochner, and he found German hard.
+
+The story lasts because it is funny, and because it flatters those who like to catch a great man in a mistake. A good test for any tale of a blunder like this is to check the original, and ask a native speaker.
 
 # The housing project that never won a prize
 @series history

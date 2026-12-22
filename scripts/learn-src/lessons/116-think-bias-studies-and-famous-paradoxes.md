@@ -116,41 +116,61 @@ The pattern helps to explain why prejudice is hard to dislodge. Each case that i
 
 # More candy from a bigger scoop
 @series mind
-@src Geier, Rozin & Doros, Psychological Science, 2006
+@src Geier, Rozin and Doros, Psychological Science, 2006
+@conf mixed
 
-How do we decide how much to eat? In 2006 Andrew Geier, Paul Rozin and Gheorghe Doros proposed that part of the answer is unit bias. People tend to treat one unit of something as the right amount, whatever size the unit is.
+Why do people stop eating when they do? In 2006 Andrew Geier, Paul Rozin and Gheorghe Doros, at the University of Pennsylvania, proposed that part of the answer is something they called unit bias, the tendency to treat one unit of a food as the right amount to take and eat, whatever the size of that unit happens to be. Their paper, titled Unit bias: A new heuristic that helps explain the effect of portion size on food intake, reported several small field studies.
 
-In one study, people were offered Tootsie Rolls in a large or a small size, and could take as many as they wished. Those offered the large ones took and presumably ate much more by weight. With pretzels, the people given whole pretzels ate about twice as much as those given a half pretzel as the unit. In another study, people helped themselves to M&M's with either a large spoon or a small one, and took substantially more with the large spoon, still usually taking one scoop.
+In one, a bowl of M&M's sat at the concierge desk of an apartment building, under a sign that said to eat your fill, with either a small spoon or a much larger one. Most people took a single scoop either way. Those who had the large spoon took far more candy, and a university summary put the difference at about twice as much. In another, the bowl held Tootsie Rolls, either 80 small ones or 20 big ones four times the size, with the same total weight of candy on each of ten working days. People chose, and presumably ate, much greater weights of candy when the unit was large, although nothing limited how many they could take and the candy was free. A third compared whole Philadelphia-style soft pretzels with half pretzels, and the university summary says that people offered the whole pretzel ate about twice as much.
 
-The authors thought that a cultural norm, to finish what is served and to take one portion, was behind the effect. It suggests why smaller packages and plates can help people eat less, as they would not make up the difference by taking more. Later researchers have compared unit bias with other effects, and have found that the picture is more complicated.
+The authors thought that a norm lay behind this, a cultural habit that says one portion is a proper amount and that you finish what is served. A unit works as a signal, and people use it in place of a judgment about how much they actually want. This is part of why a fixed-size package, such as a candy bar, a can or a muffin, becomes a serving whatever its size.
+
+The study has limits that the authors acknowledged. The settings were short and local, and unit bias was one factor among several in the effect of portion size, not the only one. That larger servings lead people to eat more has been shown in laboratory studies by Barbara Rolls and others, but how much of the extra is made up later in the day is less clear.
+
+The idea suggests a way of seeing food. The size of the unit you are handed sets a default that you rarely question, so smaller units and smaller spoons may lower what is eaten, provided that you do not simply take a second one.
 
 # Why the night sky is dark
 @series sci
+@src Olbers, 1823; Poe, Eureka, 1848; Kelvin, 1901; Harrison, Darkness at Night, 1987
 @conf mixed
-@src Olbers, 1823; Poe, Eureka, 1848; Kelvin, 1901; Harrison, 1964
 
-If the universe were infinite and full of stars, then in whatever direction you looked, your line of sight would eventually end on a star. The sky should be as bright as the surface of a star. The night sky is dark. This puzzle is called Olbers' paradox, after the German astronomer Heinrich Olbers, who wrote about it in 1823, though he was far from the first to raise it. Halley and Cheseaux had thought about it earlier.
+Imagine a universe that is infinite, unchanging and eternal, and that is filled evenly with stars. Pick any direction in the sky. Eventually your line of sight must end on the surface of a star, so the whole night sky ought to be as bright as the surface of a star. The argument has a neat form. A star twice as far away looks four times fainter, but in a shell twice as far out there are four times as many stars, so each shell adds the same amount of light, and an endless set of shells adds an endless amount. The sky is dark, so one of the assumptions must be wrong.
 
-Several people have been credited with the answer. Edgar Allan Poe, in his 1848 prose poem Eureka, suggested that the universe is only so old, so light from the most distant stars has not reached us yet. Some scientists say this was the first correct answer. Others credit Lord Kelvin, in 1901, with the first satisfactory treatment.
+The puzzle is named for the German astronomer Heinrich Olbers, who described it in 1823, though he was far from first. Johannes Kepler raised it in 1610, and Edmond Halley and Jean-Philippe Loys de Cheseaux worked on it in the 1700s. Olbers suggested that dust absorbs the light, but that cannot work, since the dust would heat up until it glowed like the stars it was hiding.
 
-The modern view is that the finite age of the stars is the main reason. In 1964 Edward Harrison showed that this was what limits the brightness of the sky. The expansion of the universe also stretches the light of the most distant objects to redder wavelengths, and cuts its energy. A dark night sky is a clue that the universe has a finite history.
+Edgar Allan Poe, in his 1848 prose poem Eureka, came close in words. He argued that if the stars went on forever the sky would be a continuous glow, and that the gaps are dark because the light from the farthest ones has not yet had time to reach us. Edward Harrison, whose 1987 book Darkness at Night is the standard history, credited Lord Kelvin with the first satisfactory mathematical treatment, in a little-known 1901 paper.
+
+The modern answer is that the universe has a finite age. It is about 13.8 billion years old, so light can reach us only from sources whose light has had time to travel, and the stars themselves have not been shining forever. Expansion adds to the effect, since light from very distant galaxies is stretched to longer wavelengths and carries less energy.
+
+There is a further twist. In every direction, your line of sight does end somewhere: on the hot, glowing gas of the early universe, from about 380,000 years after the Big Bang, which was as bright as a star's surface. Its light has been stretched ever since, and now arrives as the faint microwave glow at about 2.7 kelvin that was discovered in 1965. The dark night sky is ordinary evidence that the universe had a beginning, or at least that its stars have a finite history. Which of those it means depends on the physics added to the argument.
 
 # The demon that could break the rules of heat
 @series sci
-@src Maxwell, 1871; Szilard, 1929; Landauer, 1961; Bennett, 1982
+@src Maxwell, 1871; Szilard, 1929; Landauer, 1961; Bennett, 1982; Berut et al., Nature, 2012
+@conf mixed
 
-The second law of thermodynamics says that heat flows from hot to cold, and that disorder tends to increase. In his 1871 textbook on heat, James Clerk Maxwell described a thought experiment. A tiny being, later called a demon, guards a door between two chambers of gas. It lets fast molecules go one way, and slow ones the other, so that one side grows hot and the other cold, without any work. That would break the law.
+The second law of thermodynamics says that heat flows by itself from hot to cold, and that the total disorder, which physicists call entropy, does not go down in an isolated system. In the 1860s James Clerk Maxwell wondered whether the law is absolute or only statistical. He first set out the puzzle in a letter to Peter Guthrie Tait on December 11, 1867, and it reached print in his Theory of Heat, in the early 1870s. Imagine a box of gas divided in two by a wall with a tiny door. Molecules move at a spread of speeds, and temperature is a measure of their average. A being able to see individual molecules opens the door for fast ones heading one way and slow ones heading the other. Without any work, one side warms and the other cools. Maxwell called the being a finite being. Lord Kelvin gave it the name demon in 1874.
 
-In 1929 the physicist Leo Szilard simplified the problem to an engine with a single molecule. In 1961 Rolf Landauer showed that erasing one bit of information must give off at least a minimum amount of heat, equal to k times T times the natural log of 2. In 1982 Charles Bennett argued that this resolves the puzzle. The demon must record what it sees, and to keep working it must erase its memory, and the erasing pays the entropy cost.
+The puzzle was not solved quickly. In 1929 Leo Szilard reduced it to an engine with one molecule and argued that the cost lay in the demon's measurement of the molecule. In 1961 Rolf Landauer, working at IBM, showed that resetting a memory has an unavoidable cost. Erasing one bit must release at least Boltzmann's constant times the temperature times the natural log of 2 as heat, about 3 times 10 to the minus 21 joules at room temperature. In 1982 Charles Bennett argued that the cost lies in the erasing instead. A demon has only a finite memory, so to keep working it must keep erasing, and the erasure pays the entropy bill.
 
-This view has been tested in experiments with small systems, and it is widely accepted. Some physicists argue that it does not cover every version of the puzzle. Whatever the final word, the demon led to the idea that information is a physical thing, with a cost in energy.
+The physics has been tested at tiny scales. In 2012 Antoine Berut and colleagues reported in Nature that they had measured the heat released when a single bit, stored in the position of a microscopic bead in a laser trap, is erased, and found that it approaches the Landauer limit only when the erasure is done slowly. In 2014 Jonne Koski and colleagues built a version of Szilard's engine from a single electron. In neither case was the second law broken.
+
+Not everyone accepts Bennett's argument as a complete resolution. Some philosophers of physics, John Norton among them, argue that it assumes the very thing it is meant to prove, and that the argument depends on how the demon is modeled. The mainstream view remains that the Landauer cost is real.
+
+What the demon left behind is a changed way of seeing information. A bit is not an abstraction that costs nothing to handle. Wiping one has a minimum price in heat, though that price is far below what today's chips actually give off.
 
 # Two losing games that win together
 @series num
-@src Harmer & Abbott, Nature, 1999; Parrondo, 1996
+@src Harmer and Abbott, Nature, 1999; Parrondo, 1996
+@conf solid
 
-Suppose that you are offered two games of chance, and each one loses money on average. Playing either one over and over would ruin you. Is there any way to win by alternating them? In 1999 the physicists Gregory Harmer and Derek Abbott showed that there is, in a result known as Parrondo's paradox, after Juan Parrondo, who discovered it in 1996.
+Suppose you are offered two games of chance, and each of them loses money on average. Playing either one over and over would ruin you. Is there any way to come out ahead by mixing them? The Spanish physicist Juan Parrondo found in 1996 that there is. Gregory Harmer and Derek Abbott, working in Adelaide, then made the result known with a simulation in Nature in 1999, in a paper called Losing strategies can win by Parrondo's paradox.
 
-Game A is a coin toss with a coin that is slightly biased against you. Game B uses two coins. If your money is a multiple of 3, you toss a coin with a very poor chance of winning, about one in ten, less a small bias. Otherwise you toss a coin with a good chance, about three in four, less the same bias. Played alone, each game loses. If you switch between them in a random or fixed order, you can win steadily.
+The standard version uses a dollar for each play, won or lost. Game A is a toss of a coin that wins with probability one half minus a small bias, which Harmer and Abbott set at 0.005, so it loses slowly. Game B depends on your capital. If your money is a multiple of 3, you toss a coin that wins with probability one tenth minus the bias. Otherwise you toss a coin that wins with probability three quarters minus the bias. Played alone, game B also loses.
 
-The effect resembles a ratchet, where random motion in one direction is blocked and the other allowed. The result was published in Nature as Losing strategies can win by Parrondo's paradox. It has been debated whether it is truly a paradox. It is also of little use for investing in stocks, since the games are very special. It shows how combining two bad things can produce a good one.
+The reason is subtle. The terrible coin is used more often than you would think, because your capital tends to settle at multiples of 3 about 38 percent of the time, rather than the third you might expect. That is enough to drag game B below zero. Mixing in game A disturbs the pattern, so that your capital lands on a multiple of 3 less often and the terrible coin is used less. The order of play matters. Playing A and B alternately, one after the other, still loses. Playing two of A and then two of B, over and over, wins, and so does the sequence of one A followed by two of B.
+
+Parrondo had come to the idea while studying the Brownian ratchet, a thought experiment about extracting energy from random heat motion, and the games are a discrete cousin of it. A random jiggle plus a lopsided landscape can produce drift in one direction. The result has been studied in game theory, population biology and finance. It is of little use for investing in stocks, since real markets are not built like these games.
+
+It is also not a true paradox once you look at it closely. The two games are not independent bets, because the coin in game B depends on your capital, and your capital is changed by game A. The useful lesson is that two bad things need not add up to a bad thing when they interact, and that the rule about averages applies to separate parts, not to systems whose parts affect each other.
+

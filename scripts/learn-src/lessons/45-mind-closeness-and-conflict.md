@@ -82,16 +82,28 @@ The 2006 study was small, with 16 women, all married and tested in a laboratory,
 The practical point is modest. When you are under strain, closeness to someone who feels safe may lower the load, and it is reasonable to ask for it. The same applies in reverse: sitting next to a person who is anxious and offering a hand can do something that words do not.
 
 # Warm touch and blood pressure
-@src Grewen, Anderson, Girdler & Light, Behavioral Medicine, 2003
-
-In 2003 Karen Grewen and her colleagues studied couples who lived together. Some of the couples were asked to spend a short time in warm contact. They held hands while they watched a romantic video, and then shared a brief hug. Other people rested alone. Afterward, everyone had to give a short speech, a task that reliably raises blood pressure and heart rate.
-
-The people who had warm contact with a partner beforehand showed smaller rises in blood pressure and heart rate during the speech than those who had rested alone. The effect was similar for men and women. A later study of fifty-nine women found that more frequent hugs from a partner went along with higher oxytocin and lower blood pressure. These are modest effects. But they suggest that everyday affection may help the body to cope with stress.
-
-# Do couples who move in first divorce more?
-@src Kuperberg, Journal of Marriage and Family, 2014
+@src Grewen, Anderson, Girdler and Light, 2003; Light, Grewen and Amico, Biological Psychology, 2005
 @conf mixed
 
-For a long time, studies showed that couples who lived together before marriage were more likely to divorce. It was often taken as a warning. In 2014 Arielle Kuperberg looked at a large national survey in the United States, and measured the age at which couples first began to live together, and not just the age at which they married.
+In 2003 Karen Grewen and colleagues published a study of 183 healthy adults who were living with partners. Before a stressful task, one group spent ten minutes holding hands with their partner while they watched a romantic video, and then hugged for twenty seconds. The comparison group rested quietly for about the same time. Afterward, everyone gave a public speech, a task that reliably raises blood pressure and heart rate.
 
-When she took that age into account, most of the extra risk disappeared. The couples who moved in together early, especially in their early twenties, were at higher risk, and many of them also married early. So it may be the age at which people commit, more than living together itself. Other researchers dispute this, and argue about how to measure it. The question is not settled, but the old warning looks too simple.
+The people who had warm contact beforehand showed smaller increases in systolic blood pressure, diastolic blood pressure and heart rate during the speech than those who had rested. The effect was similar for men and women, and the authors found it to be larger for African American participants than for white participants. The researchers set up the contact themselves, which makes this stronger evidence than a survey of couples who happen to hug often.
+
+A second study asked how this might work. In 2005 Kathleen Light and colleagues measured 59 premenopausal women, who reported how often their partners hugged them and who gave blood samples and had their blood pressure and heart rate taken. Women who reported more frequent hugs had lower resting blood pressure and higher levels of oxytocin, a hormone involved in bonding. The oxytocin level partly accounted for the link with blood pressure. This study only compared women, and it does not show that hugs caused the changes.
+
+The results are modest, and the limits matter. The 2003 effect was measured over a single short task, minutes after the contact, so it says nothing about how long it lasts. Both studies were done with people in established relationships, and the second was observational. Larger rises in blood pressure under stress have been linked in other research to later heart disease, which is why researchers care, but a smaller rise during a speech is not the same as a health outcome.
+
+Taken together, the findings suggest that ordinary affection may help a body settle after stress, and the dose in the experiment was small, about ten minutes of hand-holding and a twenty-second hug. Nothing in either study requires a special setting or any training.
+
+# Do couples who move in first divorce more?
+@src Kuperberg, J. Marriage and Family, 2014; Rosenfeld and Roesler, 2018
+@conf mixed
+
+For decades, surveys in the United States found that couples who lived together before marrying were more likely to divorce than couples who did not. It was widely taken as a warning that trying out a marriage by moving in damages it. In 2014 the sociologist Arielle Kuperberg published a study in the Journal of Marriage and Family, covering the years 1985 to 2009, that asked a different question. She measured the age at which a couple began living together, which she called age at coresidence, and not only the age at which they married.
+
+Her definition of the start of a relationship was the age at first cohabitation for couples who lived together before marrying, and the age at marriage for those who did not. Measured that way, the earlier start for those who cohabited accounted for their higher risk of divorce, and premarital cohabitation itself no longer showed an effect. In her brief summary of the work, she described early entry into a shared household, especially before about age 23, as the critical risk factor, whether or not a couple married.
+
+The finding is disputed. In 2018 Michael Rosenfeld and Katharina Roesler used the National Survey of Family Growth and reproduced the central result, in which the cohabitation gap fell to about zero once the age of first cohabitation was taken into account. They did not agree that this was the best approach. Cohabiting couples cannot divorce until they marry, so an outcome measured by divorce may understate the risk of cohabitation. Age at first cohabitation and age at marriage are also not equivalent steps, since engagement and expectations of exclusivity differ.
+
+What the debate leaves is a more careful reading of an old statistic. The raw difference was real, but it came from a population in which those who moved in together before marriage did so, on average, at a younger age, and young age at forming a long-term household predicts divorce on its own. The finding is a statement about groups. It does not say that a particular couple who moves in first has a particular chance of divorcing, and it does not show that the old warning was wrong in every respect, only that it looks too simple.
+

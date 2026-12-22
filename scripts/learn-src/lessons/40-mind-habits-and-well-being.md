@@ -146,8 +146,16 @@ In 2011 Francesca Gino and Francis Flynn tested a simple fix, which is to ask. P
 None of this means that a surprise is always a mistake. Most of these studies used students and small gifts, and a close friend who knows you well can guess right. But it supports a plain approach: ask what someone wants, or use a wish list or a registry, and when you are free to choose, pick something useful that they will actually use, or an experience. Cindy Chan and Cassie Mogilner reported in 2017 that experiential gifts, such as tickets to a show, left people feeling closer to the giver than material gifts of similar price did. A practical gift is not a failure of imagination. The best gift is often the one that the other person has already told you they want.
 
 # The happiness of looking forward
-@src Nawijn et al., Applied Research in Quality of Life, 2010
+@src Nawijn et al., Applied Research in Quality of Life, 2010; Kumar et al., 2014
+@conf solid
 
-Does a vacation make people happier? In 2010 Jeroen Nawijn and his colleagues asked Dutch adults about their happiness before, during and after trips. People who were about to go on a vacation were happier than people who weren't planning one, and the lift was seen before they left.
+Does a vacation make people happier, and if so, when? Jeroen Nawijn and colleagues put the question to a large sample of Dutch adults in a study published in 2010 in Applied Research in Quality of Life. It included 1,530 people, of whom 974 were vacationers who answered questions about their happiness before and after a vacation trip, and the rest served as a comparison group of people who were not taking one.
 
-After they came back, the extra happiness was gone. Those who had a relaxing trip felt a bit better for a short while, but the gain didn't last. The researchers suggested that much of the pleasure is in the anticipation. You can use this. Planning something good, and giving yourself time to look forward to it, can add to your daily mood, even before it happens.
+Before the trip, the vacationers were happier than the non-vacationers, and the authors suggested that this was probably anticipation. After they came home, there was generally no difference between the two groups. Only people whose trip had been very relaxing got a further boost in happiness on their return. A press summary of the study reported that the lift was concentrated in the first two weeks back and had faded after about eight weeks.
+
+The authors explained the result with set-point theory, the idea that each person has a typical level of happiness that they drift back to after good and bad events. Anticipation is a separate effect, and other research points the same way. In 2014 Amit Kumar, Matthew Killingsworth and Thomas Gilovich reported that waiting for an experience, such as a trip, was more pleasurable and less impatient than waiting for a material item.
+
+The limits are real. Happiness was self-reported, and people who take vacations are not a random sample, so the difference before the trip could have other causes. The study followed one trip and looked at changes over weeks, and it says nothing about what a trip is worth in memories or relationships, which a happiness rating a few weeks later does not capture. It also does not say that vacations are a poor use of money, only that the afterglow is short.
+
+What can be used is the timing. The pleasure of an expected good thing arrives before it does, so putting a plan on the calendar early, and keeping it visible, gives more days of looking forward. It is reasonable to infer, though this study did not test it, that several small events spread through the year would supply more anticipation than a single large one.
+

@@ -98,8 +98,16 @@ There are limits to what this shows. The fundraiser result comes from one call c
 The usable point is that thanks works through the sense of being valued, which suggests how to do it. A specific acknowledgment of what the person did and what it made possible says more than a general one, and it costs little. The study cannot show that every thank you has this effect, but it gives a mechanism, and the mechanism is plausible.
 
 # Meeting the person you're helping
-@src Grant, Campbell, Chen, Cottone, Lapedis & Lee, Organizational Behavior and Human Decision Processes, 2007
+@src Grant, Campbell, Chen, Cottone, Lapedis and Lee, Org. Behavior and Human Decision Processes, 2007
+@conf mixed
 
-At a call center at a university, workers phoned alumni to ask for money for scholarships. It was a difficult job, and many found it boring. In a study in 2007, Adam Grant and his colleagues arranged for a student who had benefited from a scholarship to visit the call center. He spent five minutes telling the callers how the scholarships had changed his life.
+At a public university's call center, workers phoned alumni to ask for donations for scholarships. It was hard work. The pay was low, people hung up on them, and morale and retention were poor. In 2007 Adam Grant and his colleagues, who included researchers from the University of Michigan, arranged a simple test. A student who had received a scholarship paid for by that fundraising met a group of callers for about five minutes.
 
-A month later, the callers who had met the student were spending more time on the phone, and the amount of money that they raised was far higher, more than doubled, than that of the others. The callers themselves said that they had not noticed any change. Knowing the effect of what you do on a real person seems to make work more meaningful. It's a lesson for managers, and for anyone who wants to stay motivated.
+A month later the callers who had met him were spending more than twice as many minutes on the phone. Their donations averaged about 503 dollars a week, up from about 186 dollars, an increase of about 171 percent. The job had not changed. What had changed was that the donations now meant something specific to them.
+
+The same paper reported laboratory experiments pointing the same way. People editing documents who had brief, respectful contact with the person who would benefit worked longer than people who had none, and the effect was explained by a stronger sense that their work made a difference. This fits an older idea in job design, called task significance, in the job characteristics model proposed by Richard Hackman and Greg Oldham in 1976. A job feels more worthwhile when you can see who is affected by it.
+
+The limits are worth noting. The figures come from one call center and one visit, and results this large from five minutes of contact are unusual, so the size is more likely to be smaller than larger elsewhere. The study does not show whether a letter or a video would work as well as a meeting. It also tracked a month, not years, and the effect may fade.
+
+For a manager, the practical point is to put workers in touch with the people they serve, in person or in a letter or a short call. It costs very little, and the contact turns an abstract goal into one that has a face.
+

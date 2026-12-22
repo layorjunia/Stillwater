@@ -126,30 +126,58 @@ The name Domesday comes from Richard FitzNeal, who wrote in about 1179 that the 
 The Domesday Book is held at the National Archives in Kew. Historians use it as a source on landholding, farming and population in the eleventh century. One caution is the dating. The colophon says the book was completed in 1086, but the historian Carol Symes has suggested that it may have been finished anywhere from 1098 to 1114. A survey on this scale was very unusual in medieval Europe, and it shows how thoroughly the Normans meant to know what they had taken.
 
 # The Dead Sea Scrolls
-@src Vermes, The Complete Dead Sea Scrolls in English, 1997
+@src Vermes, The Complete Dead Sea Scrolls in English, 1997; Qumran excavations, de Vaux, 1951 to 1956
+@conf solid
 
-In 1947 a young Bedouin shepherd, probably Muhammed edh-Dhib, was looking for a lost goat near the Dead Sea. He threw a stone into a cave, and heard the sound of breaking pottery. Inside were clay jars that contained ancient scrolls wrapped in linen. Over the next ten years, scrolls were found in eleven caves near the site of Qumran, in what is now the West Bank.
+By the usual account, a young Bedouin shepherd named Muhammed edh-Dhib was looking for a stray animal near the Dead Sea when he threw a stone into a cave opening and heard pottery break. Inside were clay jars holding scrolls wrapped in linen. Accounts differ on who found them and when, and the discovery is placed between November 1946 and February 1947. The first group was seven scrolls. They passed through a dealer in Bethlehem and others before anyone understood what they were, and between 1947 and 1956 searchers found manuscripts in eleven caves around the ruins of Qumran, in what is now the West Bank.
 
-There were about nine hundred manuscripts, most of them in fragments. They include the oldest known copies of books of the Hebrew Bible, a thousand years older than any other. They date from about the third century BC to the first century AD. Some of the scrolls are on the rules and beliefs of a Jewish community, possibly the Essenes, who lived at Qumran. It was one of the great manuscript discoveries of the twentieth century.
+The scale is large. Researchers have reconstructed about 981 different manuscripts from the eleven caves. Cave 4 alone gave roughly 15,000 fragments from about 500 texts, around 90 percent of the finds, while Cave 11 yielded 21 texts, including the Temple Scroll, at 8.15 meters the longest. Almost all are in Hebrew, with some in Aramaic and a few in Greek, and nearly all are on parchment. One, the Copper Scroll from Cave 3, is a list written on metal. The scrolls date from about the third century BC to the first century AD.
+
+About 22 percent are copies of books of the Hebrew Bible, and fragments of nearly every book survive. They are about a thousand years older than the oldest Hebrew Bible manuscripts known before, which are medieval. The comparison showed that the text had been copied with great care, since many passages match closely, and it also revealed that some books circulated in more than one version. The rest are other Jewish writings of the period and sectarian texts, such as rule books and commentaries, written by a particular community.
+
+Who wrote them is still debated. Archaeologists long linked the scrolls to the Essenes, a Jewish group described by ancient writers, who may have lived at Qumran, which Roland de Vaux excavated from 1951. Some recent interpretations instead attribute the texts to Jerusalem priests or to other groups, and some suggest that the manuscripts were brought from elsewhere and hidden. Ownership is also disputed, since most pieces are held at the Shrine of the Book in Jerusalem, while Jordan and the Palestinian Authority also claim them.
+
+The most useful thing to carry away is that the Dead Sea Scrolls are a library and not a book. Only a fraction is scripture, and the rest shows how varied Jewish thought was before the Christian era and before the rabbinic tradition took shape.
 
 # The Terracotta Army
-@src Ledderose & Schlombs, Jenseits der Grossen Mauer, 1990; Portal, The First Emperor, 2007
+@src Ledderose and Schlombs, 1990; Portal, The First Emperor, 2007
+@conf solid
 
-In March 1974 some farmers digging a well near the city of Xi'an in China hit something hard. It was a clay head. Archaeologists came, and found the tomb complex of Qin Shi Huang, the first emperor of China, who died in 210 BC. He had ordered an army of clay soldiers to be made, to protect him in the afterlife.
+On March 29, 1974, a group of farmers digging a well near Lintong, outside the city of Xi'an in China, struck fragments of fired clay. The work led archaeologists to the burial complex of Qin Shi Huang, who unified China in 221 BC as its first emperor and died in 210 BC. Work on his tomb began in 246 BC, when he was still a boy king of the state of Qin. The clay soldiers stand in pits about a mile east of the burial mound, apparently guarding him in the afterlife.
 
-Excavations have revealed thousands of life-size warriors, in battle formation, with horses and chariots. It's estimated that there are about eight thousand soldiers. Each of them has a different face, and they were originally painted in bright colors, which have flaked off. The emperor's own burial chamber has not been opened. Ancient historians wrote that it contains rivers of mercury, and soil tests have found high levels of the metal.
+A 2007 estimate put the whole figure at more than 8,000 soldiers, 130 chariots drawn by 520 horses, and 150 cavalry horses, and most of them are still buried. They are life-size, and they are arranged in formations that reflect military organization, with archers, infantry, officers and charioteers wearing different dress.
+
+How they were made explains their variety. The heads, arms, legs and torsos were fashioned separately and then joined. Faces came from at least ten molds, and more clay was then added by hand so that each figure received individual features, and researchers have found no two that are exactly alike. The figures were painted with pigments that included cinnabar, malachite, azurite and a synthetic purple, but the paint flakes rapidly when exposed to the dry air of Xi'an, and most of the color has been lost or survives only in traces.
+
+The emperor's burial chamber, thought to lie under the mound, has not been opened. The historian Sima Qian, writing about a century after the emperor died, said that rivers and seas of mercury were modeled in the tomb. After the discovery, soil tests on the mound found high levels of mercury, which supports the account without proving it. Archaeologists have so far left the chamber closed, with concern for the safety of the excavators and for the preservation of whatever is inside often given as reasons. UNESCO placed the site on its World Heritage list in 1987.
+
+The army can be read as an example of organized production. Each soldier was assembled from standard parts and then finished by hand, which allowed thousands to be made during the decades of work on the tomb while still looking like individuals. It is a reminder that the huge monuments of early states were products of workshops and supervision as much as of rulers.
 
 # Tutankhamun
-@src Carter & Mace, The Tomb of Tut-ankh-Amen, 1923
+@src Carter and Mace, The Tomb of Tut-ankh-Amen, 1923; Nelson, BMJ, 2002
+@conf solid
 
-On November 4, 1922, the English archaeologist Howard Carter, who had spent years searching the Valley of the Kings in Egypt, uncovered a step cut into the rock. It led to a doorway sealed with plaster. When it was opened, a few weeks later, in the presence of his sponsor, Lord Carnarvon, Carter peered in with a candle. Asked if he could see anything, he said, yes, wonderful things.
+Howard Carter, an English archaeologist, had spent years searching the Valley of the Kings in Egypt, with the funding of the fifth Earl of Carnarvon, when his workers uncovered a step cut into the rock on November 4, 1922. It led down to a doorway sealed with plaster. On November 26, Carter made a small hole in it and looked through by candlelight. Carnarvon, standing behind him, asked whether he could see anything, and Carter is recorded as answering, yes, wonderful things.
 
-It was the tomb of Tutankhamun, a young king who died in about 1323 BC, at about eighteen or nineteen. It was almost untouched, and held thousands of objects, including a gold funeral mask, a throne and chariots. A story spread that a curse killed those who opened it, after Carnarvon died of an infection in 1923. But most of the people involved lived for many years. Carter himself lived until 1939.
+The tomb belonged to Tutankhamun, who reigned from about 1332 to about 1323 BC and died aged about 19. He was a minor figure in his own time, and his tomb was small and hastily finished. It had been entered by robbers in ancient times, but much remained, and the entrance was later buried under debris from other building. It held more than 5,000 objects, including a gold funerary mask, a throne, chariots, jewelry, and furniture, and they took Carter and his team about a decade to clear and record.
+
+A story soon spread that a curse killed the people who disturbed the tomb. It rested on the death of Lord Carnarvon on April 5, 1923, of blood poisoning, after an infected mosquito bite, and on later deaths that were attributed to the same cause. In 2002 the researcher Mark Nelson tested it in the British Medical Journal. He looked at 44 Westerners who were in Egypt between February 1923 and November 1926, of whom 25 had been potentially exposed to the supposed curse, and compared how long they lived. He found no significant difference, and so no evidence of a curse. Carter, the person most exposed, lived until 1939.
+
+The more interesting question is what the tomb shows about its time and what killed the king. A 2010 study of the royal mummies in the Journal of the American Medical Association reported genetic traces of malaria and signs of a bone disorder, which suggests a young man in poor health, and the cause of his death is still not settled.
+
+What made the find famous was how much was intact. Most royal tombs in the Valley of the Kings had been stripped, so a minor king's tomb gave researchers an unusually full picture of royal burial goods, almost by accident.
 
 # Easter Island
-@src Hunt & Lipo, The Statues That Walked, 2011
+@src Hunt and Lipo, The Statues That Walked, 2011; Diamond, Collapse, 2005
 @conf contested
 
-Easter Island, or Rapa Nui, is a small island in the Pacific, more than two thousand miles from South America. It's famous for its nearly nine hundred huge stone statues, the moai. A popular story, told by Jared Diamond among others, is that the islanders cut down all of the island's trees to move the statues, destroyed their own environment, and collapsed into war and famine.
+Easter Island, called Rapa Nui by its people, lies in the Pacific about 3,500 kilometers, or 2,180 miles, from the coast of central Chile, and it is among the most remote inhabited places on earth. It is known for its moai, huge carved stone figures, which number nearly a thousand depending on how they are counted. A popular account, told by Jared Diamond in Collapse in 2005, holds that the islanders cut down their forest to move the statues, wrecked their food supply, and fell into warfare and famine.
 
-Archaeologists Terry Hunt and Carl Lipo have proposed a different account. They say that rats, brought by the first Polynesian settlers, ate the seeds of the palm trees and stopped them from regrowing. They also find that the islanders were skillful, and that they could walk the statues upright, with ropes, rather than dragging them on logs. And the population collapse may have been caused largely by diseases and slave raids brought by Europeans. The debate is still going on.
+Terry Hunt and Carl Lipo, who have worked on the island for years, proposed another account in The Statues That Walked in 2011. They date the first settlement to about AD 1200, centuries later than many earlier estimates, which ran from about AD 400 to 800. They argue that rats brought by the Polynesian settlers, with no predators to limit them, ate palm seeds and prevented the forest from regrowing, so that deforestation was not mainly the people's doing. They also note that the population was probably never much more than a few thousand, and that few skulls from before European contact show injuries, about 2.5 percent in one tally, which suggests that warfare was exaggerated in later stories.
+
+The island's own tradition says that the statues walked. Hunt and Lipo tested whether this might describe a method by moving a replica, rocking it upright with ropes, which they reported was possible for a small team and needed no logs. The demonstration shows that this was possible, and it does not prove that it is how the islanders did it.
+
+Their account puts the destruction later, after Europeans arrived. The Dutch captain Jacob Roggeveen reached the island in 1722. In 1862 Peruvian slave raiders took about 1,500 people, roughly half the population, and only about a dozen of those returned, bringing smallpox with them. By 1877 only 111 native inhabitants were left. Roughly 94 percent of the population died or left between 1862 and 1888.
+
+The disagreement is not settled. Some researchers still think that deforestation and the loss of food sources hurt the islanders before contact, and estimates of the peak population range from a few thousand to as many as 15,000. A genetic study reported in 2024 was described as finding no sign of a population crash before European contact, which favors Hunt and Lipo. The popular version is too tidy for the evidence now available.
+

@@ -236,59 +236,98 @@ There are limits to what this proves. The best-known demonstrations are of short
 The practical use is for material that can be acted. If you are learning a procedure, do it with your hands rather than only reading the steps. If you are learning words in another language, say them while making a gesture that matches what they mean, and keep it up on review days. In both cases the movement gives memory another way in.
 
 # Drawing to remember
-@src Wammes, Meade & Fernandes, Quarterly Journal of Experimental Psychology, 2016
+@src Wammes, Meade and Fernandes, Quarterly J. Experimental Psychology, 2016; Fiorella and Zhang, 2018
+@conf solid
 
-In 2016 Jeffrey Wammes, Melissa Meade and Myra Fernandes asked people to learn a list of common words, such as "apple" or "kite." For each word, they either wrote it out several times or drew a picture of it. When they were later asked to recall the words, they remembered the drawn words much better than the written ones.
+Jeffrey Wammes, Melissa Meade and Myra Fernandes, at the University of Waterloo, gave students a list of simple words such as apple, and asked them to do one of two things with each. They could write the word out several times, or draw a picture of it, for 40 seconds. After a short filler task, in which they sorted musical tones, the students had a minute to recall as many words as they could. Drawn words were often remembered more than twice as well as written words. The finding held across seven experiments, which they called the drawing effect.
 
-The authors called it the drawing effect. Drawing seems to combine several kinds of memory at once, including the meaning of the word, the movement of the hand and the look of the picture. The drawings did not have to be good, and the benefit didn't depend on artistic skill. If you're trying to learn vocabulary or labeled parts, a quick sketch in the margin may help.
+The researchers then tried to explain it away, and failed. Drawing beat listing the physical features of the object, forming a mental image of it, and looking at a picture of it. It worked when the comparison was between different groups of people and not within the same person, and it still produced a benefit when students had only four seconds for each drawing. The quality of the drawings did not seem to matter. The explanation the authors offered is that drawing ties together three kinds of information in a single memory trace: the meaning of the word, the way the object looks, and the movement of the hand.
+
+The limits are important. In the experiments the items were single words, usually concrete nouns that were easy to draw, and the test was free recall after a short delay. It is less clear that the benefit carries over to learning complicated ideas. Reviews of studies of learning from drawing, for example in science, such as the one by Logan Fiorella and Qian Zhang in 2018, found that it works best under certain conditions, such as when students are guided or given part of a diagram, and that it can backfire when the drawing itself is so hard that it uses up the student's attention.
+
+For what it can do, the effect is easy to use. When you need to remember a set of terms, parts or items, such as vocabulary, the labeled parts of a machine or a diagram, a quick sketch beside each one costs a few seconds. It does not have to look good. What counts is the act of turning the word into a picture, and then trying to recall the picture later on without looking.
 
 # Choking: when thinking gets in the way
-@src Beilock & Carr, Journal of Experimental Psychology: General, 2001
+@src Beilock and Carr, J. Experimental Psychology: General, 2001; Beilock et al., 2002 and 2005
+@conf solid
 
-Why do skilled people sometimes fail when it matters most? In 2001 Sian Beilock and Thomas Carr studied golfers putting under pressure. When experienced golfers were told to pay attention to the steps of their swing, they did worse. Beginners, who haven't yet made the skill automatic, seem to need that kind of attention.
+Why do skilled people sometimes fail when it matters most? Two explanations have competed. According to distraction theory, pressure fills the mind with worry, and the worry uses up the working memory that the task needs. According to explicit monitoring theory, pressure raises self-consciousness and makes a performer pay attention to the steps of a skill that has become automatic, and that attention breaks up a smooth routine. In 2001 Sian Beilock and Thomas Carr published a series of experiments on golf putting, designed to tell the two accounts apart, and their results supported the monitoring account. In the study, golfers who had practiced under the eye of a video camera, which made them used to feeling watched, were protected when the stakes were raised.
 
-The researchers' explanation is that expert skills become automatic. When pressure makes you monitor each step, you break up a well-practiced routine. The remedy tested in later studies was to give attention something else to do, such as a rhythm or a single simple cue. It has a lesson for any performance, from speaking to playing music. After practice, trust the automatic part, and don't give it a running commentary.
+A follow-up in 2002, by Beilock, Carr, Matt MacMahon and Janet Starkes, made the pattern clearer. Golfers putted under two conditions. In one they had to attend to the steps of the stroke. In the other they had to listen for a tone and respond to it, which kept their attention busy elsewhere. Novices did better when they focused on the steps, as they have not yet made the skill automatic. Experienced golfers did the reverse. They putted better when something else occupied their attention, and worse when they were told to monitor the mechanics.
+
+The monitoring account does not explain all choking, though. In 2005 Beilock and Carr reported that when students did math problems that make heavy demands on working memory, pressure hurt those with the most working memory capacity most, which fits the distraction account. So there appear to be at least two ways to choke, depending on whether the skill runs automatically or draws on working memory as it goes.
+
+The practical advice follows from the mechanism. For an automatic skill, such as a golf swing, a speech or a piece of music, the remedy is to give attention something simple to do, such as a rhythm or a single cue word, and not to narrate each step. Practice under conditions that feel like the real thing, with an audience or a camera, can help too, since the pressure is then less of a surprise. After you have practiced, trust the part of you that knows how, and do not give it a running commentary.
 
 # Writing your worries before an exam
-@src Ramirez & Beilock, Science, 2011
+@src Ramirez and Beilock, Science, 2011; Myers, Davis and Chan, 2021
 @conf mixed
 
-In 2011 Gerardo Ramirez and Sian Beilock asked students to spend ten minutes writing about their feelings about an upcoming exam just before they took it. In several experiments, students who wrote about their worries did better than those who didn't, and the benefit was greatest among students who tended to feel anxious about tests.
+In 2011 Gerardo Ramirez and Sian Beilock reported, in the journal Science, a series of experiments on a simple idea. Students were asked to spend ten minutes writing about their thoughts and feelings about an exam that they were about to take, and a comparison group sat quietly or wrote about something else. The studies included laboratory experiments with college students and two field studies in ninth-grade biology classes before a real exam. Students who wrote about their worries did better, and the benefit was greatest among students who were prone to anxiety about tests.
 
-The explanation was that worries use up working memory, and writing them down offloads some of the load. Other labs have had mixed results when they tried to repeat it, so the effect may be smaller or work only in some conditions. It costs ten minutes and carries little risk. If you get nervous before tests or big talks, it's reasonable to try it and see if it helps you.
+The proposed explanation concerns working memory, the small mental workspace that holds what you are thinking about. Worry about failing takes up some of that space, and the researchers argued that writing the worries down moves them out of the head and onto the page, leaving more room for the questions.
+
+The result has not held up everywhere. In 2021 Sarah Myers, Samantha Davis and Jason Chan tested expressive writing in a college psychology course, across four real exams, with students alternating between the writing task and a control task before each test. Neither the writing nor a second intervention reduced test anxiety or raised exam scores. The authors suggested that such interventions may not work in every classroom, and the best reading is that the effect may be smaller than first reported, or limited to some conditions, such as high-stakes exams or students who are very anxious. Worry writing has not been shown to be harmful, and it is not a treatment for anxiety.
+
+That leaves a cheap thing to try. It costs ten minutes and a sheet of paper, and has little downside. If you tend to get nervous before tests, or before a big talk, you could write down what you are afraid might happen and why, and see whether you feel clearer afterward. Judge it by your own results over a few occasions, and not by a single try. If worries about exams are severe or constant, that is something to talk through with a counselor or a doctor, since a writing exercise is not a substitute for help.
 
 # Babies know when they don't know
-@src Goupil, Romand-Monnier & Kouider, PNAS, 2016
+@src Goupil, Romand-Monnier and Kouider, PNAS, 2016
+@conf solid
 
-Metacognition, knowing what you know, seems like an adult skill. In 2016 Louise Goupil, Margaux Romand-Monnier and Sid Kouider tested toddlers of twenty months. They hid a toy in one of two boxes and let the children try to find it, sometimes after a delay that made them unsure where it was. The children could also ask a parent for help.
+Metacognition, which means knowing about your own knowing, is usually thought of as a skill of older children and adults. In 2016 Louise Goupil, Margaux Romand-Monnier and Sid Kouider tested whether it appears much earlier. Their subjects were 80 infants aged 20 months, who cannot yet use words well enough to tell anyone how sure they are. The researchers hid a toy in one of two boxes and then waited, for a longer or shorter time, before letting the infant point to the box where the toy was. A longer wait made it harder to remember where the toy had been put.
 
-When the children had been less sure, they asked for help more often, and when they were sure they searched on their own. They also tended to be right more often when they had been confident. So even very young children seem to track how reliable their own memory is. The ability grows and sharpens over the school years, and it is a skill that can be trained.
+The key feature was an extra option. In the main group, the infant could also ask a nearby caregiver for help, without words. The infants did not ask on every trial. They asked more often on trials where they were more likely to be wrong, and less often when their memory was strong. In a control group where the option was not available, the infants had to guess every time, and they did less well overall than the group who could ask. Two infants who asked for help on every trial were left out of the analysis. The pattern shows that the infants asked for help to avoid mistakes, and used the request in a strategic way.
+
+The authors concluded that infants of this age can monitor how certain they are and can share that uncertainty with others to reach a goal. This is a form of metacognition that does not need language. It does not mean that toddlers think about thinking the way an adult does. The task measured something narrower, the sense of whether a particular memory is reliable at the moment. The ability grows over the school years, when children learn to judge their learning of more complicated material, and it can be trained.
+
+The finding is a reminder that the feeling of not knowing is an old and basic signal, and that it does a job. It tells you when to ask, to look again or to check. Adults who learn to heed that signal, and not to cover it with confidence, are using something that was there in the second year of life.
 
 # Monkeys know when they remember
-@src Hampton, PNAS, 2001
-
-In 2001 Robert Hampton tested whether rhesus monkeys can tell when they remember something. Monkeys saw an image, then waited through a delay. On some trials, they could choose to take a memory test or decline it for a smaller reward. On other trials, they were forced to take the test.
-
-The monkeys were more accurate when they chose the test than when they were forced to take it. They tended to decline when the delay was long or the memory was weaker. This suggests that they were monitoring something about their own memory, and not only reacting to the cues in the room. Similar work with rats has been more disputed. The finding supports the idea that a basic form of metacognition is older than humans.
-
-# Teaching how to think about thinking
-@src Education Endowment Foundation, Teaching and Learning Toolkit
-
-Schools have tried teaching metacognition directly. That means showing students how to plan a task, check their progress and reflect on what worked afterward. The Education Endowment Foundation, a British charity that reviews the evidence, has long rated this among the most promising approaches in schools, adding several months of progress on average, and at very low cost.
-
-The same review stresses a catch. It's hard to get that benefit in practice. The approaches that work are taught inside a particular subject and not as a general course on study skills, and students need practice with real tasks. Telling people to reflect doesn't work as well as modeling how an expert plans and checks their own work out loud. It's a good guide for teaching yourself.
-
-# Brain games and real life
-@src Owen et al., Nature, 2010; Simons et al., Psychological Science in the Public Interest, 2016
-
-In 2010 Adrian Owen and his colleagues recruited more than 11,000 people to follow online brain-training programs for several weeks. People improved at the tasks they practiced, as you'd expect. But the improvement did not carry over to other mental tasks, even ones that were closely related.
-
-In 2016 Daniel Simons and his colleagues reviewed the evidence behind the claims of the brain-training industry. They concluded that there was good evidence that practice improves performance on the trained tasks, but little evidence that it improves everyday abilities. This doesn't mean that your brain can't change. It means that getting better at a puzzle mostly makes you better at that puzzle. To improve at something real, practice the real thing.
-
-# The Dunning-Kruger effect, as usually told
-@src Kruger & Dunning, JPSP, 1999; Gignac & Zajenkowski, Intelligence, 2020
+@src Hampton, Proceedings of the National Academy of Sciences, 2001
 @conf mixed
 
-In 1999 Justin Kruger and David Dunning found that people who scored lowest on tests of humor, grammar and logic tended to estimate that they had done much better than they had. The popular summary is that unskilled people are too ignorant to know they are ignorant, and that experts are the humble ones.
+Robert Hampton, then at the National Institute of Mental Health, wanted to know whether an animal could tell that it remembered something, without being able to say so. In 2001 he reported an experiment with two rhesus monkeys. On each trial the monkey saw a randomly chosen image, and then waited through a delay of varying length, during which the image disappeared. After that the monkey could take a memory test, in which it had to pick the image it had seen from among others on a screen, with a good reward for a correct choice. Or it could decline the test, and get a smaller reward for certain. On about a third of trials the option to decline was removed, and the monkey was forced to take the test.
 
-The truth is more mixed. Some researchers have argued that a lot of the pattern comes from statistics. Everyone's self-ratings are noisy, and when you sort people by score, the lowest group will tend to guess too high and the highest group too low, even if people had no bias at all. Other work finds that the lowest scorers really do overestimate more than can be explained by chance. So it's not a law that fools are confident. Everyone should check their own judgments against real feedback.
+The monkeys were more accurate when they chose to take the test than when they were forced to. That is the sign of a monitoring process. If the monkeys simply guessed which tests to take, their accuracy would be the same whether they chose or not, and it was not. The monkeys declined more as the delay grew longer, and the effect carried over to new conditions in which Hampton made the memory harder, in one case by showing no image at all. In those trials the monkeys declined most. The monkeys' performance was not perfect, but they showed far more often than chance that they did or did not remember.
+
+This suggests that the monkeys were monitoring something about the strength of their own memory, rather than reacting to cues in the room or to the length of the delay. Hampton ran probe tests to rule out those explanations, and one monkey met the criteria in all conditions and the other in all but one.
+
+Work with other animals has been more disputed. Studies with rats have produced results that can be read as metacognition, but some researchers argue that simpler learning from rewards could produce the same behavior, so the interpretation remains open. In monkeys it is also an open question whether the animals feel something like an experience of knowing, or only act as if they do. What the result supports is a modest claim: a basic form of memory monitoring is not unique to people, and so probably has an older evolutionary history.
+
+# Teaching how to think about thinking
+@src Education Endowment Foundation, Teaching and Learning Toolkit and guidance report
+@conf solid
+
+Schools have tried teaching metacognition directly, which means showing students how to plan a task, check their progress and reflect afterward on what worked. The Education Endowment Foundation, an independent charity in England that sets out the evidence for what works in schools, has long rated it among the most effective approaches in its Teaching and Learning Toolkit. Versions of the toolkit have put the average gain at about seven to eight months of extra progress over a school year, at very low cost, since most of the expense is training for staff.
+
+The same review stresses a catch. Its own summary says that it can be hard to achieve that benefit in practice. The approaches that work are taught inside a subject, so that students plan and monitor in history or math as they study it, and not as a general course on study skills. They also need practice on real tasks. The foundation's guidance report, first published in 2018, sets out seven recommendations. They include teaching strategies for planning, monitoring and evaluating explicitly, having the teacher model the thinking aloud, encouraging talk about learning, setting an appropriate level of challenge, and helping teachers to learn the approach themselves.
+
+The reasons are plain enough. To judge whether you understand a proof, you need to know some mathematics, and to plan an essay, you need to know what a good essay in that subject looks like. Monitoring needs something to monitor. Telling a student to reflect on their learning is like telling a patient to feel better, and it does little. What helps is seeing the process worked through by someone who is good at it, such as a teacher who says aloud, I have read this paragraph twice and I still cannot say what it claims, so I will stop and put it in my own words.
+
+That gives a plan for teaching yourself. Before a task, say what the goal is and how you will tackle it. During it, stop at set points and check whether you are following, whether the method is working, and what you would change. Afterward, look back at what helped and what did not. Doing it in the subject you are studying, on the real work, with the questions said aloud or written down, is much closer to what the evidence supports than a general list of study habits.
+
+# Brain games and real life
+@src Owen et al., Nature, 2010; Simons et al., 2016; Edwards et al., 2017
+@conf mixed
+
+In 2010 the neuroscientist Adrian Owen and colleagues ran a large online experiment together with a BBC science program. More than 11,000 adults aged 18 to 60, out of over 52,000 who signed up, completed at least two training sessions in the six weeks of the study. They were assigned to one of two kinds of brain training, one focused on reasoning and planning and the other on memory, attention and visual skills, or to a control group who only searched the web for answers to questions. People improved at the tasks they practiced, as you would expect. But the gains did not carry over to other mental tasks, even ones that were closely related, and the training groups did no better than the controls on those. Owen said that there were no transfer effects.
+
+In 2016 Daniel Simons and a team of colleagues reviewed the studies behind the brain-training industry's claims, in a long article for the journal Psychological Science in the Public Interest. They concluded that there was good evidence that practice improves performance on the trained tasks and some closely similar ones, but little evidence that it improves everyday abilities. They also pointed to design problems in many studies, such as comparison groups that did nothing, which lets people's expectations of improving influence the results.
+
+There is one result that the review does not close the door on. The ACTIVE trial, in the United States, followed 2,802 healthy older adults who were given training in memory, in reasoning or in the speed of visual processing. A 2017 analysis found that after ten years those who had received speed training had been diagnosed with dementia less often, with a hazard ratio of 0.71, or about 29 percent lower. Memory and reasoning training showed no significant effect. The speed result was right at the edge of statistical significance, and an earlier analysis at five years had found no difference, so it is promising and not yet settled.
+
+None of this means that your brain cannot change. Getting better at a puzzle mostly makes you better at that puzzle, and the leap from that to broader abilities has rarely been shown. If you want to improve at something that matters to you, such as a language, an instrument, a trade or a kind of problem, practice the real thing. It gives the same effort a real payoff, and no one has to hope that the skill will transfer.
+
+# The Dunning-Kruger effect, as usually told
+@src Kruger and Dunning, J. Personality and Social Psychology, 1999; Gignac and Zajenkowski, 2020
+@conf mixed
+
+In 1999 Justin Kruger and David Dunning, at Cornell University, reported four studies in which undergraduates took tests of logical reasoning, English grammar or appreciation of humor, and then estimated how well they had done compared with others. Those who scored in the bottom quarter placed themselves, on average, in the 62nd percentile, though their scores put them in the 12th. The popular summary of that finding is that unskilled people are too ignorant to know that they are ignorant, and that the experts are the humble ones.
+
+The picture is more mixed. In 2020 Gilles Gignac and Marcin Zajenkowski argued that two statistical effects can explain most of the pattern. One is regression to the mean. Self-ratings are noisy, and when people are sorted by their actual score, those at the bottom will tend to rate themselves higher than their score and those at the top will tend to rate themselves lower, even if nobody had any bias. The second is the better-than-average effect, the tendency of most people to think they are a bit above average, which on its own produces overestimates at the bottom. Edward Nuhfer and colleagues have argued along similar lines that most people assess themselves about as well as one would expect, and that few are really unskilled and unaware of it.
+
+Others have defended the finding in part. Dunning argued in 2022 that purely statistical explanations leave out what is known about why people misjudge themselves, and that people's self-misjudgment is real whatever the cause. In 2021 Matan Mazor and Stephen Fleming proposed that a low scorer can make a reasonable guess from what little they know. A person who has four right answers on a ten-question quiz may assume that the three they were unsure about were also right, which pushes the estimate up. That fits a view in which lower skill leads to less accurate self-assessment, without requiring that the unskilled be foolish. The widely shared graph with a peak called Mount Stupid is not from the original paper.
+
+So the finding is not a law that fools are confident. The safer reading is that when we know little about an area, we have less to judge ourselves against, and that this happens to all of us in some area. Experts can also be overconfident outside their field. The remedy is outside feedback, such as a test, a coach or a plain question, which shows how you are doing in a way that your own sense of confidence cannot.
+

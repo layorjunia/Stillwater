@@ -174,66 +174,117 @@ There are limits. The study isolated the effect of seeing others' numbers. Real 
 A simple remedy is to collect judgments privately before anyone shares them. Write down estimates or votes first, then reveal them together, and only then discuss. The Delphi method, developed at the RAND Corporation in the 1950s, builds on the same idea by gathering experts' judgments anonymously in rounds. Independence is easy to lose and hard to restore, so it is worth protecting at the start.
 
 # Standing meetings
-@src Bluedorn, Turban & Love, Journal of Applied Psychology, 1999
+@src Bluedorn, Turban and Love, J. Applied Psychology, 1999; Knight and Baer, 2014
+@conf solid
 
-Do meetings go faster if no one can sit down? In 1999 Allen Bluedorn, Daniel Turban and Mary Sue Love tested this with more than a hundred groups of five people. Each group had to make a decision about a task. Half of the groups did it standing up, and the others sat around a table.
+Meetings tend to last as long as people are comfortable, and Allen Bluedorn, a management researcher at the University of Missouri, wanted to know what would happen if the chairs were taken away. In 1999 he and his colleagues Daniel Turban and Mary Sue Love published an experiment in the Journal of Applied Psychology. More than a hundred groups of five students were each given a well-defined problem to work through and told to reach a decision. Half of the groups did it in a sit-down meeting and half did it standing up. The meetings were short, roughly ten to twenty minutes.
 
-The standing groups finished their meetings about a third faster. The quality of their decisions was no worse than that of the groups who sat. People were less satisfied with the standing meetings, and the researchers put it down mostly to comfort. The meetings were short, about ten to twenty minutes, with one clear decision, so the results may not apply to long ones. But it suggests that much of the time that meetings take is not needed.
+The standing groups finished about 34 percent faster. The quality of their decisions was no different from that of the groups who sat. The researchers had expected the opposite, since they thought sitting might produce more synergy and more commitment to the final decision, and they did not find it. The one cost was satisfaction. People in the sit-down meetings reported being more satisfied with the meeting than people who had stood, so the saved time was not entirely free.
+
+The result has clear limits. It comes from student volunteers in a laboratory, with small groups and one clear problem to solve, and it says little about a long meeting that has to weigh many complicated issues or about a room where some people cannot stand comfortably. It also measured speed and the quality of one decision, not how well anyone remembered or carried out the plan afterward.
+
+A later study points in a similar direction for a different reason. In 2014 Andrew Knight and Markus Baer, at Washington University in St. Louis, reported that groups working around a standing-height table were less protective of their own ideas and shared them more freely than seated groups. Standing seems to change how people behave toward each other, in addition to making them want to leave sooner.
+
+For anyone who runs meetings, the finding suggests a cheap experiment. When the purpose is to settle one defined question, such as who will do what by Friday, removing the chairs or setting a firm end time is likely to shorten the meeting without costing the decision. What to watch is the mood of the people in the room, since satisfaction was the thing that dropped.
 
 # Checking email less
-@src Kushlev & Dunn, Computers in Human Behavior, 2015
 @series mind
+@src Kushlev and Dunn, Computers in Human Behavior, 2015; Leroy, 2009
+@conf solid
 
-In 2015 Kostadin Kushlev and Elizabeth Dunn asked about a hundred and twenty adults to change how they dealt with email for a week. In one week, they were told to check it only three times a day. In another, they could check as often as they liked. The order was varied among the people. At the end of each week, they filled out questionnaires about stress.
+Most people check their email far more often than they need to, and in 2015 Kostadin Kushlev and Elizabeth Dunn, psychologists at the University of British Columbia, tested whether that habit has a cost. Their experiment, published in Computers in Human Behavior, followed 124 adults for two weeks. The group was a mix that included students, financial analysts and medical professionals. Each person spent one week limiting email to three checks a day, with alerts turned off, and one week checking as often as they liked. Half of the people started with each condition, and every day they answered a short survey that included questions about stress.
 
-During the weeks of limited checking, people reported less daily stress. Some people found it hard to hold back, and the benefit was not the same for everyone. But on average, fewer checks meant less stress. It's an easy test to run on yourself. Email is rarely as urgent as the habit of checking it suggests.
+People reported less daily stress in the weeks when they limited their checking. The authors also found that the lower stress, in turn, went with higher well-being on several measures. In the unlimited weeks, people checked about as often as they normally did, so the comparison was between their usual habit and a stricter rule.
+
+The limits matter. Most participants found it hard to stick to three checks, which is a reminder of how strong email habits are. Each condition lasted only a week, the stress ratings were self-reports from people who knew what the study was about, and a week of restraint says nothing about a year. Three was a workable rule for the experiment, and the study does not show that it is the best number.
+
+One reason fewer checks might help is that every look at the inbox interrupts whatever came before it. In 2009 the business researcher Sophie Leroy described what she called attention residue, in which part of your mind stays on the earlier task after you switch away from it. Each message also brings someone else's demand into your day, whether or not it needs an answer. Checking in batches reduces the number of those interruptions, though the study did not measure them directly.
+
+A simple trial is to turn off alerts for a week, choose three fixed times to read and answer, and rate how tense you feel at the end of each day. Compare that with an ordinary week. If something truly cannot wait, the sender can phone or text, which is what people did before email made every message feel equally close.
 
 # Do audiobooks count?
-@src Rogowsky, Calhoun & Tallal, SAGE Open, 2016
 @series learn
+@src Rogowsky, Calhoun and Tallal, SAGE Open, 2016; Gough and Tunmer, 1986
 @conf mixed
 
-Is listening to a book less real than reading it? In 2016 Beth Rogowsky, Barbara Calhoun and Paula Tallal gave adults a text to read, to listen to, or to do both at once. Afterward, they tested how much they understood and remembered.
+Many people feel that listening to a book is a lesser kind of reading, and in 2016 Beth Rogowsky, Barbara Calhoun and Paula Tallal tested the question in the journal SAGE Open. They randomly assigned 91 adults to three groups. Everyone got the same nonfiction material, a preface and one chapter, but one group heard it as a recorded audiobook, one read it as digital text, and one did both at once, reading along while it was read aloud.
 
-There was no significant difference between the groups in comprehension. Listening worked about as well as reading, at least for this material and for this group of adults. The study was fairly small, and other work finds differences with difficult texts, or for people who get distracted when they listen. But it suggests that the format matters less than the attention you bring to it. If you're walking the dog and listening, you're probably learning.
+Everyone then took the same written comprehension test, once right after the material and again two weeks later to measure how much was retained. The authors reported no statistically significant differences among the three groups at either time. Men and women also did about equally well in each format. In this experiment, hearing the words and seeing the words led to the same understanding, and doing both together added nothing.
+
+The result fits an old idea in reading research. In 1986 Philip Gough and William Tunmer proposed the simple view of reading, in which comprehension is the product of two skills: decoding the printed words, and understanding language. For an adult who decodes fluently, the first skill is no longer the bottleneck, so what remains is understanding spoken or written language, and that is largely the same ability in either form.
+
+The study was small, used a single nonfiction text, and gave the test in writing, which may have favored the readers. It does not show that audio works as well for dense technical material, for people who lose focus when they only listen, or for jobs like checking a fact on a page, where being able to skim and glance back is a real advantage. The same research team reported in 2015 that matching instruction to people's stated preference, such as hearing or seeing, did not improve comprehension, which fits the idea that the format matters less than how closely a person follows it.
+
+So the format can be chosen by convenience, according to your hands, your eyes and where you are. What decides how much you keep is attention. A useful habit borrowed from the two-week test is to try, a few days after finishing, to say what the book argued, whichever way you took it in.
 
 # Writing to learn
-@src Graham & Hebert, Harvard Educational Review, 2011
 @series learn
+@src Graham and Hebert, Harvard Educational Review, 2011; Chi et al., 1989; Karpicke and Blunt, 2011
+@conf solid
 
-If you write about something you've read, do you understand it better? In 2011 Steve Graham and Michael Hebert combined the results of many experiments on writing and reading. They found that students who wrote about the texts they read understood and remembered them better than students who just read them or studied them in other ways.
+Writing about something you have read is usually treated as a way to show what you learned, but a good deal of evidence says that it also produces the learning. In 2011 Steve Graham and Michael Hebert published a meta-analysis in the Harvard Educational Review, titled Writing to Read, which pooled the results of many true experiments and quasi-experiments on whether writing helps reading. It built on a 2010 report that they wrote for the Carnegie Corporation of New York.
 
-The most helpful kinds of writing were those that made the student work with the ideas. Summarizing in your own words, answering questions about the text and taking notes were all better than copying. Writing makes you put ideas in order and reveals what you don't understand. It's a form of retrieval too. If you want to learn something, a good method is to close the book and write down what you remember.
+They concluded that having students write about the texts they read improves how well they understand them, and that teaching writing skills improves reading too. The writing activities that helped were the ones that make a reader work with the material: summarizing it, taking notes, answering or posing questions about it in writing, and writing longer responses. Copying out passages asks for far less thought than putting an idea in your own words, so there is little reason to expect it to work as well.
+
+Several things are at work. To summarize, you have to decide what matters and what follows from what. To explain an idea, you have to find the gap in it. In a well-known set of studies in 1989, Michelene Chi and her colleagues found that physics students who explained worked examples to themselves as they studied did better on later problems than students who simply read them. Writing forces that kind of explanation into a form you can inspect, because a sentence that will not come out right shows exactly where your understanding runs out.
+
+Writing from memory adds a second benefit, because pulling information out of memory is itself a strong way to fix it there. In 2011 Jeffrey Karpicke and Janell Blunt found that students who read a science text and then wrote down everything they could recall did better a week later than students who built concept maps with the text in front of them. The benefit varies with the task and the group tested, so it is best read as a strong general pattern and not a guarantee.
+
+A practical version for an adult is to read a section, close the book, and write three or four sentences of main points and one question the section left open. Only then check the text. What you could not write is what to reread.
 
 # Why mama and papa
-@src Jakobson, Why Mama and Papa?, 1960
 @series words
+@src Jakobson, Why Mama and Papa, 1960; Murdock, Anthropological Linguistics, 1959
+@conf solid
 
-In language after language, the words for mother and father sound alike. Mama and papa are close to the words in Mandarin, Hebrew, Swahili and Hindi, with small differences. It looks like it has to be a coincidence or a common origin, but the languages aren't related.
+Ask a person who speaks Mandarin, Swahili, Hebrew or Hindi for the words for mother and father, and the answers will sound oddly familiar. Mandarin has mama and baba, Swahili has mama and baba, Hebrew has ima and aba, and Hindi has maa and papa. These languages belong to different families and have no recent common ancestor, yet the same few sounds turn up. The match is a tendency and not a law. In Georgian, mama means father, deda means mother, and papa means grandfather.
 
-In 1960 the linguist Roman Jakobson offered an explanation that is still widely accepted. The first sounds that babies make easily are the simple ones, such as ma and pa and ba, made by opening the lips and making a vowel. Parents hear these sounds and take them as names, and the words stick. In this view the words come from the babies, and not from the parents. It's a rare case of a pattern shared across languages, with a simple cause.
+The linguist Roman Jakobson gave the standard explanation in a 1960 essay, Why Mama and Papa, which was reprinted in 1962 in his collected writings. He argued that the words come from the babies and not from the adults. The sounds a baby makes most easily are made with the lips and an open mouth: m, p and b, followed by the vowel a. A nursing baby also makes a nasal murmur while feeding, which Jakobson suggested became a signal of wanting something, and that nasal sound is the m of mama. When babies begin to babble repeated syllables, usually somewhere around six to ten months, parents hear those sounds and take them as names for themselves, and the words stick.
+
+That also bears on why the mother word tends to be the nasal one. In 1959 the anthropologist George Murdock surveyed kinship words across a large sample of languages and found that terms for mother used nasal consonants such as m more often than terms for father did, while father terms leaned toward sounds like p and b. Why the nasal word goes to the mother is the least settled part of the story, and Jakobson tied it to nursing.
+
+There is a rule that historical linguists follow because of this. Words like mama and papa can recur by accident, so they are set aside when comparing languages to decide whether two of them are related. A resemblance counts as evidence only when it cannot come from something that all babies share. The names parents answer to were, in this sense, supplied by babies, and the adults only adopted them.
 
 # OK
-@src Read, American Speech, 1963 and 1964
 @series words
+@src Read, American Speech, 1963 and 1964; Cassidy, 1981
+@conf solid
 
-OK may be the most widely used word on earth, and it began as a joke. In the 1960s the scholar Allen Walker Read traced it to Boston in 1839. It was a time when newspapers had a fad for abbreviations, often with deliberate misspellings. O.K. stood for oll korrect, a funny way of writing all correct.
+The first known printed use of OK is a joke in the Boston Morning Post of 23 March 1839, in an item by the newspaper's editor, Charles Gordon Greene, who wrote the letters o.k. and glossed them as all correct. The linguist Allen Walker Read of Columbia University traced this in a series of articles in American Speech in 1963 and 1964. He found that the joke belonged to a fashion. In Boston around 1838, newspaper writers were amusing each other with abbreviations of deliberately misspelled phrases, such as O.W. for oll wright, N.G. for no go, G.T. for gone to Texas and S.P. for small potatoes.
 
-Most of the fad words died out, but OK survived. In 1840 it got a boost, when the supporters of President Martin Van Buren, who was from Old Kinderhook in New York, formed the O.K. Clubs. The word spread to other countries and languages, helped later by the telegraph. Today it needs no translation. A silly spelling of the 1830s became one of the best known words in the world.
+Most of those abbreviations vanished within a few years. OK survived because of politics. Martin Van Buren, running for a second term as president in 1840, came from Kinderhook, New York, and was nicknamed Old Kinderhook. His supporters formed O.K. clubs, and the letters became a campaign slogan. Van Buren lost to William Henry Harrison, but by then the two letters were familiar to a great many Americans.
+
+Dictionaries before Read often gave other origins, and several of them are still repeated. The Choctaw word okeh, meaning it is so, was a favorite entry until about 1961. Read found no evidence for a story that Andrew Jackson, said to be a poor speller, wrote oll korrect on papers. A West African origin, proposed by David Dalby in 1969, was challenged by the lexicographer Frederic Cassidy in 1981 and has not displaced Read's account, which rests on dated printed examples.
+
+The word's reach came later. Telegraph operators are often credited with spreading it, since two letters were quick to send. In 1918 Woodrow Wilson was reported to approve papers with the spelling Okeh, a form tied to the Choctaw story. Part of why OK lasted is that it does several jobs: it is an answer, an adjective, a verb, and a small signal that tells a listener the speaker is ready to go on. A comic misspelling from 1838 is still in daily use every time someone says okay.
 
 # The few words we use all the time
-@src Zipf, Human Behavior and the Principle of Least Effort, 1949
 @series words
+@src Zipf, 1935 and 1949; Estoup, 1916; Li, IEEE Transactions on Information Theory, 1992
+@conf solid
 
-If you count the words in a long text and rank them by how often they appear, a pattern shows up. The most common word appears about twice as often as the second, three times as often as the third, and so on. The linguist George Zipf described this in 1949, and the pattern is known as Zipf's law.
+Count the words in a large body of English text, rank them by how often each appears, and a steep pattern emerges. The Brown Corpus, a collection of just over a million words of American English compiled in the 1960s, has the at the top with 69,971 occurrences, nearly 7 percent of all the words. Of comes next with 36,411, about 3.5 percent, and and follows with 28,852. Zipf's law says that the word of rank n should appear about 1 over n as often as the top word. Here the second has a little over half the count of the first, and the third about 41 percent, where the rule predicts 33 percent, so the law is only approximate. Together those three short words make up roughly 13 percent of everything in the collection.
 
-It holds in nearly every language that has been tested, and it also appears in other things, such as the populations of cities. In English, a small number of short words, such as the, of, and and to, make up a large share of everything that we say. Most of the words in a dictionary are rare. Zipf thought that it came from a principle of least effort, in which speakers and listeners both want to keep the work low. The exact cause is still debated.
+George Kingsley Zipf, a Harvard philologist, popularized the pattern in his 1935 book The Psycho-Biology of Language and in Human Behavior and the Principle of Least Effort in 1949. He was not the first to notice it. The French stenographer Jean-Baptiste Estoup described a similar regularity in 1916, but the law carries Zipf's name. Zipf also saw that the most frequent words tend to be the shortest, which is why the, of and and are so brief.
+
+His own explanation was a principle of least effort. A speaker would like to use a few words for everything, and a listener would like each meaning to have its own word, and the balance between the two gives a few very common words and many rare ones. This is still debated. In 1992 Wentian Li showed that text produced by typing random letters, with a space chosen at random, also gives a Zipf-like pattern, with the short combinations most common. That means the pattern alone does not prove anything about human effort. The fit is also rough, since real texts deviate at both ends of the ranking, and the details depend on the language, the subject and the author.
+
+Felix Auerbach described a similar shape for city populations in 1913, though recent studies dispute how well it fits cities.
+
+For a language learner the consequence is a steep curve. The few commonest words are in almost every sentence, so they are met and learned first, while most of the different words in a text are rare, and in a long text often about half of them appear only once. A small vocabulary therefore covers a lot of ordinary text, and yet the new words never stop arriving.
 
 # A foreign language and clearer thinking
-@src Keysar, Hayakawa & An, Psychological Science, 2012
 @series think
+@src Keysar, Hayakawa and An, Psychological Science, 2012; Costa et al., PLOS ONE, 2014
 @conf mixed
 
-In 2012 Boaz Keysar, Sayuri Hayakawa and Sun Gyu An asked people to make decisions in a foreign language they had learned. One of the problems was a classic. A disease is expected to kill six hundred people, and a choice is described either in terms of lives saved or lives lost. In their own language, people tend to take a safe option when it is framed as a gain, and a risky one when it's framed as a loss.
+Suppose a disease is expected to kill 600 people and you must choose between two programs. In one version, the first program will save 200 people, and the second has a one in three chance of saving everyone and a two in three chance of saving no one. In another version the same options are described in terms of deaths: 400 people will die under the first, while the second has a one in three chance that nobody dies and a two in three chance that all 600 do. The outcomes are identical, but when Amos Tversky and Daniel Kahneman tried both versions in 1981, most people chose the sure option when it was described as lives saved and the gamble when it was described as lives lost. This is the framing effect.
 
-In a foreign language, the framing effect shrank or disappeared. The explanation was that a foreign language has less emotional pull, so people think a little more slowly and more carefully. Some later studies found the effect for some kinds of decisions, and not for others. It suggests that thinking in a second language may add distance. When a decision is emotional, it could be worth restating it in plain, neutral words.
+In 2012 Boaz Keysar, Sayuri Hayakawa and Sun Gyu An reported in Psychological Science that the framing effect can disappear when the problem is read in a language the person learned later in life. Across four experiments, the effect that appeared in a native language was absent in a foreign one. In two more experiments, people tested in a foreign language were more willing to accept bets that were favorable on average, which suggests that they felt the prospect of a loss less sharply.
+
+The authors' explanation is that a foreign language gives emotional and cognitive distance. A native language is learned in childhood, is tied to feeling, and is thought to be processed quickly and intuitively, while a foreign language takes effort, which slows a person down and mutes the emotional response. Related work fits this idea. In 2014 Albert Costa and colleagues found that people tended to give more utilitarian answers to moral dilemmas, such as the trolley problem, when they read them in a foreign language.
+
+The effect is not universal. Later studies have found it for some kinds of judgments and not for others, and researchers suspect that it depends on how fluent the person is, since someone who is nearly as fluent as a native speaker feels less distance. It also does not make the foreign-language answer better, only less swayed by the wording. Distance can remove a bias, and it can also remove a feeling that was worth having.
+
+A usable form of the idea does not need a second language. When a decision feels charged, restate it in flat terms, as the numbers on each side, and see whether the choice still looks the same under the other wording. If your answer changes when 90 percent survive becomes 10 percent die, the description was doing some of the choosing.
+

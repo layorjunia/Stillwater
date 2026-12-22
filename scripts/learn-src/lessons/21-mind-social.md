@@ -57,13 +57,6 @@ There are limits. Mummendey and colleagues reported in 1992 that when what was h
 
 The usable part is the speed. A label as thin as a team color can start you counting points for your side. If you know that, you can notice when you are doing it, and ask whether the other group has actually done anything to you.
 
-# Contact between groups
-@src Allport, 1954; Pettigrew & Tropp, 2006
-
-In 1954 the psychologist Gordon Allport proposed that contact between members of different groups could reduce prejudice, but only under the right conditions: equal status, common goals, cooperation and the support of authorities. Without these, contact might even make things worse.
-
-In 2006 Thomas Pettigrew and Linda Tropp tested the idea by combining 515 studies from around the world. They found that, on the whole, contact does reduce prejudice, and the effect showed up even when Allport's conditions weren't all met, though it was stronger when they were. Friendship across group lines seemed especially powerful. It's an encouraging result. People who spend time together, working on something that matters, tend to find that the other side is more like them than they'd assumed.
-
 # The test that measures speed
 @src Greenwald, McGhee and Schwartz, 1998; Greenwald et al., 2009; Oswald et al., 2013; Forscher et al., 2019
 @conf mixed
@@ -350,7 +343,7 @@ The researchers then added a second kind of signal. Besides the comparison, whic
 
 The same trap appeared in a field study at Petrified Forest National Park in Arizona by Cialdini and colleagues in 2006. A sign that said that many past visitors had taken wood from the park, meant to show that theft is a problem, led to more theft of marked pieces than a sign that only asked visitors not to take it. The sign that was meant to discourage theft had also told visitors what everyone does.
 
-How large are such effects in practice? Hunt Allcott studied a utility program that mails households comparisons with neighbors, and in a Minnesota experiment with about 80,000 households, it cut energy use by roughly 2 percent. A later pooled estimate across more sites was smaller, about 1.3 percent. That is a useful saving at scale, but it is small for any one household. The San Marcos study itself was short, and the households were few, so its particular numbers should be held loosely.
+How large are such effects in practice? Hunt Allcott studied utility programs that mail households comparisons with neighbors, and across randomized trials covering about 600,000 households, the average program cut energy use by about 2 percent. A later analysis across many more sites found smaller effects. That is a useful saving at scale, but it is small for any one household. The San Marcos study itself was short, and the households were few, so its particular numbers should be held loosely.
 
 When you talk about how common a good or bad behavior is, it is wise to think about who is listening. If most people do the right thing, say so, and pair it with a signal of approval. If many people do the wrong thing, say that it is wrong, and avoid making it sound like the usual way to behave. The audience is not one person but a range, and some members of it are below the number you are quoting.
 

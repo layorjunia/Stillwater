@@ -37,13 +37,6 @@ What the rays were remained open for years. In 1912 Max von Laue and his colleag
 
 Röntgen received the first Nobel Prize in Physics in 1901. He declined to patent his discovery, and the technique spread without license. Medicine had gained the ability to look inside a living body without cutting it, and the same idea of imaging through the body has been extended since by CT scans, which build pictures from many X-ray images taken from different angles.
 
-# Insulin
-@src Banting, Best, Collip & Macleod, 1921 to 1923
-
-Before 1922, a diagnosis of type 1 diabetes was a death sentence. The only treatment was a starvation diet, which prolonged life by a few months. In 1921 a young surgeon, Frederick Banting, and a student assistant, Charles Best, at the University of Toronto, extracted a substance from the pancreas of dogs. It lowered the blood sugar of diabetic dogs.
-
-In January 1922 they gave a purified extract to Leonard Thompson, a fourteen-year-old who was dying in a hospital in Toronto. His blood sugar fell, and he improved. Soon, hospitals were filled with children who were revived, in what was called a resurrection. Banting and the chemist James Collip agreed to sell the patent to the university for one dollar. Banting and John Macleod received the Nobel Prize in 1923, and Banting shared his prize money with Best.
-
 # The magic bullet
 @src Ehrlich and Hata, 1910; Lloyd et al., Angewandte Chemie, 2005
 @conf solid

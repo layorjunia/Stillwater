@@ -78,15 +78,30 @@ Fear can still lead us astray. Earlier work by Sarah Lichtenstein and colleagues
 The practical idea is to hold two questions apart. How bad does this feel is one question, and how many people does it actually harm is another. Both matter, but they give different answers. When a risk frightens you, ask whether it feels dreadful or unknown, and then look up the number before deciding what to do.
 
 # When to stop looking
-@src Gilbert & Mosteller, Journal of the American Statistical Association, 1966; Seale & Rapoport, 1997
+@src Gilbert and Mosteller, J. American Statistical Association, 1966; Seale and Rapoport, 1997
+@conf solid
 
-You are looking at apartments, or job candidates. You see them one at a time, and you must decide on the spot whether to take one. If you refuse, you can't go back. How many should you look at before you choose? This is called the secretary problem, and it has a surprising answer.
+Imagine hiring for a job. Applicants arrive one at a time, in random order, and after each interview you must hire or reject on the spot, with no way to call anyone back. You want the single best applicant. This is the secretary problem, and its answer is precise. Reject the first 37 percent without hiring any of them, simply noting the best so far. Then hire the first applicant who is better than everyone you have seen. For a large number of applicants, the chance that this picks the very best approaches 1 divided by e, about 0.368, where e is the base of natural logarithms.
 
-The best strategy is to look at the first thirty-seven percent of the options without choosing any, just noting the best so far. Then take the first one that is better than all of those. This gives about a thirty-seven percent chance of getting the very best. The number is one divided by e, the base of natural logarithms. In experiments, people tend to stop earlier than the optimal point. The rule assumes that you can only compare options, and that you can't go back, so it's a rough guide.
+The problem has a history. Merrill Flood described it in 1949 as the fiancée problem, and it circulated informally in the 1950s. Martin Gardner published it in Scientific American in February 1960 as the game of googol, and in 1966 John Gilbert and Frederick Mosteller published a detailed analysis in the Journal of the American Statistical Association. The rule works for small numbers too. With 10 applicants the best plan is to reject the first three and then take the first one better than all of them, which wins about 39.9 percent of the time.
+
+Notice what the rule aims for. It maximizes the chance of getting the one best choice, and it fails about 63 percent of the time, though a failure often still leaves you with a good option. If you only want a good choice and not the best, or if you can judge each option on a known scale instead of ranking it against the earlier ones, other rules are better.
+
+Experiments show that people do not follow the rule. In 1997 Darryl Seale and Amnon Rapoport had volunteers play the game and found that people tend to stop searching too soon, accepting an option before the optimal point.
+
+The conditions are strict, and real searches rarely meet them. You can sometimes go back to an earlier apartment, you may not know how many options exist, and you can compare them on more than rank. So treat 37 percent as a benchmark and not a law. What it teaches is that the early options have a use even when you do not take them, since they show you what the market offers, and that a decision to commit should wait until you have looked at about a third of what you expect to see.
 
 # Nudging the cafeteria
-@src Thorndike, Sonnenberg, Riis, Barraclough & Levy, American Journal of Public Health, 2012
+@src Thorndike et al., Am. J. Public Health, 2012; Thorndike et al., JAMA Network Open, 2019
+@conf mixed
 
-Can small changes in a cafeteria make people eat more healthily? In 2012 Anne Thorndike and her colleagues tried it at the cafeteria of Massachusetts General Hospital, which serves thousands of employees and visitors. They labeled food and drinks with colored dots. Green meant healthy, yellow meant less healthy and red meant unhealthy.
+Can changes to how food is labeled and displayed move people toward healthier choices without forbidding anything? In 2012 Anne Thorndike and her colleagues tested this in the large cafeteria of a Boston hospital, Massachusetts General Hospital, which serves employees and visitors. At the start of the study, the cafeteria sold 977,793 items in the baseline period, and about 25 percent of them were items classified as red, the least healthy category, while about 42 percent were green, the healthiest.
 
-Three months later, they rearranged the display, putting the green items, such as bottled water, at eye level and in the most visible places. Sales of red items fell, and sales of green items rose. The effect continued for the following two years. There were no bans, and no change in prices. People could still choose anything. It's an example of choice architecture, and it suggests that an environment can steer us without removing our freedom.
+The study ran in two phases of three months each. In the first, items were given color-coded labels: green for healthy, yellow for less healthy and red for unhealthy. In the second, the cafeteria added choice architecture, meaning changes to what people see and reach first, which increased the visibility and convenience of some green items. Sales were compared before and after each phase.
+
+Sales of red items fell in both phases, and sales of green items rose in the first. The clearest numbers are for drinks. Red beverages dropped 16.5 percent in the first phase and a further 11.4 percent in the second, while green beverages rose 9.6 percent and then 4.0 percent. Sales of bottled water rose 25.8 percent in the second phase, and they did not rise at two other cafeterias used as a comparison.
+
+Later analyses followed purchases for longer. A 2019 report in JAMA Network Open, using the employee ID cards of 5,695 workers, found that after two years the calories per purchase had fallen by 35, about 6.2 percent. Calories from red items had dropped about 23 percent and calories from green items had risen about 4 percent.
+
+The limits are clear. This was a before-and-after design in one hospital, with only the water comparison as an outside check, and it measured what was bought and not what was eaten or what happened to anyone's health. A 35-calorie drop per purchase is small, and an effect that size accumulates only if it persists. The approach is called a nudge, a term from Richard Thaler and Cass Sunstein's 2008 book. Nothing was banned, and the idea is that the environment can steer a choice while every option stays available.
+
