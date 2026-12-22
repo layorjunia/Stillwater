@@ -2,40 +2,74 @@
 @conf solid
 
 # When feedback makes things worse
-@src Kluger & DeNisi, Psychological Bulletin, 1996
+@src Kluger and DeNisi, Psychological Bulletin, 1996; Butler, 1988; Hattie and Timperley, 2007
+@conf solid
 
-Feedback is supposed to help people improve, but does it? In 1996 Avraham Kluger and Angelo DeNisi combined the results of 607 experiments with feedback, covering tens of thousands of people. On average, feedback did help. But in more than one third of the cases, it made performance worse.
+Feedback is supposed to help, and on average it does, but in 1996 Avraham Kluger and Angelo DeNisi found a large exception. They pooled 607 effects from over a hundred studies of feedback in laboratories and workplaces, with many thousands of participants. The average effect was positive and moderate. But in more than a third of the cases, the people who received feedback did worse than those who did not.
 
-The pattern depended on what the feedback focused on. When it pointed to the person, as in "you're not good at this," it often backfired, because attention moved from the task to the self. When it focused on the task, and on how to do it better, it was far more likely to help. The researchers also found that feedback worked best when it was specific and gave a clear way forward. The lesson is to talk about the work and not the worker.
+Their explanation, called feedback intervention theory, begins with the fact that attention is limited, and feedback steers it. It can point to the details of the task, such as how this step went. It can point to the goal of the task as a whole. Or it can point to the self, as in the question of whether you are any good. When feedback pulls attention toward the self, whether as criticism such as you are not good at this or as praise such as you are so talented, thought moves to how one is being judged, and less of it is left for the work. Performance then tends to fall. When feedback points to the task and how to do it better, performance tends to rise.
+
+The same logic appears in classrooms. In 1988 Ruth Butler gave Israeli schoolchildren their work back with a grade, with a comment, or with both. The pupils who received comments alone improved on later tasks and kept their interest. Those who received grades alone did not improve, and neither did those who received a grade along with the comment. The grade seemed to take the attention, and the comments went unused.
+
+In 2007 John Hattie and Helen Timperley reviewed the research on feedback in schools. They found that it works best when it answers three questions: where am I going, how am I going, and what should I do next? Feedback about the self, including praise with no information in it, did least. A 2020 analysis of educational studies by Wisniewski and colleagues found a typical benefit of around half a standard deviation, largest where the feedback was rich in information.
+
+The finding has limits. Effects depend on the task, the person and the setting, and praise is not always harmful. As a rule, though, it pays to talk about the work and not the worker. Name what was done, say what to do next, and keep any grade apart from the comments, since the grade will draw the eye. A vague "good job" or "not good enough" gives the person nothing to act on.
 
 # Why the best teams reported more mistakes
-@src Edmondson, Administrative Science Quarterly, 1999
+@src Edmondson, J. Applied Behavioral Science, 1996; Edmondson, Administrative Science Quarterly, 1999
+@conf solid
 
-In the 1990s Amy Edmondson studied hospital teams to find out which ones made the fewest medication errors. She expected the best teams to report the fewest. It turned out to be the opposite: the teams that were rated best by their staff had reported more errors. At first she was baffled.
+In the early 1990s Amy Edmondson, then a doctoral student at Harvard, set out to test whether better teamwork in hospitals meant fewer medication errors. She studied eight patient-care units in two hospitals, rating the quality of teamwork from staff surveys and counting the errors that were reported. The result looked backward. The units with the better leadership and teamwork ratings reported more errors, not fewer.
 
-Her explanation was that they didn't make more mistakes. They were more willing to talk about them. In those teams, people felt safe to speak up, which she called psychological safety. In others, people hid mistakes for fear of blame, so they stayed unreported and uncorrected. Google's own research, called Project Aristotle, found years later that psychological safety was the most important factor in effective teams. A group learns when people can say "I made a mistake" without being punished.
+She went back to the units and interviewed the nurses. In some units, they said, a mistake is held against you, and the sensible thing is to keep quiet. In others, a mistake is treated as information to be discussed. The best teams did not make more errors. They noticed and reported more of them, and so what the numbers measured was partly how safe it felt to admit an error. In the units where errors were hidden, they were not corrected, and so were likely to come back.
+
+Edmondson named the shared belief psychological safety, meaning that the people on a team believe they will not be punished or humiliated for speaking up with a question, a concern or a mistake. In a 1999 study of 51 work teams in a manufacturing company, she found that teams with higher psychological safety showed more learning behavior, such as asking for help, seeking feedback and talking about errors, and that learning behavior was in turn linked with the performance of the team as judged by managers.
+
+Google's Project Aristotle, begun in 2012 and described publicly in later years, studied about 180 teams inside the company, and reported that psychological safety was the most important of five factors it found, ahead of dependability, structure and clarity, meaning, and impact. This was an internal study, not published in a journal, so it is best read as supporting evidence and not as proof. A meta-analysis of the wider research, published by Lance Frazier and colleagues in 2017, found that psychological safety is related to learning, information sharing and performance, although most of the studies show correlation and not cause.
+
+It does not mean being easygoing. Edmondson has argued that safety works together with high standards, and that safety without demanding goals produces comfort and little learning. The practical lesson is for anyone who reads an error count. A team that reports no errors may be perfect, or it may be afraid. How a leader answers the first reported mistake, with thanks and curiosity or with blame, decides what the next report will say.
 
 # What gestures do for the speaker
-@src Broaders, Cook, Mitchell & Goldin-Meadow, Journal of Experimental Psychology: General, 2007
+@src Broaders et al., J. Exp. Psychology: General, 2007; Church and Goldin-Meadow, 1986; Iverson et al., 1998
+@conf solid
 
-We gesture when we talk, even on the phone, where nobody can see. Susan Goldin-Meadow has spent decades studying why. In 2007 she and her colleagues taught children in a math lesson, and asked some of them to move their hands as they explained how to solve the problems, and others not to gesture. The children who gestured went on to learn more from the lesson.
+People gesture when they talk, even on the phone, where no one can see. In 1998 Jana Iverson and Susan Goldin-Meadow showed that the habit is not only for the listener's benefit: children who had been blind from birth also gestured as they spoke, including when they were talking to a listener they knew to be blind. So gesture seems to belong to the speaker's own thinking. In 1996 Frances Rauscher, Robert Krauss and Yihsiu Chen reported that when speakers were prevented from gesturing, their speech became more halting when they described spatial content, which suggests that gesture helps in finding words.
 
-In some cases, children's gestures showed ideas that they couldn't yet put into words, a sign that they were ready to learn. It seems that gesture is part of thinking, and not just a decoration for speech. It helps us find words and organize ideas. If you're trying to understand something, try explaining it with your hands. It may help you think.
+Goldin-Meadow's best-known work is with children learning math. A standard problem looks like 3 + 4 + 5 = __ + 5, and a common wrong answer is 12 or 17, from adding all of the numbers. In 1986 Breckinridge Church and Goldin-Meadow noticed that some children said one thing and showed another. A child might say that she added all the numbers while her hands pointed at the 3 and 4 and then at the blank, a hint that she has seen the right method, in which only the 3 and the 4 need to be added. Children who showed these mismatches between speech and gesture were more ready to learn from a lesson than those whose speech and gesture agreed.
+
+In 2007 Sara Broaders, Susan Wagner Cook, Zachary Mitchell and Goldin-Meadow asked children to explain how they had solved problems of this kind, telling some to gesture while they did so, and others to keep their hands still. The children told to gesture brought out ideas that they had not expressed in words, and they were then more likely to learn from a following lesson. A follow-up study in 2008 by Cook, Mitchell and Goldin-Meadow found that children who gestured during a lesson kept what they learned better when tested four weeks later.
+
+The effect is best established for spatial and mathematical material, and gestures that match the task seem to matter. It should not be read as meaning that moving your hands is a magic trick. It suggests that gesture is one of several ways of putting half-formed ideas outside the head, where they can be examined, much as drawing or writing does.
+
+The use is easy. When you are stuck on a problem, or trying to understand a process, explain it aloud and use your hands to show the parts and how they move. If you teach, watch the gestures as well as the words, since a child's hands may show an idea before the child can say it.
 
 # Hearing an accent changes what we believe
-@src Lev-Ari & Keysar, Journal of Experimental Social Psychology, 2010
+@src Lev-Ari and Keysar, J. Experimental Social Psychology, 2010; Rubin, 1992; Bradlow and Bent, 2008
+@conf solid
 
-In 2010 Shiri Lev-Ari and Boaz Keysar had people listen to trivia statements, such as "A giraffe can go without water longer than a camel can," read by native English speakers and by non-native speakers with a mild accent. The listeners were told that the speakers were only reading statements that had been written for them. Even so, they rated statements spoken with an accent as less true.
+In 2010 Shiri Lev-Ari and Boaz Keysar had native English speakers listen to trivia statements, such as that a giraffe can go without water longer than a camel can. Some statements were read by native speakers, and others by non-native speakers with a mild or a heavy accent. The listeners were told that the speakers were only reading statements the experimenters had written, so the speaker's own knowledge was not in question. Even so, they rated the accented statements as less true, and a heavier accent tended to lower the ratings further.
 
-The accent was easy to understand, so it wasn't a problem of comprehension. The researchers suggested that it's about processing fluency. Speech that's a bit harder to process feels less trustworthy, and we confuse the difficulty with the content. When the listeners were told about the effect beforehand, the bias shrank. It's worth knowing, since it means that we may discount good ideas because of the way they're pronounced.
+The accent was easy to understand, so the cause was not a failure to follow the words. The researchers suggested that the explanation is processing fluency, the ease with which speech is handled. Speech that is a little harder to process feels a little less trustworthy, and listeners mistake the difficulty for a fault in the content. They also reported that the discount shrank when listeners were made aware of how an accent might be affecting their judgment.
+
+Expectation matters as well as sound. In 1992 Donald Rubin played the same recorded lecture to American undergraduates, with a photograph of the supposed lecturer. Students shown a photograph of an Asian woman reported hearing an accent that the recording did not contain, and they scored lower on a test of what the lecture had said than students shown a photograph of a white woman. The listeners were partly hearing what they expected to hear.
+
+Having an accent and being hard to understand are different things. Researchers Murray Munro and Tracey Derwing showed in 1995 that speech can be strongly accented and fully intelligible, and the two judgments can come apart. Listeners also adapt quickly. In 2008 Ann Bradlow and Tessa Bent found that listeners became better at understanding a non-native speaker after a short period of exposure, and that hearing several speakers helped them understand new ones from the same language background.
+
+The practical lesson is to separate two questions that feel like one: did I understand the words, and do I believe the claim? When you catch yourself discounting a point from someone whose speech sounds unfamiliar, give your ear time to adjust, then ask whether you would find the same argument convincing in your own accent. If the point is important, read it in writing, where the sound of the voice cannot enter. We may be turning down good ideas on the strength of how they are pronounced.
 
 # Do some voices sound less competent?
-@src Anderson, Klofstad, Mayew & Venkatachalam, PLoS ONE, 2014
+@src Anderson, Klofstad, Mayew and Venkatachalam, PLoS ONE, 2014; Klofstad, Anderson and Peters, 2012
 @conf mixed
 
-Vocal fry is a low, creaky quality that's sometimes heard at the end of sentences, and it's often associated with young American women. In 2014 Rindy Anderson and her colleagues played recordings of the same speakers saying the same words, with and without vocal fry, and asked listeners to rate them. The listeners judged the voices with vocal fry as less competent, less trustworthy and less hirable, and the effect was larger for women than for men.
+Vocal fry is a low, creaky quality of the voice, often heard at the ends of sentences, and in the United States it is often linked with young women. It is made when the vocal folds vibrate slowly in irregular pulses, and linguists have recorded it in men and women, in English and in many other languages. In 2014 Rindy Anderson, Casey Klofstad, William Mayew and Mohan Venkatachalam played listeners recordings of the same speakers saying the same sentence, with and without vocal fry, and asked them to rate the speakers. The listeners, who were young adults in the United States, judged voices with vocal fry as less competent, less educated, less trustworthy, less attractive and less hirable, and the penalty was larger for women's voices than for men's.
 
-It was a study of young adults in the US, and later work has found that the effect varies. It raises the question of whether the bias is about the voice or about expectations of the speaker. Many experts, including linguists, consider it a normal feature of speech, found in all kinds of voices. It's a reminder that we sometimes judge how people sound without noticing.
+The study was widely reported, and it fits other work on how a voice shapes first impressions. In 2012 Klofstad, Anderson and Susan Peters found that listeners judged lower-pitched voices, in men and women, as stronger and more competent as leaders. People decide quickly, from a few seconds of sound, and they usually do not know that they are doing it.
+
+The finding should be read with care. It was a laboratory study with recorded sentences, and it did not measure real hiring decisions. The listeners were young adults, and later work, including studies with different listeners and speakers, has reported results that vary. A bias against a voice may be a bias against the kind of person the voice calls to mind, so that the sound stands in for a stereotype, and the study cannot say which. The study cannot separate the sound from the stereotype.
+
+What is firmly known is narrower than the headlines. Listeners can judge the same words differently depending on how they sound, and the judgment is made without awareness. Whether a particular voice quality costs a person a job is much less certain, since the evidence comes from a few laboratory studies.
+
+One practical check applies to listeners. When you find yourself doubting a person's competence from their voice, ask what the words actually said, or read the same points in writing. A speaker's voice tells you something about their body and their background, and very little about whether the argument is sound.
 
 # The words that show who is on top
 @src Kacewicz et al., Journal of Language and Social Psychology, 2014
