@@ -56,7 +56,7 @@ It is often said that the word sabotage comes from the sabot, the wooden shoe wo
 
 By the 1890s French labor unions had picked up the verb for a tactic. A group of workers who had a quarrel with an employer might work slowly, follow the rules to the letter, or do poor work on purpose, and this was called sabotage. A French union leader, Emile Pouget, wrote a pamphlet that explained and defended the practice, and the word got wide attention in 1910, when France was shaken by a railway strike and newspapers on both sides of the Channel reported on it. It came into English in those years, first for strikers who slowed or spoiled the work, and later for the destruction of machines, bridges and supplies, especially in war.
 
-The shoe story comes from a common habit of the mind. We like a vivid scene, and a word with a single dramatic origin is easier to remember than a word that drifted from one meaning to another. When someone tells you that a word began with a famous person, a joke or a battle, it is worth checking. Stories of this kind are often added long after the word was already in use. The plain history of this word is less colorful. It started as the sound of shoes, then became a word for clumsiness, then a word for a strike tactic, and last a word for deliberate damage.
+The shoe story comes from a common habit of the mind. We like a vivid scene, and a word with a single dramatic origin is easier to remember than a word that drifted from one meaning to another. When someone tells you that a word began with a famous person, a joke or a battle, it is worth checking. Stories of this kind are often added long after the word was already in use.
 
 # Where the word lynch came from
 @conf mixed
@@ -80,7 +80,7 @@ So many farmers and landowners made a deal with the nearest powerful man. They p
 
 The word is recorded by 1552, and it has nothing to do with the postal service, and nothing to do with letters. English has three unrelated words that are spelled mail. Postal mail comes from an Old French word for a traveling bag. The mail in chain mail comes from a Latin word for the mesh of a net. And black mail comes from the Old Norse word for terms. The idea that blackmail first meant threatening letters is a myth that grew up because of the spelling.
 
-By the nineteenth century the word was used for any demand for money under a threat, most often the threat of exposing a secret. The shape of the crime had not changed. Someone with power is paid by someone who is afraid, and the payer gets nothing but the promise that the harm will not happen. It is among the many words in English that came from the long, violent history of the border.
+By the nineteenth century the word was used for any demand for money under a threat, most often the threat of exposing a secret. The shape of the crime had not changed. Someone with power is paid by someone who is afraid, and the payer gets nothing but the promise that the harm will not happen. 
 
 # The word that gave away who you were
 @src Book of Judges, chapter 12
@@ -99,7 +99,7 @@ The word has also taken a gentler sense, for a belief or a habit that is held up
 
 In 280 BC King Pyrrhus of Epirus, a kingdom in northwestern Greece, crossed to Italy at the request of Tarentum, a Greek city threatened by Rome. He brought trained troops and war elephants, and at Heraclea that year he beat a Roman army, though at a heavy cost. In 279 BC he fought the Romans again near Asculum, in Apulia in southern Italy, and that battle gave us the phrase.
 
-The sources disagree about the numbers. Plutarch, who wrote about Pyrrhus nearly four centuries later, reports that the historian Hieronymus of Cardia put Roman losses at 6,000, that Pyrrhus's own memoirs admitted the loss of 3,505 of his men, and that Dionysius of Halicarnassus said more than 15,000 fell on the two sides combined. They also disagree about who won. Plutarch says Pyrrhus did, while the historian Cassius Dio says the Romans did, and modern accounts mostly call it a narrow win for Pyrrhus.
+The sources disagree about the numbers. Plutarch, who wrote about Pyrrhus nearly four centuries later, reports that the historian Hieronymus of Cardia put Roman losses at 6,000, that Pyrrhus's own memoirs admitted the loss of 3,505 of his men, and that Dionysius of Halicarnassus said more than 15,000 fell on the two sides combined. They also disagree about who won. Plutarch says Pyrrhus won, while Dionysius of Halicarnassus and Cassius Dio describe a battle that ended without a clear result when night fell, and some Roman writers claimed a Roman victory. Modern accounts mostly call it a narrow win for Pyrrhus.
 
 The point was in what he lost and could not replace. Rome had a large pool of citizens and allies to draw on and could fill its ranks again within a season. Pyrrhus was far from home with an army of trained troops and friends he had brought across the sea, and he lost many of his senior commanders. According to Plutarch, when people congratulated him he said that if he won one more battle against the Romans he would be utterly ruined. He went on to fight Carthage in Sicily, came back to Italy, was beaten at Beneventum in 275 BC, and went home. Plutarch says that he was killed at Argos in 272 BC, struck by a roof tile thrown by a woman.
 
@@ -215,5 +215,5 @@ Other names are more direct. Cashmere is named for Kashmir, where the soft under
 
 Jeans and denim belong to the same family. Jeans is usually traced to Genoa, called Gênes in French, whose sailors wore a sturdy cotton cloth, and denim is generally said to be a contraction of the French serge de Nîmes, a twilled cloth from the town of Nîmes. Both explanations are the standard ones, though the Nîmes cloth may well not have been the same as the cotton denim we know today. The modern garment dates from 1873, when a tailor named Jacob Davis made trousers of denim strengthened with metal rivets, a design that he and the merchant Levi Strauss patented that year and sold as blue jeans.
 
-The point is that a word can outlive its geography. Few people who put on a pair of jeans think of Genoa, and fewer who buy a calico print think of an Indian port. The cloth moved farther than its name, and the name stayed attached to a good that had long since left its first home.
+The point is that a word can outlive its geography. Few people who put on a pair of jeans think of Genoa, and fewer who buy a calico print think of an Indian port.
 

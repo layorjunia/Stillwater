@@ -107,7 +107,7 @@ Goffman's central idea was a comparison with the theater. When people deal with 
 
 He did not mean that the performance is fake. The point was that social life runs on such performances, and that we mostly cooperate in each other's. When someone stumbles, by forgetting a name or being seen in the wrong state, the others tend to look away and help the person recover, because a failed performance embarrasses everyone present, and not only the one who failed.
 
-There are limits. The theater image is a metaphor and not a tested theory, and it draws on close observation more than on experiments. The sociologists Gary Alan Fine and Philip Manning have observed that he rarely engaged other theorists in sustained debate and left no school of followers. Even so, the idea gives a practical way of seeing ordinary life. The person in front of you, and you yourself, are managing impressions for a particular audience. The backstage version is a performance for a different audience, not a more truthful one, and noticing which audience a person is playing to can explain behavior that otherwise looks inconsistent.
+The idea gives a practical way of seeing ordinary life. The person in front of you, and you yourself, are managing impressions for a particular audience. The backstage version is a performance for a different audience, not a more truthful one, and noticing which audience a person is playing to can explain behavior that otherwise looks inconsistent.
 
 # The one factor behind many tests
 @src Spearman, American Journal of Psychology, 1904; Carroll, Human Cognitive Abilities, 1993

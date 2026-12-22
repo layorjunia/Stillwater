@@ -97,7 +97,7 @@ It has not held up well. In 2015 a team led by Mark Nieuwenstein combined the pu
 
 Some of the folk advice survives for different reasons. A delay lets a first emotional reaction fade, lets you gather information you had not thought to look for, and gives a fresh look at the problem. A 2009 review by Ut Na Sio and Thomas Ormerod found that breaks can help with problem solving, mostly for open-ended, creative problems, not for comparing options on a list. Notice also that the car study used distraction and not actual sleep, so it was never a test of the proverb.
 
-So sleeping on it is fine, but do not expect your mind to do arithmetic for you overnight. For a choice with many features, write the features down and weigh them on paper, as Franklin did. Use the delay for cooling off, and check your reaction the next morning. If it has changed, you have learned that the first reaction was a mood and not a judgment.
+So sleeping on it is fine, but do not expect your mind to do arithmetic for you overnight. For a choice with many features, write the features down and weigh them on paper, as Benjamin Franklin advised in a 1772 letter to Joseph Priestley. Use the delay for cooling off, and check your reaction the next morning. If it has changed, you have learned that the first reaction was a mood and not a judgment.
 
 # Choosing one bet, pricing another
 @src Lichtenstein & Slovic, 1971; Tversky, Slovic & Kahneman, 1990

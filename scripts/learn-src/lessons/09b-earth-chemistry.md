@@ -126,9 +126,9 @@ Hutton was right about the method, but his phrase about no beginning was wrong, 
 
 Earth is about 4.54 billion years old, a span too long to feel. To get a sense of it, squeeze that whole history into a single day of 24 hours. The planet forms at midnight, the first second of the day. Evidence of life, chemical traces and then fossils of microbial mats, appears somewhere between about 2 a.m. and 5:30 a.m., depending on which evidence you accept. After that, for most of the day, nothing more than single-celled life lived here. Oxygen from photosynthesis slowly built up in the air, and the Great Oxidation Event, about 2.4 billion years ago, falls at about 11 in the morning.
 
-The more familiar animals arrive very late. Complex animals appear in the Cambrian explosion, roughly 540 million years ago, at about 9 p.m. Plants move onto land close to 9:30 p.m. The dinosaurs first appear around 10:45 p.m. and, apart from the birds, die out in the mass extinction of 66 million years ago, at about 11:40 p.m. Our own species, Homo sapiens, which is about 300,000 years old, shows up only in the last six seconds before midnight. Writing and all recorded history fill about a tenth of a second, and the Industrial Revolution is the last two or three ticks of a clock.
+The more familiar animals arrive very late. Complex animals appear in the Cambrian explosion, roughly 540 million years ago, at about 9 p.m. Plants move onto land close to 9:30 p.m. The dinosaurs first appear around 10:45 p.m. and, apart from the birds, die out in the mass extinction of 66 million years ago, at about 11:40 p.m. Our own species, Homo sapiens, which is about 300,000 years old, shows up only in the last six seconds before midnight. Writing and all recorded history fill about a tenth of a second, and the roughly 260 years since the Industrial Revolution began take up about five thousandths of a second.
 
-The comparison is useful because it shows us how short our time is. Everything people have ever done, every war, every invention and every poem, took place within a sliver of the day. The planet was very busy long before we came along, with continents drifting, oceans opening and closing, and life changing the air itself. It is also a reminder that a species can have a large effect in very little time.
+On this clock one hour stands for about 190 million years, one minute for about 3 million years and one second for about 52,000 years. Everything people have ever done, every war, every invention and every poem, took place within a sliver of the day. The planet was very busy long before we came along, with continents drifting, oceans opening and closing, and life changing the air itself. It is also a reminder that a species can have a large effect in very little time.
 
 # The Mohs scale
 @src Mohs, 1812; Rosiwal and Knoop hardness measurements
@@ -194,7 +194,7 @@ The science has a long history. In 1856 an American scientist, Eunice Foote, sho
 
 A neighbor shows how strong the effect can be. Venus has an atmosphere that is mostly carbon dioxide, about 90 times as thick as ours, and its surface is hot enough to melt lead.
 
-The concern is not the effect but what happens when we add more greenhouse gases, in the way that adding a thicker blanket makes a bed warmer.
+The concern is not the effect but what happens when we add more greenhouse gases, in the way that adding a thicker blanket makes a bed warmer. Measurements at Mauna Loa Observatory in Hawaii show carbon dioxide rising from about 313 parts per million in 1960 to more than 400 in 2013.
 
 # Carbon dioxide in the air
 @src Keeling, 1958 onward; NOAA Global Monitoring Laboratory; IPCC AR6, 2021
@@ -244,7 +244,7 @@ A rainbow forms when sunlight enters a raindrop, slows and bends, reflects off t
 
 The angle is the key. Each drop sends colored light out in many directions, but because of the way light bends inside a sphere, it piles up near 42 degrees. You see only the drops that are at that angle from the point opposite the Sun, the spot where your own shadow's head falls. All such points make a circle, which looks like an arc. If the Sun is higher than 42 degrees in the sky, the circle sits below the horizon, which is why you rarely see rainbows around midday. A second, fainter bow appears outside the first, at 51 degrees, with its colors reversed. The sky between the two bows looks darker.
 
-No two people see exactly the same rainbow, since each of you receives light from a different set of drops. Even your two eyes see slightly different ones. The bow moves as you move, so you can never reach its end. It is also a full circle in principle, with the ground cutting it off, and from an airplane or a mountain you can sometimes see the whole thing. It is a lovely fact that something so shared and so familiar is, in a way, a private view.
+No two people see exactly the same rainbow, since each of you receives light from a different set of drops. Even your two eyes see slightly different ones. The bow moves as you move, so you can never reach its end. It is also a full circle in principle, with the ground cutting it off, and from an airplane or a mountain you can sometimes see the whole thing.
 
 # Snowflakes
 @src Libbrecht, Reports on Progress in Physics, 2005; Nakaya, 1954; Bentley and Humphreys, 1931
@@ -280,13 +280,13 @@ Its cooler opposite phase is called La Niña, in which the trade winds strengthe
 @src Sørensen, 1909; Orr et al., Nature, 2005; NOAA Ocean Acidification Program
 @conf solid
 
-The pH scale measures how acidic or basic a liquid is. It runs from 0 to 14, with pure water at 7 in the middle, called neutral. Lower numbers are acids and higher numbers are bases, also called alkaline. The Danish chemist Søren Sørensen introduced the scale in 1909 while working at the Carlsberg Laboratory in Copenhagen, where the acidity of beer mattered to the brewers. The p stands for a German word for power, and the H is for hydrogen, because pH is a measure of the concentration of hydrogen ions.
+The pH scale measures how acidic or basic a liquid is. It runs from 0 to 14, with pure water at 7 in the middle, called neutral. Lower numbers are acids and higher numbers are bases, also called alkaline. The Danish chemist Søren Sørensen introduced the scale in 1909 while working at the Carlsberg Laboratory in Copenhagen, where the acidity of beer mattered to the brewers. The p is usually read as the word for power, since pH is the negative power of ten of the hydrogen ion concentration, and the H is for hydrogen. Sørensen never explained the letter, and some chemists read it as potential instead.
 
 Each step on the scale is a tenfold change. Lemon juice, at about pH 2, has 100,000 times as many hydrogen ions as water. Stomach acid is about 1.5 to 2, coffee about 5, milk about 6.5, seawater about 8.1, baking soda solution about 9, ammonia about 11, household bleach about 12.5, and lye, used to make soap, about 13. Even clean rainwater is a little acidic, near 5.6, because carbon dioxide from the air dissolves in it.
 
 The scale matters for life. Human blood is held within a narrow range of about 7.35 to 7.45, and a shift of half a unit can be fatal. Soil acidity affects which plants grow, and the color of hydrangea flowers, which turn blue in acidic soil and pink in alkaline soil. The sea has gotten about 0.1 pH units more acidic since the 1800s as it absorbs carbon dioxide, which is about a 30 percent rise in hydrogen ions, and it harms animals that build shells.
 
-Because the scale is logarithmic, a change of one unit is a big deal. A few numbers are enough to describe everything from stomach acid to household bleach.
+Because the scale is logarithmic, a change of one unit means ten times more or fewer hydrogen ions, and a change of two units means a hundred times, which is why a small shift in pH can matter so much to blood, soil or seawater.
 
 # Why soap works
 @src Semmelweis, 1847; FDA final rule on antibacterial soaps, 2016

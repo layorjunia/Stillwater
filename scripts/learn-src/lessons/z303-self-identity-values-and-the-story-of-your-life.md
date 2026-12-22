@@ -56,7 +56,7 @@ Ross proposed an explanation in a 1989 paper in Psychological Review. When peopl
 
 Everyday versions are easy to find. Someone who recently left a job may recall having always doubted it. Someone who came to love a town may recall disliking it less than they really did at first. In each case the present quietly edits the record, and the edit feels like recollection.
 
-These studies were small and old, and the size of the distortion varies, so the exact effects should not be leaned on. The broader point is consistent with a large body of work on reconstructive memory. It also gives a practical rule. If you want to know how much you have changed, do not consult memory, consult dated notes. If you are about to start something meant to change you, such as a course, a diet or therapy, write down today how you rate yourself, so that later you compare with a record rather than with a reconstruction.
+The practical rule is simple. If you want to know how much you have changed, do not consult memory, consult dated notes. If you are about to start something meant to change you, such as a course, a diet or therapy, write down today how you rate yourself, so that later you compare with a record rather than with a reconstruction.
 
 # What would have to change for you to be someone else
 @src Strohminger and Nichols, 2014 and 2015; Strohminger, Knobe and Newman, 2017; Kernis and Goldman, 2006

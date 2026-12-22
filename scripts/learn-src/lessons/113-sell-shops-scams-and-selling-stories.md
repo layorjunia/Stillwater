@@ -23,7 +23,7 @@ Gruen was born Viktor Grunbaum in Vienna in 1903, and he left in 1938, after the
 
 The mall itself was a great success, and soon it was copied everywhere. Developers took the part that made money, the building full of shops surrounded by a sea of parking, and left out the rest. Gruen's firm designed more than fifty malls, and then he came to dislike what he had started. He moved back to Vienna in 1968. In a speech in London in 1978 he said that he refused to pay alimony for the bastard developments that developers had made of his ideas. His name lives on in the Gruen transfer, the term for the moment when a shopper walks into a mall's winding layout and forgets what she came for.
 
-The enclosed mall has been in decline for years. By one count there were about 2,500 enclosed malls at the peak, in the 1980s, and by 2022 about 700 remained. Some are being turned into what Gruen first imagined, with housing, offices and clinics built on the parking lots.
+The enclosed mall has been in decline for years. Many enclosed malls have closed or stand mostly empty. Some are being turned into what Gruen first imagined, with housing, offices and clinics built on the parking lots.
 
 # The man who promised fifty percent in forty-five days
 @series history
@@ -118,7 +118,7 @@ The earliest known use of Black Friday for the day after Thanksgiving is in the 
 
 Merchants disliked a name that suggested chaos, and in 1961 some Philadelphia stores tried the cheerful alternatives Big Friday and Big Saturday. Those faded. The term spread slowly. The New York Times first used it on November 29, 1975, still describing Philadelphia alone, and a 1985 Inquirer report found retailers in Cincinnati and Los Angeles who had never heard it. By the late 1980s it was national, and the red-to-black story, which flattered stores, traveled with it.
 
-A related belief, that the day is the biggest sales day of the year, is also shakier than it sounds. Industry rankings for 1996 to 2001 put the Saturday before Christmas first and Black Friday well down the list, while the link between Black Friday sales and a whole season's sales has been described as weak, and a 2012 Gallup poll found that only 18 percent of American adults planned to shop that day. The practical point is a way of checking any origin story. Look for the earliest dated use of the word, then see whether the neat explanation appears before that use or after it. A story that arrives decades late, after the word has become useful, is usually a repair, not a record.
+A related belief, that the day sets the pace for the whole shopping season, is also shakier than it sounds. The link between Black Friday sales and a whole season's sales has been described as weak, and a 2012 Gallup poll found that only 18 percent of American adults planned to shop that day. The practical point is a way of checking any origin story. Look for the earliest dated use of the word, then see whether the neat explanation appears before that use or after it. A story that arrives decades late, after the word has become useful, is usually a repair, not a record.
 
 # The coupon that put a drink in a million hands
 @series history
@@ -197,7 +197,7 @@ The program shows how much a trusted brand could do in an age before most buyers
 @src CFPB consent order, September 2016; Wikipedia article on the scandal; Campbell, 1979; Goodhart, 1975
 @conf solid
 
-On September 8, 2016, federal and city regulators announced fines against Wells Fargo totaling $185 million. The Consumer Financial Protection Bureau took $100 million, the Los Angeles City Attorney $50 million and the Office of the Comptroller of the Currency $35 million. The finding was that employees, over roughly five years from 2011, had opened 1,534,280 deposit accounts and 565,433 credit card accounts that customers had not authorized. About 5,300 employees were fired over the practice in that period. The bank later rehired about 1,000 people who had been wrongly dismissed or had quit in protest.
+On September 8, 2016, federal and city regulators announced fines against Wells Fargo totaling $185 million. The Consumer Financial Protection Bureau took $100 million, the Los Angeles City Attorney $50 million and the Office of the Comptroller of the Currency $35 million. The finding was that employees, over roughly five years from 2011, had opened 1,534,280 deposit accounts and 565,433 credit card accounts that customers had not authorized. About 5,300 employees were fired over the practice in that period. In 2017 the bank said it would rehire about 1,000 people who had been wrongly dismissed or had quit in protest.
 
 The cause was pressure from sales goals. The bank had long encouraged selling several products to each customer, with an internal slogan, Going for Gr-eight, that aimed at eight products per customer. Bankers were given sales targets that the Los Angeles Times reported in 2013 were nearly impossible to meet. Staff moved customers' money into new accounts, set PINs to 0000 so that they could enroll people in online banking without them (a practice called pinning), and in some cases made up email addresses. The direct harm to each customer was often small, since about 85,000 accounts incurred fees of about $2 million in total, but it probably hurt some credit scores and it eroded trust.
 

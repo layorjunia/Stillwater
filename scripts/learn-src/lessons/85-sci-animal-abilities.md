@@ -95,11 +95,11 @@ A dung beetle that has formed a ball of dung has a problem. The pile it came fro
 
 Earlier, Dacke and others had shown that a different species could use the faint pattern of polarized light around the Moon. Yet beetles also roll their balls on nights with no Moon. In the field, beetles rolled their balls along straight paths under a starry sky, and lost that ability when the sky was overcast. The team also fitted some beetles with small cardboard caps that hid the sky. Those beetles could not hold a straight line, and they wandered.
 
-The decisive test was in a planetarium. The beetles oriented as well under the full starry sky as under a sky in which only the Milky Way was visible. The authors described this as the first convincing evidence that insects use the starry sky to orient, and the first use of the Milky Way for orientation in any animal. The beetle's compound eyes cannot resolve single stars well, so it probably uses the broad pale band as a compass cue, though the researchers' reading is an interpretation.
+The decisive test was in a planetarium. The beetles oriented as well under the full starry sky as under a sky in which only the Milky Way was visible. The authors described this as the first convincing evidence that insects use the starry sky to orient, and the first use of the Milky Way for orientation in any animal. The beetle's compound eyes cannot resolve single stars well, so it probably uses the broad pale band as a compass cue.
 
 The behavior is more complicated than it sounds. A beetle will often climb on top of its ball and turn around on the spot before setting off, which seems to be the way it takes a reading of the sky. After that it rolls on a straight course.
 
-The study suggests that holding a straight course needs little: a stable pattern in the sky, a way of reading it, and a rule to keep a fixed angle to it. That is also the logic of steering a ship by compass, and here it is done by a brain the size of a grain of rice.
+The study suggests that holding a straight course needs little: a stable pattern in the sky, a way of reading it, and a rule to keep a fixed angle to it. That is also the logic of steering a ship by compass.
 
 # Diving without breathing
 @src Le Boeuf et al., 1988; Robinson et al., PLOS ONE, 2012; Kendall-Bar et al., Science, 2023

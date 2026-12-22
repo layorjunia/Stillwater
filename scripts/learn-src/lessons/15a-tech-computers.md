@@ -30,7 +30,7 @@ An algorithm is a step-by-step procedure for solving a problem, like a recipe. T
 
 Compare two ways to find a name in a sorted list of a million. If you start at the beginning and go on, you may need up to a million checks. If you open the list in the middle, see whether the name comes before or after, and throw away half, then repeat, you need only about 20 checks, because a million can be halved 20 times. That is binary search, and it is O(log n). Good sorting methods take about n log n steps, and for a million items that is about 20 million steps, while a slow method that compares every item with every other takes n squared, or a trillion steps.
 
-Some problems have only algorithms that take time that doubles with every added item, O(2 to the n), which become useless at a few dozen items. Big O ignores small constants, so it tells you how an algorithm behaves for big problems, not for small ones. But the lesson is strong. Choosing a better algorithm can beat buying a faster computer by a factor of a million.
+Some problems have only algorithms that take time that doubles with every added item, O(2 to the n), which become useless at a few dozen items. Big O ignores small constants, so it tells you how an algorithm behaves for big problems, not for small ones. Choosing a better algorithm can beat buying a faster computer: in the example above, the n log n sort needs about 50,000 times fewer steps than the n squared one.
 
 # Compilers and interpreters
 @src Aho et al., Compilers, 2006; Backus, The History of FORTRAN I, II and III, 1978

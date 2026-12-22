@@ -21,11 +21,11 @@ The practical point is about timing. With someone engaged, bring good evidence, 
 
 Dennis Regan's 1971 experiment looked like a study of art. Male students arrived to rate paintings alongside another participant, Joe, who was working for Regan. During a break Joe left the room and came back in one version with two bottles of Coke, one for himself and one for the participant, and in another version with nothing. A third group was given a Coke by the experimenter instead, a control that tested whether any free drink would do by putting people in a good mood.
 
-When the ratings were done, Joe asked the participant whether he would buy some raffle tickets, at 25 cents each. Those who had been given Joe's Coke bought roughly twice as many tickets as the others, about 1.7 on average against about 1 in the figures usually reported. The Coke from the experimenter did much less, so the extra buying came from a sense of owing Joe, not from a better mood.
+When the ratings were done, Joe asked the participant whether he would buy some raffle tickets, at 25 cents each. Those who had been given Joe's Coke bought roughly twice as many tickets as the others. The Coke from the experimenter did much less, so the extra buying came from a sense of owing Joe, not from a better mood.
 
 Regan also varied how pleasant Joe seemed. When there was no favor, people bought more tickets from the Joe they liked. When there was a favor, liking made no difference: people who disliked Joe bought as many tickets as people who liked him. The sociologist Alvin Gouldner had described a norm of reciprocity in 1960, a near-universal rule that we should repay what others do for us. Regan's result showed how little the rule needs affection to work, which is why it is so useful to people who want something from strangers.
 
-The study was small, with about 80 men reported across all its conditions, and it measured one purchase minutes after the favor, so it says nothing about how long the feeling lasts. Later work has refined the picture. A 1999 study by Whatley and colleagues found that a favor raised compliance even when the person who gave it would never learn whether the other person had complied, which suggests that the pull is partly internal and not only social pressure. A 2003 study by Goei and colleagues, with 73 female undergraduates, reported that liking, and not felt obligation, affected compliance after a favor, so researchers still argue about exactly what the Coke buys.
+Later work has refined the picture. A 1999 study by Whatley and colleagues found that a favor raised compliance even when the person who gave it would never learn whether the other person had complied, which suggests that the pull is partly internal and not only social pressure.
 
 You meet the pattern in free samples, in the address labels that charities mail out, and in a salesperson who brings you a coffee. In each, the gift is there to create a debt. A workable response is to keep two questions apart: thank the person for the gift, then decide about the request as if the gift had never happened. You can accept a favor without paying it back in the currency of the request.
 
@@ -77,7 +77,7 @@ In 1976 Robert Cialdini and David Schroeder had canvassers go door to door askin
 
 Their explanation was legitimization. The sentence takes away the most common reason for refusing, which is the worry that a small gift is too small to count. Once a tiny contribution has been declared acceptable, saying "I can't afford it" no longer works as an excuse. A second experiment in the paper gave support for that account.
 
-The result has been tested many times since. In 2008 Andrews, Carpenter, Shaw and Boster pooled 19 studies with a combined 2,730 people. After setting aside mailed requests and studies that counted pledges instead of actual gifts, the effect was consistent: the odds of agreeing were about 2.4 times higher with the phrase. Mailed requests did not fit the same pattern, and the authors said that the cause of the effect was still not clear. Later reviews agree that the phrase raises the share of people who give, and differ on whether it lowers the average gift.
+The result has been tested many times since. In 2008 Andrews, Carpenter, Shaw and Boster pooled the earlier studies and found that the phrase raised the share of people who complied. A 2016 meta-analysis by Lee, Moon and Feeley also found a higher compliance rate than with a direct request. Later reviews agree that the phrase raises the share of people who give, and differ on whether it lowers the average gift.
 
 That last point is the main limit. A rise in the number of people who say yes is not the same as a rise in money, though the original study reported both. The phrase also seems to work best when a real person is asking face to face. Variants have been tried in other settings, such as recruiting campus volunteers by saying that even a few minutes would help.
 
@@ -221,7 +221,7 @@ Situation questions gather the facts, such as how many people use the current sy
 
 Rackham argued that sellers who use too many situation questions bore the buyer, and that implication and need-payoff questions were the ones most closely tied to success in large sales. The method also shows a general rule about persuasion, that people believe what they say more than what they are told.
 
-The limits are worth knowing. The findings come from a company's research and were published mainly in Rackham's book, and the data are decades old, from before online research changed how buyers prepare. Reported counts of calls, salespeople and countries differ from source to source. It is also a method for complex, high-stakes sales, not for every transaction.
+The method is built for complex, high-stakes sales with several meetings and a major commitment by the buyer, and it is not meant for every small transaction.
 
 The usable part reaches beyond sales. When you want a boss to approve a budget or a friend to change a plan, open with questions about the situation and the problem, then ask what the problem costs. If the other person names the cost, you will not have to argue for it.
 

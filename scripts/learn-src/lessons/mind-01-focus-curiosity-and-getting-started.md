@@ -46,6 +46,6 @@ At a car wash, two kinds of loyalty cards were handed out. One card had eight sp
 
 Over the next nine months, 19 percent of the people with the plain eight-space card completed it. For the people whose ten-space card began with two stamps, the figure was 34 percent. The job to be done was identical. Only the sense of having already started was different.
 
-The authors call this the endowed progress effect. People who feel they are already on the way are more likely to keep going than people who feel they are at zero. In their further studies the effect depended on a stated reason for the head start, even a weak one, which suggests that people need the progress to feel earned or explained and not arbitrary.
+The authors call this the endowed progress effect. People who feel they are already on the way are more likely to keep going than people who feel they are at zero. In further studies the effect depended on the reason, if any, offered for the head start, which suggests that people need the progress to feel earned or explained and not arbitrary.
 
 The idea works on a big task of your own, as long as it is honest. If you have to write a report, look for what you have already done: the reading, the outline, the notes, the data you collected. Write those down as completed steps. Then the work in front of you is the remaining steps, not the whole mountain, and you can see that you started days ago.

@@ -12,7 +12,7 @@ The curve had three parts. Knowledge fell steeply for the first three to six yea
 
 What ended up in permastore depended on how thoroughly the Spanish had been learned in the first place. Bahrick reported that the main determinants were the level of original training and the grades received in the Spanish courses. It was not a matter of practice since, because most of the people had rehearsed so little that rehearsal showed no significant effect. Bahrick and Phelps found in 1987, in a separate study of Spanish vocabulary, that practice spread over longer gaps led to better memory eight years later than the same amount of practice crowded together.
 
-There are limits. The people tested at each interval were largely different people, not one group followed for fifty years, so differences between groups could contribute to the pattern. The material was a school language, and other kinds of knowledge may behave differently. Still, the result is a useful guide. Knowledge that is learned thoroughly, over spaced sessions, is likely to survive the risky first few years, and what survives them tends to last. The most valuable time to review something is early, while it is still on the steep part of the curve.
+The result is a useful guide. Knowledge that is learned thoroughly, over spaced sessions, is likely to survive the risky first few years, and what survives them tends to last. The most valuable time to review something is early, while it is still on the steep part of the curve.
 
 # The peak of the memory of a life
 @src Rubin, Rahhal and Poon, Memory and Cognition, 1998; Berntsen and Rubin, 2004

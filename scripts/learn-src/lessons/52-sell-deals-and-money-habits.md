@@ -201,7 +201,7 @@ Compounding turns such gaps into large ones. A sum of $10,000 growing at 11.4 pe
 
 A follow-up study in 2001 looked at who trades most. They found that men traded more than women and earned less as a result, and they tied the difference to overconfidence. Later work by Barber, Odean and colleagues on day traders in Taiwan found that only a very small share of them were reliably profitable after costs.
 
-There are limits to read into the original study. The data came from one broker in a period when stock prices were rising strongly, and returns were measured before taxes. The households were not a random sample of all investors, and the findings describe tendencies of groups. Some people who trade often do well, though the numbers suggest that they are a small minority and that it is hard to know in advance who they are.
+Before costs, the households that traded often earned about the same as those that traded rarely. The gap opened after costs, when the most active fifth of households earned 11.4 percent a year and the least active fifth earned 18.5 percent.
 
 What carries over is the structure of the bet. Each trade has a price, and each trade is a wager that you know something that the person on the other side does not. If the wager is made often, as it is by an active trader, the costs and the errors add up. Fewer, slower decisions, made for reasons you can write down, tend to do better than many quick ones.
 

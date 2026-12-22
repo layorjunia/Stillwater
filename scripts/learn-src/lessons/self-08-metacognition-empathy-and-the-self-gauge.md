@@ -50,7 +50,7 @@ The reasoning is evolutionary. For a species that depends on groups, being rejec
 
 If the theory is right, it changes what it means to raise self-esteem. Trying to feel better about yourself directly would be a little like warming the thermometer so the room seems warmer. That is an implication of the theory and not a result from the studies, so treat it as a way of thinking about the idea. What the theory does suggest is that how you feel about yourself on a given day is partly a reading of how much you believe other people value you, and that reading can be wrong. A stray comment or an unanswered message can move the needle, even if nothing about your worth has changed.
 
-The sociometer is one of several theories of self-esteem, and researchers do not all accept it. It is useful as a prompt for a question you can ask in a low moment. Is this feeling about me, or is it about a sign of acceptance that I think I just missed?
+The sociometer is one theory among several, so treat it as a lens and not as settled fact. It is useful as a prompt for a question you can ask in a low moment, which is whether the feeling is really about you or about a sign of acceptance that you think you just missed.
 
 # Loving-kindness and the upward spiral
 @src Kok et al., Psychological Science (2013); Heathers et al. (2015); Kok & Fredrickson (2015)

@@ -59,7 +59,7 @@ Learning to read changed the response of the visual cortex. A region in the left
 
 Dehaene and Laurent Cohen proposed in 2007 that reading works by neuronal recycling. Culture invents a skill, and the brain fits it into circuits that were already good at something similar, here the recognition of shapes and the junctions of lines. Other work agrees that the changes are physical. In 2009 Manuel Carreiras and colleagues compared former guerrilla fighters in Colombia who had learned to read as adults with similar people who had not, and found more gray matter in several regions and more white matter in the corpus callosum in the new readers.
 
-The limits are practical. The groups in Dehaene's study differed in schooling and life experience as well as in literacy, so not every difference can be put down to reading alone. Scans do not show which differences are useful. But the main point is clear. Adult learning leaves a physical mark, and a skill that is only a few thousand years old can be built on older machinery, even in adulthood.
+The main point is clear. Adult learning leaves a physical mark, and a skill that is only a few thousand years old can be built on older machinery, even in adulthood.
 
 # Do musicians have different brains?
 @src Schlaug et al., 1995; Elbert et al., 1995; Hyde et al., 2009; Mosing et al., 2014

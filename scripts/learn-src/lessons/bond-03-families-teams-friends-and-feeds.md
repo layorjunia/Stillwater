@@ -20,11 +20,11 @@ Because of this, much research has moved from labeling whole parents to studying
 @src Edmondson, Administrative Science Quarterly (1999); Google re:Work, Project Aristotle
 @conf solid
 
-The Harvard researcher Amy Edmondson set out to test an obvious idea: that better hospital teams make fewer mistakes. She measured how well hospital teams worked together and counted their medication errors. The result went the wrong way. The teams with the best ratings of teamwork reported more errors, not fewer.
+The Harvard researcher Amy Edmondson set out to test an obvious idea: that better hospital teams make fewer mistakes. In a study published in 1996, she measured how well hospital teams worked together and counted their medication errors. The result went the wrong way. The teams with the best ratings of teamwork reported more errors, not fewer.
 
 Edmondson's explanation was that the best teams were not making more mistakes. They were more willing to say so. On the weaker teams people kept quiet, because speaking up felt risky, and so their errors went unreported. Picture a nurse who spots a dose that seems too high. On a team where speaking up feels safe, she says so, and on one where it does not, she may stay silent. Edmondson later gave the climate the name psychological safety, a shared belief that the team is safe for taking interpersonal risks such as asking a question, admitting a mistake or disagreeing.
 
-The idea reached a much wider audience through Google. Its Project Aristotle spent several years studying what made teams effective, with interviews with hundreds of employees and data on more than 100 teams. Reports of the exact number differ, and some say 180 teams. The finding it is known for is that psychological safety stood out as the key factor in how well teams did.
+The idea reached a much wider audience through Google. Its Project Aristotle spent several years studying what made teams effective, with interviews with hundreds of employees and data on more than 100 teams. The finding it is known for is that psychological safety stood out as the key factor in how well teams did.
 
 Notice what this does not mean. Psychological safety is about whether people speak up, and it is a separate matter from how high the standards are. Where people speak up, bad news travels, so problems are found while they are still small.
 

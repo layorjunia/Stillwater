@@ -119,7 +119,7 @@ Why? One idea concerns the hippocampus, the structure that helps to form memorie
 
 Other explanations compete with this one or add to it. Language is one. In 2002 Gabrielle Simcock and Harlene Hayne found that children who took part in an event before they could talk about it described it later using only the words that they had known when it happened, even after they had learned new words that would have fit. Another is the development of a sense of self, which gives memories something to attach to, and another is the way parents talk with children about the past. A 2016 study from Cristina Alberini's lab in rats suggested that memories formed in infancy may leave latent traces that a reminder can sometimes bring back, which would mean that they are not erased, only hard to reach.
 
-It is not settled, and several factors probably play a part. The mouse results may not carry over to people, and whether adult humans make new hippocampal neurons at all is itself disputed, since two 2018 studies, one in Nature by Shawn Sorrells and colleagues and one in Cell Stem Cell by Maura Boldrini and colleagues, reached opposite conclusions. What the topic does show is that forgetting is not always a failure of memory. It may be a side effect of a brain that is rapidly reorganizing itself.
+Several of these factors probably play a part, and the mouse results may not yet carry over to people. What the topic does show is that forgetting is not always a failure of memory. It may be a side effect of a brain that is rapidly reorganizing itself.
 
 # Déjà vu
 @src Brown, Psychological Bulletin, 2003; Cleary et al., Consciousness and Cognition, 2012

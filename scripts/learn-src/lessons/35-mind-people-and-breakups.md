@@ -119,9 +119,9 @@ Ask someone who has just been through a breakup how they are, and a common answe
 
 The idea builds on the self-expansion work of Arthur and Elaine Aron, who argued in the 1980s that in a close relationship we take in a partner's views, friends, habits and strengths as part of our own sense of self. In 1992 the Arons and Danny Smollan made the point with a simple measure: seven pairs of overlapping circles, from separate to nearly merged, on which a person marks how close they feel to a partner. If part of the self lives inside the relationship, ending it removes part of the self along with it.
 
-The outcome that Slotter's team examined is called self-concept clarity, a measure developed by Jennifer Campbell and colleagues in 1996. It asks how confident, consistent and stable a person's picture of their own traits and values is. Across the studies in the 2010 paper, people who had recently gone through a breakup described themselves less clearly than those who had not, and this loss of clarity was linked to more emotional distress. The distress did not come only from missing the partner. It also came from not being sure who one was now.
+The outcome that Slotter's team examined is called self-concept clarity, a measure developed by Jennifer Campbell and colleagues in 1996. It asks how confident, consistent and stable a person's picture of their own traits and values is. Across the three studies in the 2010 paper, people described themselves less clearly after a breakup, and this loss of clarity uniquely predicted more emotional distress, beyond the other ways their self-image had changed. The distress did not come only from missing the partner. It also came from not being sure who one was now.
 
-The studies have limits that should be stated. Studies like this tend to draw on college students and on questionnaires. The work shows an average pattern, not what every person feels, and it does not say how long the confusion lasts or what ends it. Some people may feel the reverse.
+
 
 The finding does give a name to a common experience, and it points toward a direction for coping, though the paper itself did not test one. If the confusion comes from parts of the self that were shared with the partner, then it should help to rebuild them: to take up interests, friendships and routines that belong to you, and to write down in plain words what you value and how you spend your time. The feeling of being lost is common, and it is a reasonable response to a real change in how the self was organized.
 
@@ -203,7 +203,7 @@ There is a plausible reason, and it comes from a different kind of experiment. I
 
 Combined with the diary results, this gives a picture of how a small irritation gets large. The tired person reads a remark as an attack, has less patience to see the other side, and answers sharply. The partner, who may also be tired, answers in kind. Neither is a bad person, and the main fuel is lack of rest.
 
-The limits should be said. Diary studies show a link between a poor night and a worse day, but they cannot rule out that a rough patch in a relationship also ruins sleep, so the arrow may run both ways. The brain scan study involved total sleep loss, which is more extreme than the broken sleep that most people have. The effect also varies from person to person.
+A 2021 experiment tested cause directly. Patricia Cernadas Curotto and colleagues randomly assigned 30 couples to a night of total sleep deprivation or a night of normal sleep, and then had each couple discuss a recurring disagreement for 15 minutes. The sleep-deprived couples had higher cortisol during the conflict and felt less positive before and after it. Both this study and the brain scan study used a full night without any sleep, which is more extreme than the broken sleep that most people have.
 
 This is not an excuse for cruelty, and nothing in these studies says that a sharp remark does not count. It is a practical rule of timing. If both of you are exhausted, a serious talk often goes better after a night's rest. Agreeing in advance that a hard topic can wait until morning is one of the cheapest changes that a couple can make.
 

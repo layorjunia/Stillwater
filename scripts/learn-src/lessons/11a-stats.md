@@ -72,7 +72,7 @@ A statistically significant result with a tiny effect may be of no practical use
 
 The reverse is also true, and a small effect can be worth a lot when it applies to millions of people or to a matter of life and death. In the Physicians' Health Study, reported in 1988 and 1989, more than 22,000 male doctors took either aspirin or a placebo every other day. In the early report there were 104 heart attacks in the aspirin group and 189 in the placebo group, a drop of about 44 percent. Yet in the units statisticians use to measure how much one thing explains another, the effect was tiny, a correlation of only about 0.03. Because heart attacks are common and serious, the result changed medical practice.
 
-So two questions are worth asking about any finding. Is it real? And how big is it? The second question is the one that tells you whether it matters.
+Put in plain terms, just under 1 percent of the aspirin group had a heart attack, against about 1.7 percent of the placebo group, over roughly five years. Whenever a result is called significant, look for the effect size or the actual numbers in each group, because that is what tells you whether it matters.
 
 # Statistical power
 @src Button et al., Nature Reviews Neuroscience, 2013; Cohen, 1962; Sedlmeier and Gigerenzer, 1989

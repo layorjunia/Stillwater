@@ -12,7 +12,7 @@ Their theory says the need shows up as two tendencies. Urgency is the push to re
 
 For anyone watching their own thinking, the useful point is that wanting an answer feels exactly like having reasoned to one. When a deadline or some other cost of waiting makes uncertainty harder to bear, the relief of settling can be mistaken for confidence. A good question to ask is whether you are after the right answer or after the end of not knowing.
 
-One small habit follows from the theory. Before you decide, write down the one piece of evidence that would change your mind, and check for it. If you cannot name any, you may already be frozen. Researchers still argue about how the need-for-closure scale should be scored, since some versions treat it as one dimension and others as two, decisiveness and a need for structure.
+One small habit follows from the theory. Before you decide, write down the one piece of evidence that would change your mind, and check for it. If you cannot name any, you may already be frozen.
 
 # The thought before the feeling
 @src Beck, cognitive therapy (1963, 1976); thought records in CBT

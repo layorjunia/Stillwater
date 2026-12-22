@@ -124,7 +124,7 @@ A memory explanation fits the second result. If the speeches are separated and t
 
 Later work added a second factor, which is how much the audience cares. In 1994 Curtis Haugtvedt and Duane Wegener reported that when listeners cared about the topic and thought hard about it, the first message tended to win. When they cared little, the last message did. That fits the idea that an engaged listener forms a view from the first message and then tests the second against it, while an uninvolved listener simply remembers what came last.
 
-The studies were laboratory studies, mostly with students, and real audiences vary, so treat the pattern as a rule of thumb. If you speak first and the decision comes later, leave something written for people to take away. If you must speak last and the decision follows soon, answer the first speaker's strongest claim directly. If you can choose, ask two questions. Is there a gap between the speeches? And will the decision come right after the second one?
+The studies were laboratory studies, mostly with students, and real audiences vary, so treat the pattern as a rule of thumb. If you speak first and the decision comes later, leave something written for people to take away. If you must speak last and the decision follows soon, answer the first speaker's strongest claim directly. If you can choose, check two things: whether there is a gap between the speeches, and whether the decision will come right after the second one.
 
 # Five minutes of small talk before the email
 @src Morris, Nadler, Kurtzberg and Thompson, Group Dynamics, 2002
@@ -136,6 +136,6 @@ E-mail strips away the cues people use to read each other, such as a voice, a fa
 
 Most of us now negotiate in writing, with a contractor over a quote, a landlord, a supplier, a buyer on a marketplace or a coworker over deadlines. The usual first move is to open with the numbers, which is efficient and is also where the friction starts. Someone who first spends five minutes by phone or video asking about the other person's work or weekend, anything that is not on the table, tends to meet fewer misunderstandings later.
 
-The evidence has limits. The studies used role-play negotiations by students and not people with real money at stake, and the chat was brief. Small talk does not replace a good deal structure, and it can backfire when it is forced or used as a trick, since insincere warmth can read as manipulation. The size of the effect in real workplaces is not well known.
+Small talk does not replace a good deal structure, and it can backfire when it is forced or used as a trick, since insincere warmth can read as manipulation.
 
 The rule of thumb is cheap. Before a negotiation that will run mainly in writing, spend a few minutes talking about something other than the deal, and try to find one thing you have in common. Then write to that person the way you would speak to them.
