@@ -2,93 +2,158 @@
 @conf solid
 
 # One word, warm or cold
-@src Asch, Journal of Abnormal and Social Psychology, 1946; Kelley, Journal of Personality, 1950
+@src Asch, 1946; Kelley, Journal of Personality, 1950
+@conf solid
 
-In 1946 Solomon Asch read people a list of traits describing an imaginary person: intelligent, skillful, industrious, warm, determined, practical, cautious. Then he asked them to say what the person was like. A second group heard the same list, with one word changed. The word warm was replaced by cold.
+Solomon Asch wanted to know how people turn a short list of facts about a stranger into one picture of a person. In a 1946 paper he read a group of students seven traits: intelligent, skillful, industrious, warm, determined, practical, cautious. A second group heard the same list with a single word changed, so that warm became cold. Each student then wrote a short description of the person and marked which of a series of opposite pairs of traits, such as generous or ungenerous, fitted best.
 
-The impressions were quite different. The warm person was seen as generous, happy and good-natured. The cold person was seen as unsympathetic and ungenerous. Changing only one word altered the meaning of all the others. Asch called warm and cold central traits. In 1950 Harold Kelley showed that the effect works with real people. Students who were told that a guest lecturer was warm took part more and liked him more than those who were told he was cold, though the lecture was the same.
+The two pictures were far apart. By Asch's figures about nine in ten of those who heard warm marked the person as generous, against fewer than one in ten of those who heard cold. Everything else on the list was identical, yet the cold person came out unsympathetic and the warm one likable. Asch concluded that people do not add traits up one at a time. They build a whole in which some traits, which he called central, change the meaning of the others, so that determined sounds like admirable resolve in a warm person and like ruthlessness in a cold one. When he swapped polite for blunt, the picture shifted far less. He also found an order effect: six traits listed from intelligent to envious gave a kinder impression than the same six in reverse, so early information weighs more.
+
+Harold Kelley moved the idea out of the questionnaire in 1950. Before a guest lecturer came to a university class, the students were handed a short note about him. The notes were identical except that one called him a rather cold person and the other a very warm one. The man then led the same discussion for every class. Afterward, the students who had been told he was warm rated him as more considerate, informal and sociable, and they were more likely to speak up in the discussion.
+
+Some limits apply. A later reanalysis of Asch's data argued that swapping warm and cold mostly moved ratings on other traits to do with agreeableness, which is narrower than reshaping the whole picture. And the effect belongs to first impressions of someone about whom you know almost nothing. With a real acquaintance, behavior soon outweighs a label. Still, the practical point holds: one word in an introduction, a reference or a first email can set the frame in which everything afterward is read, so the same pause in conversation looks like thoughtfulness in someone called warm and like aloofness in someone called cold. When you are told something about a person before you meet them, it helps to note the word you were handed and to treat it as a claim to be checked.
 
 # Why my mistake is the situation's fault
-@src Jones & Nisbett, 1971
-
-If someone cuts in front of you in traffic, you may think that they're a rude person. If you cut in front of someone yourself, you probably think that you were in a hurry, or didn't see them. In 1971 Edward Jones and Richard Nisbett noted this pattern, and called it the actor-observer difference. When we explain our own behavior, we tend to look at the situation. When we explain the behavior of others, we tend to look at the person.
-
-The reason may be that we are aware of the pressures that we face, and that we see only other people's actions. We know our own history of good intentions. The bias works in both directions. It causes people to be too harsh on others and too easy on themselves. A useful habit is to give other people the same explanation that you would give yourself, when you've made the same mistake.
-
-# Setting yourself up to fail
-@src Berglas & Jones, JPSP, 1978
-
-In 1978 Steven Berglas and Edward Jones invited students to take a test of intellectual ability. After the first part, some of the students were told that they'd done very well, but on questions that had no right answer, so that they could not understand why. Then they were offered a choice of two drugs before the second part, one said to improve performance, and the other said to impair it.
-
-The students who had been given unexplained success, and were afraid that they couldn't repeat it, often chose the drug that would impair performance. If they failed, they could blame the drug. This is self-handicapping. We do it by not studying before a test, or by staying up late, so that a poor result has an excuse. It protects the ego in the short term, and costs performance in the long term.
-
-# We won, they lost
-@src Cialdini et al., JPSP, 1976
-
-In 1976 Robert Cialdini and his colleagues counted the number of students at seven American universities who wore school colors or insignia on the Mondays after football games. They found more people wearing them after a win than after a loss. They also asked students about the results of the games. After a win, they said we won. After a loss, they said they lost.
-
-The researchers called it basking in reflected glory. We like to be connected with success, and to put distance between ourselves and failure, even when we have had nothing to do with the result. It's not limited to sport. People mention famous people they know, or the success of their schools. The pattern shows how much of our self-image depends on the groups we belong to.
-
-# The big fish in the little pond
-@src Marsh & Hau, American Psychologist, 2003
-
-Suppose that a student goes from an ordinary school to one that selects only the highest achievers. You would expect their confidence to rise, since they are now with brilliant people. In fact, the opposite is more likely. In the 1980s the psychologist Herbert Marsh described the big-fish-little-pond effect. Students with the same ability have a lower academic self-concept in a school of high achievers than in one of average achievers.
-
-In 2003 Marsh and Kit-Tai Hau studied about a hundred thousand students from twenty-six countries. The effect appeared in every one. Students compare themselves with their classmates, and not with the world. It suggests that going to a more selective school may harm confidence, even while it helps the education. It's a reminder that how we feel about our abilities depends on who we compare ourselves with.
-
-# Warmth and competence
-@src Fiske, Cuddy, Glick & Xu, JPSP, 2002
-
-How do people judge groups? In 2002 Susan Fiske and her colleagues proposed that we judge on two dimensions. One is warmth, whether the group has good or bad intentions. The other is competence, whether it has the ability to carry them out. They tested it with surveys in several countries.
-
-The results sorted groups into four types. Groups that are seen as warm and competent, such as one's own group, and close allies, get admiration. Groups seen as warm but not competent, such as elderly people, get pity. Cold but competent groups, such as rich people or some immigrant groups, get envy. Cold and incompetent ones, such as homeless people, get contempt. The model shows that prejudice is not a single feeling, and that different stereotypes lead to different emotions and actions.
-
-# Two ideas of the self
-@src Markus & Kitayama, Psychological Review, 1991
-
-Do people everywhere think of themselves in the same way? In 1991 Hazel Markus and Shinobu Kitayama argued that they don't. In many Western countries, people tend to see themselves as independent. The self is a separate individual, with its own traits, abilities and goals, and a good person is true to themselves and stands out.
-
-In many East Asian countries, and in many other cultures, people tend to see themselves as interdependent. The self is defined by relationships, roles and duties to others, and a good person fits in and adjusts. It's a matter of degree, and people in every culture have both. The difference affects what makes people happy, how they handle conflict, and how they explain events. It also shows that much of what we call human nature depends on where we grew up.
-
-# The fish tank
-@src Masuda & Nisbett, JPSP, 2001
-
-In 2001 Takahiko Masuda and Richard Nisbett showed Japanese and American students short animated underwater scenes. Each had a large fish in the foreground, and other fish, plants and rocks. They were asked to describe what they had seen.
-
-The Americans started by describing the large fish, and its features. The Japanese were more likely to start with the setting, saying something like there was a pond. They also mentioned more of the background and the relationships between objects. In later tests, the Japanese were better at remembering the background, and their memory of the main object was affected by a change of background. It suggests that culture may shape what people notice, with Westerners focusing on objects, and East Asians on context.
-
-# Rice and wheat
-@src Talhelm et al., Science, 2014
-
-Farming rice and farming wheat are very different. Rice paddies need a lot of work, and an irrigation system shared among neighbors. People must cooperate, and share the water and the labor. Wheat is grown on dry land, with much less work, and farmers can work more independently.
-
-In 2014 Thomas Talhelm and his colleagues tested people in six regions of China, in provinces that grow rice and ones that grow wheat. In the rice provinces, people were more likely to show interdependent thinking. They tended to draw themselves about the same size as their friends, and to see objects in terms of relationships. People in wheat provinces were more individualist. Divorce was also higher in wheat areas. The results suggest that culture can be shaped over centuries by the way that people make a living.
-
-# The people we study
-@src Henrich, Heine & Norenzayan, Behavioral and Brain Sciences, 2010
-
-In 2010 Joseph Henrich, Steven Heine and Ara Norenzayan pointed out a problem. Most psychological research is done on people from Western, educated, industrialized, rich and democratic societies. They gave this the acronym WEIRD. Many studies are done on college students in the United States, who are not typical of the world.
-
-They reviewed cross-cultural studies and found that WEIRD people are often outliers. In the Müller-Lyer illusion, two lines of equal length look different because of the arrowheads at the ends. Americans are strongly fooled, while some groups, such as the San people of the Kalahari, are hardly fooled at all. The same is true for fairness, moral reasoning and thinking style. It means that findings about human nature may only be about a small part of humanity.
-
-# Reading faces across cultures
-@src Jack, Garrod, Yu, Caldara & Schyns, PNAS, 2012
+@src Jones and Nisbett, 1971; Storms, 1973; Malle, Psychological Bulletin, 2006
 @conf mixed
 
-Do people everywhere read emotions in the same way from faces? In 2012 Rachael Jack and her colleagues at the University of Glasgow tested Western Caucasian and East Asian volunteers. The volunteers watched computer-generated faces whose muscles moved randomly, and said which emotion they saw in them. The researchers then worked out what pattern of movement each person associated with each emotion.
+Someone cuts across two lanes without signaling and you decide they are a reckless person. An hour later you do the same thing yourself, and the explanation is obvious: the exit came up fast, a truck hid the sign, you were late. In 1971 Edward Jones and Richard Nisbett described this split as a regular pattern. Actors, meaning people explaining their own behavior, tend to point to the situation. Observers, meaning people explaining someone else's behavior, tend to point to the person: to stable traits, attitudes and intentions.
 
-The two groups had different mental pictures of the emotions. Westerners used the mouth and the eyebrows. East Asians put more emphasis on the eyes, particularly the way that they look. The authors suggested that the universal six expressions are not as universal as supposed. Others have argued that the basic emotions are recognized well across cultures, and that the differences are about the details. The debate continues.
+They offered two reasons. One is attention. The actor looks outward, at the road, the deadline or the problem at hand, so the situation fills their view. The observer looks at the actor, who is the most vivid thing in the scene. The other reason is information. You know how you acted last week and in other places, and you can see that your behavior changes with the circumstances. For a stranger you have a single data point, and a single act reads like a trait. In 1973 Michael Storms tested the attention idea with videotape, showing actors a replay of themselves and observers a view from the actor's side. Changing what people looked at weakened or reversed the usual pattern.
+
+The idea is less settled than its fame suggests. In 2006 Bertram Malle combined 173 studies in a meta-analysis and found that, taken across the board, actors and observers did not differ in the way the theory predicts. The gap showed up under particular conditions: for negative events, where actors leaned toward the situation, which looks more like a wish to avoid blame than a difference of viewpoint; when the actor was an unusual person; when the two knew each other well; and when the events were hypothetical. For positive events the pattern tended to run the other way, and once Malle allowed for studies that may have gone unpublished, the average effect was close to zero. A related claim, that observers give too little weight to the situation when judging others, was named the fundamental attribution error by Lee Ross in 1977. It, too, depends on the circumstances and varies from one culture to another.
+
+The habit worth keeping is a simple swap. When someone's behavior bothers you, ask what situation would have to be true for you to do the same. When you are excusing your own lapse, ask whether you would accept that explanation from them. This will not make you a perfect judge, since sometimes the situation really is the cause and sometimes the person is. It makes the two accounts use the same standard, which is where most of the unfairness lies.
+
+# Setting yourself up to fail
+@src Berglas and Jones, 1978; Jones and Berglas, 1978; Tice and Baumeister, Psychological Science, 1997
+@conf solid
+
+In 1978 Steven Berglas and Edward Jones ran an experiment built around a question that sounds odd: why would anyone choose to do worse? Students took what they were told was a test of intellectual ability. Some were given problems that had solutions and did well. Others were given problems with no right answer, and were told, at random, that they had done very well. That second group faced a puzzle. They had been praised and could not tell why, so they had no reason to think they could do it again. Before a second test, everyone was asked to choose between two drugs in a supposed study of drug effects on intellectual performance. One, Actavil, was said to help performance, and the other, Pandocrine, to impair it.
+
+Students who had received the unexplained success were more likely to pick the performance-impairing drug than those who had earned their success on solvable problems. Berglas and Jones read this through attribution. If you carry a handicap, a failure is blamed on the handicap and says nothing about your ability, while a success despite the handicap looks even more impressive. The choice does not help the next performance, but it protects the way the student sees themselves if the performance goes badly.
+
+In a paper the same year, Jones and Berglas named the strategy self-handicapping and used it to explain, for example, why some people drink before an important task. Researchers separate two forms. Behavioral self-handicapping creates a real obstacle: not preparing, putting a task off, partying the night before. Claimed self-handicapping costs nothing, because you simply announce beforehand that you slept badly, feel anxious or have not had time to study. Either way, an excuse is waiting if things go wrong.
+
+The costs are real. In a 1997 study of college students, Dianne Tice and Roy Baumeister found that procrastinators, who were using a common form of the strategy, felt less stress early in the term but earned lower grades and reported more illness by the end. A 2014 meta-analysis of academic self-handicapping linked it to lower achievement, although correlations cannot show which causes which. The way out that school studies point to is to separate the result from the person: students who aim at mastering the material tend to handicap themselves less than those focused on proving they are smart. A performance is then information about what to do next, and not a verdict on ability.
+
+# We won, they lost
+@src Cialdini et al., J. Personality and Social Psychology, 1976; Snyder, Lassegard and Ford, 1986
+@conf solid
+
+On the Monday after a Saturday football game, Robert Cialdini and his colleagues counted. At seven American universities they recorded how many students in their classes wore school jerseys, sweatshirts, buttons or other insignia. Where the team had won, more students wore school colors than where it had lost. In a 1976 paper reporting three field studies, the authors called the pattern basking in reflected glory: people tie themselves to a winner even when they had nothing to do with the win.
+
+Language showed the same thing. In another study students were telephoned, as part of what they were told was a survey, and asked how their team had done in its latest game. After a victory they were more likely to say we, as in we beat them. After a defeat they tended to say they lost, or to give only the score. The paper also reported that students who had just been told they failed a short test tied themselves more to a winning team and less to a losing one, which suggests that the habit works partly as a quick repair for self-esteem.
+
+The mirror image has a name too. In 1986 Mark Snyder and colleagues described cutting off reflected failure: after a group fails, people put distance between themselves and it, switching from we to they. Distancing is not universal. In 1990 Daniel Wann and Nyla Branscombe reported that strongly identified fans of a team are less likely to abandon it after a loss than fans with only a weak tie to it.
+
+Underneath is the idea that people count their groups as part of themselves. If a school, city or country is part of who you are, its results raise or lower your own self-regard even though you did nothing to cause them. That is also why loyalty can be so unstable in people whose tie to a group is thin: the we of a good season turns into they within a week of a bad one. A useful check is to notice when your mood moves with results you had no hand in. It can be harmless pleasure, but it is worth knowing which of your good days are borrowed.
+
+# The big fish in the little pond
+@src Marsh and Hau, American Psychologist, 2003; Marsh et al., 1995
+@conf solid
+
+Imagine two students with the same grades and the same test scores. One goes to an ordinary school, the other to a school that admits only top achievers. Common sense says the second should feel more capable, since she now stands among the best. The research says the reverse. In 1966 the sociologist James Davis had already argued that where a student ranks among classmates, and not only how able they are, shapes their plans. From the mid-1980s Herbert Marsh and colleagues gave the pattern its name, the big-fish-little-pond effect: equally able students have a lower academic self-concept in a school of high achievers than in a school of average ones.
+
+In 2003 Marsh and Kit-Tai Hau tested it on a scale that left little room for doubt. Using data from PISA, an international study of 15-year-olds run by the OECD, they analyzed more than 100,000 students in 26 countries. In every country, a student's own achievement raised academic self-concept, while the average achievement of the school lowered it. Putting an equally able student among stronger classmates lowered their sense of ability in the same direction across very different school systems.
+
+The reason is social comparison, a process Leon Festinger described in 1954. Lacking an absolute yardstick for ability, people judge themselves against the people around them, and the people around them are classmates, not the national population. Three points limit what the effect means. It concerns academic self-concept, the belief that I am good at this subject, and not self-worth in general. It is about feelings, and it does not show that selective schools teach less. And it is not special to elite schools: Marsh and colleagues reported in 1995 that students placed in gifted programs rated their ability lower than equally able students left in regular classes.
+
+For anyone moving up, the lesson is practical. In a stronger school, team or workplace, expect your private ranking to fall for a while, and treat the drop as a change in who you are compared with and not as a verdict on ability. A steadier yardstick is your own past performance: can you do things now that you could not a year ago? The same applies when you advise a student who has just joined a strong group and seems discouraged. The same ability looks smaller when the people around you are stronger.
+
+# Warmth and competence
+@src Fiske, Cuddy, Glick and Xu, J. Personality and Social Psychology, 2002; Cuddy, Fiske and Glick, 2007
+@conf solid
+
+When Susan Fiske and her colleagues set out in 2002 to describe how people judge social groups, they asked participants not what they themselves thought but how society as a whole views each group: older people, the rich, welfare recipients, the middle class and many others. Each group was rated on traits such as friendly, warm and sincere, which measure warmth, and capable, competent and intelligent, which measure competence. The same two dimensions had turned up earlier in studies of how people judge individuals, and Fiske found that they organize judgments of groups too.
+
+Her team proposed a rule for where each rating comes from. A group seen as high in status is expected to be competent, because success is taken as a sign of ability. A group seen as competing with one's own for resources is expected to be cold, since competitors are assumed to be out for themselves. The title of the 2002 paper states it: competence and warmth follow from perceived status and competition, respectively.
+
+Crossing the two dimensions gives four boxes, each tied to a typical emotion. High on both gets admiration, and the usual example is the in-group and its close allies. Warm but not competent gets pity, the response to groups such as older people and people with disabilities. Competent but not warm gets envy, and in the American samples this box held rich people and also Asian and Jewish people. Neither warm nor competent gets contempt, the response to groups such as welfare recipients and homeless people. The two middle boxes are called mixed, because these stereotypes grant one good quality while withholding the other.
+
+The emotions matter because they predict behavior. In 2007 Amy Cuddy, Fiske and Peter Glick showed, in what they called the BIAS map, that warmth drives active responses toward a group, either helping it or harming it, while competence drives passive ones, such as cooperating with it or ignoring it. Later research found the same two dimensions in samples from several other countries, though which groups land in which box differs. One limit to keep in mind: the ratings record the stereotypes people say society holds, not the truth about any group. The practical use is a question to ask of your own reactions. If your feeling toward a group is pity, you may be assuming incompetence. If it is envy, you may be assuming coldness. Neither is an observation of the people in front of you.
+
+# Two ideas of the self
+@src Markus and Kitayama, Psychological Review, 1991; Cousins, 1989; Heine et al., 2001
+@conf mixed
+
+Ask an American college student to describe themselves and you will often get a trait: I am friendly, I am a hard worker. In 1991 Hazel Markus and Shinobu Kitayama argued that this habit reflects a particular idea of what a self is, and that other cultures build the idea differently. In their paper in Psychological Review they set out two models. The independent construal sees the self as a bounded individual whose core is a set of inner attributes: abilities, preferences, attitudes. Other people and situations are the setting where that core gets expressed. A good person here is consistent, speaks their own mind and is true to themselves.
+
+The interdependent construal sees the self as connected to others and defined partly by them: a daughter, a colleague, a member of a team. The question is less what I am inside and more what is expected of me here, and a good person reads the situation, adjusts and keeps harmony. Markus and Kitayama drew mainly on East Asia, but they argued that the pattern is common in many non-Western cultures.
+
+Evidence came quickly. In 1989 Steven Cousins gave Japanese and American students the Twenty Statements Test, which asks people to complete the sentence I am twenty times. Americans were more likely to answer with general traits, and Japanese students more often with roles and settings, such as at home I am quiet. When the instructions named a setting, such as at school, the Japanese students gave more trait descriptions, which suggests that their self-descriptions were tied to context and not that they lacked traits. In 2001 Steven Heine and colleagues found that North American students worked longer on a task after success, and Japanese students after failure, which fits a self that is expected to be improved and not protected.
+
+The picture is one of degree. Everyone holds both views, and a person can be independent at work and interdependent at home. A 2002 meta-analysis by Daphna Oyserman, Heather Coon and Markus Kemmelmeier found that national differences were smaller and less consistent than the broad contrast suggests, and that they depended on how individualism was measured. The usable point is a question to ask when someone's behavior puzzles you: which idea of the self are they working from? A person who deflects a compliment or declines to claim personal credit may be following a different view of what is polite and good, not showing a lack of confidence.
+
+# The fish tank
+@src Masuda and Nisbett, J. Personality and Social Psychology, 2001; Chua, Boland and Nisbett, 2005
+@conf mixed
+
+In 2001 Takahiko Masuda and Richard Nisbett showed students at Kyoto University and the University of Michigan a set of short animated underwater scenes. Each scene had one large, bright, fast-moving fish in front, with smaller fish, plants, rocks, bubbles and other animals around it. Afterward the students were asked to say what they had seen.
+
+The two groups began in different places. Americans usually started with the large fish and what it was doing. Japanese students were more likely to start with the setting, as in there was a pond. They reported more than 60 percent more details about the context than the Americans did, and they were more likely to describe objects in relation to it, such as a snail moving along the bottom while the fish swam above it. A second test went further. The students were later shown fish and asked whether they had seen them, either against their original background or against a new one. The Japanese students were less accurate when the background had changed. The Americans were not much affected, as though they had stored the fish apart from its surroundings.
+
+Masuda and Nisbett read this as a difference between holistic and analytic attention: noticing the field and the relations in it, as against noticing the object and its properties. Other work pointed the same way. In 2005 Hannah Chua, Julie Boland and Nisbett tracked eye movements and reported that Americans looked at the focal object sooner and longer, while Chinese participants made more glances at the background. Later studies of photographs of Japanese and American cities found that Japanese scenes held more objects, which hints that the environment itself could train the habit.
+
+The evidence is mixed in places. Some eye-tracking studies from other laboratories found smaller differences than the first reports, and the results are averages with a great deal of overlap between individuals, so they describe habits of attention and not fixed abilities. One way to use the finding is to expect it in everyday life. Two people at the same meeting may remember different things: one the speakers and the decision, the other the mood, the seating and the tension in the room. Asking the other person what they noticed is often a cheap way to see what you missed.
+
+# Rice and wheat
+@src Talhelm et al., Science, 2014; Talhelm and English, Proceedings of the National Academy of Sciences, 2020
+@conf mixed
+
+Growing rice and growing wheat ask different things of a village. A rice paddy needs standing water, so it depends on irrigation channels shared by neighbors, and the timing of who opens which gate matters to everyone downstream. By one often-cited estimate, rice needs about twice the labor per acre of wheat, so households traditionally relied on exchanging work at planting and harvest. Wheat grows on dry land from rainfall, with less labor and little need for coordination, so a household can mostly get on by itself.
+
+In 2014 Thomas Talhelm and colleagues proposed that centuries of these routines left a mark on the psychology of the regions. They tested 1,162 Han Chinese students, which holds ethnicity constant, comparing those from the rice-growing south with those from the wheat-growing north. On a thinking-style task in which people choose which two of three items belong together, such as whether a monkey goes with a banana or with a panda, southerners more often paired items by relationship and northerners more often by category, a holistic against analytic split. In a task where people draw circles for themselves and for friends, northerners tended to draw themselves larger relative to their friends.
+
+To rule out climate and other regional differences, they also tested people in counties along the rice-wheat border, which have similar weather side by side, and found differences that were just as large. Across Chinese provinces, those that grow more rice had lower divorce rates and fewer patents, which the authors took as signs of lower individualism and less innovation. A 2020 follow-up by Talhelm and Alexander English reported that traditional rice-farming regions also tend to have tighter social norms, in China and across a wider set of countries.
+
+This is correlational evidence, and a single study cannot show that farming caused the difference. Regions that grow rice also differ in climate, disease burden, history and wealth, and the border comparison reduces some of those confounds without removing them. The effects are differences between averages of large groups, with plenty of overlap between individuals, so a person from a wheat province can be as interdependent as anyone in the south. What the work adds is a reminder that ways of thinking about the self can follow from how a society earns its living, which also means they can change as work changes.
+
+# The people we study
+@src Henrich, Heine and Norenzayan, Behavioral and Brain Sciences, 2010; Henrich et al., 2001
+@conf solid
+
+Most of what psychology says about human nature comes from a small and unusual slice of humanity. In 2010 Joseph Henrich, Steven Heine and Ara Norenzayan gave that slice a name, WEIRD: Western, educated, industrialized, rich and democratic. They cited a survey of the leading psychology journals which found that about 96 percent of research participants came from Western industrialized countries, which hold about 12 percent of the world's people. Close to 70 percent came from the United States alone, and a large share of the American samples were undergraduates, often in psychology courses.
+
+That would matter little if people were the same everywhere. Their review of cross-cultural studies argued that they are not. The Müller-Lyer illusion, in which two lines of equal length look unequal because of arrowheads or fins at their ends, was tested in the 1960s by Marshall Segall, Donald Campbell and Melville Herskovits across a number of societies. Undergraduates from Illinois were among the most strongly fooled, while the San of the Kalahari were hardly fooled at all. Segall and colleagues explained this with the carpentered-world hypothesis: people who grow up among rooms and streets made of straight edges and right angles learn to read such angles as depth cues, and the illusion comes from that habit.
+
+Fairness shows the same thing. In the ultimatum game one person proposes how to split a sum of money and the other can accept or refuse, in which case both get nothing. American students typically offer close to half. When Henrich and colleagues played versions of the game in fifteen small-scale societies, offers varied widely. Among the Machiguenga of Peru the average offer was about a quarter, while among the whale hunters of Lamalera in Indonesia, who hunt in crews and share the catch by custom, the average offer was more than half.
+
+The point is not that WEIRD findings are false. A large replication project, Many Labs 2, retested 28 findings in samples from dozens of countries and in 2018 reported little difference in how well effects replicated between WEIRD and less WEIRD samples. The point is narrower. A claim about how people in general think needs evidence from more than one kind of people, and when you read that studies show humans do something, it is worth asking who the participants were.
+
+# Reading faces across cultures
+@src Jack et al., PNAS, 2012; Ekman and Friesen, 1971; Barrett et al., 2019
+@conf mixed
+
+For much of the twentieth century, many psychologists held that a few facial expressions mean the same thing everywhere. The best-known support came from Paul Ekman and Wallace Friesen in the late 1960s and early 1970s. They showed photographs of faces to people in several countries, and to the Fore of Papua New Guinea, who had had little contact with the West, and asked them to pick the face that fit a short story about an emotional event. Choices were well above chance for six emotions: happiness, sadness, fear, anger, surprise and disgust. Fear and surprise were the pair most often confused.
+
+In 2012 Rachael Jack and colleagues at the University of Glasgow asked whether tests built on posed photographs could hide cultural differences. They used a computer program that generated faces whose muscle movements were random on each trial. Western Caucasian and East Asian volunteers viewed many of these faces and judged whether each looked like one of the six emotions, or none. Since the movements were random, the researchers could work out afterward which combination of movements each person treated as a sign of each emotion, which gave them a map of that person's mental picture.
+
+The maps differed. East Asian volunteers relied more on the eyes, and their pictures of different emotions overlapped more, so that the same movements served for several emotions. Western volunteers made more use of the mouth and eyebrows, and their six pictures were more distinct. Jack's team concluded that the six basic expressions are not universal. Other work fits the pattern. In 2007 Masaki Yuki and colleagues found that Japanese emoticons vary the eyes while American ones vary the mouth, as in the happy faces (^_^) and :).
+
+How much this overturns the older view is disputed. In 2013 Disa Sauter and Frank Eisner argued that what cultures share outweighs what differs, and Jack's team replied that the differences outweigh the shared part. A 2019 review led by Lisa Feldman Barrett argued that people's facial movements vary with the situation and the person, so a scowl is not a dependable sign of anger. A 2021 analysis of many online videos from different countries, by contrast, reported that people in similar settings tend to show similar expressions. The safest reading is that faces carry information, and that how much depends on culture and context. When you read someone's face, especially across a cultural gap, treat the expression as one clue and check it against what is said and what has happened.
 
 # Lost wallets
-@src Cohn, Maréchal, Tannenbaum & Zünd, Science, 2019
+@src Cohn, Maréchal, Tannenbaum and Zünd, Science, 2019
+@conf solid
 
-How honest are people? In 2019 Alain Cohn and his colleagues ran an experiment in forty countries. They handed in more than seventeen thousand wallets to people working in places such as banks, hotels and post offices, saying that someone had left it behind. Each wallet had a business card, so that it could be returned. Some wallets held no money, and others held the equivalent of about thirteen dollars.
+If you found a stranger's wallet with money in it, and nobody was watching, would you hand it in? In a study published in 2019, Alain Cohn and colleagues tested this in the field. Their assistants walked into banks, hotels, post offices and other public places and handed a wallet to the person at the counter, saying that they had found it on the street and had to leave. Each wallet held business cards with an owner's email address, so that anyone who wished could contact the owner. A wallet counted as reported if the owner received an email about it. The team handed in 17,303 wallets in 355 cities in 40 countries.
 
-In most countries, the wallets with money were returned more often than those without. In the countries overall, around forty percent of wallets with no money were reported, and over half of the ones with money. It's the opposite of what economists would predict, since keeping more money is more tempting. The researchers suggested that people care about not being thieves, and that taking more makes them feel more like one. Honesty is often driven by self-image.
+The wallets differed in how much money they held: none, or about thirteen dollars in local currency. Standard economic reasoning predicts that more money should tempt more people to keep the wallet. The opposite happened. Overall, 51 percent of the wallets with money were reported, against 40 percent of those without, and in follow-up experiments in a few countries a much larger sum raised the rate further. Rates differed widely between countries, from about 14 percent to about 76 percent, but the pattern of more money meaning more reporting held in most of them.
+
+The authors argue that two motives are at work. One is concern for the owner. When a key was added to the wallet, something worthless to a finder and valuable to its owner, reporting rose, which points to people caring about the person who had lost it. The other is that people want to see themselves as honest. Keeping a few dollars can feel like a lapse, while keeping a larger sum feels like theft, and being a thief is a self-image that many people will pay to avoid.
+
+There are limits. The measure was an email to the owner, which is narrow, and a 2023 field replication in China, which also measured whether wallets were actually recovered, found more honesty there than the email measure showed. The people tested were workers at a counter, who may feel different duties from a passerby, and in some places the rules of the workplace say that found property goes to the police. Still, the result runs against a common assumption that people turn dishonest when the stakes are high enough. For many people the stakes work the other way, and it is worth remembering when you are tempted to assume the worst of strangers.
 
 # Gender similarities
-@src Hyde, American Psychologist, 2005
+@src Hyde, American Psychologist, 2005; Zell, Krizan and Teeter, American Psychologist, 2015
+@conf mixed
 
-Popular books say that men and women are very different in the way that they think and behave. In 2005 Janet Hyde reviewed forty-six reviews of research that had compared the sexes on a range of traits, including math ability, language, aggression, self-esteem and many others. She looked at the size of the differences.
+Popular books such as Men Are from Mars, Women Are from Venus, published in 1992, say that men and women think and behave in very different ways. In 2005 the psychologist Janet Hyde checked the claim against the research. She gathered 46 meta-analyses, which are statistical summaries of many studies, that had compared the sexes on traits ranging from math and verbal ability to aggression, self-esteem and helping, and looked at the size of the differences, using a measure called d. It expresses the gap between the two group averages in units of how much individuals within a group typically vary.
 
-She found that most of the differences were small or close to zero. About three-quarters were in this range. A few were larger, such as throwing distance and some aspects of sexuality, and some were moderate, such as aggression. She called it the gender similarities hypothesis. The two sexes overlap greatly on most psychological traits. A difference between averages tells little about any one person, and it is not a reason to expect a person to be a certain way.
+About 78 percent of the differences were small or close to zero: 30 percent were at or below d of 0.10, and another 48 percent between 0.11 and 0.35. At d of 0.35, picking one man and one woman at random, the one from the higher-scoring group would come out ahead only about 60 times in 100, against 50 in 100 for no difference at all. For comparison, the difference in adult height between the sexes is close to 2. A few traits did show larger differences, notably motor performance such as how far or fast people throw, and some aspects of sexuality, and a few were moderate, such as physical aggression. Hyde called her conclusion the gender similarities hypothesis: on most psychological variables, men and women are alike.
+
+Later work has largely held up. In 2015 Ethan Zell, Zlatan Krizan and Sabrina Teeter combined 106 meta-analyses and reported that about 85 percent of the effects were negligible or small. In 2008 Hyde and colleagues examined state math tests taken by millions of American students in grades 2 through 11 and found differences close to zero.
+
+Two cautions apply. The finding is about single traits, and some researchers, including Marco Del Giudice and colleagues in 2012, have argued that when many traits are combined at once, the overall difference between the sexes looks larger than any one trait suggests. And a gap in averages says nothing about a particular person. Because the distributions overlap so heavily, knowing someone's sex is a poor way to predict their math ability, their temperament or their interests. A difference in averages, even a real one, is not a reason to expect a person to be a certain way.
+
