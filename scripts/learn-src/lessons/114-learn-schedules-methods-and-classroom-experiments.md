@@ -97,7 +97,7 @@ The cousins' preference still points to its real strength: you control the pace.
 
 # Why most people never finish the online course
 @conf mixed
-@src Jordan, IRRODL, 2014 and 2015; Kizilcec et al., 2013; Ariely and Wertenbroch, 2002
+@src Jordan, IRRODL, 2014 and 2015; Kizilcec et al., 2013; Ashraf, Karlan and Yin, QJE, 2006
 
 In 2011 Sebastian Thrun, a Stanford professor, and Peter Norvig of Google put an artificial intelligence course online for free, and roughly 160,000 people signed up. Within a year Udacity, Coursera and edX had launched, and the New York Times called 2012 the year of the MOOC, the massive open online course. Many predicted that universities would be transformed. Katy Jordan, then a doctoral researcher at the Open University in Britain, did something simpler. She collected the published figures on how many people who enrolled actually finished.
 
@@ -105,7 +105,7 @@ Her first tally, reported in 2013, gave an average completion rate of under 7 pe
 
 The raw rate misleads, because enrolling cost nothing. In 2013 Rene Kizilcec, Chris Piech and Emily Schneider sorted learners in three Coursera courses by what they actually did, and found four patterns. Completing learners did most of the assignments. Auditing learners watched videos and skipped most of the assessments. Disengaging learners started like completers and then dropped away. Sampling learners looked at a lecture or two and left. Auditors and samplers may never have planned to earn a certificate, so a low completion rate does not by itself mean that most people failed. For many it measures how many were never trying to finish.
 
-The dropout among people who did mean to finish is real, though, and much of the cause is missing structure. In 2002 Dan Ariely and Klaus Wertenbroch ran an experiment with MIT students who had three papers to write. Evenly spaced deadlines set by the teacher produced the best grades, deadlines chosen by the students came next, and a single deadline at the end came last. A course that opens all its material at once, with no one expecting you on any day, removes that structure. In 2013 San Jose State University paused a for-credit pilot with Udacity after many of its students failed to pass the online versions.
+The dropout among people who did mean to finish is real, though, and much of the cause is missing structure. Structure helps, and people often know it: in 2006 Nava Ashraf, Dean Karlan and Wesley Yin found that customers of a Philippine bank who were offered a savings account they could not touch until a date they chose saved considerably more than a comparison group. A course that opens all its material at once, with no one expecting you on any day, removes that structure. In 2013 San Jose State University paused a for-credit pilot with Udacity after many of its students failed to pass the online versions.
 
 So before the first video, decide whether you mean to finish, audit or sample. If you mean to finish, borrow the structure the format leaves out: a fixed weekly time on your calendar, a deadline you share with another person, or a fee. Each turns an open-ended wish into an appointment.
 

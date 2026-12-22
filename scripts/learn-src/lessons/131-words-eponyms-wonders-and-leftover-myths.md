@@ -125,7 +125,7 @@ What did he actually do? Gore, then a senator from Tennessee, introduced the Sup
 
 The technical inventing was done by others. Vint Cerf and Robert Kahn designed the protocols, known as TCP/IP, that let separate networks exchange data, and described them in a paper in 1974. Tim Berners-Lee, at the CERN laboratory in Switzerland, proposed the World Wide Web in 1989. In the fall of 2000 Cerf and Kahn issued a statement saying that they did not believe Gore had meant to claim that he invented the Internet, and that his initiatives as a senator had a significant, beneficial effect on its development.
 
-So the accurate summary has three parts. The words he used claimed a political role and not a technical one. That role was real, in funding and legislation that helped the research networks grow into a public system. And the popular version, that he said he invented it, is a paraphrase that does not match the interview. A habit worth keeping is to look up the original sentence and the question that prompted it. Here the question was why voters should choose him over a rival, and the answer was a boast about his record, not about engineering.
+The words he used claimed a political role and not a technical one, and the popular version, that he said he invented it, is a paraphrase that does not match the interview. A habit worth keeping is to look up the original sentence and the question that prompted it. Here the question was why voters should choose him over a rival, and the answer was a boast about his record, not about engineering.
 
 # The mass that does not increase
 @series sci

@@ -42,13 +42,13 @@ For a partner, friend or parent who wants to help someone go after a goal, the f
 @src Liu, Rim, Min & Min, Journal of Personality and Social Psychology (2023)
 @conf solid
 
-Most people can name someone they have been meaning to contact and have not. A set of experiments by Peggy Liu, SoYon Rim, Lauren Min and Kate Min, published in the Journal of Personality and Social Psychology in 2023 and online in 2022, found a robust tendency to underestimate how much other people appreciate being reached out to. Summaries describe preregistered experiments with nearly 6,000 participants, and one counts 13 experiments.
+Most people can name someone they have been meaning to contact and have not. A set of experiments by Peggy Liu, SoYon Rim, Lauren Min and Kate Min, published in the Journal of Personality and Social Psychology in 2023 and online in 2022, found a robust tendency to underestimate how much other people appreciate being reached out to. The experiments were preregistered. In one basic version, a group of people predicted how much an acquaintance would appreciate hearing from them, while another group rated how much they would appreciate hearing from the acquaintance, and the second group reported more appreciation.
 
 The researchers' explanation is a difference in focus. The person who reaches out is thinking about how the message will come across, and whether it will seem awkward or out of the blue. The person who receives it is more focused on the surprise of being thought of, and that focus on surprise predicts greater appreciation. The two people are looking at the same message from different sides.
 
 The gap was larger when the contact was more surprising, as opposed to part of a regular pattern, and it was larger when the two people were not close. In other words, the messages people are most reluctant to send, to people they have not spoken with in a while, are the ones most likely to be valued more than the sender expects.
 
-The work has limits that its summaries point out. Appreciation was measured by self-report over a short time, and the researchers did not look at reaching out to someone after a falling-out. The practical point is still plain. A short message with a real reason in it takes a minute to send, and the evidence says the person on the other end will probably be happier to get it than you expect.
+Appreciation was measured by what people reported, and in the study that an independent team replicated in 2024 the participants pictured an acquaintance with whom they had pleasant interactions, so the results say little about reaching out after a falling-out. The practical point is still plain. A short message with a real reason in it takes a minute to send, and the evidence says the person on the other end will probably be happier to get it than you expect.
 
 # Warm, cold, dominant, yielding
 @src Leary (1957); Carson (1969); Kiesler (1983); Wiggins (1979)

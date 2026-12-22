@@ -5,7 +5,7 @@
 @src Yankelovich, 1971 speech; Campbell, 1976; McNamara, In Retrospect, 1995
 @conf mixed
 
-On October 15, 1971, the social scientist Daniel Yankelovich gave a speech to a marketing conference in New York and described a way that organizations talk themselves into blindness. He named it for Robert McNamara, who came to the Pentagon from the presidency of Ford and served as U.S. Secretary of Defense from 1961 to 1968. McNamara's great skill was turning tangled operations into numbers, and Yankelovich thought that this strength, pushed to its limit, became a weakness. He laid it out as four steps.
+In a 1971 speech to marketers, printed that year in the magazine Sales Management, the social scientist Daniel Yankelovich described a way that organizations talk themselves into blindness. He named it for Robert McNamara, who came to the Pentagon from the presidency of Ford and served as U.S. Secretary of Defense from 1961 to 1968. McNamara's great skill was turning tangled operations into numbers, and Yankelovich thought that this strength, pushed to its limit, became a weakness. He laid it out as four steps.
 
 The first step is to measure whatever can be easily measured, which is fine as far as it goes. The second is to disregard what cannot be easily measured, or to give it an arbitrary numerical value. The third is to presume that what cannot be easily measured is not very important. The fourth is to say that what cannot be easily measured does not really exist, and Yankelovich called that last step suicide. Nobody announces a decision to ignore the unmeasured. Each step feels like a small, reasonable move from the one before.
 

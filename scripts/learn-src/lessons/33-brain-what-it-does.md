@@ -253,7 +253,7 @@ The empathy idea comes from studies reporting that people who score high on empa
 
 The reason for yawning itself is also debated. The common belief is that a yawn takes in oxygen, and yet in 1987 Provine and his colleagues had people breathe air with extra carbon dioxide or pure oxygen and found that neither changed how often they yawned. One current proposal is that yawning helps to cool the brain, but the evidence for it is mixed.
 
-What is established is that a yawn spreads, that who catches it varies from person to person for reasons still unknown, and that the two most popular explanations, oxygen and empathy, are not well supported.
+
 
 # The tickle you can't give yourself
 @src Blakemore, Wolpert and Frith, Nature Neuroscience, 1998; Blakemore et al., Psychological Medicine, 2000

@@ -40,7 +40,7 @@ With mild pictures, people tended to choose reappraisal. With intense pictures, 
 
 In daily life this looks like an ordinary instinct. After terrible news, most people cannot calmly ask, "What is another way to see this?" They walk, wash dishes, count backward, or call someone about something else. The research suggests that this is not weakness. It is the strategy that fits the moment, because it brings the intensity down to a level where thinking becomes possible again.
 
-The catch is that distraction leaves the meaning of the event untouched. Someone who relies on it alone may meet the same feeling again when the distraction ends. Reappraisal changes the meaning and is generally expected to last longer, although long-term comparisons are fewer than short-term ones. These experiments also used pictures in a laboratory, and a real loss is messier than a photograph.
+The catch is that distraction leaves the meaning of the event untouched. Someone who relies on it alone may meet the same feeling again when the distraction ends. Reappraisal changes the meaning and is generally expected to last longer, although long-term comparisons are fewer than short-term ones.
 
 A rule of thumb follows. If you cannot think about it yet, do something absorbing for a while, and set a time to come back and think it through. Distraction with a return appointment is a way of pacing yourself. Distraction with no return slowly becomes avoidance.
 

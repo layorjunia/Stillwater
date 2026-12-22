@@ -48,7 +48,7 @@ The children did not simply choose whatever looked like the first object. Even t
 
 Gopnik has argued from this and other findings that young children act like scientists in miniature. They form theories about how the world works, test them against evidence and revise them, an idea set out in the book The Scientist in the Crib in 1999, written with Andrew Meltzoff and Patricia Kuhl. The experiments support part of this claim: the children used evidence about what things do, and not only what they look like.
 
-Not every researcher accepts the comparison with scientists. Deanna Kuhn, for one, has argued that children, and many adults, find it hard to coordinate theory with evidence in the way that formal science requires. The blicket machine is also a very simple situation, with one cause and a clear effect. A fair summary is that very young children are better at learning about causes than was once thought, while the limits of that ability in messier situations remain a matter of debate.
+The blicket machine is a very simple situation, with one cause and a clear effect, so what it shows is that very young children are better at learning about causes from evidence than was once thought.
 
 # When children learn that others can be wrong
 @src Wellman, Cross and Watson, Child Development, 2001; Baron-Cohen et al., 1985
@@ -72,7 +72,7 @@ The ratings tended to cluster. About 40 percent of the babies were easy: regular
 
 The idea that stayed with many parents and teachers is goodness of fit. A temperament is not good or bad in itself. Whether it causes trouble depends on whether the demands of the home, the school and the people around it suit it. A highly intense, slow-adapting child may clash with a household that expects quick compliance and do well in one that allows time to adjust. A slow-to-warm-up child in a fast, noisy classroom may be labeled shy when the problem is the pace of the room.
 
-The study has limits. The families were mostly middle-class, and the data came largely from parents, whose reports are shaped by their own views. Later researchers, among them Mary Rothbart and Jerome Kagan, have used different systems of dimensions. Thomas and Chess nonetheless changed the conversation. They showed that children arrive with styles of their own, that those styles interact with how adults respond, and that parents are not the only cause of how their children turn out.
+Thomas and Chess changed the conversation. They showed that children arrive with styles of their own, that those styles interact with how adults respond, and that parents are not the only cause of how their children turn out.
 
 # Twins raised in different homes
 @conf mixed

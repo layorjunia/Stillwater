@@ -27,7 +27,7 @@ Thinking at the margin helps with everyday choices. Instead of asking whether so
 It also tells you what to ignore. Money or time already spent, called a sunk cost, cannot be recovered, and it should not affect the decision about the next unit. The question is always what the next step will cost and what it will bring.
 
 # Comparative advantage
-@src Ricardo, On the Principles of Political Economy and Taxation, 1817; Autor, Dorn and Hanson, 2013
+@src Ricardo, Principles of Political Economy, 1817; Acemoglu, Autor, Dorn, Hanson and Price, J Labor Econ, 2016
 @conf solid
 
 In 1817 the economist David Ricardo showed something surprising: two parties can both gain from trade even when one of them is better at everything. Imagine a lawyer who also types faster than her assistant. She still comes out ahead by letting the assistant type, because each hour she spends typing is an hour not spent on legal work that is worth far more. What matters is not who is better in absolute terms, but what each gives up to do the job, which is called the opportunity cost.
@@ -122,7 +122,7 @@ The best support is that professionals who try to beat the market mostly fail. M
 
 Efficient does not mean that prices are always right. On October 19, 1987, the Dow Jones average fell about 23 percent in a single day, its largest one day percentage drop, with no news of that size to explain it. In 1981 Robert Shiller argued that stock prices moved far more than the dividends paid afterward could justify. Later work by Shiller and John Campbell found that when prices were high compared with long run earnings, returns over the following years tended to be lower. Fama's reply was that such patterns cannot be told apart from changes in the risk investors demand. He called this the joint hypothesis problem: you can only test efficiency together with a model of what returns should be, so a failure could lie in either. In 2013 Fama and Shiller shared the Nobel Prize in economics, with Lars Peter Hansen, and the committee summed up their findings this way: next week's price is nearly impossible to predict, while the broad course over three to five years can be partly foreseen.
 
-There is also a logical limit. In 1980 Sanford Grossman and Joseph Stiglitz pointed out that if prices already held all information, nobody would be paid to gather it, and then prices would stop holding it. Markets can only be nearly efficient, with just enough profit left over to reward the people who keep prices accurate. For an ordinary investor the practical reading is modest. A price is a good first estimate, not a guarantee. A claim that you have found a bargain needs an answer to one question: who is on the other side of the trade, and why would they sell it to you cheaply?
+There is also a logical limit. In 1980 Sanford Grossman and Joseph Stiglitz pointed out that if prices already held all information, nobody would be paid to gather it, and then prices would stop holding it. Markets can only be nearly efficient, with just enough profit left over to reward the people who keep prices accurate. For an ordinary investor the practical reading is modest. A price is a good first estimate, not a guarantee. A claim that you have found a bargain needs an answer to one question, which is who is on the other side of the trade and why they would sell it to you cheaply.
 
 # Tulip mania
 @src Goldgar, 2007; Garber, 1990; Mackay, 1841

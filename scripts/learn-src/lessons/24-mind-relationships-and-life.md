@@ -61,7 +61,7 @@ Because each part can be present or absent, the theory yields eight kinds of lov
 
 As science the theory has had a mixed record. In a 1996 study Arthur Aron and Lori Westbay found that people's everyday ideas about love sort into three groups that look much like passion, intimacy and commitment, which supports the basic idea. But the scales for the three parts tend to correlate strongly, especially intimacy and commitment, so they are harder to separate than the triangle suggests. The theory also describes what love is made of without explaining how it starts or why it fades, and the eight categories are a classification, not predictions that have been tested one by one.
 
-Its use is practical. Instead of asking whether love is gone, you can ask which part is low. A couple whose passion has faded may still have deep intimacy and commitment, which is what Sternberg's scheme calls companionate love, and may choose to work on passion on purpose. A relationship that begins with commitment, as many arranged marriages do, can in this scheme grow intimacy over time. Passion alone says what to build next.
+Its use is practical. Instead of asking whether love is gone, you can ask which part is low. A couple whose passion has faded may still have deep intimacy and commitment, which is what Sternberg's scheme calls companionate love, and may choose to work on passion on purpose. A relationship that begins with commitment, as many arranged marriages do, can in this scheme grow intimacy over time.
 
 # What the brain does in love
 @src Aron et al., J Neurophysiology, 2005; Acevedo et al., Social Cognitive and Affective Neuroscience, 2012
@@ -73,7 +73,7 @@ Looking at the beloved produced more activity in the right ventral tegmental are
 
 The study has clear limits. Seventeen volunteers who knew they were being scanned for being in love is a small, self-selected sample, and an fMRI image shows blood flow and not feelings. The same regions respond to many rewards, so seeing them active does not prove that what is happening is love and not strong wanting. The finding also concerns the early months. In 2012 Bianca Acevedo and colleagues scanned 17 people who had been married about twenty years and still described themselves as intensely in love. They found activity in the same ventral tegmental region together with areas linked to attachment.
 
-So the idea that the early drive simply mellows into calm is incomplete, since in some couples the two coexist. What the research offers is explanation and not a test of any relationship. The preoccupation of early love is a motivational state with a recognizable brain signature, and it need not be the only form that love takes.
+So the idea that the early drive simply mellows into calm is incomplete, since in some couples the two coexist. In that 2012 study, activity in the ventral tegmental area and caudate rose with scores on a romantic love questionnaire, while activity in a region called the globus pallidus tracked scores for friendship-based love. The preoccupation of early love is a motivational state with a recognizable brain signature, and it need not be the only form that love takes.
 
 # What people say they want
 @src Eastwick and Finkel, JPSP, 2008; Eastwick et al., Psychological Bulletin, 2014; Joel et al., 2017

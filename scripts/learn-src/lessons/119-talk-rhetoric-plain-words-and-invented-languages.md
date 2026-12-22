@@ -45,7 +45,7 @@ The need behind all of these has not changed. Writing leaves out the tone of voi
 @src Betteridge, 2009; Marr, My Trade, 2004; Hinchliffe's rule
 @conf mixed
 
-Betteridge's law of headlines says that any headline that ends in a question mark can be answered by the word no. It is named for Ian Betteridge, a British technology journalist, who put it into words in February 2009. He was commenting on a headline on the website TechCrunch, written by Erick Schonfeld on February 20 of that year, which asked whether the music service Last.fm had just handed over its users' listening data to the recording industry's trade body, the RIAA.
+Betteridge's law of headlines says that any headline that ends in a question mark can be answered by the word no. It is named for Ian Betteridge, a British technology journalist, who put it into words in February 2009. He was commenting on a headline on the website TechCrunch, which asked whether the music service Last.fm had just handed over its users' listening data to the recording industry's trade body, the RIAA.
 
 His reasoning was about motive. A journalist who had proof that the answer was yes would state it. A journalist who has a suspicion, an unnamed source or an exciting rumor, but nothing solid enough to defend, can run the same story as a question. The question raises the claim in the reader's mind while leaving the writer free of responsibility for it. The form invites you to ask who is making the claim, and the answer is often no one.
 

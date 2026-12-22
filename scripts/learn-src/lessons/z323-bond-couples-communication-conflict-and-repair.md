@@ -42,7 +42,7 @@ Which response a person chooses depends partly on the situation. In a 1986 study
 
 In 1991 Rusbult and her team described a related idea called accommodation. When a partner does something hurtful, the first impulse is to hit back in kind. Accommodation is the willingness to hold back that impulse and respond with voice or loyalty instead. It is not the same as giving in. It is a pause between the partner's act and your own reply. People who were more committed and more satisfied were more accommodating, and accommodation went along with better-functioning relationships.
 
-The evidence has limits. Much of it came from self-reports by mostly American students in dating relationships, and a person's own account of what they do under strain is not the same as watching them. Voice helps only when it is aimed at the problem and not at the person. Loyalty that is only waiting can leave a problem untouched for years. A useful habit is to notice which of the four you reach for after a disappointment. If you find that you are quietly doing less together and saying less, that is neglect, even if it looks like keeping the peace.
+Voice helps only when it is aimed at the problem and not at the person. Loyalty that is only waiting can leave a problem untouched for years. A useful habit is to notice which of the four you reach for after a disappointment. If you find that you are quietly doing less together and saying less, that is neglect, even if it looks like keeping the peace.
 
 # Why people stay: the investment model
 @src Rusbult, 1980 and 1983; Le and Agnew, 2003; Rusbult and Martz, 1995

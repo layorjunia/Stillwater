@@ -33,7 +33,7 @@ In 2008 William Maddux, Elizabeth Mullen and Adam Galinsky asked whether a negot
 
 The authors also tested why. The people who were copied trusted their counterparts more, and the statistical analysis pointed to that trust as the main route to the better results. Trust matters in negotiation because deals that enlarge the pie depend on honest information about what each side values most, and people share that information only with someone they trust.
 
-The evidence is thinner than the title suggests. The negotiations were classroom role-plays with little or nothing real at stake, the samples were modest in size, and the result rests on a handful of studies, so the effect in real deals is unknown. Nothing in this work suggests that obvious copying helps, and copying that is noticed is likely to read as mockery. What can be taken from it is gentler. People at ease with each other drift into matching posture, pace and tone without thinking, so a negotiator who gives close, friendly attention to the other person will tend to do the same. Matching their pace of speech and level of calm is a more useful habit than copying their gestures.
+The negotiations were classroom role-plays with little or nothing real at stake, so the effect in real deals is unknown. Nothing in this work suggests that obvious copying helps, and copying that is noticed is likely to read as mockery. What can be taken from it is gentler. People at ease with each other drift into matching posture, pace and tone without thinking, so a negotiator who gives close, friendly attention to the other person will tend to do the same. Matching their pace of speech and level of calm is a more useful habit than copying their gestures.
 
 # Five ways of handling a quarrel
 @conf mixed
@@ -73,7 +73,7 @@ On Sunday, October 28, Radio Moscow broadcast Khrushchev's reply: he had ordered
 
 # Contact between groups
 @conf mixed
-@src Allport, The Nature of Prejudice, 1954; Pettigrew & Tropp, 2006
+@src Allport, The Nature of Prejudice, 1954; Pettigrew & Tropp, 2006; Paluck et al., 2019
 
 In 1954 the Harvard psychologist Gordon Allport published The Nature of Prejudice, and in it he proposed what became known as the contact hypothesis: bringing members of different groups together can reduce prejudice, but only if certain conditions are met. The people must meet on equal footing within the situation, work toward a shared goal, depend on each other rather than compete, and have the backing of authorities, law or custom, such as a school or an employer that openly supports the contact. Allport's warning was that contact without those conditions could leave prejudice untouched or make it worse.
 
@@ -81,7 +81,7 @@ The same year a field experiment showed the point. Muzafer Sherif and his collea
 
 Since then, researchers have tested the hypothesis many times. In 2006 Thomas Pettigrew and Linda Tropp gathered 515 studies, covering 713 separate samples and about a quarter of a million people in many countries, and combined their results. They found that more contact went with less prejudice, a modest relationship with a correlation of about minus 0.2. Studies in which Allport's conditions were present showed a stronger effect, but contact helped even without them, so the conditions look useful and not essential. A later analysis by the same authors in 2008 found that the effect ran mostly through lower anxiety about meeting the other group and greater empathy, and less through learning facts about them.
 
-The finding has limits. Most of those studies compared people who happened to have more or less contact, and people who are less prejudiced to begin with seek out more contact, so some of the link runs the other way. A 2019 review of randomized experiments by Elizabeth Levy Paluck, Seth Green and Donald Green found positive effects on attitudes, but smaller ones for racial and ethnic prejudice, and few of the studies measured behavior or followed people for long. Contact can also fail when groups feel threatened or compete for resources. A fair summary is that working side by side toward a shared aim, as equals and with institutional support, helps a little, and that a mixed room where people sit apart is not the same thing. If you want to reduce friction between groups you lead, give them a task they can only finish together.
+The result held up under checks. Pettigrew and Tropp found that it did not appear to come from people choosing their own contact or from missing unpublished studies, and the more rigorous studies showed larger effects. A 2019 review of 27 randomized experiments by Elizabeth Levy Paluck, Seth Green and Donald Green agreed that contact typically reduces prejudice, but found much weaker effects for racial and ethnic prejudice and no studies of adults' racial or ethnic prejudices. Contact can also fail when groups feel threatened or compete for resources. A fair summary is that working side by side toward a shared aim, as equals and with institutional support, helps a little, and that a mixed room where people sit apart is not the same thing. If you want to reduce friction between groups you lead, give them a task they can only finish together.
 
 # Prison, but with the guards left to themselves
 @conf mixed

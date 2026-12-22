@@ -64,7 +64,7 @@ It works because speech is redundant. In 1995 Robert Shannon and colleagues show
 Results vary. The first sounds are often described as beeps or as a robotic voice, and the brain needs months of practice to turn them into speech. Music and noisy rooms stay difficult. Implants are also debated in some Deaf communities, where sign language is a first language and a culture, and where some feel that the device treats deafness as a defect. What is not in dispute is the mechanism, in which the brain learns to read a crude electrical code as sound.
 
 # A slime mold in a maze
-@src Nakagaki, Yamada and Tóth, Nature, 2000; Tero et al., Science, 2010; Reid et al., PNAS, 2012
+@src Nakagaki et al., Nature, 2000; Tero et al., Science, 2010; Reid et al., PNAS, 2012; Saigusa et al., PRL, 2008
 @conf solid
 
 The slime mold Physarum polycephalum is not a fungus and not an animal. In its feeding stage it is a single giant cell with many nuclei, which spreads across a surface as a yellow network of tubes, looking for food. It has no brain and no nerves. In 2000 the Japanese researcher Toshiyuki Nakagaki and his colleagues put a piece of it in a small maze, with a food source at each of two points. At first it spread through all the paths. After some hours it had pulled back from the dead ends and kept a single thick tube along the shortest route between the foods.
@@ -73,7 +73,7 @@ In 2010 Atsushi Tero and colleagues placed oat flakes on a map at the positions 
 
 The explanation is a simple rule. A tube that carries a lot of flow grows wider, and a tube that carries little shrinks and disappears. The researchers turned this into a mathematical model, and similar rules have since been explored for designing networks. In 2012 Chris Reid and his colleagues reported that the slime mold avoids ground it has already crossed, by sensing its own slime trail, so that it has a kind of memory that lies outside its body. In 2008 Tetsu Saigusa and colleagues reported that when cool, dry conditions were repeated at equal intervals, the mold slowed down at the time of the next expected pulse even when it did not come.
 
-It would be a mistake to say that the slime mold thinks. It has no goal in the sense that a person does, and its networks are compromises and not guaranteed to be the best. What the results show is that a network can produce a good solution through local feedback, with no plan or central control. Many problems that look as if they need a designer can be solved by a rule that strengthens whatever works.
+It would be a mistake to say that the slime mold thinks. It has no goal in the sense that a person does. What the results show is that a network can produce a good solution through local feedback, with no plan or central control. Many problems that look as if they need a designer can be solved by a rule that strengthens whatever works.
 
 # The crow that bent a wire
 @src Weir, Chappell and Kacelnik, Science, 2002; Kenward et al., Nature, 2005; Hunt and Gray, 2004

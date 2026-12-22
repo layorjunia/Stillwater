@@ -115,7 +115,7 @@ The discovery changed the question of where life can exist. If life can be fed b
 @src Martini and Haddock, Scientific Reports, 2017; Haddock et al., Annual Review of Marine Science, 2010
 @conf solid
 
-Most of the ocean is dark, and in the dark a great many animals make their own light. In 2017 Séverine Martini and Steven Haddock surveyed the water column off Monterey Bay, California, using video from remotely operated submersibles and counting the animals that they saw. They estimated that about three quarters of the deep-sea animals in the survey, from the surface to a depth of about four kilometers, can produce light. In coastal waters the share is much lower, with earlier work estimating that fewer than 2.5 percent of species glow. The open ocean is the largest living space on Earth by volume, so a trait that is this common there is one of the most widespread on the planet.
+Most of the ocean is dark, and in the dark a great many animals make their own light. In 2017 Séverine Martini and Steven Haddock surveyed the water column off Monterey Bay, California, using video from remotely operated submersibles and counting the animals that they saw. Among more than 350,000 observations from 17 years of video, they found that 76 percent of the individual animals seen, from the surface down to 3,900 meters, can produce light, and the share was remarkably uniform at every depth. In coastal waters the share is much lower, with earlier work estimating that fewer than 2.5 percent of species glow. The open ocean is the largest living space on Earth by volume, so a trait that is this common there is one of the most widespread on the planet.
 
 The light comes from a chemical reaction, in which a molecule called luciferin is oxidized with the help of an enzyme, luciferase, and gives off light with very little heat. Some animals make their own, and others, like the Hawaiian bobtail squid, Euprymna scolopes, house glowing bacteria, Vibrio fischeri, in a special organ. That squid uses the light for counterillumination. By glowing downward at the same brightness as moonlight from above, it erases its own shadow, which would otherwise show up to predators looking up from below. The squid collects its bacteria from the seawater anew in each generation.
 
@@ -137,7 +137,7 @@ The shock was intellectual as well as physical. If the world was governed by a b
 
 The practical response was perhaps more lasting. The prime minister, the Marquis of Pombal, sent a questionnaire to every parish asking about the timing and duration of the shock, its direction, damage to buildings, deaths, movements of the sea and fires. The answers are kept in the national archive at Torre do Tombo. Because it was the first large-scale and systematic investigation of an earthquake's effects, Pombal is often seen as a forerunner of seismology. The rebuilt Lower Town used wooden frames called the Pombaline cage, and engineers tested models by marching troops around them to simulate tremors.
 
-Historians still debate how much the disaster changed European thought, and whether it was the turning point that it is sometimes made out to be. What is clear is that it pushed people to ask natural questions and to gather evidence.
+The waves were not only local. A tsunami as tall as 20 meters was reported on the coast of North Africa, waves reached Martinique and Barbados across the Atlantic, and Cornwall was struck by a wave of about three meters.
 
 # The 2004 Indian Ocean tsunami
 @src United Nations, 2005; Telford and Cosgrave, Disasters, 2007

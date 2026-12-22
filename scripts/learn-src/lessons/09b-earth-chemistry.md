@@ -214,7 +214,7 @@ Earth's average surface temperature has risen by about 1.1 degrees Celsius, or a
 
 One degree may not sound like much, but the average temperature of the entire planet is very hard to move. A person's body temperature changes by only a degree when ill, and one degree is a big sign. The difference between today and the last ice age, when ice covered much of North America and northern Europe, was only about 6 degrees, according to a 2020 study of ocean sediments.
 
-The average hides large variation. Land has warmed faster than the oceans, by about 1.6 degrees, and the Arctic faster still, at about three times the global average. The warmer air holds about 7 percent more water vapor for each degree, which makes heavy rainfall more intense, and heat waves are more frequent and longer. Sea level has risen about 20 centimeters since 1900. A change of one degree in the global average is a big shift.
+The average hides large variation. Land has warmed more than the oceans, about 1.6 degrees against about 0.9, and the Arctic faster still, at about three times the global average. The warmer air holds about 7 percent more water vapor for each degree, which makes heavy rainfall more intense, and heat waves are more frequent and longer. Sea level has risen about 20 centimeters since 1900.
 
 # Ice ages
 @src Milanković, 1941; Hays, Imbrie and Shackleton, Science, 1976; Ganopolski et al., Nature, 2016
