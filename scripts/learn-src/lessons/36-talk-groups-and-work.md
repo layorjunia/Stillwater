@@ -2,79 +2,146 @@
 @conf solid
 
 # Do men interrupt women more?
-@src Zimmerman & West, 1975; Anderson & Leaper, Sex Roles, 1998
+@src Zimmerman and West, 1975; Anderson and Leaper, Sex Roles, 1998; Jacobi and Schweers, 2017
 @conf mixed
 
-In 1975 Don Zimmerman and Candace West recorded conversations in public places, such as coffee shops, and counted interruptions. In the pairs of one man and one woman, nearly all of the interruptions came from the man. The finding was widely cited as evidence that men dominate conversation.
+Interruption is easy to feel and hard to count. A listener who starts talking a moment before the speaker has finished may be rude, or may be keenly interested, and the two look alike on a recording. In 1975 the sociologists Don Zimmerman and Candace West tried to count them anyway. They secretly recorded conversations in public places on a university campus, such as coffee shops, and separated true interruptions, where a speaker starts well before the other could be done, from the small overlaps that happen near the natural end of a turn. In conversations between two people of the same sex, interruptions were shared fairly evenly. In conversations between a man and a woman, about 96 percent of the interruptions came from the man.
 
-The original sample was small, and later work has been less dramatic. In 1998 Kristin Anderson and Campbell Leaper combined dozens of studies. They found that men did interrupt more than women, but the difference was small on average, and it was larger when the interruptions were intrusive rather than supportive. Context matters a lot, including who has power in the room. The question isn't whether men or women talk more rudely, but who gets to finish their sentences in which situations.
+The result became one of the best-known findings about language and gender. It also rested on a small base. The recordings held few interruptions in total, so the percentages came from a modest count, and one study in one setting could not show how far the pattern reaches.
+
+The test came from pooling later work. In 1998 Kristin Anderson and Campbell Leaper combined 43 studies of adult conversation. They found that men did interrupt more than women, but the gap was small, with an effect size of 0.15 overall. That number, called Cohen's d, expresses a difference between group averages in units of standard deviation, and 0.2 is usually called small. For intrusive interruptions, those that cut a speaker off and take over the floor, the gap was larger, at 0.33, which is still modest. Not every overlap is a seizure of the floor. A listener who says "right, exactly" in the middle of a sentence is showing support. Deborah Tannen, in a 1984 book that analyzed a dinner among friends, argued that some people talk in a high-involvement style in which overlapping shows enthusiasm, and that a mismatch of styles can feel like rudeness to the person who talks in turns.
+
+Gender is also tied up with status. In a 2017 study of oral arguments at the US Supreme Court, Tonja Jacobi and Dylan Schweers reported that in one recent term, roughly two thirds of the interruptions of justices fell on the three women, who made up a third of the bench.
+
+The useful reading is a narrow one. On average, men interrupt women a little more than the reverse, and the gap is clearest for the intrusive kind, but it varies a lot with the setting, the people and who holds power in the room. One practical step is to judge a conversation not by overlap alone but by whether each person could finish a point. In meetings, a chair who assigns turns removes much of the problem.
 
 # Rudeness costs performance
-@src Riskin et al., Pediatrics, 2015
+@src Riskin et al., Pediatrics, 2015; Porath and Erez, Academy of Management Journal, 2007
+@conf solid
 
-In 2015 Arieh Riskin and his colleagues tested what rudeness does to a medical team. They had twenty-four neonatal intensive care teams run a simulated case of a very premature baby who was seriously ill. Before the exercise, an expert gave a short talk to each team. For half of the teams, the expert added a mild insult about the quality of care in their country. It was unrelated to the teams' work.
+A rude remark that has nothing to do with the work can still damage the work. In 2015 Arieh Riskin and colleagues tested this in a setting where errors are costly. Twenty-four neonatal intensive care teams, 72 doctors and nurses in all, ran a simulated emergency in which a very premature baby was deteriorating because of necrotizing enterocolitis, a serious inflammation of the bowel in newborns. An expert observer commented to each team on the quality of medicine in its country. Teams were assigned by chance to hear either a neutral comment or a mild put-down. Nothing was said about the team's own performance.
 
-The teams that heard the rude remarks did worse at diagnosing the problem and at carrying out the procedures, as rated by judges who didn't know which teams had been insulted. They shared less information with each other and asked for less help. Even small amounts of rudeness can affect the thinking and the cooperation of a group. In work where mistakes are costly, it matters.
+Judges who did not know which teams had been insulted scored videotapes of the exercise. The teams that heard the put-down did worse on both measures. Their diagnostic scores averaged 2.6 against 3.2 for the other teams, and their procedural scores averaged 2.8 against 3.3. The rudeness alone accounted for nearly 12 percent of the variation in scores. The researchers also found two ways in which it seemed to work. Teams that heard it shared less information with one another, which explained much of the drop in diagnosis, and they asked for less help, which explained much of the drop in procedures. The remark did not make anyone less skilled. It changed what they did with the skill they had.
+
+The result agrees with earlier laboratory work. In 2007 Christine Porath and Amir Erez reported experiments in which people who watched an experimenter berate a latecomer later did worse on tasks and were less willing to help others. Seeing or hearing disrespect appears to use up attention and to make people more guarded.
+
+The study has limits. It was a simulation, with a small number of teams and a single remark, and it measured performance during the exercise, not what happens to real patients over time. Real teams know each other, and may be more resilient or less. A 2017 follow-up by the same group used a different setup, in which the rude remark came from the baby's mother, and found that a short training aimed at reducing cognitive bias lessened the damage.
+
+The practical point follows from the mechanism. Rudeness did its harm by quieting two things that a team depends on, sharing information and asking for help. A team that treats calling out what it sees, and asking for a second pair of eyes, as routine may be better protected. The study cannot say whether such habits work in practice, but it shows where a tense moment is likely to do its damage.
 
 # Eyes closed, empathy up
-@src Kraus, American Psychologist, 2017
+@src Kraus, American Psychologist, 2017; Schroeder, Kardas and Epley, Psychological Science, 2017
 @conf mixed
 
-It seems obvious that we read other people better when we can see their faces. In 2017 Michael Kraus ran a series of experiments to test it. People either listened to someone talking, or watched them, or both, and then judged what the person was feeling. Then their guesses were compared with what the person had said they felt.
+It seems obvious that we read other people better when we can see their faces. In 2017 the psychologist Michael Kraus reported a set of experiments that pointed the other way. In the studies, people judged what another person was feeling, and their guesses were scored against what that person said that they had felt. In some conditions the judges had the voice alone, and in others they had the voice together with the face, as in a conversation in person or in a video clip. The finding, repeated across the studies, was that people who had only the voice were somewhat more accurate than those who had both.
 
-People were more accurate when they could only hear the voice than when they could also see the person. The explanation is that without a face to look at, listeners attended more to the tone, pitch and rhythm of the voice, which carry a lot of emotion. The effect was not huge, and it depends on the situation, since faces also help. But it suggests that on a phone call, or in a conversation where you look away, you may be getting more than you think.
+Kraus's explanation was about attention. A voice carries a great deal of emotional information in its pitch, loudness, rhythm and pauses, and he proposed that when the face is missing, listeners pay more attention to those cues and make better use of them. In his account the face is not useless, but it can crowd out some of the better evidence.
+
+Related work points the same way. In 2017 Juliana Schroeder, Michael Kardas and Nicholas Epley reported experiments in which people who heard someone's opinion rated the speaker as more thoughtful and more human than people who read the same words, even when they disagreed with the opinion. A voice seems to reveal a mind in a way that text does not.
+
+None of this is a case for avoiding faces. The effect was modest. The task was to read emotions, often between strangers in a laboratory, and faces are far more informative for some purposes, such as showing that someone is about to speak or has understood. A popular claim that 93 percent of communication is nonverbal comes from a misreading of experiments by Albert Mehrabian in the late 1960s. They used single words spoken in conflicting tones to study liking, and they were never meant to describe communication in general.
+
+The practical use is modest. On a phone call, or when you are listening with your eyes turned away, you are not missing as much as you might assume, and you may be hearing more than you would with a face in front of you. In a conversation where it matters how the other person really is, it is worth listening to the pace and tone of the voice, and not only to the words.
 
 # The feed experiment
-@src Kramer, Guillory & Hancock, PNAS, 2014
+@src Kramer, Guillory and Hancock, PNAS, 2014
+@conf mixed
 
-In 2014 researchers at Facebook and Cornell published an experiment on nearly 700,000 users. For a week, the news feeds of some users showed fewer posts with positive words, and the feeds of others showed fewer with negative words. The researchers then looked at what those users wrote in their own posts.
+In 2014 Adam Kramer, a data scientist at Facebook, and two Cornell researchers, Jamie Guillory and Jeffrey Hancock, published a study that made many people uneasy. For one week in January 2012, they changed what appeared in the news feeds of 689,003 Facebook users. In one experiment, some posts that contained positive words were left out of what users saw. In a second experiment, some posts with negative words were left out. In control groups, the same number of posts were left out at random. The researchers then counted the share of positive and negative words in what those users wrote themselves, using a word-counting program.
 
-People who saw fewer positive posts wrote slightly fewer positive words, and people who saw fewer negative posts wrote slightly fewer negative ones. The effects were tiny. But because the number of users was huge, the result was statistically clear. The study set off an argument about ethics, since users hadn't been asked for consent. It suggests that emotions can pass through text, with no face or voice, even if the effect on any one person is very small.
+The pattern was in the expected direction. People who saw less positive content used slightly fewer positive words and slightly more negative ones. When negative content was reduced, the reverse happened. Those who saw fewer emotional posts of either kind also became less expressive in the days that followed. The authors concluded that emotions can spread through text alone, without faces, voices or direct conversation.
+
+The effects were tiny. The differences were a few hundredths of a standard deviation at most, which means that the average user's writing barely changed. The sample was so large that even such small differences were statistically clear. The authors pointed out that on a network as large as Facebook, a small effect on each person could still add up to something large, which is a claim about scale and not about any one person.
+
+Two problems followed. The first was ethics. The users had not been asked for their consent for this study beyond the terms they had accepted when they signed up, and in July 2014 the journal added an editorial expression of concern saying that the work may not have fully respected informed consent and the chance to opt out. The second was what was measured. A program that counts positive and negative words cannot tell sarcasm or a negation, since a post that says it is not happy still contains the word happy, and it shows what people wrote, not how they felt.
+
+The sound reading is a modest one. What we read does seem to move what we say in a small way, and a feed is not a neutral window, because someone has chosen what to show. It is not mind control, and the study did not show a change in anyone's mood. The part worth keeping is practical: you have more say than you may assume over what you let in.
 
 # Tu and vous
-@src Brown & Gilman, The Pronouns of Power and Solidarity, 1960
+@src Brown and Gilman, The Pronouns of Power and Solidarity, 1960; Brown and Ford, 1961
+@conf solid
 
-Many languages have two words for you, such as tu and vous in French, or du and Sie in German. In 1960 the psychologists Roger Brown and Albert Gilman studied how they are used. In the past, they found, the choice reflected power. The person with higher rank used the familiar form to the lower, and got the formal form back.
+Many languages have two words for the single person you, such as tu and vous in French, du and Sie in German, tú and usted in Spanish. In 1960 the psychologists Roger Brown and Albert Gilman used the Latin originals, tu and vos, to label the two forms T and V, and then used old plays, literature and questionnaires about modern speakers to study how the choice had been made. In late Latin the plural form began to be used for one person, first for an emperor, as a mark of respect. That use spread through Europe to nobles and then to the rich.
 
-Over the twentieth century, they argued, the pattern shifted to solidarity. People who feel close, or who see themselves as equals, use the familiar form with each other, and strangers use the formal one. Moving from one to the other is a social act. Suggesting that you switch to tu is a way of saying that you'd like to be closer. English lost the distinction, but we still use first names and titles in a similar way.
+For centuries, they found, the choice followed power. A person of higher rank used T to someone beneath and got V in reply, and that lack of balance said who stood where. The upper classes used V with one another, and the lower classes used T with one another. Brown and Gilman called this the power semantic.
+
+From the nineteenth century and above all in the twentieth, they argued, a second rule took over: the solidarity semantic. Now the same form flows both ways, T between people who feel close or alike, and V between those who do not. The rule rests on how well you know someone and not on rank, and a shift from V to T becomes a social act. Their research found that the right to propose the change usually belongs to the person with more power or age, so that offering T is a gift as well as a request. Political change speeds it up. The French Revolution is reported to have urged universal tu in the 1790s, and in Sweden a reform in the 1960s moved the country toward using du with nearly everyone.
+
+English lost the distinction. Thou, the singular form, fell out of ordinary use by the 1700s, and you, which had been the plural and the polite form, took over. Early Quakers kept thee and thou for everyone, because treating all people alike was a point of principle. Brown and Ford showed in 1961 that American English runs on a similar system with other tools. Two people on first-name terms are close and equal, while a doctor who calls the patient by first name and is called Doctor in return signals a gap in rank.
+
+The lesson is practical. A form of address is a quiet statement about the relationship, and the person who changes it is making an offer. It is usually wise in a language with T and V to let the older or senior person take the first step.
 
 # Fast languages and slow ones
-@src Coupé, Oh, Dediu & Pellegrino, Science Advances, 2019
+@src Coupé, Oh, Dediu and Pellegrino, Science Advances, 2019; Pellegrino, Coupé and Marsico, Language, 2011
+@conf solid
 
-Some languages sound much faster than others. Japanese and Spanish pack in many syllables per second, while Vietnamese and Thai seem slower. Does that mean that some languages communicate faster? In 2019 Christophe Coupé and his colleagues recorded 170 speakers of seventeen languages reading the same set of texts.
+Some languages seem to be spoken at breakneck speed and others at a stroll. A visitor to Spain or Japan may feel the words rushing past, while Thai or Vietnamese can sound slower and more deliberate. Does it follow that some languages convey ideas faster? In 2019 Christophe Coupé, Yoon Mi Oh, Dan Dediu and François Pellegrino tested the question with recordings of 170 adult native speakers of 17 languages, including Japanese, Spanish, Vietnamese and Thai. Each speaker read aloud the same set of 15 short texts, with the same meaning in each language, at a comfortable pace.
 
-The faster languages used syllables that carried less information, and the slower ones used syllables that carried more. When the researchers multiplied the two, the rate at which information was delivered came out nearly the same across languages, at about 39 bits per second. The authors suggested that it may reflect a limit on how fast human brains can process speech. If so, every language has found its own way to the same speed.
+The syllable rates differed a good deal, as people had assumed. But so did the amount of information in a syllable. The team estimated how much each syllable contributed to identifying what was being said, given its context, and measured it in bits. Syllables ranged from roughly 5 bits in the languages whose syllables were least informative to about 8 in those whose syllables were most informative. The two went in opposite directions. Languages spoken with many syllables per second had syllables that told the listener less, and languages with fewer, slower syllables packed more into each one.
+
+When the researchers multiplied syllable rate by the information in each syllable, the totals came out almost the same across all 17 languages, at about 39 bits per second. The same team had found a similar result in an earlier study of fewer languages in 2011. In other words, a language that sounds fast is not delivering ideas faster, since it is spending its speed on less informative sounds.
+
+The authors suggested that the shared rate may reflect a limit on how quickly the human brain can take in and produce speech, and they noted that 39 bits per second is in the neighborhood of the slow rhythms of brain activity linked with speech. That is a hypothesis and not an established result. There are real limits to the data. The speakers were reading texts aloud, not talking freely, and the 17 languages come mostly from Europe and East Asia, with none from Africa, the Americas or Australia. Whether the figure holds for languages elsewhere remains to be tested.
+
+For a learner, the practical point is reassuring. The speech that seems too fast is probably not conveying more than slower speech, and the feeling of being outrun is largely a matter of not yet being able to chunk the sounds into words. Speed is a poor guide to how much a language says.
 
 # Huh? is a word everywhere
-@src Dingemanse, Torreira & Enfield, PLoS ONE, 2013
+@src Dingemanse, Torreira and Enfield, PLoS ONE, 2013; Stivers et al., PNAS, 2009
+@conf solid
 
-When you can't hear what someone said, you probably say "huh?" In 2013 Mark Dingemanse and his colleagues recorded conversations in languages from all over the world, from Icelandic to Lao, Mandarin to Siwu in Ghana. They looked at what people say when they need someone to repeat themselves.
+Everyone knows the small sound that people make when they have not caught what was said. In 2013 Mark Dingemanse, Francisco Torreira and Nick Enfield asked whether it is really the same sound everywhere. They worked from recordings of ordinary conversation in ten languages from several continents, including Icelandic, Lao, Mandarin and Siwu, which is spoken in Ghana. They looked at the word that people use to ask someone else to repeat what they have just said, and they compared its form across the languages.
 
-In all thirty-one languages that they studied, the word was a short syllable with a questioning rise in pitch, and in most of them it had a vowel like the one in "huh" or "eh." The researchers didn't think it was an instinct. They proposed that the word has settled in similar form in each language because conversation puts the same pressure on every language. You need a word that is quick, easy to say and clearly a question. It is a small case of languages arriving at the same solution.
+In each language it was a short, one-syllable word, spoken with the questioning rise of a request, and in most it was made with a vowel in the middle of the mouth, like the one in "huh" or "eh," often with a breathy h in front. The similarities were much greater than chance would predict. Yet it was not simply a reflex, like a cough. Its exact shape differed from language to language in small ways, and speakers have to learn it, which is what makes it a word. The authors argued that the same form had been reached independently in many places, a case of convergent evolution in language.
+
+The reason, they proposed, lies in the pressures of conversation. People take turns in extremely fast order, typically with a pause of about a fifth of a second between turns across the ten languages that Tanya Stivers and her colleagues compared in 2009. A request for repetition must come within that tiny gap. It must be quick and effortless to say, and it must be clear that it is a question and not a statement. A short vowel with a rising pitch meets all those needs, so languages that never met each other settled on it.
+
+A later study by Dingemanse and colleagues in 2015, covering twelve languages, reported that people ask for a repeat or a clarification about once every 84 seconds in ordinary conversation. The word is therefore working all the time, as a repair for the everyday trouble of hearing and understanding.
+
+There are limits. Ten languages are a small sample out of thousands, and the claim is that the form is strikingly similar, not that every language has exactly the same sound. The lesson for daily life is a small one. The word that seems too trivial to study is part of the machinery that keeps a conversation on track.
 
 # Why jumbled letters are not easy to read
-@src Rayner, White, Johnson & Liversedge, Psychological Science, 2006
+@src Rayner, White, Johnson and Liversedge, Psychological Science, 2006; Perea and Lupker, 2003
+@conf solid
 
-You may have seen the message that says that it doesn't matter in what order the letters in a word come, as long as the first and last letters are in place. It claims to come from research at Cambridge. There was no such research at Cambridge. The message was a hoax that went around the internet.
+A message that has circulated on the internet since the early 2000s claims that it does not matter in what order the letters of a word come, as long as the first and last are in place, and says that this comes from research at Cambridge University. The Cambridge claim was false. The researcher Matt Davis, who works in Cambridge, traced the idea to earlier work, including a 1976 doctoral thesis by Graham Rawlinson at the University of Nottingham, and the message itself was an unsourced email.
 
-There is some truth in it. In 2006 Keith Rayner and his colleagues tested readers with sentences in which the middle letters of words were transposed. People could read them, since our brains are tolerant of small changes. But reading was slower. Scrambling the first letters of a word cost more than scrambling the ones in the middle. The brain does not read letter by letter, but it does use the letters, and scrambling them has a cost.
+There is a real effect behind it. Readers are more tolerant of letter swaps than a strict letter-by-letter reader would be. In priming experiments, a string made by swapping two inner letters of a word, such as jugde, speeds recognition of the real word judge more than a string made by replacing two letters does. Researchers such as Manuel Perea and Stephen Lupker reported this kind of result in the early 2000s. It suggests that the brain codes where letters are only roughly, and not as exact slots numbered from left to right.
+
+In 2006 Keith Rayner and his colleagues tested what the popular message left out. They tracked the eye movements of people reading sentences in which letters inside words had been swapped, and compared them with normal sentences and with sentences in which letters had been replaced by others. Readers managed to understand the scrambled text, as the message says. But their reading was slower, and their eyes spent longer on each word. Scrambling cost more when the first letter was involved than when only inner letters moved. The paper's title, which scrambles its own words, says that there is a cost.
+
+The internet demonstration works best on text that is easy to guess. Short, common words in a predictable sentence need little help from their letters, and the examples in the message are chosen with care. Longer or unusual words, and changes that move many letters, are much harder to read, and the cost of scrambled text rises in those cases.
+
+The sound reading is that we do not read by recognizing letters one at a time, and we do not read without them either. The same tolerance explains a familiar annoyance. A proofreader's eye fills in the letters that it expects, which makes typos in your own writing hard to see. Changing the font, or reading the text aloud, makes the eye look again.
 
 # Reasoning to win the argument
-@src Mercier & Sperber, Behavioral and Brain Sciences, 2011
+@src Mercier and Sperber, Behavioral and Brain Sciences, 2011; Trouche et al., Cognitive Science, 2016
 @series think
 @conf mixed
 
-Why does human reasoning have so many flaws? We look for evidence that supports what we already believe, and we are blind to our own mistakes. In 2011 Hugo Mercier and Dan Sperber offered a surprising answer. They proposed that reasoning didn't evolve to help us find the truth alone. It evolved to help us argue, to persuade others, and to judge their arguments.
+Human reasoning looks strangely poor for a faculty that is supposed to find the truth. We look for evidence that supports what we already believe, we stop thinking once we have a satisfying answer, and we are blind to our own mistakes. In 2011 the cognitive scientists Hugo Mercier and Dan Sperber offered a bold answer in the journal Behavioral and Brain Sciences. They argued that reasoning did not evolve mainly to help a lone thinker work out what is true. Its function, they said, is social: to produce arguments that persuade other people, and to evaluate the arguments that other people make to us.
 
-If that is right, the flaws look like features. One-sided thinking is useful when you're making your case, and the main check comes from other people who disagree. The theory has been debated, and not all researchers accept it. But it explains some findings, such as the fact that people are better at finding the weak points in other people's arguments than in their own. It suggests that we think best in conversation with others.
+If that is right, many of the flaws look like features. A person who is making a case has no need to look for evidence against it, because someone else will supply that. One-sided thinking is useful in the role of advocate. The check on error is supposed to come from an audience who disagrees, and the same person who is lazy in judging their own argument can be sharp in judging a stranger's. Sperber and others also argued that people need a way to avoid being misled by others, and testing an argument is part of it.
+
+There is some experimental support. In 2016 Emmanuel Trouche and colleagues, including Mercier, had people give arguments for answers to logic problems and later showed the arguments back, with some presented as if they were from someone else. In a number of cases people did not notice that an argument was their own, and those who did not notice were harder on the weak ones than they had been when they wrote them. Mercier and Sperber also argued that the same capacity does better in a group, which is what the studies of collective reasoning show. They set out the full case in a book in 2017, The Enigma of Reason.
+
+The theory is debated. It appeared with a set of peer commentaries, and some were sharply critical. A fair objection is that people can reason well on their own, for example in mathematics, and the argumentative account has to explain that. The matter has not been settled.
+
+What is useful is the practical corollary. If your own reasoning is built to defend a position, then your sense that you have thought it through is a weak guide, and the best test of a plan is to put it in front of someone who will object. A friend who disagrees can see the weakness that you cannot.
 
 # Groups that argue get it right
-@src Moshman & Geil, Thinking and Reasoning, 1998
+@src Moshman and Geil, Thinking and Reasoning, 1998; Griggs and Cox, 1982; Nemeth et al., 2001
 @series think
+@conf mixed
 
-The Wason selection task is a logic puzzle that most people get wrong. Four cards are laid out, and you must turn over the right ones to test a rule. When individuals tried it, only about one in ten got it right. In 1998 David Moshman and Molly Geil gave it to college students working alone, and to groups of five or six who could discuss it.
+The Wason selection task is one of the most famous puzzles in the study of reasoning, and most people get it wrong. Four cards lie on the table, showing E, K, 4 and 7. Each has a letter on one side and a number on the other. The rule to be tested is that if a card has a vowel on one side, it has an even number on the other. Which cards must be turned over to check the rule? The correct answer is E and 7, since only those could reveal a violation, but most people choose E and 4, and only about one in ten gets it right.
 
-Three quarters of the groups found the correct answer. The authors concluded that it wasn't simply that one knowledgeable member told the others. It was that, as they argued, someone would say a wrong answer, others would object with a reason, and the group would work its way to the right one. Arguing in a group can fix errors that a single person can't see. It works best when people really engage with each other's reasons.
+In 1998 David Moshman and Molly Geil gave the problem to college students working alone and to groups of five or six who were allowed to discuss it. Only about one in ten of the individuals found the answer, in line with earlier results. But about three quarters of the groups did. The authors looked at how the groups reached it. It was not simply that one student knew the answer and told the others. Often someone would suggest a wrong answer, another member would object and give a reason, and the objection would lead to a better idea, so that the group got further than any member had when working alone.
+
+The task shows both the pull of our first answer and the power of disagreement. It also fits the argumentative account of reasoning described by Mercier and Sperber, which holds that thinking works best as an exchange of reasons. It is sometimes easy to reason alone as well: when the same rule is put in a social form, such as checking that anyone drinking beer is over the legal age, about three quarters of people solve it, as Richard Griggs and James Cox found in 1982.
+
+There are limits, and they matter. The groups were small, they were students, and the problem was a puzzle with a clear answer, which is not true of most real decisions. Groups also go wrong when members agree too soon or defer to a leader. Research by Charlan Nemeth and colleagues in 2001 found that a person who was assigned to play devil's advocate did less to help a group, while a real dissenter, who sincerely held a different view, did more to improve the quality of its thinking.
+
+The usable lesson is about how to meet. A group gains from members who say what they actually think and give reasons, and who answer the reasons of others and not just the person. Real disagreement, handled with respect, is an input to good decisions, not an obstacle to them.
 
 # Groups that take turns are smarter
 @src Woolley et al., Science, 2010

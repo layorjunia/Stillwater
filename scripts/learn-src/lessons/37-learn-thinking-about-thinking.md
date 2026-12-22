@@ -2,128 +2,218 @@
 @conf solid
 
 # Intellectual humility
-@src Leary et al., Personality and Social Psychology Bulletin, 2017
+@src Leary et al., Personality and Social Psychology Bulletin, 2017; Plato, Apology
+@conf solid
 
-Intellectual humility means recognizing that your beliefs might be wrong and that your knowledge has limits. In 2017 Mark Leary and his colleagues built a questionnaire to measure it, with statements like "I question my own opinions" and "I accept that my beliefs could be mistaken." Then they tested what the scores went along with.
+The oldest model of this trait is Socrates. In Plato's account of his trial, he says that he is wiser than a man he has questioned in one small respect only: he does not think that he knows what he does not know. Psychologists now call that attitude intellectual humility, and the working definition is plain. It is recognizing that a belief you hold might be wrong, and that your knowledge has limits. It is not timidity, indecision or low self-esteem. A person can hold a firm opinion and still be intellectually humble, so long as the firmness matches the evidence and they would change the opinion on seeing better evidence.
 
-People who were higher in intellectual humility were less likely to overestimate how much they knew. They paid more attention to the quality of an argument, and less to whether it agreed with them. And they were more open to hearing views that were different from their own. Humility here isn't weakness or a lack of conviction. It's the habit of holding a belief firmly enough to act on it, and loosely enough to change it.
+In 2017 Mark Leary of Duke University and his colleagues published four studies that tried to turn the idea into something measurable. They built a short questionnaire, with items such as agreeing that you question your own opinions because they could be wrong, and then looked at what the scores went along with. People who scored higher were less likely to overestimate how much they knew. They paid more attention to how strong an argument was and less to whether it agreed with their own view, and they were more open to hearing views that differed from theirs.
+
+The result is easy to picture at work. Suppose a manager is certain that a new shift schedule will cut overtime. The humble version of that manager does not drop the plan. They say that they expect overtime to fall by about a fifth, name the month by which it should have fallen, and agree in advance that if it has not, they misjudged something. The belief is firm enough to act on and loose enough to correct, and the correction has been arranged before any pride is involved.
+
+There are limits to what the research shows. The scores come from self-report, which has an obvious weakness: a person who wants to look humble can simply agree with the statements. The scores and the outcomes were also measured at about the same time, so the studies show an association and do not prove that humility makes reasoning better. Researchers have since tried ratings by people who know the person well, and tasks that watch what people do when they meet evidence against their view. Humility also varies by topic. Someone can be flexible about cooking and rigid about politics, so the useful question is not whether you are a humble person but where you are least likely to be. A good test is to ask how you would find out if you were wrong about the belief you care about most, and what you would see if you were.
 
 # Open-minded thinking and better forecasts
-@src Haran, Ritov & Mellers, Judgment and Decision Making, 2013
+@src Haran, Ritov and Mellers, J. Judgment and Decision Making, 2013; Baron, 1993; Oskamp, 1965
+@conf solid
 
-In 2013 Uriel Haran, Ilana Ritov and Barbara Mellers wanted to know which habits of mind make people good at estimating things. They tested several candidates, including need for cognition, grit, and the tendency to look for the best option rather than a good enough one. Across three studies, only one of them predicted accuracy.
+Jonathan Baron, a psychologist at the University of Pennsylvania, spent years describing what good thinking looks like in practice and put much of it into one idea, actively open-minded thinking. It means searching for reasons your first idea might be wrong, weighing evidence that goes against your favorite view, giving a problem enough time before you quit, and treating other people's opinions as information. Baron's questionnaire measures it by agreement with statements such as that changing your mind is a sign of weakness, which open-minded people reject.
 
-It was actively open-minded thinking, the habit of looking for evidence that goes against your view, taking other people's opinions seriously, and revising your beliefs. The reason seemed to be that open-minded people gathered more information before deciding. They kept looking. This fits with the findings on top forecasters, who treat their beliefs as guesses to test. It's a mindset that can be practiced by asking, before deciding, what would change my mind?
+In 2013 Uriel Haran, Ilana Ritov and Barbara Mellers asked which thinking styles help people estimate things well. They compared actively open-minded thinking with need for cognition, grit, and the tendency to keep looking for the best option rather than settle for a good enough one. People estimated uncertain quantities, with different amounts of control over how much information they could collect first. Only the open-minded thinking score predicted accuracy and calibration, and the route ran through information: people who scored higher gathered more of it before answering, and that gathering helped explain their edge.
+
+The finding matches what happened in the forecasting tournaments that Mellers and Philip Tetlock ran from 2011 for IARPA, the research arm of the U.S. intelligence community. The best forecasters, often called superforecasters, came from the top two percent of thousands of volunteers, and as a group they tended to score high on measures of open-minded thinking as well as on tests of reasoning. They also did not simply reason harder. They updated often and in small steps as new facts arrived.
+
+Two cautions apply. More information is not automatically better. In a classic 1965 study, Stuart Oskamp gave psychologists and psychology students a case history in stages, and as more detail came in, their confidence rose while their accuracy barely moved. So the habit that helps is looking for evidence that could change your mind, and not collecting facts that agree with you. Haran and colleagues also note that people who gather a lot do not always forecast better. And the trait is measured by self-report, so it is tangled up with other advantages such as general reasoning ability. As a working rule, before deciding something that matters, ask what would change your mind, find the strongest case on the other side, and set a point at which you will stop looking and decide.
 
 # Consider the opposite
-@src Lord, Lepper & Preston, JPSP, 1984
-
-People who hold strong views tend to read evidence in a lopsided way. They accept studies that support their side and pick holes in those that don't. In 1984 Charles Lord, Mark Lepper and Elizabeth Preston asked whether a simple instruction could reduce the bias. They gave people evidence on the death penalty, and told some of them to be as fair and unbiased as they could.
-
-That instruction did little. But another instruction worked better. When people were asked to consider at each step how they would have reacted if the very same study had come out on the other side, their bias shrank. Telling people to be fair was not enough, but giving them a specific mental step was. It's a technique you can use on yourself, whenever you meet a result that you like.
-
-# Reasons you might be wrong
-@src Koriat, Lichtenstein & Fischhoff, JEP: Human Learning and Memory, 1980
-
-Most people are overconfident. When they say that they are ninety percent sure, they're right a lot less than nine times in ten. In 1980 Asher Koriat, Sarah Lichtenstein and Baruch Fischhoff tried to find out why, and whether it could be fixed. They had people answer general knowledge questions, and say how confident they were in each answer.
-
-When people were asked to write down a reason why their answer might be wrong, before giving their confidence, they became better calibrated. Listing reasons in favor didn't help. It seems that we usually think only of supporting reasons, and so we feel more sure than we should. A single question, "what is one reason I could be wrong?", is a cheap and effective way of making yourself less overconfident.
-
-# Weather forecasters know how sure to be
-@src Murphy & Winkler, Applied Statistics, 1977
-
-Most professions are poor at knowing how right they are. Weather forecasters are an exception. In 1977 Allan Murphy and Robert Winkler studied American forecasters' predictions of rain. When forecasters said that there was a seventy percent chance of rain, it rained on about seventy percent of those days. When they said twenty percent, it rained about a fifth of the time.
-
-The forecasters are well calibrated, and the reason is practice with feedback. They make many predictions about the same sort of event, and they find out right away whether they were right. They also keep score, and use formal rules for stating probabilities. Most of us make predictions rarely, and seldom check them. The lesson is that calibration can be learned. If you write down your forecasts and the odds, and then look back, you improve.
-
-# People who like to think
-@src Cacioppo & Petty, JPSP, 1982
-
-Some people enjoy thinking hard and others avoid it. In 1982 John Cacioppo and Richard Petty gave this trait a name, the need for cognition, and designed a questionnaire to measure it. It includes statements such as "I prefer complex to simple problems" and "Thinking is not my idea of fun."
-
-People who scored high spent more effort on arguments and were more persuaded by good ones, whereas those who scored low were swayed by cues such as the speaker's looks or the number of arguments. The trait is not intelligence. It is a matter of how much you choose to engage. Everyone can raise or lower their effort depending on the situation, and noticing which mode you're in is part of thinking about thinking.
-
-# Studying what is just out of reach
-@src Metcalfe & Kornell, JEP: General, 2003
-
-When you have a lot to learn, where should you spend your time? In 2003 Janet Metcalfe and Nate Kornell watched how adults used time to study lists of vocabulary items. The words varied in difficulty. People spent less time on the easy ones, which they knew, and also less on the hardest ones.
-
-They put their time into the items that were closest to being learned, those in what Metcalfe calls the region of proximal learning. It's an efficient strategy for the most part, because the items just out of reach pay off best for the time spent. But it needs accurate judgments of what you know. If you wrongly think you know something, you'll skip it. It's another reason to test yourself before deciding what to study next.
-
-# How experts attack a math problem
-@src Schoenfeld, Mathematical Problem Solving, 1985
-
-In the 1980s the mathematician Alan Schoenfeld videotaped students and professors working on unfamiliar problems. A typical student read the problem, picked an approach in under a minute, and stuck with it, often for the whole time, even when it wasn't working. Most never stopped to ask whether they were making progress.
-
-Mathematicians behaved differently. They spent time making sense of the problem, and they paused regularly to ask what they were doing, why, and how it would help. If it wasn't working, they changed course. Schoenfeld argued that this self-monitoring was the main difference, more than knowledge of facts. He taught his students to ask these questions out loud, and their problem solving improved.
-
-# The cycle of a good learner
-@src Zimmerman, Theory Into Practice, 2002
-
-In 2002 the educational psychologist Barry Zimmerman summarized decades of research on students who learn well on their own. He described a cycle with three phases. Before a task, they set a goal, make a plan and think about whether they can do it. During the task, they keep their attention on it and watch their progress. Afterward, they judge how it went and decide what to change.
-
-Students who do well tend to go through the whole cycle, while weaker students often skip the first and last steps, going straight in and moving on afterward. The cycle repeats, so each round of reflection improves the next plan. The model is a practical outline. Before you study, ask what you want to accomplish. During, check whether it's working. After, ask what you will do differently.
-
-# Friends know some things better
-@src Vazire, JPSP, 2010
-
-Who knows you best, you or the people close to you? In 2010 Simine Vazire proposed that it depends on the trait. For things that are mostly inside, such as how anxious or worried you feel, you have an advantage, because other people can't see it. For traits that are visible and loaded with value, such as how smart, talented or likeable you are, other people may be more accurate.
-
-The reason is that we have a hard time being objective about the traits we most want to be good at. A friend can see how you behave, without the wish to look good. The idea has support from many studies of self and peer ratings. It suggests a practical step. If you want to know how you come across, or how good you are at something, ask a few people you trust, and listen.
-
-# Trusting your own mind more than your actions
-@src Pronin & Kugler, Journal of Experimental Social Psychology, 2007
-
-When we judge other people, we look at what they do. When we judge ourselves, we look at what's going on inside our heads. In 2007 Emily Pronin and Matthew Kugler called this the introspection illusion. We think that our own thoughts and motives are a window into what we are really like, and that people can't see into us as well as we can see into ourselves.
-
-In their studies, people said that they should rely on introspection when deciding whether they were biased, but they didn't think that it was a good guide for others. Since many biases work outside awareness, looking inside says little. People only admitted their own biases after learning that introspection can be wrong. It's a good reason to treat your feeling of being fair as weak evidence, and to look at your behavior as well.
-
-# Naive physics
-@src McCloskey, Caramazza & Green, Science, 1980
-
-Imagine a ball rolling through a curved tube lying flat on a table. When it comes out at the end, what path does it take? In 1980 Michael McCloskey and his colleagues asked college students, and a good many of them drew a curved path. In fact, the ball moves in a straight line, since nothing is pushing it sideways.
-
-The students had learned physics, but they still held an older intuition, that a moving object keeps a memory of the push that made it curve. McCloskey called these beliefs naive physics. They resemble ideas held in medieval times, before Newton. It shows that learning a formula doesn't always replace an old model in our minds. To change a mental model, we usually need to test it against the facts and see it fail.
-
-# To fix a misconception, face it
-@src Guzzetti et al., Reading Research Quarterly, 1993
-
-How do you get someone to give up a wrong idea? In 1993 Barbara Guzzetti and her colleagues combed through studies of science teaching, looking for what changed students' misconceptions. A clear winner was something called the refutation text. It states the common misconception, says that it is wrong, and then explains the correct idea.
-
-A text that gives only the correct idea tended to work less well, because the old idea stays in place alongside it. Seeing the wrong idea named, and then seeing why it fails, seems to help people replace it. It's a good tip for teaching, and also for correcting yourself. If you want to unlearn something, it helps to write down the wrong version and why it doesn't work, and not just the right one.
-
-# The feeling of rightness
-@src Thompson, Prowse Turner & Pennycook, Cognitive Psychology, 2011
-
-When you give a quick answer to a problem, how do you decide whether to stop or think again? In 2011 Valerie Thompson and her colleagues asked people to give their first answer to a reasoning problem, and then rate how right it felt. They then gave them time to reconsider.
-
-When the first answer felt very right, people spent little time on it and seldom changed it. When it felt less right, they thought longer and changed their answers more often. The feeling of rightness works as a signal to the slower part of the mind. The trouble is that wrong answers can feel right, especially when they are easy to come up with. Knowing that the feeling is a signal, and not a proof, is a way of catching errors.
-
-# We prefer the worse way to study
-@src Kornell & Bjork, Psychological Science, 2008
-
-In 2008 Nate Kornell and Robert Bjork had people learn to recognize the styles of different painters. Some people studied each artist's paintings in a block. Others saw the paintings of different artists mixed together. The mixed order is harder, since you keep switching between styles. Afterward, they tested everyone on new paintings by the same artists.
-
-People who studied the mixed order did better. But most people, in a questionnaire afterward, said that the block was as good as or better than the mixed. They believed in the method that felt easier, and which was less effective. We tend to judge our learning by how smooth it feels in the moment. When a method feels hard, it may be working. It helps to look at results, not at feelings.
-
-# A smooth lecture feels like learning
-@src Carpenter, Wilford, Kornell & Mullaney, Psychonomic Bulletin & Review, 2013
-
-In 2013 Shana Carpenter and her colleagues showed students two versions of a video lecture on a scientific topic. In one, the lecturer spoke smoothly, with eye contact and no notes. In the other, the lecturer hesitated, looked down and used notes. The content was identical. Afterward, they asked the students how much they thought they'd learned, and tested them.
-
-The students who watched the fluent lecturer thought that they had learned more. But there was no difference in how much they remembered. The fluency of the speaker had changed their feeling of learning and not their learning. It's a reminder that a good presenter can make material seem easy, and that a hesitant one doesn't mean poor content. The test of whether you have learned is what you can do afterward.
-
-# The doorway effect
-@src Radvansky, Krawietz & Tamplin, Quarterly Journal of Experimental Psychology, 2011
+@src Lord, Lepper and Preston, JPSP, 1984; Lord, Ross and Lepper, 1979; Herzog and Hertwig, 2009
 @conf mixed
 
-You walk into a room to get something, and when you arrive you can't remember what. In 2011 Gabriel Radvansky and his colleagues tested whether doorways are to blame. People did tasks in a virtual world or the real one, carrying objects, and had to remember what they were carrying. They forgot more after passing through a doorway than after walking the same distance within a room.
+Strong opinions change how evidence is read. In 1979 Charles Lord, Lee Ross and Mark Lepper gave Stanford undergraduates two fabricated studies of whether the death penalty deters crime, one finding that it did and one that it did not. People on each side rated the study that agreed with them as better conducted and more convincing, and found flaws in the other. The researchers called this biased assimilation. They also reported that both groups ended up more extreme after reading the same mixed evidence.
 
-The proposed explanation is that the mind files experiences into events, and a doorway marks the end of one. Information from the previous room becomes harder to reach. Some later attempts to repeat the effect have found it to be weaker or inconsistent. But it's a pleasing idea, and it suggests a simple tip. If you've forgotten, go back to the place where you first thought of it.
+Five years later Lord, Lepper and Elizabeth Preston asked whether the bias could be corrected, and tried two kinds of instruction. One told people to be as fair and unbiased as they could, which is what most of us tell ourselves. The other asked them to consider, as they went, whether they would have judged the study the same way had it come out the opposite way. In the 1984 paper, the plain call for fairness did little, while the consider-the-opposite instruction reduced the bias. The paper reported two experiments, one on the biased reading of evidence about a social issue and one on a bias in how people test their impressions of someone's personality, and the technique helped in both.
+
+The reason the instruction works seems to be that bias often comes less from bad intent than from what happens to come to mind. When you want a result to be true, the supporting reasons arrive easily and the objections never get generated. A concrete question forces the other side to be produced. The same move has helped elsewhere. In 2000 Thomas Mussweiler and colleagues found that considering the opposite reduced the pull of an irrelevant starting number on people's estimates, known as anchoring. In 2009 Stefan Herzog and Ralph Hertwig found that asking people to make a second estimate after thinking about why the first might be wrong, and then averaging the two, gave better answers than a single guess.
+
+There are limits. The step takes effort and has to be chosen, which is hardest exactly when a result flatters you. The 1979 finding that people become more polarized after mixed evidence has been harder to reproduce than the lopsided reading itself, so treat that part as less settled. A practical use is simple. When a study confirms what you hoped, ask whether you would have questioned its sample, its funding and its method if it had said the reverse. If the answer is yes, ask those questions now.
+
+# Reasons you might be wrong
+@src Koriat, Lichtenstein and Fischhoff, 1980; Gigerenzer et al., 1991; Sanna et al., 2002
+@conf solid
+
+Why are people so sure of answers that turn out wrong? In 1980 Asher Koriat, Sarah Lichtenstein and Baruch Fischhoff suggested that part of the cause lies in what we think of while judging. People answered general-knowledge questions that had two possible answers, picked one, and rated how confident they were. In one experiment, some people were asked to write down a reason that supported their choice before rating confidence, some a reason that contradicted it, and some one of each.
+
+Only writing down a reason against the answer helped. Those people were better calibrated, meaning that their confidence lined up better with how often they were right. Listing a reason in favor did nothing, even though it felt like careful thinking. The authors' account was that confidence normally rests on a lopsided search of memory. We look for evidence for the answer we are already leaning toward, we find it, and we feel sure without having looked at the other side. The cheapest fix is a prompt that forces that second search.
+
+Later work shows a catch about how much to ask for. In 2002 Lawrence Sanna, Norbert Schwarz and a colleague found, in studies of hindsight bias, that asking people to list many alternative outcomes backfired. Struggling to think of ten made the real outcome feel more inevitable, not less. So the useful habit is one honest objection and not a long list of them.
+
+The picture of overconfidence has also been qualified. In 1991 Gerd Gigerenzer, Ulrich Hoffrage and Heinz Kleinbölting argued that part of it comes from how researchers pick their questions. Quiz items are often chosen because they are tricky, and when questions were instead sampled at random from a defined set, such as the populations of German cities, the overconfidence in their experiments largely disappeared. Other researchers have found overconfidence in many different tasks, so the selection argument explains part of the pattern and not all of it. For your own decisions the practical step stands. Before you commit to an answer you feel sure of, say one specific reason it could be wrong, and notice whether your confidence changes.
+
+# Weather forecasters know how sure to be
+@src Murphy and Winkler, Applied Statistics, 1977; Brier, 1950; Murphy, 1973
+@conf solid
+
+A forecast of a seventy percent chance of rain can be checked, and in the United States it has been. The National Weather Service began a nationwide program of probability-of-precipitation forecasts in 1965, which made them one of the best-studied sets of expert probabilities. In 1977 Allan Murphy and Robert Winkler reviewed results from operational and experimental forecasting programs, covering rain and temperature. They concluded that forecasters can state their uncertainty reliably. Reliable has a specific meaning here: if you collect all the days that were labeled seventy percent, it rained on roughly seven in ten of them.
+
+It helps to know what the number means. In the National Weather Service definition, the probability of precipitation is the chance that measurable rain, at least one hundredth of an inch, falls at any given point in the forecast area during the period. It is often described as the forecaster's confidence multiplied by the share of the area expected to get rain. So a forty percent forecast can mean full confidence that rain will cover four tenths of the area, or forty percent confidence that it will cover all of it. Either way, it does not mean that it will rain for forty percent of the day.
+
+Why do forecasters do well when so many other experts do not? They make a very large number of forecasts of the same kind, they learn the result within hours, and the results are scored. In 1950 Glenn Brier, a meteorologist, proposed the score that carries his name: the average squared gap between the probability you gave and what happened, where rain counts as 1 and no rain as 0. Lower is better. In 1973 Murphy showed that the score can be split into parts, among them reliability, meaning whether the stated numbers match the long-run frequencies, and resolution, meaning the ability to tell one kind of day from another. The distinction matters because a forecaster who gave the long-run average chance of rain every single day would be perfectly reliable and entirely useless.
+
+Their reliability has limits. A 1985 study of Texas forecasts of how much rain would fall found real skill, but forecasters overforecast the larger amounts. Nate Silver reported in 2012 that some commercial forecasters shade the chance of rain upward on purpose, because people complain more about an unexpected storm than about a wasted umbrella. For your own use, the lesson is that calibration comes from the method and not from a special talent. Pick a kind of prediction you make often, such as whether a project will be done by Friday, write down a probability each time, and after twenty or so, check how often your sevens came true.
+
+# People who like to think
+@src Cacioppo and Petty, JPSP, 1982; Petty, Cacioppo and Goldman, 1981; Cohen et al., 1955
+@conf solid
+
+The idea is older than the questionnaire. In 1955 Arthur Cohen, Ezra Stotland and Donald Wolfe described a need to make situations meaningful and understandable, and called it need for cognition. In 1982 John Cacioppo and Richard Petty turned it into a measurable trait. They began with 45 statements and kept the 34 that best separated a group of university faculty from a group of assembly-line workers. An 18-item short form published in 1984 with Chuan Feng Kao, which correlates very highly with the long one, became the most widely used. It asks how far you agree with statements such as that you would prefer complex problems to simple ones, or that thinking is not your idea of fun, which is scored in reverse.
+
+The trait matters most when people are persuaded. The elaboration likelihood model, which Petty and Cacioppo set out in 1986, says that a message can be processed carefully, by weighing its arguments, or lightly, by going by cues such as how confident, attractive or expert the speaker seems. People high in need for cognition tend to take the careful route. They are moved more by strong arguments than weak ones, while people low in the trait are more likely to follow the cue. None of this is a verdict on intelligence. Reviews have found only a modest link between need for cognition and measured ability.
+
+Nor is the trait the whole story, because everyone's effort goes up when a topic touches them. In a 1981 experiment by Petty, Cacioppo and Rachel Goldman, students heard arguments for requiring seniors to pass comprehensive exams. When the exams would begin the next year, and so affected them, the strength of the arguments made a bigger difference to their opinions than the speaker's expertise did. When the change was far in the future, expertise counted for more. A 1984 study by Petty and Cacioppo found that people who did not care about a topic leaned on how many arguments were offered, not on how good they were.
+
+The practical value is in noticing which mode you are in. Most of us run on cues when we are tired, rushed or indifferent, and a confident tone, a famous name or a pile of reasons can carry us along. The trait describes a tendency and not a ceiling, and the 1981 result shows that stakes change effort for anyone. So raise the stakes on purpose. Before accepting a claim that matters, ask whether you have read the argument itself or only its packaging, and count how many of the reasons you can actually restate.
+
+# Studying what is just out of reach
+@src Metcalfe and Kornell, JEP: General, 2003; Son and Metcalfe, 2000; Nelson and Leonesio, 1988
+@conf mixed
+
+Every learner has more material than time, and the question of what to study next has a more specific answer than most people expect. Janet Metcalfe of Columbia University gave it a name, the region of proximal learning, borrowed from Lev Vygotsky's zone of proximal development. The region is made up of items you have not mastered but are close to: the word you recognize but cannot yet produce, the formula you half remember. In 2003 Metcalfe and Nate Kornell set it against an older account, the discrepancy-reduction model, which says that learners keep working on whatever is furthest from learned until it reaches a set standard. In their experiments adults studied lists of items of mixed difficulty, with control over what to study and for how long.
+
+The results favored the region of proximal learning. People tended to choose the easiest items that they had not yet learned, and to move on to harder ones as they went, and not to dive first into the most difficult. Learning is dynamic, so the region keeps moving. As the near items are learned, items that were too hard to bother with at the start become the next ones in reach. A follow-up model in 2005 separated two decisions, which item to pick and how long to persevere with it.
+
+The pattern is a tendency and not a law. A 2000 review by Lisa Son and Metcalfe found that when time is plentiful and the goal is to master everything, people give the most time to hard items, and when time is short or the goal is only to learn a certain amount, they favor easier ones. Hard items also have a cost. In 1988 Thomas Nelson and Robert Leonesio described what they called the labor-in-vain effect, in which extra time spent on difficult items often did not raise later recall at all.
+
+All of this depends on knowing which items are which. If you wrongly believe you know a word, you skip it, and if you cannot tell a nearly learned item from a hopeless one, the strategy has nothing to work on. That is why self-testing comes first. Quiz yourself, sort what you got right, what you almost got and what you did not recognize at all, and spend your minutes on the middle group. Leave the third group for later, after the basics are in place, because many of those items are hard only because they depend on something you do not yet know.
+
+# How experts attack a math problem
+@src Schoenfeld, Mathematical Problem Solving, 1985; Polya, How to Solve It, 1945
+@conf solid
+
+Alan Schoenfeld, a mathematician who became a researcher in mathematics education, wanted to know what separates people who solve unfamiliar problems from people who stall. In the late 1970s and early 1980s he videotaped students and professional mathematicians working problems out loud, and he divided each session into episodes such as reading, analysis, exploration, planning, implementation and verification. His 1985 book Mathematical Problem Solving reported the results. The central pattern was easy to see. In about six of every ten student attempts he reviewed, the student read the problem, chose an approach almost at once, and pursued it to the end, often without stopping to check whether it was going anywhere. Most attempts of that kind failed.
+
+The professors looked different. They spent their first minutes making sense of the problem, trying special cases and drawing figures, before committing to a plan. Along the way they kept asking managerial questions: what am I doing, is it working, should I drop it? Schoenfeld called this the control side of problem solving, and he placed it in a four-part framework. The other parts are resources, meaning the facts and procedures you know; heuristics, meaning rules of thumb such as solving a simpler version first, an approach that goes back to George Polya's 1945 book How to Solve It; and beliefs about what mathematics is and how problems should be handled. Knowledge still mattered, because control only helps when there is something to choose among. But in many cases it was missing control, and not missing facts, that sank the student attempts.
+
+He then taught the monitoring directly. In his own problem-solving courses he interrupted students at work with three questions: what exactly are you doing, why are you doing it, and how will it help you? Over time the students learned to ask themselves, and he reported that their work on unfamiliar problems improved. The evidence here is weaker than in the observations. The classes were small, much of the evidence is detailed case study and not a large controlled trial, and later researchers have stressed that monitoring is tied to subject knowledge and does not float free of it.
+
+For your own hard problems, the lesson is to schedule the interruption. Set a timer for five minutes, and when it rings, answer the three questions in writing. If you cannot say how the current approach will help, that is the signal to change course: try a smaller case, draw a picture, work backward from the goal. Then decide again. The aim is to catch a failing approach in minutes and not after thirty.
+
+# The cycle of a good learner
+@src Zimmerman, Theory Into Practice, 2002; Zimmerman and Martinez-Pons, 1986
+@conf solid
+
+Barry Zimmerman, an educational psychologist at the City University of New York, spent decades studying how successful students manage their own learning, and in 2002 he summarized the findings in an overview paper. His model has three phases that repeat. Forethought comes before the work: setting a specific goal, planning how to reach it, and judging whether you can do it. Performance comes during the work: keeping your attention on the task, using strategies, and watching your own progress, for example by keeping a record. Self-reflection comes afterward: judging the result against the goal, working out why it went as it did, and deciding what to change.
+
+The evidence began with a study that Zimmerman did with Manuel Martinez-Pons in 1986. They interviewed students and asked how they would handle typical situations, such as writing a paper, preparing for a test or finishing homework when distracted. From the answers they identified fourteen kinds of learning strategy, including setting goals and planning, organizing and transforming notes, keeping records, arranging your surroundings, rehearsing and memorizing, seeking help from peers and teachers, and reviewing notes and old tests. Students in a high-achievement group reported using these far more than other students, and the interview answers alone sorted about nine in ten of the students into the correct group.
+
+The loop matters more than any single step, because what a student concludes in the reflection phase shapes the next forethought. Zimmerman argued that a student who blames a poor score on bad luck or low ability has nothing to change, while one who blames a strategy, such as rereading a chapter three times without testing recall, has a next step. He also argued that weaker learners often skip forethought and reflect only in vague terms, such as feeling bad about a result. Take someone preparing for a licensing exam. Before: aim to answer forty practice questions a day and get at least thirty-two right. During: note the time and which topics cause misses. After: nine misses, mostly dosage calculations, because the review was rereading, so tomorrow starts with worked problems.
+
+The model has limits. It was built from interviews, questionnaires and classroom studies, and much of the data is self-report, so it shows that strong students do these things more than it proves that doing them makes someone strong. Real study does not divide into three clean parts, and the phases overlap. Still, reviews of school programs that teach these steps generally report positive effects on learning, though sizes vary and many studies are small. A usable version fits on a card. Before, write one goal that you could check. During, note what is not working. After, write one change for next time.
+
+# Friends know some things better
+@src Vazire, JPSP, 2010; Freund and Kasten, 2012; Luft and Ingham, 1955
+@conf solid
+
+Most of us assume that we know ourselves best. In 2010 Simine Vazire, then at Washington University in St. Louis, proposed a more detailed answer in a paper in the Journal of Personality and Social Psychology. Her self-other knowledge asymmetry model says that who is more accurate depends on the trait, and she points to two features of a trait that matter. The first is how observable it is: whether it shows in behavior that others can see, or lives inside you. The second is how evaluative it is: whether the trait is loaded with praise or blame, so that you have a stake in how you look.
+
+For traits that are low in observability, such as anxiety or sadness, you have the advantage, because you can feel them and others can only guess from small signs. For traits that are easy to see and heavily loaded with value, such as intelligence or attractiveness, other people tend to be more accurate. The reason is that you tend to see what you want to see. Your wish to be smart bends your own account, while a friend who watches how you act has no such stake. For easily seen traits that carry little praise or blame, such as talkativeness, self and friends are about equally accurate. Self-ratings of intelligence illustrate the point. A 2012 meta-analysis by Philipp Freund and Nadine Kasten found a correlation of only about .33 between people's estimates of their own intelligence and their scores on tests.
+
+Work on other people's judgments points the same way. In 2008 Vazire and Matthias Mehl compared people's ratings of their own daily behavior, and their friends' ratings of them, with a record of what people really did, taken from short audio clips recorded through the day. Neither source won across the board, and what each knew best differed by behavior. In workplace research, Brian Connelly and Deniz Ones reported in 2010, in a meta-analysis, that personality ratings from other people predicted job performance better than self-ratings did.
+
+None of this makes friends oracles. They see you in limited settings, they like you, and they may be too polite. To use the finding, ask several people who see you in different settings, and ask about specific behavior and not a verdict. How often do I interrupt in meetings? When have you seen me avoid something difficult? Those work better than asking whether you are a good listener. Where several people independently say the same thing, treat it as data about how you come across. The Johari window, devised by Joseph Luft and Harrington Ingham in 1955, labeled this region the blind spot: what others see in you that you do not.
+
+# Trusting your own mind more than your actions
+@src Pronin and Kugler, J. Experimental Social Psychology, 2007; Nisbett and Wilson, 1977
+@conf solid
+
+Ask people whether they are biased and most will say that they are less biased than others. In 2002 Emily Pronin, Daniel Lin and Lee Ross named this the bias blind spot, after finding that people rated themselves as less susceptible than the average person to many named biases. In 2007 Pronin and Matthew Kugler proposed that part of the cause lies in how the two judgments are made. When we judge other people, we look at what they do. When we judge ourselves, we look inward, at our thoughts and intentions, and since those feel clean, we conclude that we were fair. They called our trust in that inner view the introspection illusion.
+
+There is good reason to doubt the inner view. In a 1977 review, Richard Nisbett and Timothy Wilson argued that people often do not know what caused their choices and explain them with plausible theories. In one of their studies, shoppers in a department store were asked to pick the best of four identical pairs of stockings laid out in a row. They favored the pair on the right, about four times as often as the one on the left, and when asked, they denied that position mattered and cited the texture and the knit. In 2005 Petter Johansson and his colleagues showed people two faces, asked them to pick the more attractive, then used sleight of hand to hand over the photo that they had not picked. Most people did not notice, and many then gave fluent reasons for a choice that they had not made.
+
+Pronin and Kugler's studies fit the account. People treated their own inner thoughts as strong evidence about whether they were biased, but for other people, they relied on behavior. When people read an article about how little access we have to the causes of our own behavior, the gap between how biased they thought they were and how biased they thought others were got smaller. Being smart does not remove the blind spot. In 2012 Richard West, Russell Meserve and Keith Stanovich reported that people of higher cognitive ability had no smaller a blind spot.
+
+None of this means that introspection is useless. It is the only way to know what you feel and what you intend. What it is poor at is the causes of your judgments and whether they were slanted. So treat the feeling of being fair as weak evidence, and check the record. Whom did you hire or praise, and how did you grade the first paper compared with the last? Decisions that matter can be made by criteria set in advance, or with names removed, so that your behavior has less room to drift.
+
+# Naive physics
+@src McCloskey, Caramazza and Green, Science, 1980; Halloun and Hestenes, 1985; Hake, 1998
+@conf solid
+
+Imagine a ball rolling through a C-shaped tube lying flat on a table. When it comes out of the end, what path does it follow? In 1980 Michael McCloskey, Alfonso Caramazza and Bert Green asked college students to draw the path, and many drew a curve. The correct answer is a straight line, along the direction the ball was moving when it left the tube, because nothing pushes it sideways once the walls are gone. The same is true of a stone released from a sling, or a hammer thrown at a track meet: it flies off along a tangent and does not keep curving.
+
+McCloskey argued that the answers were not random slips. They fit a consistent belief that a moving object carries something inside it, put there by whatever set it going, which keeps it moving and which can be bent and then fade. That is close to the impetus theory of medieval philosophers such as Jean Buridan in the fourteenth century, who proposed that a thrower gives a projectile an impetus that sustains its flight. McCloskey called such beliefs naive physics. In a later study with colleagues, in 1983, many people said that an object dropped by someone walking along would fall straight down and not continue forward as it fell.
+
+These beliefs are not only a problem of beginners. In the 1980s Ibrahim Halloun and David Hestenes tested college physics students and found that common-sense ideas about motion were widespread at the start and often survived the course. Hestenes and colleagues turned such questions into the Force Concept Inventory in 1992. In 1998 Richard Hake collected results from about 6,000 students in 62 courses. Courses that made students predict, argue and test ideas, which he called interactive engagement, gained about twice as much as traditional lecture courses, with average normalized gains of about 0.48 against about 0.23, where 1.0 would mean learning every point missed on the pretest.
+
+The beliefs are not foolish. In a world with friction, objects do stop when you stop pushing, so a rule linking motion to a continuing push works well on most days. A 2013 study by Peter Battaglia, Jessica Hamrick and Joshua Tenenbaum found that people's judgments about, for example, whether a tower of blocks will fall resemble a rough mental simulation of real physics. The intuition breaks in particular cases, such as frictionless motion or release from a curve. What replaces a belief like this is rarely a formula heard in a lecture. It is a prediction that you commit to and then see fail. If you want to change your own model of something, write down what you expect to happen first, and then test it.
+
+# To fix a misconception, face it
+@src Guzzetti et al., Reading Research Quarterly, 1993; Posner et al., 1982; Johnson and Seifert, 1994
+@conf solid
+
+How do you get someone to give up a wrong idea? In 1993 Barbara Guzzetti, Tonja Snyder, Gene Glass and Warren Gamas combined the results of many studies of science teaching, from both reading research and science education, and looked at which methods changed students' misconceptions. Among the most effective were refutation texts and class discussion that confronted the wrong idea directly. A refutation text states the common misconception, says that it is wrong, and then explains the correct account and why it works. Texts that gave only the correct account tended to do less.
+
+A theory of conceptual change explains why. In 1982 George Posner, Kenneth Strike, Peter Hewson and William Gertzog argued that people give up an idea only when four conditions are met. They are dissatisfied with the old one, the new one is understandable, it is believable, and it explains more. A plain correct explanation can meet the second and third conditions and still fail the first, since nothing has shown the reader that the old idea was a problem. Later reading studies, led by Panayiota Kendeou and Paul van den Broek, reported that refutation texts bring the old and new ideas to mind together, so the reader can see them in conflict.
+
+Naming a myth has its own risks, and the research on them is more careful than the popular advice. In a 1994 study by Hollyn Johnson and Colleen Seifert, people read a report of a warehouse fire that first said paint and gas cylinders had been stored in a closet, and later said that the closet had in fact been empty. Many people still blamed the cylinders when answering questions afterward. The retraction worked better when it supplied another explanation, such as evidence of arson, than when it only said that the first claim was false. So a correction should fill the gap that the old idea leaves. The fear that corrections make people believe a myth more, the so-called backfire effect, has mostly not held up. A 2019 study by Thomas Wood and Ethan Porter, with thousands of participants and dozens of issues, found essentially none.
+
+The form is easy to copy for your own use. When you want to unlearn something, write three lines. First, the old belief, stated fairly. Second, why it seemed right, since it usually had a reason. Third, what shows that it fails and what the correct account is, with a case you can picture. Reviews report that the advantage of refutation texts over plain correct texts varies between studies, so expect to return to the correct idea and use it more than once.
+
+# The feeling of rightness
+@src Thompson, Prowse Turner and Pennycook, Cognitive Psychology, 2011; Frederick, 2005
+@conf solid
+
+When you give a quick answer to a problem, what tells you whether to stop or think again? In 2011 Valerie Thompson, Jamie Prowse Turner and Gordon Pennycook tested an idea that has become popular in reasoning research: the first answer comes with a feeling of rightness, and that feeling decides how much more effort you spend. They used a two-response method. People gave their first answer to a reasoning problem, such as a syllogism, as fast as they could and rated how right it felt. Then they could take as long as they liked to reconsider and answer again.
+
+The ratings predicted what happened next. When the first answer felt very right, people spent little time reconsidering and rarely changed it. When it felt less right, they thought longer and changed their answers more often. In the authors' account, the feeling is a signal that tells the slower, effortful kind of thinking whether to switch on. Later work by Thompson and colleagues, in 2013, suggested that part of what produces the feeling is fluency: answers that come to mind quickly and easily feel more right.
+
+That is the trouble, because wrong answers can come quickly too. Shane Frederick's bat-and-ball question, from 2005, is the standard example. A bat and a ball cost $1.10 together, and the bat costs a dollar more than the ball. How much is the ball? Ten cents comes to mind at once and feels right. It is wrong, because then the bat would cost $1.10 and the total would be $1.20. The ball costs five cents. Frederick found that many students at selective universities gave the quick answer. There is a small sign that people are not completely fooled. In studies by Wim De Neys and colleagues, people who gave the intuitive wrong answer to problems of this type were somewhat less confident than when the same kind of problem had an intuitive answer that happened to be correct.
+
+Neither the feeling nor intuition is the enemy. Where people get practice with fast feedback, quick judgments are often good, and Daniel Kahneman and Gary Klein concluded in 2009 that expert intuition can be trusted in such settings and not in noisy ones. The feeling of rightness is therefore a reason to slow down in particular situations: when the problem is of a kind where quick answers are known to go wrong, such as percentages and probabilities, when the stakes are high, or when an answer feels right mainly because it came instantly. Ask whether it feels right because you worked it out or because it was easy to think of. Then do the check.
+
+# We prefer the worse way to study
+@src Kornell and Bjork, Psychological Science, 2008; Rohrer and Taylor, 2007; Brunmair and Richter, 2019
+@conf solid
+
+In 2008 Nate Kornell and Robert Bjork had people learn to recognize the styles of painters. People studied paintings by twelve artists, and a given artist's paintings were either shown one after another in a block, which is called massing, or mixed in among the paintings of other artists, which is called interleaving. Then people were tested on new paintings by the same artists, so that they had to identify a style and not memorize a picture. Learning was better when the paintings had been mixed.
+
+Yet people did not see it. Across the experiments, more than four in five rated the block as at least as effective as the mixed order, although only about 15 percent of them had actually done better with it. The mixed order feels worse. It is slower going, the styles blur into one another, and each new painting makes you compare it with what you have already seen. That difficulty is the point. It forces you to notice what separates one artist from another, and not just what the paintings of one artist have in common. Bjork calls helpful effort of this kind a desirable difficulty.
+
+The same pattern appears outside art. In 2007 Doug Rohrer and Kelli Taylor had college students learn to find the volumes of four kinds of solid, practicing either one kind at a time or all four mixed together. During practice, the one-kind-at-a-time group scored far higher, about 89 percent against about 60 percent. A week later the order reversed, with roughly 63 percent for the mixed group against about 20 percent for the grouped one. Anyone who judged by how the practice went would have picked the wrong method.
+
+The effect is not universal. A 2019 meta-analysis by Monika Brunmair and Tobias Richter found that interleaving helped on average, but that the size of the benefit depended on the material, and it was weaker or absent for some kinds, such as word lists. It seems to help most when what you must learn is to tell similar things apart, as with painting styles, bird species or types of math problem. The practical rule is this. When you practice a skill that has several types, mix them, so that you must choose the method each time, and do not judge the result by how smooth the practice felt. Judge it by a test a few days later.
+
+# A smooth lecture feels like learning
+@src Carpenter et al., Psychonomic Bulletin and Review, 2013; Carrell and West, 2010; Deslauriers et al., 2019
+@conf solid
+
+In 2013 Shana Carpenter, Miko Wilford, Nate Kornell and Kellie Mullaney made two video lectures on the same scientific topic, with identical content. In one, the lecturer was fluent, speaking smoothly with eye contact and without notes. In the other, the lecturer was disfluent, looking down at notes and hesitating. After watching, students were asked how much they thought they would remember, and then they were tested.
+
+The students who watched the smooth lecture predicted that they would learn more. Their test scores did not differ from those of students who watched the hesitant lecture. The speaker's fluency changed the feeling of learning and not the learning. People take ease of following as a sign of understanding, which is the same mistake as taking a smooth reading of a text as proof that you know it.
+
+The mistake is old and expensive. In 1973 Donald Naftulin, John Ware and Frank Donnelly hired an actor to give an expressive lecture, full of nonsense, on a subject he knew nothing about, to audiences of educators and mental-health professionals. The audience rated it favorably. The study, usually called the Dr. Fox experiment, had a small sample and no control group, so it proves less than its fame suggests, but later experiments with better designs also found that an engaging delivery raises ratings more than it raises learning. Real classrooms show a similar gap. At the U.S. Air Force Academy, where students were assigned to professors at random, Scott Carrell and James West found in 2010 that professors whose students did best in an introductory course and rated them highest tended to have students who did worse in the later courses that depended on it. And in a 2019 experiment at Harvard, Louis Deslauriers and colleagues found that physics students felt that they had learned less from active, effortful classes than from polished lectures, although they scored higher after the active ones.
+
+None of this means that smooth teaching is bad. A clear explanation helps people follow an argument. The point is that how easy something felt is a poor measure of what you took away. After a lecture or a video, close it and write down the main points from memory, and then check them. Whether you can still do that a day later is the real test.
+
+# The doorway effect
+@src Radvansky, Krawietz and Tamplin, QJEP, 2011; Godden and Baddeley, 1975
+@conf mixed
+
+You walk into the kitchen to get something, and by the time you arrive you cannot think what. Gabriel Radvansky of the University of Notre Dame and his colleagues have studied this since 2006. In a 2011 paper, Radvansky, Sabine Krawietz and Andrea Tamplin tested whether the doorway itself is to blame. People carried objects through virtual or real spaces and were later asked to remember what they were carrying. They forgot more after passing through a doorway than after walking the same distance within one room.
+
+The proposed explanation comes from work on event memory. People break experience into events, and the mind seems to file each event as a unit. A doorway is a natural boundary between events. Radvansky argues that when the boundary is crossed, the mental model of what was going on in the previous room is replaced by one for the new room, and information from the old one becomes harder to retrieve. This fits an older finding about context. In 1975 Duncan Godden and Alan Baddeley had scuba divers learn word lists either on the shore or under water and then recall them in either place. Recall was best when the place of recall matched the place of learning.
+
+Some caution is needed. The doorway effect is a laboratory finding about memory for objects in a task, and not a full account of why you went to the kitchen. Some later attempts to repeat it have found a weaker or less consistent effect. Everyday forgetting also has other causes, above all an intention that was never firmly stored because attention was on something else. Context effects in general are real but modest in size, as reviews of the research have found.
+
+The tip that follows is cheap. If you have forgotten what you came for, go back to the place where you first thought of it, or picture it. Both recreate the context in which the intention was formed. Better still, say the errand aloud before you leave, or look at a note, so that remembering does not depend on the room you are standing in.
 
 # Why talking it over helps
-@src Smith et al., Science, 2009
+@src Smith et al., Science, 2009; Freeman et al., PNAS, 2014; Mazur's peer instruction method
+@conf solid
 
-In large university courses, instructors often ask a question and have students vote on it, then discuss it with a neighbor, and then vote again. The second vote is usually better. Is this because the students who know the answer persuade the rest? In 2009 Michelle Smith and her colleagues tested it in a genetics course.
+In many large university courses, the instructor asks a multiple-choice question, students vote with a handheld device, discuss with a neighbor and vote again. The second vote is usually better. This method, called peer instruction, was developed by the Harvard physicist Eric Mazur in the early 1990s. A skeptic could say that the improvement is only copying, with the students who know the answer persuading the rest. In 2009 Michelle Smith and her colleagues tested that explanation in a genetics course at the University of Colorado, in a paper in Science.
 
-After discussion, students answered a new question on the same idea, alone. Their scores went up, and they went up even for groups in which no one had known the right answer at the start. So the students weren't simply copying the others. They were working out the idea together. Explaining and challenging each other's answers seems to produce understanding that none of them had alone. It's a good reason to study with someone.
+After the discussion, students answered a new question on the same idea, working alone, so that nobody could copy. Their scores rose, and they rose even when students had talked with partners who also had the wrong answer at the start. So the gain was more than the transfer of an answer from someone who already had it. In the discussion, the students seem to have worked out the idea together, by explaining their reasoning, noticing where it did not fit, and putting together something that neither had at the start.
+
+Larger studies show the broader pattern. A 2014 meta-analysis of 225 studies by Scott Freeman and colleagues, in the Proceedings of the National Academy of Sciences, found that students in science, technology, engineering and mathematics courses with active learning, which includes this kind of discussion, scored about half a standard deviation better on exams. They also failed less often, at about 22 percent against about 34 percent in traditional lectures.
+
+There are limits. The Colorado study covered one course and one kind of question, and discussion needs something to work with. Mazur advises that if fewer than about a third of the class gets the first vote right, the idea should be taught again, and if more than about seven in ten get it right, there is little to discuss. What you gain from a study partner also depends on what you do. Ask each other for reasons and not only answers, commit to an answer before talking so that you cannot be pulled along, and try to explain the idea without looking at your notes. That is the part of the classroom method that carries over to two people at a kitchen table.
+

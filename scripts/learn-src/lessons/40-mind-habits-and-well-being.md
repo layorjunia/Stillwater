@@ -2,11 +2,16 @@
 @conf solid
 
 # The what-the-hell effect
-@src Herman & Mack, Journal of Personality, 1975
+@src Herman and Mack, J. Personality, 1975; Polivy, 1976; Adams and Leary, 2007; Gollwitzer and Sheeran, 2006
+@conf mixed
 
-In 1975 Peter Herman and Deborah Mack ran an odd experiment on dieters. They told people that they were testing taste, and gave some of them a milkshake or two, and others none. Then everyone was asked to rate several flavors of ice cream, and could eat as much as they wanted. The ice cream was weighed afterward.
+In 1975 Peter Herman and Deborah Mack tested a puzzle about dieting. College students who had been classed as restrained eaters, meaning chronic dieters, and students who were not came to a lab for what they were told was a study of taste. Some drank no milkshake first, some drank one and some drank two. Then all of them were asked to rate several flavors of ice cream and could eat as much as they wanted, while the experimenters weighed the tubs afterward.
 
-People who weren't dieting ate less ice cream after the milkshakes, as you'd expect from a full stomach. Dieters ate more. Having broken their diet, they seemed to decide that the day was spoiled, and let go. The effect has been called what-the-hell. It applies to habits of all kinds. One slip can turn into a binge, because the slip feels like failure. The cure is to treat a slip as one meal, not as the end of the plan.
+The unrestrained eaters behaved as you would expect: the more milkshake they had drunk, the less ice cream they ate. The restrained eaters did the opposite. After one or two milkshakes they ate more ice cream than those who had had none. Herman and his colleagues called this counter-regulation, and the popular label is the what-the-hell effect: a dieter who feels that the day's limit has been broken decides that the rest of the day is spoiled and stops trying. In 1976 Janet Polivy reported that belief did much of the work, since dieters who were told that a shake was high in calories ate more afterward, whatever its real content.
+
+The effect fits a mental habit known as all-or-nothing thinking, in which one lapse is read as proof that the whole plan has failed. Later work finds that the style of control matters. Researchers who separate rigid control, with strict rules and no exceptions, from flexible control, which allows some give, report that rigid control goes with more overeating and flexible control with better weight outcomes. The picture is not simple, since the restraint scale also picks up people who tend to overeat anyway, and not every study finds the effect.
+
+Two things have some evidence for helping. In 2007 Claire Adams and Mark Leary had restrictive eaters eat a doughnut, then gave half of them a short message that everyone eats unhealthy food sometimes and that they should not be hard on themselves, and then offered candy. Those who had received the self-compassion message ate less candy than the others, not more. The other is an if-then plan made in advance for lapses, such as: if I eat more than I planned at a meal, then my next meal goes back to the plan. In an analysis of 94 studies, Peter Gollwitzer and Paschal Sheeran found that plans of this kind had a medium-to-large effect on reaching goals. A slip is one meal, and what you do next decides whether it stays one.
 
 # Optimism and a longer life
 @src Lee et al., PNAS, 2019
@@ -20,40 +25,64 @@ This was an observational study, so it does not show that optimism itself length
 A reasonable conclusion is that optimism is a marker for something worth having, and that it can be nurtured, though no one has shown that a particular exercise will add years. In the meantime, it is useful to notice how you talk about the future. If you expect the worst by habit, try one concrete step that would make a good outcome more likely, such as a walk, a phone call or an appointment. The steps are where optimism and health meet.
 
 # A reason to get up
-@src Hill & Turiano, Psychological Science, 2014
-
-Having a purpose in life means feeling that your life has direction and that your activities matter. In 2014 Patrick Hill and Nicholas Turiano used data from a large American study that followed about six thousand adults for fourteen years. At the start, each person answered questions about their sense of purpose.
-
-People with a stronger sense of purpose were less likely to die during the follow-up. The link held for young, middle-aged and older adults, and after the researchers took account of other things that matter for health, such as how positive people felt and the quality of their relationships. It's a correlation, and it's possible that illness reduces purpose as well as the other way round. But it suggests that a sense of meaning is more than a nice feeling.
-
-# Chasing happiness
-@src Mauss, Tamir, Anderson & Savino, Emotion, 2011
+@src Hill and Turiano, Psychological Science, 2014; Sone et al., 2008; Cohen et al., Psychosom Med, 2016
 @conf mixed
 
-It seems sensible to want to be happy, and to try. In 2011 Iris Mauss and her colleagues asked what happens when people place a very high value on happiness. In one study, people who valued happiness more reported less of it in their own lives, and more symptoms of depression. In another, people who were told to read a newspaper article extolling the importance of happiness felt worse after watching a happy film than people who read a neutral article.
+Purpose in life means having goals that give your days direction and the sense that what you do matters. In 2014 Patrick Hill and Nicholas Turiano used data from Midlife in the United States, a long-running national study of adults aged 20 to 75 at the start, with a sample of more than 6,000 people. At the beginning, each person answered questions that measure purpose, with statements about having a sense of direction and goals in life. The researchers then followed them for 14 years, during which 569 of them died, about 9 percent.
 
-The explanation they offered is that if you set a high standard for how happy you should be, you're likely to be disappointed, and the disappointment makes you less happy. The findings were not the same in every situation, and some later work gives a more mixed picture. But the idea is a useful one. It may be better to focus on doing things that matter, and let the feeling come.
+People with a stronger sense of purpose were less likely to die during the follow-up. The link was similar for young, middle-aged and older adults, and it held after the researchers took account of other things that affect health, including age, sex, income, education, illness and other measures of well-being such as positive feelings and good relationships. Other studies have found similar patterns. In 2008 Toshimasa Sone and colleagues followed more than 43,000 Japanese adults and found that those who said they had no ikigai, the Japanese word for something to live for, had a higher death rate over about seven years. A 2016 meta-analysis led by Randy Cohen pooled ten studies of more than 130,000 people and reported a lower risk of death for those with high purpose, roughly 17 percent lower.
+
+The limits are real. These are observational studies, and purpose was reported by the people themselves. Illness, pain, grief or depression can reduce purpose as well as the other way round, so poor health may produce low purpose and not only follow from it. Purpose also overlaps with traits such as optimism and conscientiousness, which are linked to health. No one in these studies was randomly assigned to gain purpose, so they do not show that raising it would add years. Proposed routes are that people with purpose exercise more, use preventive care and stay more socially connected, and that purpose may calm physical stress responses, but the evidence for these is partial.
+
+What the work does show is that how a person feels about what they are for is a measurable part of health, and not a soft extra. Purpose is also not a single grand calling. In these studies it is measured by questions about everyday direction, and it can come from caring for a family member, a craft, a job, a cause or a long project. So the question the research suggests asking is a small one. It is what in your week you would miss if it were gone.
+
+# Chasing happiness
+@src Mauss et al., Emotion, 2011; Schooler, Ariely and Loewenstein, 2003; Ford et al., 2014 and 2015
+@conf mixed
+
+Wanting to be happy seems harmless, but in 2011 Iris Mauss, Maya Tamir, Craig Anderson and Nicole Savino asked what follows when people place a very high value on it. In one study, people who rated happiness as more important to them reported lower well-being. A correlation like that could run either way, so the team also ran experiments. Some volunteers read a newspaper article that praised the importance of happiness and others read a neutral one, and then everyone watched a happy film clip. Those who had read about the value of happiness said that they felt less happy after the film. Brock Ford and colleagues reported in 2014 that valuing happiness was also associated with more depressive symptoms and with a greater chance of a depression diagnosis.
+
+The explanation the authors gave is about standards. If you hold a high standard for how happy you should be, ordinary good moments can look like shortfalls, and the disappointment lowers your mood. A related idea is that watching your own feelings closely gets in their way. In a 2003 study, Jonathan Schooler, Dan Ariely and George Loewenstein had people listen to music, and those told to try to feel as happy as possible while listening reported less happiness than those who simply listened.
+
+Culture and context matter. The paradox in the Mauss studies seemed to appear mainly in comfortable or positive situations, where the gap between the standard and the moment shows. In 2015 Ford and colleagues compared several countries and found that the link between valuing happiness and well-being differed by culture, being negative in the North American samples and not in the East Asian samples that they tested.
+
+The findings are not a case against caring about well-being. The effects were modest, some results came from small samples of students, and other research finds that deliberately practicing things such as kindness or gratitude can raise happiness a little. The useful point is the difference between valuing happiness as a demand on each moment and valuing it as the by-product of a life spent on things that matter to you. If you notice yourself checking whether you are happy yet, that checking is the part that the research points to as counterproductive. Put attention on what you are doing, and see what mood follows.
 
 # Keeping score
-@src Harkin et al., Psychological Bulletin, 2016
+@src Harkin et al., Psychological Bulletin, 2016; Hollis et al., 2008; Carver and Scheier, 1982; Etkin, 2016
+@conf solid
 
-If you want to reach a goal, does it help to track your progress? In 2016 Benjamin Harkin and his colleagues combined 138 experiments, with almost twenty thousand people in total. In each study, some people were prompted to monitor their progress toward a goal, such as eating better or saving money, and others were not.
+If you want to reach a goal, does it help to keep track of how you are doing? In 2016 Benjamin Harkin and colleagues gathered 138 randomized experiments, with almost 20,000 people in total, to find out. In each, some people were prompted to monitor progress toward a goal, such as eating more healthfully, exercising or saving money, and others were not, and the researchers compared how many reached the goal. Monitoring helped, with an effect of about 0.4 of a standard deviation, which is small to medium but reliable.
 
-Monitoring helped, with a modest but reliable benefit. It helped more when people wrote their progress down, rather than keeping it in their heads, and when they made it public, for example by reporting it to others. It matters, too, what you monitor. Tracking your behavior mainly changes your behavior. If you want to change an outcome, such as your weight, it's best to track that. It's a simple reason to keep a log.
+The benefit was larger when people recorded their progress physically, such as writing it in a log or a spreadsheet, than when they kept it in their heads, and larger again when the record was made public, for instance by reporting it to other people. What was monitored mattered too. The review reported that monitoring a behavior tended to improve that behavior, and monitoring an outcome, such as weight, was the better way to change that outcome.
+
+Control theory gives the logic. Charles Carver and Michael Scheier argued in 1982 that goal pursuit works like a thermostat: you compare where you are with a standard and act on the gap, and without a measurement there is nothing to compare. Real-world data fit. In a Kaiser Permanente trial of about 1,700 adults, reported by Jack Hollis and colleagues in 2008, those who kept daily food records lost about twice as much weight over six months as those who kept none. That result was observational on this point, because the people who chose to keep records may have been more committed, so it supports the meta-analysis but does not prove it.
+
+Tracking has costs and limits. Seeing no progress can be discouraging, and the effect in the review is modest. Jordan Etkin reported in 2016 that measuring an activity, such as counting steps, can reduce enjoyment of it by shifting attention from the activity to the number. For people with a history of disordered eating, counting numbers can feed the problem, which is a reason to take medical advice before tracking food. For most goals, a simple log kept in writing, checked at a set time each week and shared with someone, is the version that the evidence supports best.
 
 # Kindness is good for the giver
-@src Curry et al., Journal of Experimental Social Psychology, 2018
+@src Curry et al., J. Exp. Soc. Psychol., 2018; Dunn, Aknin and Norton, Science, 2008; Weinstein and Ryan, 2010
+@conf solid
 
-We usually think of acts of kindness as good for the receiver. In 2018 Oliver Curry and his colleagues asked whether they are good for the giver as well. They combined the results of twenty-seven experiments, involving about four thousand people, in which some people were asked to do kind things and others were not, and well-being was measured afterward.
+We usually think of kindness as something that helps the person who receives it. In 2018 Oliver Curry and colleagues asked whether it also helps the person who gives. They combined 27 experiments, involving 4,045 people, in which some participants were assigned to perform kind acts and others were not, and then well-being was measured. The measures were self-reported happiness, life satisfaction and similar ratings.
 
-Those who performed acts of kindness reported a small to medium increase in well-being. The effect did not seem to depend on age, sex or the kind of kindness, and the researchers found no sign that unpublished studies were missing. It isn't large, and the benefit is probably a bit bigger when the act is of real help, and is done by choice. But it's cheap, and it's one of the more reliable ways of feeling a little better.
+Those who performed acts of kindness reported higher well-being, with an effect of about 0.28 of a standard deviation, small to medium. The effect was not moderated by age, sex, type of participant or kind of kindness, and the authors found no sign that unpublished studies with null results were missing. It is not a large effect, and it comes from short studies in which participants knew that they were part of a study of kindness, so some of the gain may reflect what they thought was expected of them.
+
+Other work adds detail. In 2008 Elizabeth Dunn, Lara Aknin and Michael Norton gave students $5 or $20 in the morning and told them to spend it by evening, either on themselves or on someone else. Those who spent it on someone else reported being happier that evening, and the amount of money made no difference. Aknin and colleagues later found a link between giving and happiness in survey data from 136 countries. A study by Netta Weinstein and Richard Ryan in 2010 suggests that choice matters: helping raised the helper's well-being when it was freely chosen and not when the helper felt pressured. And in a 2005 study by Sonja Lyubomirsky and colleagues, students who did five kind acts in a single day each week for six weeks became happier, while those who spread the acts across the week did not.
+
+So kindness is no cure for anything, but it is one of the cheaper and more reliable small boosts, and the research suggests a few ways to get more from it. Choose acts that are real help to a real person, do them because you decided to and not because you were pushed, and make them noticeable instead of automatic. Bundling several into one day, as in the 2005 study, may be one way of making them stand out.
 
 # Procrastination's bill arrives late
-@src Tice & Baumeister, Psychological Science, 1997
+@src Tice and Baumeister, Psychological Science, 1997; Steel, Psychological Bulletin, 2007; Sirois and Pychyl, 2013
+@conf solid
 
-Putting things off is a form of relief, at least at first. In 1997 Dianne Tice and Roy Baumeister followed college students through a semester. Early in the term, those who tended to procrastinate on a term paper reported less stress and fewer health problems than the others. They were enjoying their free time.
+Putting things off feels good at first. In 1997 Dianne Tice and Roy Baumeister followed 44 college students in a health psychology course through a semester. Early on, those who scored as procrastinators, meaning that they tended to put off tasks such as a term paper due near the end of the term, reported less stress and fewer symptoms of illness than the others. They were enjoying their free time.
 
-But by the end of the term, the picture had reversed. The procrastinators reported more stress and more illness, and they turned in worse work. Overall they came out behind. It's a clear pattern. The costs of delay are real, but they come later, and that's why delay is tempting. When you feel the urge to put off a task, it may help to remember that the relief is a loan.
+By the end of the term the picture had reversed. The procrastinators reported more stress and more illness, and they handed in work later and earned lower grades on the paper and in the course. Totaled over the semester, they came out behind, with more symptoms overall. The study was small and used one course and self-reported symptoms, so it shows a pattern more than a proof, but later research has found similar links. Fuschia Sirois and colleagues, for example, have reported that procrastination goes with delaying visits to doctors and other health behaviors.
+
+Why do people do it when the bill is so predictable? Sirois and Timothy Pychyl describe procrastination as short-term mood repair: a task that brings anxiety, boredom or doubt is put off because avoiding it relieves the feeling now, at the cost of the future self. Piers Steel's 2007 meta-analysis, which covered hundreds of findings, proposed temporal motivation theory, in which the pull of a task grows with its expected reward and your confidence of success, and shrinks the more impulsive you are and the further off the payoff or deadline is. A deadline that is weeks away has little force against a pleasant distraction today, and then it rises as the date nears, which is why last-minute work feels like a sudden emergency.
+
+The practical evidence is about making the start concrete. In 1997 Peter Gollwitzer and Veronika Brandstätter asked students to write a report about how they spent Christmas Eve and send it in within two days afterward. Students who had planned in advance exactly when and where they would write it were far more likely to hand it in, roughly twice as many as those who had only the intention to do so. So the relief of delay is a loan with interest, and a specific plan, such as which desk and which hour, is one of the better-studied ways to avoid taking it out.
 
 # Meeting your future self
 @src Hershfield et al., Journal of Marketing Research, 2011
@@ -68,35 +97,53 @@ There are limits worth knowing. A review by the US Department of Labor's clearin
 The idea itself is easy to use. If you are putting something off that helps only your future self, such as saving, exercise or a health check, try writing a short letter to yourself at 70 and then one from that older person to you. Or look at a photograph of an older relative and ask what you would want them to say to you. It is easier to take care of someone you can picture.
 
 # Introverts and acting outgoing
-@src Zelenski, Santoro & Whelan, Emotion, 2012; Zelenski et al., JPSP, 2013
+@src Zelenski et al., Emotion, 2012; Zelenski et al., JPSP, 2013; Fleeson et al., JPSP, 2002
 @conf mixed
 
-Most introverts would rather not act like extraverts. In 2012 John Zelenski and his colleagues asked people to take part in a discussion, and told some of them to act in an assertive, talkative way. Others were asked to act in a quiet, reserved way. Afterward, people rated how they felt.
+Many introverts feel that being asked to act outgoing is a kind of falseness. Introversion, as psychologists use the word, is a preference for quieter, less stimulating settings and smaller circles; it is different from shyness, which is fear of social judgment. In 2012 John Zelenski and colleagues tested what happens when introverts do the opposite of their preference. People took part in a group discussion in the lab. Some were told to act extraverted, meaning talkative, assertive, bold and energetic, and others to act introverted, meaning deliberate, quiet and reserved. Afterward they rated their mood.
 
-Both introverts and extraverts felt more positive after acting extraverted, and the introverts had not expected it. They underestimated how good it would feel. There seem to be some costs, since acting against your nature can be tiring, and not all studies agree. But it suggests that when you hesitate to join in, your forecast of the experience may be too gloomy. A short try may be worth it.
+Both introverts and extraverts reported more positive mood after acting extraverted. The introverts, who were also asked beforehand to predict how they would feel, expected acting extraverted to be less pleasant than it turned out to be, and a 2013 follow-up by Zelenski and colleagues confirmed that introverts underpredicted the benefit. The idea fits earlier work by William Fleeson and colleagues in 2002, who prompted people several times a day to report their behavior and mood and found that people felt more positive in moments when they acted more extraverted, whatever their usual personality.
+
+The picture has limits. Acting against your nature takes effort, and some studies find that the cost shows up as tiredness, and not every study finds the same mood gain. The lab task was also a short stretch with strangers, in a setting with some structure, which is easier than a long social weekend. The psychologist Brian Little argues that people can act out of character for things they care about but need what he calls a restorative niche, a quiet place to recover afterward.
+
+The main practical finding is about prediction and not about personality. When an introvert hesitates before speaking up at a meeting or joining a conversation, the forecast that it will be unpleasant may be too gloomy, and people in general are known to mispredict how future events will feel. A short try, such as asking one question or staying for the first half hour, tests the forecast against the experience, and a planned quiet period afterward takes care of the cost.
 
 # Dennis the dentist
-@src Pelham, Mirenberg & Jones, JPSP, 2002; Simonsohn, 2011
+@src Pelham, Mirenberg and Jones, JPSP, 2002; Simonsohn, JPSP, 2011; Nuttin, 1985
 @conf contested
 
-In 2002 Brett Pelham and his colleagues reported that people are drawn to things that resemble their own names. Using public records, they found that there were more dentists named Dennis or Denise than would be expected by chance, and more people named Louis living in St. Louis. They called it implicit egotism. We like what looks like us.
+In 2002 Brett Pelham, Matthew Mirenberg and John Jones published a paper titled Why Susie sells seashells by the seashore, arguing that people are drawn, without realizing it, to things that resemble their own names. They called it implicit egotism. Working from public records, they found that people were more likely than chance would suggest to live in places that resembled their names, such as Philip in Philadelphia, and to work in jobs that resembled their names, with more dentists named Dennis or Denise than expected from how common those names are, and more lawyers named Laura or Lawrence.
 
-The finding was striking and widely cited. In 2011 Uri Simonsohn looked again, and found that the patterns could come from other causes. Names tend to be common in certain families, ethnic groups and regions, which are also linked to jobs and places. The debate hasn't been closed. There may be a small preference for the familiar. But the dramatic version, that your name steers your life, has not held up well.
+The idea has a solid base. In 1985 the Belgian psychologist Jozef Nuttin described the name-letter effect: people rate the letters of their own names, especially the initials, as more attractive than other people do, and the finding has been repeated in many countries. The open question was whether such a mild liking could steer big decisions like a career or a move.
+
+In 2011 Uri Simonsohn took another look and argued that the dramatic results came largely from other causes. Names rise and fall in popularity across decades and differ across ethnic groups and regions, and so do jobs and places of residence. A name that was common among people born in a certain decade or region will match whatever jobs and places those groups tend to have. When he accounted for such confounds, much of the effect shrank. Pelham and colleagues replied with further analyses, and the debate has not been fully closed. There may be a small preference for the familiar in choices where little else guides us.
+
+The lesson is partly about method. A pattern in public records is only as good as its comparison group. Before accepting that dentists are named Dennis because of the name, you need to ask who else shares that name, in which decade and in which place. The dramatic version, that your name steers your life, has not held up well. The defensible version is quieter: people like what feels familiar, including the letters of their own name, and that preference exists but is small.
 
 # Born in January
-@src Barnsley & Thompson, 1988; Cobley et al., Sports Medicine, 2009
+@src Barnsley and Thompson, 1988; Cobley et al., Sports Medicine, 2009; Bedard and Dhuey, QJE, 2006
+@conf solid
 
-In the 1980s the psychologist Roger Barnsley and his colleagues noticed something in the hockey results. Among Canadian players in the top junior leagues, many more had been born in the first months of the year than in the last. Those born in January, February and March were the most common, and those born in October through December were the rarest.
+In the 1980s the psychologist Roger Barnsley and his colleagues went through the rosters of Canadian junior hockey teams and noticed something odd about the birthdays. Among players in the top leagues, far more had been born in the first months of the year than in the last. Those born in January, February and March were the most common, and those born in October, November and December were the rarest by a wide margin, with several times as many in the first group as in the last.
 
-The reason is the age cut-off for youth leagues. Children are grouped by calendar year, so a boy born in January is almost a year older than one born in December, and at ten that makes a big difference in size and skill. The older boys are picked for the better teams, get more coaching, and improve more. The relative age effect has since been seen in many sports, and in schools. A small head start, at the right time, can be amplified.
+The cause is an age cut-off. Youth leagues group children by calendar year, so a boy born in January is almost a full year older than a boy born in December in the same group. At nine or ten, that difference is large in size, strength and experience. The older boys look better, so they are picked for the better teams, get more ice time and better coaching, and improve more, which makes the early gap grow. Younger boys in the group tend to be passed over and are more likely to quit. The sociologist Robert Merton called such snowballing the Matthew effect, after a line in the Gospel of Matthew, and Malcolm Gladwell brought the hockey example to a wide audience in his 2008 book Outliers.
+
+The effect is widespread. A 2009 meta-analysis by Stephen Cobley and colleagues, covering many studies of sport, found relative age effects that tended to be larger among boys, in the teen years and at higher levels of selection, in sports such as hockey, baseball and soccer. It is seen in schools too. In a 2006 study using international test data, Kelly Bedard and Elizabeth Dhuey found that the oldest children in a class scored several percentile points higher than the youngest, with gaps of roughly 4 to 12 percentile points in fourth grade that shrank to about 2 to 9 in eighth grade.
+
+The practical question is what to do. Some organizations have tried moving cut-off dates, rotating them or grouping young athletes by physical maturity and not by age, in what is called bio-banding, though the evidence on how well these work is limited. For parents and coaches, the lesson is not to read an early lead as talent, or a late birthday as a lack of it. A small head start, at the right moment and with selection built on top of it, can look like a gift of nature when it is partly an accident of the calendar.
 
 # Give them what they asked for
-@src Flynn & Adams, JESP, 2009; Gino & Flynn, JESP, 2011
+@src Flynn and Adams, J. Exp. Soc. Psychol., 2009; Gino and Flynn, 2011; Waldfogel, Am. Econ. Rev., 1993
 @series sell
+@conf solid
 
-Most of us would like to give a gift that surprises someone. In 2009 Francis Flynn and Gabrielle Adams found that gift givers tend to think that a more expensive gift will be more appreciated. Recipients didn't care about the price as much as the giver thought. The giver's expectation and the receiver's feelings didn't line up.
+Most of us would like our gifts to be a surprise. In 2009 Francis Flynn and Gabrielle Adams found that gift givers hold a belief that does not match the receivers' experience: givers expect that a more expensive gift will make the recipient feel more appreciative, while recipients' appreciation was not much related to price. A giver who spends more is buying a feeling that the recipient does not have.
 
-In 2011 Francesca Gino and Francis Flynn compared gifts that had been asked for with gifts chosen by the giver. People who got what they had requested said they liked them more and felt more appreciative than people who got unrequested gifts. The givers hadn't expected this. They had thought that asking for what you want is a bit cold. The lesson is that practical gifts are not a failure of imagination. Often the best gift is the one that is wanted.
+Money is one example of a general gap. Givers think about the moment of giving and want it to be a pleasant surprise, while recipients think about use over time. Researchers including Jeff Galak describe this as gifts that are great to give but not to get, and in 2014 Baskin and colleagues reported that recipients care more than givers expect about whether a gift is practical and easy to use. In 1993 the economist Joel Waldfogel estimated, from a survey of students, that recipients valued the gifts they received at between 10 and 33 percent less than what the givers had paid, a loss that he called the deadweight loss of Christmas.
+
+In 2011 Francesca Gino and Francis Flynn tested a simple fix, which is to ask. People who received a gift that they had requested, such as one from their own wish list, said they liked it more and felt more appreciative than people who received an unrequested gift. The givers had not expected this. They tended to think that giving what someone asked for was impersonal or a bit cold, and that a gift of their own choosing would show more thought.
+
+None of this means that a surprise is always a mistake. Most of these studies used students and small gifts, and a close friend who knows you well can guess right. But it supports a plain approach: ask what someone wants, or use a wish list or a registry, and when you are free to choose, pick something useful that they will actually use, or an experience. Cindy Chan and Cassie Mogilner reported in 2017 that experiential gifts, such as tickets to a show, left people feeling closer to the giver than material gifts of similar price did. A practical gift is not a failure of imagination. The best gift is often the one that the other person has already told you they want.
 
 # The happiness of looking forward
 @src Nawijn et al., Applied Research in Quality of Life, 2010

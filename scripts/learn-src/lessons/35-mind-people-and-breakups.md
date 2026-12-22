@@ -2,150 +2,278 @@
 @conf solid
 
 # When prophecy fails
-@src Festinger, Riecken & Schachter, When Prophecy Fails, 1956
+@src Festinger, Riecken and Schachter, When Prophecy Fails, 1956; Festinger, Cognitive Dissonance, 1957
 @conf mixed
 
-In 1954 a small group in the American Midwest believed the world would end in a great flood on December 21. A woman in the group said she was receiving messages from beings in space who would rescue the believers by flying saucer at midnight. The psychologist Leon Festinger and his colleagues joined the group in secret to see what would happen when the prophecy failed.
+For a few weeks in late 1954, a small group in the Chicago area organized their lives around a date. A woman whom the researchers called Marian Keech, and whose real name was Dorothy Martin, wrote out messages that she said came from beings on a planet called Clarion. The messages said that a great flood would destroy much of the continent before dawn on December 21, and that a flying saucer would rescue the faithful at midnight. Her followers, a core of perhaps a dozen people, had in many cases quit jobs, given away possessions and removed all metal from their clothing.
 
-Midnight passed and nothing came. After a few hours of distress, the leader announced that the group's faith had saved the world. The members, who had expected to keep quiet, began to seek publicity. Festinger saw it as dissonance. People who had given up jobs and homes found it easier to rethink the evidence than to admit a huge mistake. Later scholars found that other failed prophecies didn't always lead to more recruiting, so it's a vivid case, not a rule.
+A team of psychologists from the University of Minnesota, Leon Festinger, Henry Riecken and Stanley Schachter, read about the group in a newspaper and sent in observers who posed as converts. They wanted to test an idea from Festinger's work on cognitive dissonance, the discomfort that comes when two things we hold do not fit, such as "I gave up my job for this" and "it did not happen." Festinger argued that a failed prediction should strengthen belief, but only under conditions. The belief must be held firmly and acted on in ways that are hard to undo, it must be specific enough to be checked, the disproof must be plain, and the believer must have the support of others who still believe.
+
+What the observers recorded fits that picture. Midnight passed with no visitor and no saucer, and the group sat for hours in distress. Around a quarter to five in the morning, Martin announced a new message: the group had spread so much light that God had spared the world. Members who had avoided reporters now telephoned newspapers and urged people to listen. Festinger reported that the believers who waited out the night together held on more firmly than those who were alone at the crucial hour, and some of the latter drifted away.
+
+It is a vivid case and a weak basis for a law. The observers could not take notes openly and wrote them up afterward, and their questions may have shaped what the group did. It was one group. When sociologists later studied other failed predictions, they found a mixed record: some groups recruited harder, while others quietly moved the date, split apart or dissolved. After the Millerites' Great Disappointment on October 22, 1844, most followers gave up, though a remnant reinterpreted the date and went on to become the Seventh-day Adventists.
+
+The durable lesson is about ordinary people. The more we have paid for a belief in money, time or reputation, the harder it is to count the evidence fairly. The practical defense is to write down, while the stakes are still low, what result would show you that you were wrong.
 
 # From Jerusalem to Jericho
-@src Darley & Batson, JPSP, 1973
+@src Darley and Batson, J. Personality and Social Psychology, 1973
+@conf solid
 
-In 1973 John Darley and Daniel Batson studied seminary students, people training for the ministry. Each student was asked to give a short talk, some on the parable of the Good Samaritan, and was sent to another building to give it. On the way, they passed a man slumped in a doorway, coughing and groaning. Would they stop?
+The parable of the Good Samaritan, told in the Gospel of Luke, describes a man beaten and left by the road from Jerusalem to Jericho. A priest and a Levite pass him, and a Samaritan stops. In 1973 John Darley and Daniel Batson, then at Princeton, asked what makes a real person stop, and they chose students at Princeton Theological Seminary, who had spent years studying that story.
 
-What mattered was whether they were in a hurry. Students who were told that they were late stopped to help only about ten percent of the time, while those who weren't rushed stopped about six times in ten. Whether they were about to talk about the Good Samaritan made little difference. The study is a classic case of the power of a situation. Good intentions can give way when we are hurried, and we don't always notice why.
+Earlier in the week the students filled out questionnaires about their religious outlook. In the experiment, each was told to go to another building to give a short talk. Some were assigned the Good Samaritan, and others a talk about jobs for seminary graduates. Then the hurry was varied. Some were told that they were already late and should rush, some that the other building was ready for them, and some that there would be a few minutes to spare. On the alley between the buildings, a man sat slumped in a doorway with his head down and his eyes closed, and coughed and groaned as each student went past.
+
+Hurry decided it. About 63 percent of the students who had time to spare offered help, about 45 percent of the middle group did, and only about 10 percent of those who thought they were late. The topic of the talk made a smaller and less certain difference, and the questionnaire measures of religious style did little to predict who stopped. The authors noted that on several occasions a student on his way to give the parable talk stepped over the victim.
+
+The study is cited as proof that situations beat character, and that goes further than the data. It was small, it covered one place and one kind of person, and a single scenario cannot show what people are like in general. The authors themselves doubted that the hurried students were callous. Many seemed to be caught in a conflict between helping the stranger and keeping an appointment someone was waiting for, and some may barely have registered the man as someone in need.
+
+For ordinary life the point is concrete. A person in a rush has little attention to spare, so their values do not get a chance to operate. If you want to be someone who stops, one of the best steps is to leave slack in the day, because the choice is often made before the moment arrives.
 
 # The nurses and the phone call
-@src Hofling et al., 1966; Rank & Jacobson, 1977
+@src Hofling et al., J. Nervous and Mental Disease, 1966; Rank and Jacobson, J. Health and Social Behavior, 1977
 @conf mixed
 
-In 1966 Charles Hofling and his colleagues phoned nurses on hospital wards. A man who said he was a doctor, whom the nurses didn't know, told each one to give a patient twice the maximum safe dose of a drug. The order broke several hospital rules. In the study, nearly all of the nurses started to do it, and were stopped by an observer.
+A nurse on a hospital ward picks up the telephone. A man who says that he is Dr. Smith, from the psychiatry department, tells her to give a patient 20 milligrams of a drug called Astroten, and says that he will sign the order when he arrives. In 1966 the psychiatrist Charles Hofling and his colleagues made calls like this to 22 nurses on wards in a real hospital to see what would happen.
 
-The study was cited as a powerful example of obedience to authority. But in 1977 Lawrence Rank and Alan Jacobson ran a version in which the drug was a familiar one, and the nurses could talk with colleagues. Very few of them obeyed. The difference suggests that people may follow orders when they are uncertain or unsupported, and that knowledge and a chance to ask someone else can make a large difference.
+The order broke several rules. The nurse did not know the caller, hospital policy forbade giving drugs on a telephone order, and the label on the bottle said that the usual dose was 5 milligrams and the maximum daily dose was 10. The capsules were a harmless placebo, and a hidden observer stopped each nurse before the drug reached the patient. Even so, 21 of the 22 nurses set off to give it. When Hofling asked other nurses what they would do in the same case, nearly all said they would refuse. The gap between what people expect of themselves and what they do was part of the finding.
+
+The study is often placed beside Stanley Milgram's obedience experiments, but it has weaknesses. It was a small sample, and Astroten was a drug the nurses had never heard of, so they had no way to judge the dose. Nurses who doubted the order may have had little chance to check with anyone. In 1977 Lawrence Rank and Alan Jacobson ran a version in a hospital with a drug the nurses knew, Valium, and they let the nurses talk to colleagues before acting. Very few obeyed. The result suggests that the first study measured something narrower than blind obedience: what people do when they are unsure and have no one to ask.
+
+That narrower finding is still important. A request is hardest to question when it comes from a person with rank, when we lack the knowledge to check it, and when no one is near. Hospitals and airlines now train junior staff to use set phrases to challenge a senior colleague, because it is easier to say a rehearsed sentence than to improvise one under pressure. Knowing your own work well and being able to call a second person are the two plainest defenses.
 
 # Venting doesn't help
 @src Bushman, Personality and Social Psychology Bulletin, 2002
+@conf solid
 
-Many people believe that it helps to let your anger out, by hitting a pillow or shouting. In 2002 Brad Bushman tested this. Students were insulted by another person, and then were told to hit a punching bag. Some were asked to think of the person who had insulted them while they did it. Others were told to think of getting fit. A third group sat quietly.
+The idea that anger must be let out is old. Aristotle used the word catharsis, meaning a purging, for the effect of tragedy on an audience, and in the 1890s Sigmund Freud and Josef Breuer borrowed it for emotions that they pictured as pressure building in a container. Popular advice still follows that picture: punch a pillow, scream in the car, get it out of your system. In 2002 the psychologist Brad Bushman tested it.
 
-Afterward, all of them had a chance to blast the other person with loud noise. Those who had hit the bag while thinking about the person were the most aggressive. Those who sat quietly were the least. Venting seems to keep the anger going, and it rehearses it. Things that lower arousal, such as slow breathing or a walk, tend to work better for calming down.
+In his experiment, students wrote an essay on a controversial topic, and then got back a harsh evaluation, supposedly from another student, which said that it was one of the worst essays he had ever read. Next, the students were split into three groups. Two groups hit a punching bag for a couple of minutes. One of them was told to think about the person who had insulted them, and the other was told to think about getting fit. The third group sat quietly and did nothing. Finally, each student played a competitive game against the same person in which the winner could blast the loser with unpleasant noise, and the student set the volume and the length of each blast.
+
+The students who hit the bag while thinking about the insulter were the most aggressive. Those who hit it while thinking about fitness were also more aggressive than the students who did nothing, who were the least. Bushman's reading was that venting keeps aggressive thoughts and feelings active, and it raises arousal. Arousal is the body's alert state, and when it stays high it keeps anger easy to re-feel.
+
+There are limits. The students were young and the measure was a noise blast in a lab, not real violence. Showing that violent venting fails does not show that talking about a problem with someone who listens is useless, which is a different thing and has been studied separately. And the finding is on average, so some people may feel better after a workout or a shout.
+
+What it does suggest is a different set of moves. Anger fades when arousal drops and attention moves to something else, so slow breathing, time passing, a task that absorbs you or a conversation about something else are better bets than rehearsing the grievance. Waiting, in this experiment, beat acting out.
 
 # Learning what you think by watching what you do
-@src Bem, Advances in Experimental Social Psychology, 1972
+@src Bem, Psychological Review, 1967; Bem, Adv. Experimental Social Psychology, 1972; Lepper et al., 1973
+@conf mixed
 
-We assume that our attitudes come first and our actions follow. In 1972 Daryl Bem proposed that it sometimes works the other way round. When we're not sure what we feel, we figure it out by watching what we do, in the same way that we'd read another person. If you find that you keep going to a place, you may conclude that you like it.
+In 1959 Leon Festinger and James Carlsmith asked students to spend an hour on dull tasks, such as turning pegs, and then to tell the next student that the tasks were fun, for either $1 or $20. Afterward, the students who had been paid $1 rated the task as more enjoyable than those paid $20. Festinger's explanation was dissonance. With $1 you had no good excuse for lying, so you changed your attitude to fit what you had said.
 
-Bem supported the idea by showing that outside observers could guess people's attitudes well just by hearing what they did. It fits other findings, such as the effect of doing small favors. The idea has a practical side. If you want to feel more generous or more committed, it can help to act that way first. Our feelings are partly an interpretation of our own behavior.
+Daryl Bem thought that this explanation had too much going on inside the head. In 1967 he proposed, and in 1972 he set out at length in a chapter titled Self-Perception Theory, that people infer their own attitudes in the way that they infer other people's: by looking at behavior and at the circumstances in which it happened. If you see someone say a task was fun for $20, you shrug, since the money explains it. If you see them say so for $1, you guess that they meant it. To test this, Bem gave observers a written description of the experiment and asked them to estimate what the students had felt, and the estimates followed the same pattern as the real ratings, with no inner discomfort needed.
+
+The theory predicts that rewards can sap interest in an activity we already enjoy, and a well-known study fits it. In 1973 Mark Lepper, David Greene and Richard Nisbett watched preschoolers who liked drawing with felt-tip pens. Children who had been promised a certificate for drawing later spent roughly half as much free time drawing as children who had not been promised one. In Bem's terms, the children had concluded that they drew for the certificate.
+
+Bem was clear about when it applies: mostly when our feelings are weak or unclear. If you hold a strong view, you do not need to read your own behavior to know it, and later experiments suggested that dissonance explains more when the act clashes with something we firmly believe. The idea has also been over-extended. The best-known version, that holding a pen in your teeth to force a smile makes cartoons funnier, failed in a 2016 attempt across 17 labs, and later work suggests that any such effect is small.
+
+The sound part is plain and useful. A freely chosen habit, such as showing up to a volunteer shift, can change how we see ourselves, but the effect is weaker when we were paid or pushed, because then we credit the pay or the push.
 
 # Babies and the helpful shape
-@src Hamlin, Wynn & Bloom, Nature, 2007
+@src Hamlin, Wynn and Bloom, Nature, 2007; Scarf et al., PLoS ONE, 2012
 @conf mixed
 
-In 2007 Kiley Hamlin and her colleagues showed babies a simple play. A shape with eyes tried to climb a hill. One shape helped it by pushing it up, and another got in its way and pushed it down. Afterward, the babies were offered the two shapes to reach for. Babies of six and ten months mostly reached for the helper.
+The experiment looks like a puppet show for infants. A round shape with large eyes tries to climb a steep hill, slipping back each time. In one scene a second shape comes up behind it and pushes it to the top. In another a different shape, from above, shoves it back down. In 2007 Kiley Hamlin, Karen Wynn and Paul Bloom, at Yale, showed this to babies of six and ten months, and then put the helper and the hinderer on a tray in front of them to see which one they would reach for.
 
-It was taken as a sign that even babies have a sense of good and bad behavior. Some later studies have found the same thing, and some have not been able to repeat it, and there is a lively debate about what the babies understand. They may be drawn to the shape that does what they expect, or to one that moves in a pleasing way. The question of how early morality starts is still open.
+Most reached for the helper. In the first experiment the report was that 14 of 16 six-month-olds and all 12 of the ten-month-olds picked the helper. The authors added controls to rule out simpler explanations, such as that babies just like one color or one kind of movement. They concluded that babies, before they can talk, already evaluate others by how they treat third parties. The result made headlines because it suggested that a basic moral sense might be part of human nature and not just a product of upbringing.
+
+That conclusion is now disputed, and the dispute is worth knowing. In 2012 Daniel Scarf and colleagues argued that a simpler account fits: in the helping scene the climber bounces happily at the top of the hill, and that happy bounce occurs near the helper, so babies may simply prefer the shape linked to something lively. Some labs have reported the same preference as Hamlin's, and others have not been able to repeat it. A 2018 meta-analysis of studies by Margoni and Surian found a preference for helpers on average, but with results that varied a great deal from study to study.
+
+Part of the trouble is the method. A baby's reach is a noisy measure, babies are tested in small numbers, and the same shapes can be read in several ways. A baby who reaches for a shape may be drawn to its movement, its position or its link to a pleasant event, and not to its character.
+
+The sober reading is that it is still unsettled how early moral judgment begins, and whether it is a built-in tendency or a quick learning of simple associations. What the studies show clearly is that infants pay attention to how agents act toward one another, and that is already a good deal for a six-month-old to be doing.
 
 # Toddlers who help
-@src Warneken & Tomasello, Science, 2006
+@src Warneken and Tomasello, Science, 2006; Warneken and Tomasello, Developmental Psychology, 2008
+@conf solid
 
-In 2006 Felix Warneken and Michael Tomasello tested whether very young children will help a stranger without being asked or rewarded. An adult dropped a marker on the floor and reached for it without success, or couldn't open a cupboard because his hands were full. The children, who were eighteen months old, did not have to be asked.
+A toddler is sitting on the floor of a laboratory when an adult, working at a table, drops a marker. The adult reaches for it, strains, and cannot get it. Nothing is said and nobody looks at the child. What does the child do? In 2006 Felix Warneken and Michael Tomasello, at the Max Planck Institute in Leipzig, put the question to about two dozen children of 18 months in a series of small situations. In others, the adult stood with an armful of things in front of a cabinet whose door was shut.
 
-Most of them picked up the marker and handed it back, or opened the door, and they did it more than when the adult was not trying to reach it. Chimpanzees also helped in some of the tests, though less. The study suggests that helping starts very early, and that it doesn't depend on being taught or rewarded. It seems that children have a natural wish to help, before language is fully there.
+In several of the situations, a clear majority of the toddlers helped, and they did so fast. Many crawled over to pick up the marker and give it back, or went to open the cabinet door. Just as important was the control condition, in which the adult threw the marker down on purpose. Then the children did not rush to fetch it, so they were responding to the adult's failed goal and not just to a dropped object. No one asked and no one offered a reward or even a thank-you. The chimpanzees tested in a similar way helped in some situations, mostly where the adult was reaching for something, but less than the children.
+
+The same team later found that helping at about 14 months already appears for simple tasks. And in 2008 they reported a result that connects to a wider rule of motivation. Toddlers of 20 months who were given a toy as a reward for helping later helped less often than those who had never been rewarded, which looks like the pattern that psychologists call overjustification, in which an outside payment can crowd out an inner reason.
+
+There are limits. The tasks were simple physical ones, where the goal was obvious, so they do not show how well children read subtler needs. Researchers disagree about what is driving the behavior: concern for the person, a wish to join in an activity, or pleasure in being included. Helping also varies with child, family and culture, so these are averages, not a guarantee for every toddler.
+
+Still, a practical view follows. Very young children come with a readiness to help, and it does not need to be bought. The more useful work for adults is to give them real jobs, to say thanks, and to avoid turning a willing act into a trade.
 
 # The check-in message
-@src Liu, Rim, Min & Min, JPSP, 2023
+@src Liu, Rim, Min and Min, J. Personality and Social Psychology, 2023; Kumar and Epley, 2018
+@conf solid
 
-Have you ever thought of texting an old friend, and then held back? In 2023 Peggy Liu and her colleagues ran thirteen experiments with several thousand people to look at how we judge such messages. People who reached out, by a note, a call or a small gift, guessed how much the other person would like it. The other people were asked how it felt to receive it.
+Most people can name someone they think of from time to time and have not contacted in a year. The distance feels as if it needs a reason, so the message stays unwritten. In 2023 the marketing researcher Peggy Liu and her colleagues SoYon Rim, Lauren Min and Kate Min reported thirteen experiments, with several thousand participants, on whether that hesitation is justified.
 
-The senders consistently underestimated how much the receivers appreciated it. The reason seemed to be that senders thought about how awkward or ordinary the message was, while receivers were pleased and surprised that someone had thought of them. The effect was weaker when the contact was expected. It's a good reason to send the message. It will probably mean more to them than you think.
+In several of the studies, the senders did the real thing: they sent a short note, a card or a small gift to someone they had not been in touch with recently, with no particular reason. Before sending, they predicted how much the receiver would appreciate it. Then the receivers said how they actually felt. Across the studies, the senders underestimated the appreciation. They also underestimated how surprised the receivers would be, and the more surprised the receivers were, the more they valued the message.
+
+The researchers pointed to a mismatch in what each side attends to. Senders worry about how the message will come across: whether it is awkward, whether it is well written, whether the other person will find it a bother. Receivers mostly feel that someone thought of them. The same gap had appeared in earlier work by Amit Kumar and Nicholas Epley, in 2018, on gratitude letters. Writers of the letters fretted about their wording and underrated how warm and surprised the people who got them would feel.
+
+The findings have clear limits. The samples were largely adults recruited online, who may not represent everyone. The ratings were self-reports, and receivers knew that they were part of a study. A message to someone with whom a relationship ended badly is a different case, and these experiments say little about it.
+
+What the work supports is modest and usable. The cost of an awkward message is generally smaller than it feels from the sender's chair, and the gain is generally larger. It is sensible to make the message specific, such as a memory you shared or the reason that the person came to mind, and to say that no reply is needed. Sending it is a small act that usually lands better than you expect.
 
 # Who am I without you?
-@src Slotter, Gardner & Finkel, PSPB, 2010
+@src Slotter, Gardner and Finkel, PSPB, 2010; Aron, Aron and Smollan, 1992
+@conf solid
 
-After a breakup, many people say that they feel lost, and not just sad. In 2010 Erica Slotter, Wendi Gardner and Eli Finkel tested this in several studies. They found that people's sense of who they were became less clear after a romantic breakup. They were less sure of their own traits and more confused about themselves.
+Ask someone who has just been through a breakup how they are, and a common answer is not "sad" but "lost." The psychologists Erica Slotter, Wendi Gardner and Eli Finkel took that wording seriously. In a 2010 paper they asked whether a romantic breakup changes not just how people feel but how clearly they know themselves.
 
-The loss of clarity was linked to more distress, and not just to the loss of the partner. In one study, people who wrote about their breakup used more words like confused and uncertain than people who wrote about other events. It makes sense. In a close relationship, much of how we see ourselves is bound up with the other person. It helps to know that the feeling of being lost is common, and that rebuilding a clear sense of yourself takes time.
+The idea builds on the self-expansion work of Arthur and Elaine Aron, who argued in the 1980s that in a close relationship we take in a partner's views, friends, habits and strengths as part of our own sense of self. In 1992 the Arons and Danny Smollan made the point with a simple measure: seven pairs of overlapping circles, from separate to nearly merged, on which a person marks how close they feel to a partner. If part of the self lives inside the relationship, ending it removes part of the self along with it.
+
+The outcome that Slotter's team examined is called self-concept clarity, a measure developed by Jennifer Campbell and colleagues in 1996. It asks how confident, consistent and stable a person's picture of their own traits and values is. Across the studies in the 2010 paper, people who had recently gone through a breakup described themselves less clearly than those who had not, and this loss of clarity was linked to more emotional distress. The distress did not come only from missing the partner. It also came from not being sure who one was now.
+
+The studies have limits that should be stated. Studies like this tend to draw on college students and on questionnaires. The work shows an average pattern, not what every person feels, and it does not say how long the confusion lasts or what ends it. Some people may feel the reverse.
+
+The finding does give a name to a common experience, and it points toward a direction for coping, though the paper itself did not test one. If the confusion comes from parts of the self that were shared with the partner, then it should help to rebuild them: to take up interests, friendships and routines that belong to you, and to write down in plain words what you value and how you spend your time. The feeling of being lost is common, and it is a reasonable response to a real change in how the self was organized.
 
 # Being kind to yourself after a separation
-@src Sbarra, Smith & Mehl, Psychological Science, 2012
+@src Sbarra, Smith and Mehl, Psychological Science, 2012; Neff, Self and Identity, 2003
+@conf mixed
 
-In 2012 David Sbarra, Hillary Smith and Matthias Mehl followed over a hundred adults who had recently separated from their spouses. At the start, each person talked for four minutes about their feelings about the separation. Trained listeners rated how self-compassionate the talk was. Did the person treat themselves kindly, see the experience as part of ordinary human life, and avoid exaggerating the pain?
+The researcher Kristin Neff, in 2003, defined self-compassion as having three parts. One is self-kindness, which means meeting your own failures with understanding and not with harsh judgment. The second is common humanity, the recognition that suffering and mistakes are part of what is shared by everyone, and not a sign that you are uniquely flawed. The third is mindfulness, noticing painful feelings as they are, without suppressing them or being swept away by them. It differs from self-esteem, which depends on a positive evaluation of yourself.
 
-People who were rated higher in self-compassion at the start had less distress about the separation over the next nine months. This was true even after taking into account other traits, such as how neurotic they were, and how bad the separation was. The study can't prove that self-compassion caused the better outcome. But it fits a good deal of other research. Talking to yourself as you would to a friend is a skill that can be practiced.
+In 2012 David Sbarra, Hillary Smith and Matthias Mehl asked whether this quality predicts how people recover from divorce. They recruited about 100 recently separated adults, and each came to the lab and spoke for four minutes, in a stream of consciousness, about their separation. Four judges listened to the recordings and rated how self-compassionate each person sounded, using the three parts of Neff's definition. Rating the speech and not asking a questionnaire matters, because people's reports of their own kindness to themselves may not match how they actually talk about a hard event.
+
+The participants were then followed for nine months. Those whose talk was rated as more self-compassionate at the start were less troubled by intrusive thoughts and feelings about the divorce in their daily lives, and this benefit lasted up to nine months. It held after the researchers accounted for a number of other things that might explain recovery.
+
+The study has real limits. It was observational, so it cannot show that self-compassion caused the better recovery, since people who were already coping well may simply have sounded kinder to themselves. The number of people was modest. A later study, by Chau and colleagues in 2022, reported that the observer-rated measure, and not a self-report questionnaire, was linked to less distress at the final assessment, so the picture depends on how the trait is measured.
+
+Still, the result is consistent with a broader body of research, and it comes with a practical angle. Self-compassion is not treated as a fixed trait. Training programs, such as an eight-week course developed by Neff and Christopher Germer, have raised people's scores in a randomized trial. Whether that speeds up recovery from a separation has not been shown here, but speaking to yourself in the way that you would to a friend in the same position is a skill, and skills can be practiced.
 
 # Time does not heal all wounds
-@src Lucas, Psychological Science, 2005
+@src Lucas, Psychological Science, 2005; Brickman and Campbell, 1971; Lucas et al., 2003
+@conf solid
 
-Does time heal after a divorce? In 2005 Richard Lucas studied the answers of thousands of people in Germany who had been asked about their life satisfaction every year, for as long as eighteen years. He looked at what happened to those who divorced.
+The saying that time heals is so familiar that it is rarely tested. In 2005 the psychologist Richard Lucas tested it against unusually good data. The German Socio-Economic Panel is a national survey that has put the same questions to the same households every year since 1984. One of the questions asks how satisfied the person is with their life, all things considered, on a scale from 0 to 10. Lucas picked out the people in the panel who had divorced and followed their answers year by year, for close to two decades in the longest cases, comparing them with the answers they had given before.
 
-On average, satisfaction fell as the divorce got close, and then rose again over the years. But on average it didn't quite return to where it had been before. Some of the gap came from before the divorce, since people who divorced were less satisfied even earlier. And averages hide variety. Some people were happier after divorce than they had been before, and others never fully recovered. The title says it well. Time helps most people, but not everyone, and not all the way.
+On average, life satisfaction began to slip in the years leading up to the divorce, was lowest around the time it happened, and then climbed over the following years. But the average recovery did not quite reach the earlier level. Part of the story is that the dip started before the divorce itself, so some of what looks like the effect of divorce was already present in a troubled marriage. The more striking result was the spread between people. Lucas reported large individual differences in how people reacted and how fast they adapted. Some recovered fully and a few ended up more satisfied than before. Others stayed lower for years.
+
+The finding mattered because of an influential idea in happiness research, that people adapt to almost anything and drift back to a personal set point, an idea often traced to a 1971 paper by Philip Brickman and Donald Campbell on the hedonic treadmill. Lucas and colleagues had already reported from the same panel, in 2003, that people adapted to marriage but showed lasting changes after losing a spouse, and in 2004 that unemployment left a lasting mark. Divorce fit the pattern. Adaptation is real, but it is partial, and it differs from person to person.
+
+The limits are plain. The data are single-question self-ratings, collected in Germany in the 1980s and 1990s, and the people who dropped out of the survey are missing. The study describes the course of satisfaction and cannot say why one person recovered while another did not. An average is a description of a group, and it can be made up of several quite different paths.
+
+The practical use is as a more honest expectation. A typical course is a decline, a low point and a partial rebound, and the dip may have started earlier than the date on the papers. If recovery is slow, that does not mean that the person is doing it wrong, since the people in these data varied widely. The average curve describes a population. It is not a forecast for any one person.
 
 # Looking at your ex online
-@src Marshall, Cyberpsychology, Behavior and Social Networking, 2012
+@src Marshall, Cyberpsychology, Behavior and Social Networking, 2012; Kross et al., PNAS, 2011
 @conf mixed
 
-After a breakup, it's tempting to look at an ex's social media. In 2012 Tara Marshall surveyed people who had ended a romantic relationship, and asked how often they checked their former partner's profile. Those who checked more often reported more distress, more longing for the ex and less personal growth.
+Before social media, an ex-partner faded from view when the contact stopped. Now a profile can be checked in seconds, and many people do it. In 2012 the psychologist Tara Marshall surveyed several hundred people who had ended a romantic relationship and who used Facebook, and asked how often they looked at their former partner's page, and how they were doing. She called the habit Facebook surveillance. People who did it more often reported more current distress over the breakup, more negative feelings, more longing for the former partner, and less personal growth since it ended.
 
-The study can't tell us which way the link goes. People who are struggling may look more, or looking may make them struggle more. But other work also suggests that continued exposure keeps the attachment alive. Many people find it helpful to mute or unfollow for a while, to make it easier to heal. It's not a rule, and there are times when contact is needed, for example when children are involved. But the evidence leans toward less looking.
+The survey cannot say which way the link runs. Someone who is struggling may look more, and someone who looks a lot may struggle more, and both can be true. A 2015 study by Jesse Fox and Robert Tokunaga linked this kind of online checking to attachment anxiety, which would mean that a trait of the person drives both the checking and the distress. So the finding is an association and not proof that looking causes pain.
+
+There is a second reason to take the idea seriously, which comes from brain imaging. In 2011 Ethan Kross and colleagues scanned about forty people who had been rejected by a partner in the previous six months. When the volunteers looked at a photograph of the ex-partner, areas of the brain that also respond to physical pain became active, and they did not respond in the same way to a photo of a friend. The scan fits the common description of a breakup as something that hurts, and it suggests that a reminder can reopen the feeling. It is a small study done in a scanner, and it does not show that checking a profile has the same effect or that it delays recovery.
+
+Taken together, the evidence leans toward a modest conclusion. Repeated exposure to a former partner's life seems to be linked to a harder recovery, and the cost of avoiding it is small. Many people find that muting or unfollowing for a while, as opposed to a dramatic block, removes the temptation without a confrontation. It is not a rule. Some people have to stay in contact, such as parents who share children, and for them the useful step may be to limit what they see to what they need. The question to ask is whether the looking is information or just a way of staying in the pain.
 
 # Rebounds may not be so bad
-@src Brumbaugh & Fraley, Journal of Social and Personal Relationships, 2015
+@src Brumbaugh and Fraley, J. Social and Personal Relationships, 2015; Spielmann et al., PSPB, 2009
 @conf mixed
 
-A rebound relationship has a bad reputation. People are warned that jumping into a new relationship quickly after a breakup is a mistake. In 2015 Claudia Brumbaugh and Chris Fraley surveyed people who had recently ended a relationship, and compared those who had started something new quickly with those who had not.
+The word rebound carries a warning. A person who starts dating soon after a breakup, the advice goes, is using someone else to avoid grief, and the new relationship is likely to be shallow and short. There is no agreed definition, since nobody can say how many weeks make a relationship a rebound. In 2015 Claudia Brumbaugh and Chris Fraley tried to test the belief anyway. They surveyed people who had recently ended a relationship, asked who had started something new and how soon, and compared them on several measures of how they were doing.
 
-The ones who started dating sooner reported feeling better on several measures. They reported a higher sense of well-being, and they were less attached to the ex. The study was a survey, so it can't show that the new relationship was the cause, since people who recover faster may also date sooner. The result is a reminder that the usual warnings are not well supported. How ready you are matters more than how long you've waited.
+The people who had moved on sooner looked better on several of them. They reported higher well-being, and they were less attached to the former partner. The pattern does not match the popular warning that a quick new relationship makes things worse.
+
+An earlier study points the same way for one group. In 2009 Stephanie Spielmann, Geoff MacDonald and Anne Wilson found that for people who tend to be anxious in relationships, focusing on a new potential partner helped them let go of the ex. A new person can give the mind somewhere else to rest.
+
+The survey has a fairly obvious problem. It cannot show that the new relationship caused the better state, because a person who is already recovering is also more likely to be ready to date. People who ended the relationship themselves also tend to be hurt less, and may start dating sooner. Why someone starts dating also matters. In work published in 2013, Spielmann and colleagues found that a strong fear of being single made people willing to stay with, or accept, a partner who was less suited to them. A new relationship that is a flight from loneliness is a different thing from one that is chosen.
+
+The honest conclusion is that the label does not tell you much. A short gap between relationships is not by itself a sign of a problem, and a long gap is not proof of healing. What probably matters more is the reason, how well the new partner is treated, and whether the person is still tied up with the old one. One fair question to ask is whether you would still choose this person if you were not lonely.
 
 # When parents' conflict does the harm
-@src Amato, Loomis & Booth, Social Forces, 1995
+@src Amato, Loomis and Booth, Social Forces, 1995; Amato and Keith, Psychological Bulletin, 1991
+@conf mixed
 
-Do children do better if their parents stay together? In 1995 Paul Amato, Laura Loomis and Alan Booth followed a large sample of families for many years. They asked how young adults were doing, and whether their parents had divorced, and how much the parents had fought.
+The question of whether children are better off when unhappy parents stay together has been studied for decades, and the answer is not one answer. In 1995 the sociologists Paul Amato, Laura Loomis and Alan Booth followed a national sample of families over many years. Using interviews with the parents, they measured how much conflict there was in the marriage. Then, when the children had grown into young adults, they measured how those young adults were doing, and compared those whose parents had divorced with those whose parents had stayed together.
 
-The answer depended on the level of conflict. When parents had a high-conflict marriage, children did better after divorce than if the marriage continued. When the marriage had been low in conflict, the children did worse if it ended. The researchers noted that many marriages that end are the high-conflict kind, but not all. These are averages, and each child is different, but it suggests that ongoing conflict between parents is more damaging than the split.
+The outcome depended on the level of conflict. Where the parents' marriage had been high in conflict, young adults whose parents divorced were doing better, on average, than those whose parents had stayed together. Where the marriage had been low in conflict, the pattern reversed, and the young adults whose parents divorced were doing worse. The authors suggested that in a high-conflict home, divorce removes a constant stress. In a low-conflict one, the children see no reason for it, and they lose daily time with a parent and may lose income as well.
+
+This sits inside a larger and more modest picture. A meta-analysis in 1991 by Amato and Bruce Keith, which combined 92 studies, found that children of divorce scored somewhat lower on average than children from intact families on measures such as school performance, behavior and well-being. A later update by Amato in 2001 found that the difference was small. The averages therefore conceal a lot, and most children of divorce turn out well.
+
+The study has limits. It was observational, so factors such as parents' mental health, money problems or a parent's temperament could be behind both the conflict and the later outcomes. The parents' reports of conflict are not a perfect measure either, since a quiet marriage can still be a cold one. And the findings are about averages, not about any particular child or family. In a marriage with violence or abuse, the question is of a different kind.
+
+For anyone trying to understand the research, the useful reading is that the number of parents in the house is a weaker clue than the atmosphere. In these data, open conflict between parents carried at least as much of the harm as the split itself. Whether a marriage should end is a decision no study can make for a family, but this one shows why researchers have increasingly asked what kind of marriage, and what kind of divorce, a child is going through.
 
 # Sleepless nights, harsher fights
-@src Gordon & Chen, Social Psychological and Personality Science, 2014
+@src Gordon and Chen, Social Psychological and Personality Science, 2014; Yoo et al., Current Biology, 2007
+@conf solid
 
-In 2014 Amie Gordon and Serena Chen studied how sleep affects conflict in close relationships. In a diary study, couples recorded how well they slept and how much they argued. After nights of poor sleep, people reported more conflict with their partner the next day, and they were less able to resolve it.
+Most couples have had the argument that nobody can quite explain the next morning. It began over something small, such as the dishes or a late text, and it grew. In 2014 the psychologists Amie Gordon and Serena Chen asked whether the missing ingredient was sleep. Their studies included daily diaries in which people in relationships recorded how well they had slept and what happened between them and their partners. On days after a poor night, people reported more conflict with their partner, and they were less able to settle it well.
 
-The researchers suggested that tiredness makes it harder to see things from the other person's point of view and to hold back from an angry reply. It isn't a reason to excuse bad behavior, but it's a useful rule. If you're both exhausted, a serious talk may go better after a night's rest.
+There is a plausible reason, and it comes from a different kind of experiment. In 2007 Seung-Schik Yoo and Matthew Walker, with colleagues at Harvard and Berkeley, scanned the brains of 26 healthy young adults as they looked at upsetting pictures. Some had stayed awake all night and the rest had slept normally. The amygdala, a deep structure that reacts to threat, responded about 60 percent more strongly in those who had missed sleep, and its link with the prefrontal cortex, the area that helps to keep emotion in check, was weaker. In plain terms, a tired brain feels provocations more and has less control over its reply.
+
+Combined with the diary results, this gives a picture of how a small irritation gets large. The tired person reads a remark as an attack, has less patience to see the other side, and answers sharply. The partner, who may also be tired, answers in kind. Neither is a bad person, and the main fuel is lack of rest.
+
+The limits should be said. Diary studies show a link between a poor night and a worse day, but they cannot rule out that a rough patch in a relationship also ruins sleep, so the arrow may run both ways. The brain scan study involved total sleep loss, which is more extreme than the broken sleep that most people have. The effect also varies from person to person.
+
+This is not an excuse for cruelty, and nothing in these studies says that a sharp remark does not count. It is a practical rule of timing. If both of you are exhausted, a serious talk often goes better after a night's rest. Agreeing in advance that a hard topic can wait until morning is one of the cheapest changes that a couple can make.
 
 # Hungry and angry
-@src Bushman, DeWall, Pond & Hanus, PNAS, 2014
+@src Bushman, DeWall, Pond and Hanus, PNAS, 2014; Hagger et al., Perspectives on Psychological Science, 2016
 @conf mixed
 
-In 2014 Brad Bushman and his colleagues asked more than a hundred married couples to take part for three weeks. Each person measured their blood sugar every morning and evening, and each evening stuck pins into a voodoo doll that represented their spouse, to show how angry they were. They could use as many pins as they liked, from zero to fifty-one.
+The word hangry has entered the dictionary because most people recognize it. In 2014 the psychologist Brad Bushman and his colleagues tried to measure it in marriage. More than a hundred married couples took part for three weeks. Each person tested their blood sugar with a finger prick every morning and every evening. Each night they were also given a voodoo doll that stood for their spouse and 51 pins, and were told to put in as many pins as matched how angry they felt toward their partner, in private, from none to all of them.
 
-The lower a person's blood sugar was, the more pins they used. In a second part, those with low glucose also blasted their spouse with louder noise in a game. The idea is that the brain needs fuel for self-control. Other studies on glucose and willpower have been mixed, so the explanation isn't settled. But snacking before a hard conversation can't hurt, and it is a cheap thing to try.
+The lower a person's blood sugar was, the more pins they used. After the three weeks, the couples came to the laboratory and played a game against each other in which the winner could blast the loser with noise. People with lower blood sugar chose louder and longer blasts. The researchers pointed to the brain's use of glucose, its main fuel, and argued that self-control takes energy, so that anger spills out more easily when the supply runs low.
+
+That explanation is the weak point. It rests on an earlier idea, advanced by Roy Baumeister and colleagues in the 2000s, that willpower draws on glucose. The wider field of ego depletion, the belief that self-control is a limited store that gets used up, has not held up well. A coordinated test in 2016, led by Martin Hagger, with 23 laboratories and about 2,100 participants, found an effect close to zero. Experiments in which people only rinsed their mouths with a sugar solution, without swallowing it, were also reported to improve performance, which suggests that part of the effect is a signal and not a fuel. So the link between low glucose and anger may be real while the reason is something other than an empty tank.
+
+Other research points the same way for ordinary hunger. A 2022 diary study of adults, led by Viren Swami, reported that people felt more anger and irritability, and less pleasure, when they were hungrier. That is a self-report, not a proof, but it matches the voodoo doll result.
+
+The voodoo doll is a rough measure, since pins in private are not harm done to anyone. The finding is correlational. It is best read as a modest nudge: people tend to be touchier when they are hungry, and knowing that costs nothing. A snack before a tense conversation is a cheap thing to try. People with diabetes have their own reasons to watch blood sugar, which are a matter for their doctors.
 
 # Moving in step
-@src Wiltermuth & Heath, Psychological Science, 2009
+@src Wiltermuth and Heath, Psychological Science, 2009; Hove and Risen, 2009; Mogan et al., 2017
 @conf mixed
 
-In 2009 Scott Wiltermuth and Chip Heath had groups of students do things together. Some walked around the campus in time with each other, or sang a song in unison. Others walked or sang without trying to match. Afterward, everyone played a game in which they could cooperate or act selfishly.
+Armies drill in formation, congregations sing the same hymn together, and crews of rowers pull in time. In 1995 the historian William McNeill gave this habit a name, muscular bonding, and argued in a book called Keeping Together in Time that moving in rhythm with others has long helped to hold human groups together. For a long time it was a theory about history. In 2009 Scott Wiltermuth and Chip Heath turned it into an experiment.
 
-The groups who had moved in sync were more willing to cooperate, even when it cost them something. The idea is that acting in sync makes people feel like a unit. It has been suggested as one reason why armies march, congregations sing, and teams do drills together. Some later studies have found smaller effects, but the idea fits a wide body of work. Doing something in time with others can create a feeling of belonging.
+They had small groups of students do something together, and varied whether they matched each other. In some groups the students walked around campus in step, or sang a song together, in time. In others they walked or sang without trying to coordinate. Afterward, everyone took part in an economic game in which they decided how much of their money to put into a common pool or to keep. The students who had moved in sync were more willing to contribute to the group, even when it cost them something, and the authors linked this to a stronger feeling of being one group.
+
+Other work has found related effects. In 2009 Michael Hove and Jane Risen had people tap a finger in time with an experimenter, or not, and the ones who had tapped in sync later said that they liked the experimenter more. Wiltermuth also later reported that groups bonded by sync were more willing to follow instructions, including ones that caused harm, which shows that a feeling of unity can be put to bad uses as well as good ones.
+
+The evidence is more modest than the legend. A meta-analysis in 2017 by Mogan and colleagues, which pooled 42 studies, found positive effects of synchrony on cooperation and liking, and on a sense of connection, but they were small to moderate in size. Some later experiments have found smaller effects or none, and most of the studies were done on students for a few minutes in a laboratory. It is not clear how well they scale to long ties like an army or a choir.
+
+The idea still gives an everyday tool. Doing something in time together, such as a walk, a song or a shared task with a rhythm, seems to help people feel like a group. It costs little and has been used for thousands of years. Like any force that unites a group, it is worth using with some thought about what the group is for.
 
 # Dressed for authority
-@src Bickman, Journal of Applied Social Psychology, 1974
+@src Bickman, J. Applied Social Psychology, 1974; Lefkowitz, Blake and Mouton, 1955
+@conf solid
 
-In 1974 Leonard Bickman ran an experiment on a New York street. A man stopped people and gave an order, for example to pick up a paper bag or to give a coin to a stranger standing by a parking meter. Sometimes he was dressed in a regular jacket and tie, sometimes as a milkman, and sometimes as a security guard.
+People are fairly quick to obey a stranger who looks as if he is entitled to give orders. In 1974 the psychologist Leonard Bickman tested how much of that comes from clothing alone. In his experiment on a New York City street, a man stopped passersby and gave them an instruction. He might point to a paper bag and tell them to pick it up. Or he might say that a man standing next to a parking meter had no change, and tell them to give him a dime. The same man did it in three outfits: a sport jacket and tie, a milkman's uniform, and a guard's uniform.
 
-Passersby were most likely to obey when he was in the guard's uniform. They obeyed even when he walked away and couldn't check. The uniform had a power that the man didn't have. We tend to react to symbols of authority more than to the actual person, and we often do it without thinking. It's worth asking, when you're about to do as you're told, who is telling you and why.
+The guard got the most obedience, roughly twice as much as the man in a jacket and tie. The milkman fell between them. People complied with the guard even when he walked out of sight, so he could no longer see whether they obeyed. Nothing about the man's actual power had changed, and he had no legal right to give the order. The uniform did the work, because it stood for a role that people are used to obeying.
+
+This was not the first study of its kind. In 1955 Monroe Lefkowitz, Robert Blake and Jane Mouton had a man cross against a red light in Austin, Texas. Several times as many pedestrians followed him across when he wore a suit and tie as when he wore work clothes. Status that can be seen, in clothing or in a title, shapes what strangers do even when they have no reason to defer.
+
+The studies have limits. They were done in a few places, decades ago, and mostly with small orders. Whether the same effect holds for requests that are costly or harmful is a different question, and the nurse study and Stanley Milgram's experiments suggest that the answer depends on much more than clothing, such as how close the authority is and whether others are present. A uniform is also not always a sign of authority in the same way across cultures and times.
+
+The practical value is a habit of mind. A symbol of authority, whether a uniform, a title, a badge number or an official-sounding voice on the phone, is easy to fake, and many scams rely on exactly that. When you are about to do as you are told, it helps to ask who is telling you and what right they have, and whether you can check it with someone else before you act.
 
 # Do habits spread between friends?
-@src Christakis & Fowler, New England Journal of Medicine, 2007
+@src Christakis and Fowler, N. Engl. J. Medicine, 2007; Cohen-Cole and Fletcher, BMJ, 2008
 @conf contested
 
-In 2007 Nicholas Christakis and James Fowler analyzed a very large study that had followed thousands of people over thirty years. They found that a person's chance of becoming obese rose by around 57 percent if a friend became obese. The effect was also seen for siblings and spouses. They proposed that behaviors and norms spread through social networks.
+In 2007 Nicholas Christakis, a physician and sociologist, and James Fowler, a political scientist, published one of the most discussed papers of its decade. They analyzed the Framingham Heart Study, in which 12,067 people had been examined repeatedly between 1971 and 2003, and in which the researchers had also recorded who was a friend, sibling, spouse or neighbor of whom. They found that a person's chance of becoming obese rose by about 57 percent if a friend became obese in the same period. The figure was about 40 percent for a sibling and 37 percent for a spouse. Next-door neighbors showed no such effect, and the authors noted that this was hard to square with the idea that people were just sharing the same local environment.
 
-The idea became popular, and it has also been criticized. Friends tend to be alike to begin with, and they share environments, so it's hard to separate influence from similarity. Some critics argue that the methods can't show contagion at all. The question matters. Our habits are surely shaped by the people around us. How much, and how it works, is still debated.
+The conclusion was that obesity spreads through social ties, in a way that resembles contagion, and that behavior and ideas about what is normal pass from person to person. The finding was widely reported, and the authors went on to claim similar spread for smoking, drinking and happiness.
+
+It has also been challenged on grounds that are more than quibbles. The central problem is that friends are alike to begin with. People choose friends who eat, exercise and live as they do, and friends are also exposed to the same events, so a rise in both could occur without any spread. Statisticians such as Cosma Shalizi and Andrew Thomas argued in 2011 that this kind of similarity and true influence cannot be separated using observational data alone. In 2008 Ethan Cohen-Cole and Jason Fletcher reported, in the BMJ, that the same methods applied to other data seemed to show that acne, headaches and height were contagious, which suggests that the method can find a pattern where none exists. Christakis and Fowler have defended their analysis and have refined it.
+
+The better evidence for peer influence comes from situations where friends are assigned by chance. A study in 2011 by Scott Carrell, Mark Hoekstra and James West of US Air Force Academy cadets, who were placed into squadrons at random, reported that a cadet's fitness was linked to the fitness of those around them, though the effect was modest. Random assignment of college roommates has shown peer effects on grades and on drinking.
+
+So the careful reading is that the people around us do shape what we do, but the sums in the 2007 paper are not trustworthy. A reasonable use of the idea is to choose surroundings with some care, without expecting habits to jump between people like a cold.
 
 # The monkey and the cucumber
-@src Brosnan & de Waal, Nature, 2003
+@src Brosnan and de Waal, Nature, 2003; Roma et al., J. Comparative Psychology, 2006; Blake et al., Nature, 2015
 @conf mixed
 
-In 2003 Sarah Brosnan and Frans de Waal trained capuchin monkeys to hand over a small token in return for a slice of cucumber. The monkeys were happy to do it. Then a monkey in the next cage was given a grape, which they like much better, for the same task. The first monkey was still given cucumber.
+In the early 2000s Sarah Brosnan and Frans de Waal, at the Yerkes primate center in Atlanta, set up a simple trade with capuchin monkeys. A monkey handed a small granite token to the experimenter and got a food reward in return. Cucumber was acceptable, and the monkeys did the trade over and over. Then the experimenter changed one condition. A monkey in the next cage saw its neighbor hand over the same token and receive a grape, a much better food, while the first monkey still got cucumber.
 
-Many of the monkeys that saw the other get a grape refused to eat, and some threw the cucumber out of the cage. The researchers interpreted it as a sense of unfairness, like the human dislike of unequal pay. Others have suggested that the monkeys were just reacting to seeing a better reward, and not to inequity as such. The debate continues, but the video is a good illustration of how much we compare.
+The reactions were strong. Monkeys that saw the neighbor get a grape often refused to hand over the token, or accepted the cucumber and then would not eat it, and some threw it out of the cage. The effect was biggest when the neighbor got a grape for no work at all. The team ran control conditions, for example with the grape visible but not given to anyone, to check that it was not just the sight of a better food. They interpreted the refusal as a sense of unfairness, an early form of the dislike of unequal pay that people show. The study was small, with five females, and it was published in Nature in 2003 under the title Monkeys reject unequal pay.
+
+The interpretation is disputed. Peter Roma and colleagues argued in 2006 that the monkeys might be reacting to the frustration of seeing a better food available to them, and not to a partner's unequal treatment. Other groups, using different training and different monkeys, have had trouble reproducing the result in capuchins, and findings in chimpanzees have been mixed. The debate is about what the monkeys understand, and it has not been settled.
+
+The comparison with people is easier to make. In the ultimatum game, one person proposes how to split a sum of money and the other can accept or refuse, in which case both get nothing. Offers of less than about a fifth are refused roughly half the time in many studies, even though refusing costs the person money. Children object to getting less than a peer from early childhood, according to a 2015 study in Nature by Peter Blake and colleagues in seven societies, whereas objecting to getting more than a peer shows up later and in fewer places.
+
+What the video shows, then, is probably a deep tendency to compare what we get with what others get. It is worth knowing in everyday life, because our satisfaction often depends less on what we have than on what the person beside us has.
+

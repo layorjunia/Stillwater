@@ -2,86 +2,152 @@
 @conf solid
 
 # The wheel of fortune
-@src Tversky & Kahneman, Science, 1974
+@src Tversky and Kahneman, Science, 1974; Englich et al., 2006; Galinsky and Mussweiler, JPSP, 2001
+@conf solid
 
-In the early 1970s Amos Tversky and Daniel Kahneman asked people a question about the world. What percentage of the countries in the United Nations are in Africa? Before answering, each person watched a wheel of fortune that had been fixed to stop on either 10 or 65. They were asked to say whether the true answer was higher or lower than that number, and then to give their own estimate.
+The 1974 Science paper by Amos Tversky and Daniel Kahneman on judgment under uncertainty contains a neat demonstration with a rigged wheel of fortune, numbered from 0 to 100, that always stopped on either 10 or 65. People watched it spin and were asked two things: whether the percentage of African countries in the United Nations was higher or lower than the number on the wheel, and what they thought the percentage really was. Those who saw 10 gave a median answer of 25 percent. Those who saw 65 gave a median of 45. A number that everyone could see was random had moved the answers by twenty points.
 
-Those who saw 10 gave a median estimate of about 25 percent. Those who saw 65 gave about 45 percent. The number on the wheel had nothing to do with Africa, and people knew it was random. But it pulled their answers toward it. This is anchoring. We start from a number we've been given, even a useless one, and adjust, usually not far enough.
+This pull is called anchoring, and the authors explained it as insufficient adjustment. People start from the number in front of them, move toward a plausible answer, and stop at the first value that seems acceptable, which is still close to where they began. It was hard to remove: in the same paper, paying people for accurate answers did not shrink it. In another demonstration, high school students had five seconds to estimate 8 times 7 times 6 and so on down to 1, or the same product written from 1 up to 8. The median guess was 2,250 for the first and 512 for the second. Both were far too low, since the answer is 40,320, but the group that began with the large numbers guessed higher.
+
+Experts are not exempt. In a 2006 study by Birte Englich, Thomas Mussweiler and Fritz Strack, experienced German judges read a case file about a shoplifting offense and then rolled a pair of dice, loaded to land on either a low or a high total, before deciding on a sentence. Judges whose dice came up high gave sentences close to eight months, against about five months for those whose dice came up low, though every judge knew that the dice meant nothing. Anchoring was also among the strongest effects in the 2014 Many Labs project, which reran thirteen classic findings in dozens of samples.
+
+Researchers still argue about why it works. Mussweiler and Strack have argued that an anchor mainly makes facts consistent with it come to mind, rather than people adjusting away from it. A first offer in a negotiation pulls the final price toward itself: in a 2001 study Adam Galinsky and Mussweiler found that the side that made the first offer ended up with the better deal, and that negotiators who thought about the other side's alternatives and goals were less affected. Deliberately asking why an anchor might be wrong has also been found to shrink the effect. When you meet a number before you make an estimate, such as a list price or a suggested donation, make your own estimate from your own reasoning first.
 
 # Which hospital has more unusual days?
-@src Tversky & Kahneman, Science, 1974
+@src Kahneman and Tversky, Cognitive Psychology, 1972; Tversky and Kahneman, 1971; Wainer, 2007
+@conf solid
 
-A town has two hospitals. In the larger one, about forty-five babies are born each day, and in the smaller one about fifteen. Roughly half of all babies are boys, but the exact percentage varies from day to day. For a year, each hospital records the days on which more than sixty percent of the babies born were boys. Which hospital has more such days?
+A town has two hospitals. The larger delivers about 45 babies a day and the smaller about 15. Around half of all babies are boys, but the exact share varies from day to day, and for a year each hospital records the days on which more than 60 percent of the babies born were boys. Which hospital records more such days? Kahneman and Tversky asked versions of this question in the early 1970s. In the original study of 95 college students, 53 said that the two hospitals would be about equal, and the rest split evenly between the larger and the smaller.
 
-Most people say that they would be about equal. In fact, the smaller hospital has more. A small sample strays from the average much more easily than a large one, since a few extra boys make a big difference to the percentage. People tend to ignore the size of a sample when they judge how typical a result is. It's one reason why a few cases, in a small group or a short stretch of time, can look like a pattern that isn't there.
+The smaller hospital has more, and the gap is wide. If each baby is treated as a fair coin flip, a day with more than 60 percent boys needs at least 28 boys out of 45, which happens on roughly 7 percent of days, or about 25 days a year. At the small hospital it needs at least 10 boys out of 15, which happens on roughly 15 percent of days, or about 55 days a year. The reason is that the average of a sample strays from the true average by an amount that shrinks with the square root of the sample size. A typical day of 15 births strays from 50 percent by about 13 points, and a typical day of 45 by about 7.
+
+People get this wrong because they judge a sample by whether it looks like the population, and not by how big it is. In a 1971 paper called Belief in the Law of Small Numbers, Tversky and Kahneman showed that even trained researchers expected small samples to match the larger truth far more reliably than they do, and put too much trust in the early results of small studies.
+
+The same arithmetic produces patterns that look like causes. The statistician Howard Wainer has pointed out that the American counties with the lowest rates of kidney cancer deaths are mostly small, rural ones, and so are the counties with the highest rates. Neither list says anything about country living. Small populations simply swing widely in both directions. In the same way, rankings of schools by test scores tend to have small schools among the best performers, a finding that helped inspire efforts to break up large high schools, even though small schools are also overrepresented among the worst.
+
+Whenever a rate, a streak or a ranking looks striking, the first question is how many cases lie behind it. Extreme results are exactly what a small group should produce by chance alone, and a short run of a few cases is weak evidence of any pattern.
 
 # Same evidence, opposite conclusions
-@src Lord, Ross & Lepper, JPSP, 1979
-
-In 1979 Charles Lord, Lee Ross and Mark Lepper chose students who held strong views for or against the death penalty. Each student read about two studies, one that suggested that the death penalty deters crime and one that suggested that it doesn't. The studies were invented, and balanced in quality. The researchers asked what the students made of them.
-
-Students accepted the study that agreed with their views as sound, and they found flaws in the one that didn't. After reading both, the two sides grew further apart. Each side felt that the mixed evidence supported them. This is called biased assimilation. Facts don't settle disagreements as easily as we expect, because we read them through what we already believe. Knowing this is a start, and asking how I would judge this study if it said the opposite helps.
-
-# Wanting a different answer
-@src Ditto & Lopez, JPSP, 1992
-
-In 1992 Peter Ditto and David Lopez told students that they were being tested for an enzyme deficiency that could lead to serious illness. Each student put a drop of saliva on a test strip, and waited to see whether it turned green. Some were told that green meant the good result, that they did not have the deficiency. Others were told that green meant that they did.
-
-The strip was just paper, and it never changed color. The students who hoped to see green waited a good deal longer for it than the students who hoped not to see it. Those who feared green soon decided that nothing was happening, and that all was well. Both groups looked at the same blank strip. We tend to give a welcome conclusion more chances to appear, and an unwelcome one fewer. The researchers called it motivated skepticism.
-
-# The hungry shopper
-@src Gilbert, Gill & Wilson, Organizational Behavior and Human Decision Processes, 2002
-
-When you go to the supermarket hungry, you buy more than you planned. In 2002 Daniel Gilbert and his colleagues tested this with shoppers outside a grocery store. They gave some of them a muffin to eat, and others got nothing. Everyone had a list of what they planned to buy, and afterward the researchers checked the receipts.
-
-The shoppers who hadn't eaten bought more items that weren't on their lists. Their present hunger had spilled over into what they bought for the future. It's one case of a general problem. We are not good at imagining how we'll feel in a different state. A hungry person thinks that they'll be hungry all week, and a calm person can't picture the heat of anger. It's why decisions are better made when you're fed, rested and calm.
-
-# The dating question
-@src Strack, Martin & Schwarz, European Journal of Social Psychology, 1988
-
-How happy are you with your life as a whole? It's a hard question. In 1988 Fritz Strack and his colleagues asked students two questions. One was about general happiness. The other was about how often they dated. The only difference was the order. Some students got the happiness question first, and some got the dating question first.
-
-When the dating question came first, the answers to the two questions were strongly related, so students who dated more said that they were happier. When the happiness question came first, there was almost no relationship. The dating question had made them think about it as they judged their lives. We don't consult a store of knowledge when we answer a big question. We build an answer on the spot from whatever comes to mind. It's why our mood and the weather can sway our judgments.
-
-# Is it harder to remember means it happens less?
-@src Schwarz et al., JPSP, 1991
-
-In 1991 Norbert Schwarz and his colleagues asked students to recall either six or twelve times when they had acted assertively. Then they asked them to rate how assertive they were. You'd expect that people who recalled more examples would rate themselves as more assertive.
-
-The opposite happened. Those who had listed twelve examples saw themselves as less assertive than those who had listed six. Coming up with twelve was hard, and the difficulty felt like a sign that they weren't very assertive. We judge frequency by how easily examples come to mind, and not just by how many we have. The finding shows that the feeling of ease is a piece of information, and that we sometimes read it wrongly.
-
-# If it's hard to read, it's hard to do
-@src Song & Schwarz, Psychological Science, 2008
-
-Suppose that you are given a recipe for Japanese sushi rolls, or a new exercise routine. In 2008 Hyunjin Song and Norbert Schwarz gave people instructions that were printed either in a clear font or in a difficult one that was hard to read. Then they asked how long the task would take, and whether they would be willing to do it.
-
-People who got the hard-to-read version thought that the task would take nearly twice as long, and they were less willing to try it. The look of the instructions had changed their estimate of the effort needed. The feeling of difficulty from reading was mistaken for difficulty in doing. It's a practical tip. If you want someone to try something, make the instructions easy to read. And if you feel resistance to a plan, check whether the way it's written is part of the problem.
-
-# The coin that people flip and then ignore
-@src Batson et al., JPSP, 1997
-
-In 1997 Daniel Batson and his colleagues asked students to assign themselves and another person to two tasks. One task offered a chance to win raffle tickets, and the other was boring and had no reward. The other person would never know who had decided. Some students were given a coin and told that they could flip it to decide, if they wanted to.
-
-Most of the students who didn't have a coin gave themselves the good task. Of those who took the coin and flipped it, nearly all of them also gave themselves the good task, even though a fair coin should have given each about half the time. They used the coin as if it made the decision fair, and then ignored it when it came out wrong. Batson called it moral hypocrisy. We want to appear fair as well as to get what we want.
-
-# Practicing what you preach
-@src Aronson, Fried & Stone, American Journal of Public Health, 1991
-
-How can you persuade people to do something that they know is good for them, such as using condoms? In 1991 Elliot Aronson, Carrie Fried and Jeff Stone studied college students. All were asked to make a video that would persuade high school students to use them. Some of them were then asked to think about times when they had failed to do so themselves.
-
-Those who had made the video and also been reminded of their own lapses were much more likely to buy condoms at the end, and said that they planned to use them. They felt the contradiction between what they had preached and what they had done. This is called hypocrisy induction. It uses the discomfort of dissonance to change behavior. It works best when the person has made a public statement, and has been gently reminded of their own gaps.
-
-# Moral licensing
-@src Monin & Miller, JPSP, 2001; Blanken, van de Ven & Zeelenberg, 2015
+@src Lord, Ross and Lepper, JPSP, 1979; Taber and Lodge, 2006; Lord, Lepper and Preston, 1984
 @conf mixed
 
-Do good deeds make us behave better, or worse? In 2001 Benoît Monin and Dale Miller had students first disagree with sexist statements, and so show that they weren't prejudiced. Then they asked them to choose someone for a job that is stereotypically male. Those who had shown their fair-mindedness were more willing to pick a man.
+In 1979 Charles Lord, Lee Ross and Mark Lepper picked 48 Stanford undergraduates, 24 who favored the death penalty and 24 who opposed it, from a larger group who had answered a questionnaire about it. Each student read summaries of two studies on whether capital punishment deters murder. One compared murder rates in states before and after they adopted the death penalty. The other compared neighboring states with and without it. Both studies were invented, and the results were switched around between students, so that each design supported deterrence for some readers and undermined it for others.
 
-The idea is called moral licensing. After a good deed, we may feel that we've earned some credit, and so we allow ourselves a lapse. A review of studies in 2015 found that the effect exists, but is small, and may be exaggerated by the way studies get published. It's probably not a strong force. But it's a good question to ask. When you feel particularly virtuous, what are you allowing yourself to do?
+The results showed how evidence gets filtered. Students judged the study that matched their view as better conducted and more convincing, and they produced detailed criticisms of the one that did not. Because the same method gave opposite results to different students, the effect cannot be put down to the quality of the studies: the very same design was sound when it supported a student's side and flawed when it did not. After reading both, each side said that it felt more strongly than before. Supporters reported a stronger belief in deterrence, and opponents a stronger belief against it. The authors called the two effects biased assimilation and attitude polarization.
+
+The two effects have had different fates. Biased assimilation has been found again with other topics. In 2006 Charles Taber and Milton Lodge had people rate arguments about gun control and affirmative action, and those with stronger views, especially the politically knowledgeable ones, were the most biased in how they scored the arguments. Polarization is less secure. A 1993 follow-up by Arthur Miller and colleagues found it with some ways of measuring attitudes and not with others, and large survey experiments by Andrew Guess and Alexander Coppock found that people mostly moved a little toward information even when they disliked it, not away from it. So evidence does get weighed unevenly, but one piece of mixed evidence will not necessarily harden anyone.
+
+There is a remedy with evidence behind it. In 1984 Lord, Lepper and Elizabeth Preston ran a similar experiment in which some students were told to be fair and unbiased, which changed little, while others were told to ask themselves as they read what they would have thought if the same study had produced the opposite result. That second instruction reduced the bias. It is a question worth asking of any study you meet on a topic where you already hold a view.
+
+# Wanting a different answer
+@src Ditto and Lopez, JPSP, 1992; Ditto et al., JPSP, 1998; Gilovich, 1991
+@conf solid
+
+Thomas Gilovich summed up a whole line of research in 1991 with a pair of questions. When we want to believe something, we ask ourselves, can I believe it? When we do not want to, we ask, must I believe it? The first question is satisfied by a scrap of support, while the second is satisfied only by evidence that cannot be got around. One of the clearest tests of the idea was run by Peter Ditto and David Lopez, who published it in 1992.
+
+College students were told that they were being tested for an enzyme deficiency, called TAA, that was said to be linked to pancreatic disorders later in life. They put saliva on a test strip and waited for it to show the result. The only difference between the groups was what the color of the strip would mean: for some a change meant that they were healthy, and for others that they had the deficiency. The condition was invented for the experiment, and the students were told the truth afterward. People who were handed the unwelcome result checked it harder. They rated the test as less accurate, they came up with more circumstances that might have spoiled it, and they were more likely to want to repeat it. People who got the welcome result mostly took it at face value.
+
+Ditto called this motivated skepticism: the same kind of evidence is held to a stricter standard when its conclusion is unwelcome. Repeating a medical test is not irrational in itself, since single tests do sometimes give false results. The bias lies in the asymmetry, in the fact that checking, doubting and hunting for explanations happen only when the answer is bad. In 1998 Ditto and four colleagues reported more studies along these lines, finding that unwelcome information was examined more closely than welcome information. A 2019 review of about fifty experiments, with some 18,000 participants, found that people on both the left and the right of politics showed bias of about the same size when judging evidence that supported or opposed their side.
+
+The usable idea is that the quality of a standard shows only when it is applied to a result you dislike. Decide in advance, before opening any result, what would count as good evidence and when you would repeat a check, and then apply that rule the same way whichever answer comes. A simple test is to imagine the opposite result and ask whether you would be doubting it as hard, or accepting it as quickly. If you would not, the doubt or the acceptance is coming from your wishes and not from the evidence.
+
+# The hungry shopper
+@src Gilbert, Gill and Wilson, 2002; Read and van Leeuwen, 1998; Conlin et al., Am. Econ. Review, 2007
+@conf mixed
+
+Hunger changes what people buy for the future, and in 2002 Daniel Gilbert, Michael Gill and Timothy Wilson set out to test it outside the laboratory. They approached shoppers at a grocery store, gave some of them a muffin to eat, and compared what they bought with what they had planned. As reported, the shoppers who had not eaten bought more items that were not on their lists than those who had eaten the muffin. A hungry person is shopping for meals in the coming week, but the hunger belongs to the present hour, and it leaks into the decision.
+
+The idea behind it is old and has several names. George Loewenstein called it the hot-cold empathy gap: when we are in a hot state, such as hunger, anger, thirst or desire, we underestimate how different we will feel when it has passed, and when we are in a cold state, we underestimate the pull of the hot one. In a 1998 experiment by Daniel Read and Barbara van Leeuwen, office workers chose a snack to be delivered a week later. Those asked in the late afternoon, when they were hungry, were more likely to choose an unhealthy snack than those asked just after lunch.
+
+The same pattern shows up in ordinary buying. In a 2007 study of orders to a clothing catalog, the economists Meghan Conlin, Ted O'Donoghue and Timothy Vogelsang found that cold-weather items ordered on a cold day were more likely to be returned than the same items ordered on a mild one, as if buyers had overestimated how much they would want a heavy coat once the weather changed. Loewenstein, O'Donoghue and Matthew Rabin named this projection bias in 2003: people expect their future tastes to resemble their present ones more than they do.
+
+The muffin study was a single field experiment, so it is best read as one demonstration and not as proof that hunger explains large amounts of spending. Later work suggests that the pull of hunger reaches beyond food. Alison Jing Xu, Norbert Schwarz and Robert Wyer reported in 2015 that hungry people were more eager to take non-food items, such as binder clips, than people who had eaten. The practical steps are small. Eat before you shop, write the list when you are calm, and treat a big decision made while hungry, angry or exhausted as one to look at again after a night's sleep.
+
+# The dating question
+@src Strack, Martin and Schwarz, 1988; Schwarz and Clore, 1983; Lucas and Lawless, JPSP, 2013
+@conf mixed
+
+How happy are you with your life as a whole? It sounds like a question with a single answer waiting in memory, but a 1988 experiment by Fritz Strack, Leonard Martin and Norbert Schwarz suggested that people build the answer when asked. Students answered two questions, one about general life satisfaction and one about how often they went on dates. The only change was the order. When the dating question came first, the answers to the two were strongly linked, with a correlation of about 0.66, so students who dated often reported being happier. When the happiness question came first, the link was only about 0.12.
+
+The dating question had put dating at the top of the mind, and the students used it as the basis for judging their lives. This is an example of accessibility: whatever information is on top when we answer, whether put there by a previous question, the room or the day, gets used more than the information that lies below. Schwarz and Strack also argued that rules of conversation matter. People assume that a second question is not asking for what they just said, and when the two questions were presented as parts of one survey, the link in the experiment shrank.
+
+Another famous example came in 1983, when Schwarz and Gerald Clore telephoned people on sunny and rainy days. Those called on sunny days said that they were more satisfied with their lives, but not when the caller first asked about the weather, as if the reminder let them discount their mood. That result has not held up well. In 2013 Richard Lucas and Nicole Lawless analyzed several large surveys, including one with around a million respondents, and found little or no link between daily weather and life satisfaction. So the dating study is best taken as showing that context can matter, and not as showing that our judgments are random. Life satisfaction ratings are moderately stable over weeks and years, and context effects tend to be larger when people lack a ready answer.
+
+For everyday use, the way a question is asked is part of the answer. A rating of your job, your health or your relationship will come out differently depending on what you have just been thinking about. When you want a more reliable reading, ask about concrete facts, such as how many nights this month you slept well or how many times you saw friends, and ask on more than one day. When you read a poll, look at the order of the questions as well as their wording.
+
+# Is it harder to remember means it happens less?
+@src Schwarz et al., JPSP, 1991; Tversky and Kahneman, 1973; Weingarten and Hutchinson, 2018
+@conf mixed
+
+Common sense says that the more examples of something you can think of, the more common it must be. In 1973 Tversky and Kahneman called this the availability heuristic. They showed, for example, that people judge more English words to begin with the letter R than to have R in the third place, though the reverse is true, because words are easier to recall by their first letter. In 1991 Norbert Schwarz and his colleagues asked whether it is really the number of examples that drives the judgment, or the ease of coming up with them. Their experiment pulled the two apart.
+
+University students were asked to recall either six or twelve times when they had acted assertively, and then to rate how assertive they were. Listing six is easy, and listing twelve is hard. Those who had listed twelve rated themselves as less assertive than those who had listed six, even though they had come up with twice as many examples. In another condition, people listed examples of unassertive behavior, and the pattern reversed: those who found twelve hard rated themselves as more assertive. What mattered was the feeling of effort. If examples are hard to bring to mind, we conclude that they must be rare.
+
+Follow-up work showed that the feeling is treated as evidence, and so it can be discounted. When people were given another explanation for why recall was hard, such as background music said to interfere with memory, the effect shrank or reversed, and the number of examples counted again. Similar findings have been reported for judgments about everything from the risk of heart disease to the quality of a product. A 2018 meta-analysis by Weingarten and Hutchinson, covering this large body of experiments, found the effect to be reliable on average but dependent on how the task is set up, and not every attempt to reproduce it has succeeded.
+
+Two practical points follow. First, a demanding prompt can mislead you. Someone who struggles to list ten reasons to change jobs may conclude that there are few good ones, when ten is simply a high bar, and the same person asked for three reasons might lean the other way. Second, the feeling is not worthless, since difficulty sometimes does reflect real scarcity. The safe course is to write the list and then judge its content, because the number of items and the effort of producing them are two different pieces of information.
+
+# If it's hard to read, it's hard to do
+@src Song and Schwarz, Psychological Science, 2008; Reber and Schwarz, 1999; Meyer et al., 2015
+@conf mixed
+
+Hyunjin Song and Norbert Schwarz tested in 2008 whether the look of instructions changes how hard people think a task is. In one experiment they gave people an exercise routine, and in another a recipe for Japanese sushi rolls, printed either in an easy typeface such as Arial or in a hard, ornate one. The hard-to-read version changed the guesses a great deal. People who read the exercise routine in the hard typeface estimated that it would take about 15 minutes, against about 8 in the clear one, nearly double, and they said that they were less willing to try it.
+
+The two groups had no reason to think that the exercise itself differed. What had changed was a feeling: reading was effortful, and people took that feeling to be information about the task. Schwarz calls such feelings metacognitive experiences, and the same mix-up appears elsewhere. In 1999 Rolf Reber and Schwarz showed statements such as Osorno is in Chile in colors that were easy or hard to see against the background, and the easy-to-see ones were judged true more often. In 2008 Matthew Rhodes and Alan Castel found that words printed in large type were predicted to be better remembered, although memory for them was no better.
+
+The Song and Schwarz experiment was small, and findings about typefaces have a mixed record. A well-known claim, that hard-to-read fonts make people think more carefully and solve more logic puzzles, failed in a large replication effort led by Andrew Meyer in 2015. So the finding that hard-to-read instructions raise the estimated effort is best treated as a plausible effect of unknown size, and not as a law.
+
+It still points to something usable. A plan, a recipe or a study schedule written in clean type with concrete steps will feel easier, and so you are more likely to begin. And when you notice reluctance, or an unusually large time estimate, for a task, test it by asking whether the cause is the task itself or the way it has been described to you. Rewriting the instructions in plain words, or timing the first five minutes of the work, will tell you more than the first feeling does.
+
+# The coin that people flip and then ignore
+@src Batson et al., JPSP, 1997 and 1999; Dana, Weber and Kuang, 2007; Valdesolo and DeSteno, 2008
+@conf solid
+
+Daniel Batson, a social psychologist at the University of Kansas, wanted to know whether people who say that they care about fairness act on it when it costs them something. In 1997 he and his colleagues asked students to assign two people, themselves and another student, to two tasks. One task offered a chance to win raffle tickets for a prize, and the other was dull and offered nothing. The other student would never learn who had made the choice, and the experimenter left the room. Participants were told that most people consider a coin flip the fairest way to decide, but that the decision was theirs.
+
+Most students who were not offered a coin simply gave themselves the good task, roughly 80 percent of them, even though they themselves would call that unfair. When a coin was available, only about half of the students used it. Among those who did flip, close to nine in ten still ended up with the good task for themselves, when a fair coin would have given it to them half the time. They had used the coin as a ritual of fairness, and then ignored it, flipped again or reinterpreted the result when it came out wrong. Batson called the pattern moral hypocrisy, the wish to appear moral, to others and to oneself, without paying the cost of being moral.
+
+A follow-up suggests that the cause is a lack of attention to your own standard, and not the lack of one. In 1999 Batson and his colleagues repeated the setup with a mirror in the room, which makes people more aware of themselves. With the mirror present, coin flippers gave themselves the good task only about half the time, as a fair coin would. In a 2007 study by Jason Dana, Roberto Weber and Jason Kuang, people who would have shared money equally when they could see how it affected the other player often chose not to look when looking was optional, and then kept more for themselves. In 2008 Piercarlo Valdesolo and David DeSteno found that people judged another person's unfair choice more harshly than the identical choice made by themselves.
+
+These experiments used small stakes, students and a deliberately private setting, so they cannot say how often it happens in a real office or household. The lesson is still practical. A rule such as a coin, a lottery or whoever went last time going first works only if it is chosen before you know the result and accepted whichever way it falls. If you find yourself wanting best of three, or finding a reason why this time is special, you are inside the experiment.
+
+# Practicing what you preach
+@src Aronson, Fried and Stone, 1991; Stone et al., 1994 and 1997; Dickerson et al., 1992
+@conf mixed
+
+Cognitive dissonance, the discomfort of holding beliefs or acts that conflict, was described by Leon Festinger in 1957. In 1991 Elliot Aronson, Carrie Fried and Jeff Stone proposed using it on purpose. College students knew that condoms reduce the risk of HIV infection, but knowledge about risk had not turned into much change in behavior. The researchers asked students to make a short video for a high school audience urging condom use, the kind of public statement that people feel bound by. Some students were also asked to think about, and write down, occasions on which they themselves had not used condoms, so that their own gaps were fresh in mind. This pairing is called hypocrisy induction.
+
+Students who had both preached and been reminded of their own lapses reported the strongest intentions to use condoms. In a related 1994 experiment by Stone, Aronson and colleagues, that group was also the most likely to buy condoms when they were offered for sale at the end of the session. Each half of the recipe did less on its own. Preaching alone is easy, and a reminder alone is easy to brush aside, but a person who has just argued publicly for a standard, and then sees that they do not meet it, has few ways out except to act.
+
+The method has been tried on other behavior. In 1992 Dickerson, Thibodeau, Aronson and Miller got swimmers at a campus gym to sign a flyer urging shorter showers and to answer questions about their own water use. The combination led to shorter showers than either step alone, as timed by an observer with a stopwatch.
+
+It is not magic. People who are reminded of a gap can ease the discomfort in other ways, such as dismissing the message or doing a good deed somewhere else. In a 1997 study by Stone, Wiegand, Cooper and Aronson, students who felt like hypocrites were offered a chance to donate to a homeless shelter, and those who donated were less likely to go on to buy condoms, because the donation had restored their self-image. The method also depends on the person caring about the standard and having a feasible step to take. If you want to follow through on something that you believe in, say it where others will hear it, write down honestly where your practice differs, and pick a specific next step, so that the discomfort has somewhere to go besides an excuse.
+
+# Moral licensing
+@src Monin and Miller, JPSP, 2001; Merritt et al., 2010; Blanken, van de Ven and Zeelenberg, PSPB, 2015
+@conf mixed
+
+Do good deeds make us behave better, or worse? In 2001 Benoit Monin and Dale Miller ran experiments on what they called moral credentials. In one, students first had a chance to disagree with openly sexist statements, which let them show that they were not prejudiced. They were then asked about a hiring decision for a job that is stereotypically male. Those who had established their fair-mindedness were more willing to favor a man. Having made the point, they seemed to feel free to be less careful.
+
+Anna Merritt, Daniel Effron and Monin named the pattern moral self-licensing in 2010. A past good deed can work as a credential, which changes how a later questionable act is read: I am not prejudiced, so this cannot be prejudice. Or it can work as a credit, a store of goodness that can be spent. In 2006 Uzma Khan and Ravi Dhar found that people who had first imagined volunteering for community service were more likely to choose a luxury item, designer jeans, over a necessity, a vacuum cleaner. In 2009 Effron, Jessica Cameron and Monin reported that people who had endorsed Barack Obama during the 2008 campaign were more willing to favor white applicants for a job in a later question.
+
+The idea is popular, but the evidence is thinner than the stories. A 2015 meta-analysis by Irene Blanken, Niels van de Ven and Marcel Zeelenberg pooled about ninety studies and found a licensing effect of small to moderate size, with signs that unpublished null results were missing, which would make the true effect smaller. Some well-known experiments have not repeated. In 2010 Nina Mazar and Chen-Bo Zhong reported that people who had bought green products were less generous and more willing to cheat, but three attempts published in 2019 failed to reproduce the cheating result.
+
+The opposite pattern also occurs. When people read a good deed as a sign of who they are, and as a commitment, it can make them more likely to keep going, which is called consistency. Which of the two happens seems to depend on how the person interprets the first act, as a goal that has now been met or as a value that has been expressed.
+
+The practical value of the idea is as a question, since it is not a strong force on its own. When you notice the thought that you have earned something, after a workout or a donation or a week of good behavior, check what it is being used to excuse. Deciding in advance what your standard is, and treating a good act as a reason to continue and not as a balance to draw down, takes the credit out of the account.
 
 # Claiming to know what doesn't exist
-@src Paulhus, Harms, Bruce & Lysy, JPSP, 2003
+@src Paulhus, Harms, Bruce and Lysy, JPSP, 2003; Jacoby et al., 1989; Atir, Rosenzweig and Dunning, 2015
+@conf solid
 
-How much do you know about the subjects you say that you know? In 2003 Delroy Paulhus and his colleagues gave people a list of names, events and terms, and asked them how well they knew each one. Some of the items were real, such as famous people or places. Some of them were made up.
+How much do you know about the things you say you know? In 2003 Delroy Paulhus and his colleagues built a test to find out, called the over-claiming technique. People saw a long list of names, events, books, terms and places and rated how familiar each one was. Most of the items were real, but roughly a fifth were plausible inventions. A real familiarity rating for something that does not exist is an error by definition, so the technique can separate two things that an ordinary knowledge test mixes together: how much a person knows, and how readily they say that they know. Many people rated at least some of the invented items as familiar, and in the researchers' data the habit was related to narcissism.
 
-Many people said that they knew some of the fake items. The more people thought they knew about the subject, the more fake items they claimed. It's called over-claiming. It happens because our sense of knowing is based on how familiar something feels. Anything that sounds right can seem familiar. It's a nice way to test your own knowledge. When you say that you know something, ask yourself whether you could explain it, and not just recognize it.
+The mechanism is familiarity. A sense of knowing comes largely from how easily something is processed, and a name or term that sounds right will feel easy even if it was never met. A classic demonstration came in 1989 from Larry Jacoby and his colleagues. People read a list of ordinary names, such as Sebastian Weisdorf, and a day later were asked to judge whether names were famous. Names that they had read the day before were more likely to be called famous, because the feeling of having met them was mistaken for the sign of a celebrity. The people were not lying. They were reading their own sense of familiarity as knowledge.
+
+Expertise does not protect against this and may add to it. In 2015 Stav Atir, Emily Rosenzweig and David Dunning reported that people who saw themselves as knowledgeable in a field, such as personal finance, were more likely to claim to know invented terms from that field. The more you know, the more things will sound right, and the more easily a fake one will pass.
+
+There is a limit to what the technique shows. Part of over-claiming may be vanity, and part may be a loose threshold for saying yes to anything that sounds plausible, and the test on its own cannot tell the two apart.
+
+The useful part is a question to ask yourself. Recognizing something is easy, and knowing it is harder. When you catch yourself saying that you know a term, test whether you could define it, say how it works, and tell it from a nearby term that sounds similar. If you cannot, the feeling was familiarity. In a meeting or on a form, saying that you do not know a word is cheap, and it is cheaper than acting on a word that you only half recognized.
+

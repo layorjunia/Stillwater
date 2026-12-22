@@ -2,67 +2,130 @@
 @conf solid
 
 # The ticket you paid for
-@src Arkes & Blumer, Organizational Behavior and Human Decision Processes, 1985
+@src Arkes and Blumer, Organizational Behavior and Human Decision Processes, 1985; Staw, 1976
+@conf solid
 
-In 1985 Hal Arkes and Catherine Blumer ran a field experiment at a university theater. People buying season tickets were randomly given the full price, a discount, or a bigger discount, without knowing that the price had been varied. Then the researchers counted how many plays each group attended.
+A sunk cost is money, time or effort that has already been spent and cannot be recovered. The standard advice from economics is that sunk costs should not affect a decision, because only future costs and benefits can be changed by what you choose now. In 1985 Hal Arkes and Catherine Blumer of Ohio University published a paper called The Psychology of Sunk Cost, which tested whether people follow that advice. One of their scenarios asked people to imagine that they had bought a ski trip for $100 and then a more appealing one for $50, and had found that the two overlapped and neither could be refunded. More than half chose the trip that cost more, though they expected to enjoy the other one more.
 
-In the first half of the season, the people who had paid the full price went to more plays than those who had paid less. Their money was spent, and they didn't want to waste it. Later in the season, the difference faded. This is the sunk cost effect. What you've already spent, and can't get back, should not affect what you do next, but it does. The sensible question is not what have I put in. It is, from here, what is the best use of my time and money?
+The best-known part of the paper was a field experiment at the university's theater. People who came to buy season tickets were randomly sold them at the full price, at a small discount or at a larger discount, without knowing that the prices were being varied. The researchers then counted how many plays each person attended. During the first half of the season, the full-price group went to more performances than the discount groups. In the second half the difference was gone. Arkes and Blumer suggested that the pull of a sunk cost fades as the purchase recedes into the past. The study was small, with only a few dozen buyers, so it is best read as a clear illustration and not as a precise measurement.
+
+The same pattern shows up where the stakes are higher. In a 1976 experiment, Barry Staw asked business students to allocate research funds to a division of a company, and those who had personally chosen an earlier investment that had done badly put more money into it than those who had not made the earlier choice. This is often called escalation of commitment. In 1999 Arkes and Peter Ayton argued that the behavior comes from overgeneralizing a sound rule, don't waste, and noted that animals seem less prone to it than people are.
+
+The effect has limits. Past spending can carry real information about the future, such as when it has built a relationship or a reputation, and some people hold waste to be a cost in its own right. The error lies in letting the money already gone count as a reason when nothing about the future depends on it.
+
+The test is one question. If I had not already spent this, and were choosing from where I stand now, would I choose it? That question applies to a film you are bored by, a degree you have lost faith in or a project that is failing.
 
 # The bullet holes that weren't there
-@src Wald, 1943; Mangel & Samaniego, JASA, 1984
+@src Wald, 1943; Mangel and Samaniego, JASA, 1984
+@conf solid
 
-During the Second World War, military analysts studied the bombers that came back from missions. They plotted where the planes had been hit by bullets, and the obvious plan was to add armor to the places with the most holes. The statistician Abraham Wald saw the flaw. These were the planes that had survived.
+During the Second World War, the United States military wanted to know where to put extra armor on its bombers. Armor is heavy, and too much of it cuts range and maneuverability, so it could cover only part of a plane. The question was handed to the Statistical Research Group at Columbia University, a team of mathematicians working on war problems, and to one of its members in particular, Abraham Wald. Wald was a Hungarian-born mathematician who had fled Austria in 1938.
 
-The places without holes were where a hit was fatal, because the planes that were hit there never made it home. So the armor belonged on those parts, such as the engines. This is survivorship bias, which means looking only at the cases that made it through and forgetting those that didn't. It's behind many misleading lessons, like studying successful companies for what makes them successful when the failed ones did the same things.
+The data available came from planes that returned from missions, with the bullet holes counted on each section. The obvious reading was that armor should go where the holes were thickest. Wald saw that the sample had been filtered. It included only planes that had made it home. A plane hit in a vulnerable spot might never have returned to be counted, so the sections that looked clean on the survivors were possibly the ones where a hit was fatal. In the version of the story that is usually told, the engines were the bare spots.
+
+The commonly told version is a simplification of work that was much more technical. Wald's memoranda, which were not widely published until the 1980s and were described by Marc Mangel and Francisco Samaniego in 1984, set out a method to estimate the chance that a hit to each section would bring down a plane. A key assumption was that hits fell more or less at random across the aircraft, so that any difference in the damage seen on returning planes reflected differences in how often those hits were survived.
+
+The error he identified is called survivorship bias, and it appears wherever a sample is made only of what lasted. Old buildings seem to have been built better than new ones, partly because the badly built ones were demolished long ago. A list of college dropouts who became billionaires says nothing about the far larger number who did not. A study of successful companies may find that they share a habit, when the failed companies had the same habit too. Studies of investment funds that count only funds still in existence overstate average returns.
+
+The remedy is a question to ask of any set of examples. What is missing from this sample, and how did it get filtered? The missing cases often hold the information that matters.
 
 # The pilots who got praised
-@src Galton, 1886; Kahneman & Tversky, 1973
+@src Galton, 1886; Kahneman and Tversky, Psychological Review, 1973
+@conf solid
 
-Daniel Kahneman once taught flight instructors in the Israeli air force. They told him that when they praised a cadet after a very good landing, the next landing was usually worse, and when they scolded one after a bad landing, the next was usually better. They concluded that scolding works and praise doesn't.
+Decades ago the psychologist Daniel Kahneman was invited to teach flight instructors in the Israeli air force some principles of effective training. He told them that research showed that rewarding good performance works better than punishing mistakes. One of the instructors disagreed, and with good reason. When he praised a cadet after an excellent landing, the next landing was usually worse. When he shouted at a cadet after a poor one, the next landing was usually better. His conclusion was that scolding works and praise backfires.
 
-Kahneman saw that the pattern could be explained by chance. Any performance has some luck in it. A very good landing is likely to be followed by an average one, and a very poor landing is likely to be followed by an average one, whatever anyone says. Francis Galton had named this effect in the 1880s, regression to the mean. It's easy to miss. We invent causes for what is just a return to normal, and it leads us to credit a cure for an illness that was about to improve anyway.
+The observation was accurate and the explanation was wrong. Every performance is a mixture of skill and luck. An exceptionally good landing is one in which the luck was also good, and luck does not repeat on request, so the next landing will probably be closer to the cadet's usual level. An exceptionally poor one involved bad luck, and the next will probably be better. The movement back toward average happens whatever the instructor says. This is regression to the mean.
+
+The name goes back to Francis Galton. In 1886 he reported measurements of the heights of 928 adult children from 205 families and found that the children of very tall parents were on average tall but less tall than their parents, while the children of very short parents were short but less short. Galton first took this to be a law of heredity, and only later, as the mathematics of correlation was worked out, did it become clear that it applies to any two measurements that are imperfectly related. It also runs in both directions, since very tall adults have parents who are on average less tall than they are. No force pulls anyone toward the average. It is a property of imperfect correlation.
+
+People tend to miss it. Kahneman and Amos Tversky showed in 1973 that intuitive predictions often ignore regression and lean as far toward the extreme as the evidence seems to point, even when the evidence is weak. In medicine, people seek treatment when their symptoms are at their worst, and symptoms often ease afterward whether or not the treatment did anything, which is why trials need a comparison group.
+
+The instructor's story does not prove that praise is better. It shows that watching what happens after a good or bad moment cannot answer the question. Whenever a result is picked out because it was extreme, ask whether a return to normal would have happened anyway.
 
 # Berkeley and the missing women
-@src Bickel, Hammel & O'Connell, Science, 1975
+@src Bickel, Hammel and O'Connell, Science, 1975; Charig et al., BMJ, 1986; Pearl, 2014
+@conf solid
 
-In 1973 the University of California at Berkeley looked at its graduate admissions for signs of bias against women. The overall numbers looked damning. Around 44 percent of the men who applied were admitted, against about 35 percent of the women. A group of statisticians, led by Peter Bickel, looked at the numbers department by department.
+In the fall of 1973 the University of California at Berkeley received thousands of applications for graduate study, and when the admission figures were added up, they looked alarming. About 44 percent of the men who applied had been admitted, against about 35 percent of the women. Because the university was concerned about a possible charge of sex discrimination, the statisticians Peter Bickel, Eugene Hammel and J. W. O'Connell examined the numbers department by department, and published what they found in Science in 1975.
 
-Within most departments, women were admitted at about the same rate as men or at higher rates. The reason was that women had applied in greater numbers to departments that were hard to get into, such as English, and men had applied more to departments with high acceptance rates. This is called Simpson's paradox, where a trend in the whole disappears or reverses when the data is split into groups. It's a warning that a single average can hide what's really happening.
+Within individual departments, there was no pattern of bias against women. If anything, once the departments were taken into account, there was a small tilt in favor of women. The reason lay in where people applied. Women applied in greater numbers to departments that admitted few applicants of either sex, such as English, while many more men applied to departments with high admission rates, such as engineering. Each department treated the sexes much alike, but the mix of applicants gave a misleading total. The authors concluded that any bias lay earlier in the pipeline, in the way that women and men were channeled toward different fields before they ever applied.
+
+This reversal is called Simpson's paradox. Udny Yule had noticed a similar effect in 1903, and Edward Simpson described it in 1951. A famous medical example comes from a 1986 study by Charig and colleagues of treatments for kidney stones. Overall, one treatment succeeded in 78 percent of cases and the other in 83 percent, so the second looked better. But the first did better with small stones and also with large stones. The surgeons had used it on the harder cases, with large stones, which dragged down its overall figure.
+
+It is tempting to conclude that the split-up numbers are always the true ones, and that is not so. The computer scientist Judea Pearl argued in 2014 that the right answer depends on how the data came about. At Berkeley, departments made the admission decisions, so comparing within departments is sensible. In the kidney-stone case, the size of the stone affected which treatment was chosen, so comparing within sizes is right. But a grouping that is itself caused by the treatment can mislead. No rule can be applied without asking how the numbers were produced.
+
+Whenever a headline compares two overall rates, it helps to ask how the people were sorted into the two groups, and whether the groups were alike in the other ways that matter.
 
 # Linda the bank teller
-@src Tversky & Kahneman, Psychological Review, 1983
+@src Tversky and Kahneman, Psychological Review, 1983; Hertwig and Gigerenzer, 1999
+@conf mixed
 
-In 1983 Amos Tversky and Daniel Kahneman described a woman named Linda. She was thirty-one, single, outspoken and bright, and she had studied philosophy and had taken part in protests as a student. People were asked which was more likely. Was Linda a bank teller, or was Linda a bank teller who is active in the feminist movement?
+In 1983 Amos Tversky and Daniel Kahneman gave people a short description of a woman called Linda. She was thirty-one, single, outspoken and very bright, she had majored in philosophy, and as a student she had been deeply concerned with discrimination and social justice and had joined antinuclear demonstrations. People were then asked to rank statements about her by how probable they were. Two of them were that Linda is a bank teller, and that Linda is a bank teller and is active in the feminist movement.
 
-Most people, including many with training in statistics, said that the second was more likely. But that can't be right. Every feminist bank teller is a bank teller, so the second group can't be larger than the first. This is the conjunction fallacy. A detailed story seems more believable than a plain one, though each added detail makes it less likely to be true. It's one reason why vivid scenarios can lead us astray.
+Most people ranked the second statement as more probable than the first, including many people trained in statistics. That cannot be right. Every feminist bank teller is a bank teller, so there cannot be more of the first group than of the second. Adding a condition can only keep the probability the same or lower it. Tversky and Kahneman called this the conjunction fallacy, and attributed it to the representativeness heuristic, the habit of judging probability by resemblance. Linda resembles a typical feminist more than a typical bank teller, so the combined description feels like a better fit.
+
+It happens outside the classroom. In their paper, they reported that forecasters at an international conference in 1982 rated a complete breakdown of diplomatic relations between the United States and the Soviet Union following a Soviet invasion of Poland as more likely than a breakdown of relations on its own. A detailed scenario feels more plausible because it tells a story, even though each added detail makes it less likely. The effect also appeared in a version with a die and real prizes, where many people picked a longer sequence of outcomes that contained a shorter one.
+
+The effect is real, but its size is disputed. Ralph Hertwig and Gerd Gigerenzer argued in 1999 that part of it comes from the everyday meaning of the word probable, which people may take to mean plausible or fitting. When the question is posed as a count, such as out of 100 women like Linda, how many are bank tellers and how many are bank tellers and feminists, the error falls sharply. Kahneman and Tversky have responded that the effect shows up in many forms, including bets. Both sides agree that the mistake is easy to provoke and that the way a question is put matters.
+
+A practical consequence concerns forecasts and plans. A story with more details feels more convincing and is less likely to come true, so ask of each added detail how likely it is by itself.
 
 # I knew it all along
-@src Fischhoff, JEP: Human Perception and Performance, 1975
+@src Fischhoff, J. Experimental Psychology: Human Perception and Performance, 1975; Fischhoff and Beyth, 1975
+@conf solid
 
-In 1975 Baruch Fischhoff gave people a passage about a little known historical event, the war between the British and the Gurkhas in the early 1800s. Some of them were told how it ended, and the others weren't. Then they were asked how likely they would have thought each possible outcome was, if they hadn't known the answer.
+In 1975 Baruch Fischhoff gave people a passage about a war that most of them knew nothing about, the conflict between the British and the Gurkhas of Nepal in the early nineteenth century. The passage described the lead-up to the war and its course. There were four possible outcomes, such as a British victory, a Gurkha victory, and a stalemate with or without a peace settlement. Some readers were told how the war ended, with different groups told different results, and others were told nothing. All of them were then asked to give the probability they would have assigned to each outcome, if they had not been told how it ended.
 
-The people who knew the result thought that it had been much more likely than the people who didn't. And they didn't realize that knowing the outcome had changed their view. This is hindsight bias. After something happens, it seems obvious. It makes us overconfident in our ability to predict, and it makes us too hard on people who made decisions before the result was known. Writing down your predictions beforehand is a good defense.
+Each group that was told an outcome rated that outcome as more likely than the other groups did. They believed that they were reporting what they would have predicted. In fact, the knowledge had changed their view, and they could not see the change.
+
+A companion experiment did the same thing with memory. Before President Nixon's trips to China and the Soviet Union in 1972, Fischhoff and Ruth Beyth asked students to give probabilities for a set of possible events, such as whether Nixon would meet Mao. Later they asked the same students to recall what they had predicted. People recalled having given higher odds to events that had happened, and lower ones to events that had not. The paper was called I Knew It Would Happen.
+
+Psychologists now divide hindsight bias into three parts. People misremember what they once believed. They feel that the outcome was bound to happen. And they feel that they could have seen it coming. The results go beyond puzzles. Investigators of accidents and reviewers of medical errors know how things turned out, so the warning signs look clear and the people involved seem careless. The effect is reliable but modest on average.
+
+It is hard to remove. Simply telling people about it does little. What helps more is to consider how things could have gone differently. In a 1988 study by Hal Arkes and colleagues, physicians who were asked to list reasons why a different diagnosis might have been correct showed less hindsight bias than those who were not. Another defense is to record forecasts and reasons in writing before the result is known, so that memory cannot rewrite them. The same habit makes it easier to learn from a surprise, because it separates what you really knew from what the outcome has made seem obvious.
 
 # The planning fallacy
-@src Buehler, Griffin & Ross, JPSP, 1994
+@src Buehler, Griffin and Ross, JPSP, 1994; Kahneman and Tversky, 1979; Flyvbjerg et al., 2002
+@conf solid
 
-Why do projects take longer than we expect? In 1994 Roger Buehler, Dale Griffin and Michael Ross asked students writing their final theses to predict when they would finish. On average they predicted about 34 days. They actually took about 55 days. Only around a third finished by the date that they predicted.
+Daniel Kahneman and Amos Tversky named the planning fallacy in 1979 for the habit of underestimating how long a task will take, even when past experience says otherwise. The best-known test came in 1994 from Roger Buehler, Dale Griffin and Michael Ross, who asked students working on their senior honors theses to predict when they would finish. On average, the students predicted about 34 days. They actually took about 55. Only around 30 percent finished by the date that they had predicted.
 
-The problem wasn't a lack of experience. Even when they were asked for their worst case, students' estimates were too optimistic. We tend to picture how a plan will go if all goes well, and we underweight the interruptions and delays that always arise. The authors called it the planning fallacy. A good fix is to look at how long similar projects have taken in the past, and to start from that, and not from your own picture of the plan.
+The students had been asked for more than a single guess. When they were asked for a best-case estimate they gave about 27 days, and when asked for their worst case they gave about 49 days, which was still shorter than the time they took on average. In other words, their worst case was more optimistic than what normally happened. People forecast by imagining how the plan will unfold if things go as intended, and the interruptions and delays that always occur are hard to picture in advance. Observers who predict someone else's task are usually somewhat less optimistic, since they are not caught up in the plan.
+
+The pattern applies to large public projects as well. In a study of 258 transport projects, Bent Flyvbjerg and colleagues reported in 2002 that costs ran over the estimates in the great majority of them, by an average of roughly 45 percent for rail. Kahneman describes a case from his own life. A team that he was working with on a school curriculum estimated that it would finish in about two years. A colleague who knew of similar projects said that comparable teams had taken seven to ten years, and that many never finished. The team took eight.
+
+The fix that Kahneman and Daniel Lovallo proposed in 1993 is to take the outside view. Instead of building the forecast from the details of your own plan, start from how long similar projects have actually taken, and adjust from there. In Buehler's experiments, students who were asked to think through how past tasks had turned out, and to connect those to the present one, made more realistic predictions.
+
+The bias is a tendency and not a law, and it varies from person to person and task to task. But it is strong enough to plan around. Add a margin based on history, not hope, and be most suspicious of a schedule that works only if nothing goes wrong.
 
 # Imagine it has already failed
-@src Mitchell, Russo & Pennington, 1989; Klein, Harvard Business Review, 2007
+@src Mitchell, Russo and Pennington, 1989; Klein, Harvard Business Review, 2007
+@conf mixed
 
-How do you find the weak spots in a plan that you're excited about? In 1989 Deborah Mitchell, J. Edward Russo and Nancy Pennington found that people came up with more reasons for an outcome if they imagined that it had already happened. Asked to explain a future event as if it were a fact, they generated about thirty percent more reasons than when they were asked to consider what might happen.
+Most plans are judged by people who are enthusiastic about them, and the enthusiasm makes weak spots hard to see. In 1989 Deborah Mitchell, J. Edward Russo and Nancy Pennington reported an experiment that suggested a way around this. People were asked to explain an outcome, and some were told that it might happen and others that it already had. Those who treated the outcome as a fact produced more reasons for it, about 30 percent more by the figure usually quoted, and the reasons tended to be more concrete. They called the technique prospective hindsight.
 
-Gary Klein turned this into a business practice in 2007, called the pre-mortem. Before a project begins, the team imagines that it has failed badly, and each person writes down why. It gives people permission to raise worries without seeming negative, and it surfaces risks that the group has been quietly sensing. It costs about ten minutes and may save months of trouble.
+The explanation is that when we are sure of an outcome, our minds go looking for concrete causes. When asked what might go wrong, we produce a short list of vague worries, because the outcome seems merely possible and we are not committed to it. The psychologist Gary Klein, who studies how experts make decisions, turned the finding into the pre-mortem, which he described in a 2007 article in the Harvard Business Review.
+
+The method is simple. Once a team understands a plan, but before it begins, the leader announces that it is a year later and the project has failed badly. Each person spends a few minutes writing down, alone, why it failed. Then the reasons are read out in turn so that everyone contributes, and the team uses the list to strengthen the plan. Writing alone first matters, because it prevents the first confident voice from setting the agenda.
+
+It works partly by getting around the social problem of planning meetings. Once a leader's plan is on the table, doubting it can feel disloyal, so people who see a problem stay quiet. The pre-mortem makes finding flaws the assignment and gives credit for it.
+
+The evidence needs some care. The 1989 study was a laboratory experiment with a small number of students, and it measured explanations and not project results. Controlled evidence that pre-mortems improve the outcome of real projects is thin, and most of the support comes from the accounts of those who use them. It also yields only a list of possible problems, which still has to be sorted into the ones that are likely and costly. As a way to bring the doubts of a group into the open before money is spent, it costs very little.
 
 # Judging by the outcome
-@src Baron & Hershey, JPSP, 1988
+@src Baron and Hershey, JPSP, 1988; Caplan, Posner and Cheney, JAMA, 1991; Duke, 2018
+@conf solid
 
-Suppose that a surgeon recommends an operation with a small risk, and the patient dies. Was it a bad decision? In 1988 Jonathan Baron and John Hershey gave people stories about decisions with the same information but different outcomes. They found that people rated the decision as worse when the outcome was bad, though the decision-maker had known no more or less in either case.
+A surgeon recommends an operation that carries a small risk of death, and the patient dies. Was the decision a bad one? In 1988 Jonathan Baron and John Hershey gave people accounts of decisions made by others, including medical decisions and gambles, and asked them to rate how good the decision was. The accounts were identical in everything that the decision-maker could have known, and differed only in how things turned out. When the result was bad, people rated the decision as worse, and the person who made it as less competent, than when the result was good. They did this even though they knew the outcome had been partly a matter of chance.
 
-This is outcome bias. A good result can come from a poor decision, and a bad result can come from a good one. Chance plays a big part. If we judge only by results, we may reward people for luck and punish them for bad breaks, and we learn the wrong lessons. A better question is whether the choice was reasonable given what was known at the time.
+This is outcome bias. It is not limited to students rating stories. In 1991 Robert Caplan, Karen Posner and Frederick Cheney reported that anesthesiologists who reviewed accounts of patient care rated the care as less appropriate when the patient had suffered permanent harm than when the harm had been temporary, though the care described was the same.
+
+Everyday life is full of cases. In the Super Bowl in February 2015, with seconds left, the Seattle Seahawks were on the one-yard line and their coach, Pete Carroll, called a pass play, which was intercepted. The Patriots won, and the call was ridiculed at once as one of the worst in the history of the sport. Some analysts who ran the numbers later found it far more defensible than the reaction suggested. The poker player and author Annie Duke calls this habit of grading the decision by its result resulting, and cites it as a reason that people learn the wrong lessons from luck.
+
+Results are not irrelevant. If a surgeon's patients die far more often than other surgeons' patients, that tells you something about the surgeon. Over many decisions the outcomes carry information about skill and judgment. And when we do not know what the decision-maker knew, a bad result is a hint that something was missed. The bias is in judging a single decision, whose reasoning is already known, by how a single throw of the dice came out.
+
+Good outcomes can follow poor decisions, and bad ones follow good decisions, because chance has a part in nearly everything. A useful habit is to write down the reasoning at the time of a decision, and to review later what was known and what was luck as two separate questions. The question to ask is whether the choice was reasonable, given what was known then.
 
 # Doubling a tiny risk
 @src Gigerenzer et al., Psychological Science in the Public Interest, 2007
