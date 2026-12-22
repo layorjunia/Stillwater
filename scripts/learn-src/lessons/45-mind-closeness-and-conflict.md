@@ -77,7 +77,7 @@ When her husband held her hand, activity in brain regions involved in responding
 
 Coan interprets this through what he calls social baseline theory. On that view, the human brain expects company, and the presence of trusted people counts as a resource for coping with threat, so the brain spends less effort on its own. Being alone is not a neutral starting point, but the more costly one. Related work has found similar patterns with pain. In 2018 Pavel Goldstein and colleagues reported that when a partner held the hand of a woman who was in pain, her pain was lower and the two people's brain waves moved into step, and that both effects were stronger when the partner was more empathic.
 
-The 2006 study was small, with 16 women, all married and tested in a laboratory, so it cannot show that holding hands improves marriages. Happier marriages may simply be better at calming each other, and small brain-imaging studies are prone to exaggerate effects. A touch from someone who feels unsafe may not calm at all. The finding is best read as one clear demonstration of a wider idea, that support from someone we trust changes how the body handles stress.
+The study did not test whether holding hands improves marriages. The finding is one clear demonstration of a wider idea, that support from someone we trust changes how the body handles stress, and that a touch from someone who feels unsafe may not calm at all.
 
 The practical point is modest. When you are under strain, closeness to someone who feels safe may lower the load, and it is reasonable to ask for it. The same applies in reverse: sitting next to a person who is anxious and offering a hand can do something that words do not.
 

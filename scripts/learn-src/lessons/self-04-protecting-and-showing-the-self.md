@@ -4,13 +4,13 @@
 
 # Writing about what you value
 @src Steele (1988); Sherman & Hartson (2011); Cohen & Sherman, Annual Review of Psychology (2014)
-@conf solid
+@conf mixed
 
 When someone tells you something unwelcome, such as bad health news or a harsh review of your work, the first reaction is often to defend yourself. You doubt the source, change the subject or decide the news does not apply to you. The social psychologist Claude Steele proposed that this defensiveness is not mainly about the news itself. People work to protect a picture of themselves as capable, good and worthy, and a threat to one part of that picture can feel like a threat to all of it.
 
 From that idea came an experiment that is simple to run. Before facing the threat, people spend a few minutes writing about something they value, such as their family, their faith, their humor or their craft, and why it matters to them. Sherman and Hartson reviewed this work in 2011 and reported that these self-affirmations, such as writing about important values, can reduce defensive processing of threatening information. The idea is that when you remember the other things that make you who you are, one failure looks smaller and easier to look at.
 
-Cohen and Sherman's 2014 review in the Annual Review of Psychology followed the idea into three areas: schools, health and relations between groups. In classrooms, students who affirmed their values after a threat to their academic standing tended to perform better. Related work found that affirmations can help people who are under stress from stereotypes about their group. The results come from experiments, mostly short writing exercises done at a set time, and they are not a general cure for doubt.
+Cohen and Sherman's 2014 review in the Annual Review of Psychology followed the idea into education, health and relationships. In a 2006 study in Science, Geoffrey Cohen and colleagues had students write briefly in class about a value that mattered to them, and the grades of African American students rose enough to cut the racial achievement gap by 40 percent. Results have been less consistent since: in 2017 Paul Hanselman and colleagues repeated a school study with the same procedures as an earlier one that had found benefits, and they found no effect. The results come from experiments, mostly short writing exercises done at a set time, and they are not a general cure for doubt.
 
 You can use the idea without any study. Before a hard conversation, a performance review or an important test result, take five minutes and write down one value that matters to you and one time you acted on it. The aim is not to feel better about the problem. It is to be steady enough to listen to it. A person who is not scrambling to protect their self-image has more attention left for the facts.
 

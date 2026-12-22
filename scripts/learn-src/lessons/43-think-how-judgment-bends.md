@@ -147,7 +147,7 @@ The mechanism is familiarity. A sense of knowing comes largely from how easily s
 
 Expertise does not protect against this and may add to it. In 2015 Stav Atir, Emily Rosenzweig and David Dunning reported that people who saw themselves as knowledgeable in a field, such as personal finance, were more likely to claim to know invented terms from that field. The more you know, the more things will sound right, and the more easily a fake one will pass.
 
-There is a limit to what the technique shows. Part of over-claiming may be vanity, and part may be a loose threshold for saying yes to anything that sounds plausible, and the test on its own cannot tell the two apart.
+In one experiment Atir and colleagues warned people that some of the terms were fictitious, and the link between feeling expert and claiming to know them did not shrink, which suggests that the claims are not simply an effort to look good.
 
 The useful part is a question to ask yourself. Recognizing something is easy, and knowing it is harder. When you catch yourself saying that you know a term, test whether you could define it, say how it works, and tell it from a nearby term that sounds similar. If you cannot, the feeling was familiarity. In a meeting or on a form, saying that you do not know a word is cheap, and it is cheaper than acting on a word that you only half recognized.
 

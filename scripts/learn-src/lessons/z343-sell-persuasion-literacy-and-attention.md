@@ -76,7 +76,7 @@ The same trick has moved online, where the equivalent is a counter: likes, star 
 @src FTC Cooling-Off Rule, 16 CFR Part 429, 1972; EU Directive 2011/83/EU
 @conf solid
 
-Many people believe they have three days to cancel almost any purchase. In the United States they do not. The rule that gives three days, issued by the Federal Trade Commission in 1972, is narrow. It covers sales of $25 or more made at the buyer's home, workplace or dorm room, and many sales made at a temporary location such as a hotel room, convention center or fairground.
+Many people believe they have three days to cancel almost any purchase. In the United States they do not. The rule that gives three days, issued by the Federal Trade Commission in 1972, is narrow. It covers sales of $25 or more made at the buyer's home, and sales of $130 or more made at the buyer's workplace, in a dormitory lounge, or at a temporary location such as a hotel room, convention center or fairground.
 
 In those cases the buyer may cancel until midnight of the third business day after the sale, and for this rule Saturday counts as a business day. The seller must say so out loud, hand over a written notice and two copies of a cancellation form, and refund the money within ten business days of the cancellation. The right belongs to the buyer and cannot be waived by a line in the contract.
 

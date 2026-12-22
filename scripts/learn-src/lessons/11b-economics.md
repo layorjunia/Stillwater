@@ -72,7 +72,7 @@ Germany's was not the worst. In Hungary in 1946, prices doubled about every 16 h
 
 When money stops working, people turn to barter or to foreign currencies. Savings held in cash, pensions and bonds are wiped out, and the people who suffer most are those on fixed incomes. The social order can be badly shaken. Some historians link the damage to the German middle class in 1923 to the loss of faith in the republic that followed, though the causes of later events were many.
 
-Hyperinflation is rare, and it usually follows war, collapse or reckless government finance, and Venezuela went through it again in the late 2010s. It is a stark example of how much we rely on money keeping its value, something we usually take for granted.
+Hyperinflation is rare, and it usually follows war, collapse or reckless government finance, and Venezuela went through it again in the late 2010s. Cagan's study of seven hyperinflations showed why it feeds on itself: once people expect prices to keep rising, they hold less money and spend it faster, so each new batch of money buys less and the printing has to speed up.
 
 # Central banks and fiat money
 @src Federal Reserve Act, 1913; Federal Reserve Reform Act, 1977; Bureau of Labor Statistics
@@ -346,7 +346,7 @@ The mechanism is that the price is part of what the buyer is purchasing. A watch
 
 Clean examples are rare, and the honest summary is that Veblen goods are mostly a theoretical category. Price is also a clue to quality, so the two are hard to separate. In a 2008 experiment reported in the Proceedings of the National Academy of Sciences, led by Hilke Plassmann, volunteers tasted wines in a brain scanner while each wine was shown with a price. The same wine labeled with a higher price was rated as more pleasant, and a region linked to experienced pleasantness, the medial orbitofrontal cortex, was more active. The price changed the experience, not only the judgment.
 
-Luxury brands act as if the signal matters. In 2018 Burberry reported that it had destroyed unsold goods worth roughly 28 million pounds in a single year, a practice widely understood as a way to keep stock from being sold cheaply, and after public criticism it said it would stop. The useful question for the reader is what you are actually buying when you buy something expensive: the object, or what the price tells other people. If it is the second, a discount would not be a gift, because it would remove the thing you were paying for.
+Luxury brands act as if the signal matters. In 2018 Burberry's annual report showed that it had destroyed unsold goods worth 28.6 million pounds in its 2018 financial year, a practice widely understood as a way to keep stock from being sold cheaply, and after public criticism it said it would stop. The useful question for the reader is what you are actually buying when you buy something expensive: the object, or what the price tells other people. If it is the second, a discount would not be a gift, because it would remove the thing you were paying for.
 
 # Cash flow versus profit
 @src Accrual accounting; FASB Statement No. 95, 1987

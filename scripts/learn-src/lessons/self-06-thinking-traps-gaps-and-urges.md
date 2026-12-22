@@ -30,9 +30,9 @@ Cognitive therapy has been tested in many trials. How much of the benefit comes 
 @src Argyris; Senge et al., The Fifth Discipline Fieldbook (1994)
 @conf mixed
 
-The ladder of inference is a picture of how a mind gets from what happened to what it does about it. The organizational psychologist Chris Argyris is credited with the idea, and it reached a wide audience through The Fifth Discipline Fieldbook (1994) by Peter Senge and colleagues. Sources give different dates for its first appearance, so treat any single date with care.
+The ladder of inference is a picture of how a mind gets from what happened to what it does about it. The organizational psychologist Chris Argyris is credited with the idea, and it reached a wide audience through The Fifth Discipline Fieldbook (1994) by Peter Senge and colleagues. 
 
-The rungs run like this. At the bottom is the pool of observable data, everything a camera would have recorded. You select some of it. You add meaning to what you selected, make assumptions on top of that meaning, draw conclusions, form beliefs about the people and the situation, and then act. The climb takes a second or less, and the trap is that the top rung feels like plain fact instead of a stack of choices.
+The rungs run like this. At the bottom is the pool of observable data, everything a camera would have recorded. You select some of it. You add meaning to what you selected, make assumptions on top of that meaning, draw conclusions, form beliefs about the people and the situation, and then act. The climb can happen in a flash, and the trap is that the top rung feels like plain fact instead of a stack of choices.
 
 Here is how it can go. A colleague sits silent while you present. You noticed the silence (selected data), took it as disapproval (meaning), assumed she thinks the plan is weak, concluded she will block it, came to believe she is against you, and began lining up allies behind her back. Everything above the first rung could be wrong. She may have been thinking about her own deadline.
 
@@ -63,12 +63,12 @@ Later work has not kept the split clean. A 2019 meta-analysis of 70 studies by M
 You can use that without the full theory. When you feel low and cannot say why, ask which comparison you are making. Is it a hope or a duty, and whose voice holds the standard, yours or someone else's? Naming a standard and its owner is often the first step to deciding whether to keep it.
 
 # Gain-seeking and loss-guarding
-@src Higgins, American Psychologist (1997); Crowe & Higgins (1997)
+@src Higgins, Am Psychol, 1997; Crowe & Higgins, 1997; Lee & Aaker, JPSP, 2004
 @conf mixed
 
 Regulatory focus theory, from E. Tory Higgins, says people pursue goals through two motivational systems. In a promotion focus you are oriented toward hopes, accomplishments and gains, so success means advancing and failure means a missed chance. In a prevention focus you are oriented toward safety, duties and responsibilities, so success means keeping things secure and failure means a loss. One goal can be held either way. Doing well in a class can be a chance to earn top grades or a duty not to fail.
 
-Each focus goes with a style of pursuit. A promotion focus fits eagerness: moving toward what you want and making sure not to miss opportunities. A prevention focus fits vigilance: being careful and making sure to avoid mistakes. Higgins's later idea of regulatory fit holds that people feel right about what they are doing, and value it more, when the means match the focus. Crowe and Higgins (1997) is the paper usually cited for the link between promotion and eager means and between prevention and vigilant means.
+Each focus goes with a style of pursuit. A promotion focus fits eagerness: moving toward what you want and making sure not to miss opportunities. A prevention focus fits vigilance: being careful and making sure to avoid mistakes. Higgins's later idea of regulatory fit holds that people feel right about what they are doing, and value it more, when the means match the focus. In 2004 Angela Lee and Jennifer Aaker reported six experiments in which gain-framed appeals persuaded better when the message was promotion focused, and loss-framed appeals persuaded better when it was prevention focused.
 
 Focus is partly a lasting tendency of the person and partly set by the situation, so the same person can shift. That makes the theory a handy question to ask about a plan you are struggling with. Are you treating it as something to gain or something to protect? If you are chasing an upside, a plan that lists what you will go after may suit you. If you are guarding against a loss, a checklist of what to avoid may feel more natural.
 

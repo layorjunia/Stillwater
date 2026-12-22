@@ -59,7 +59,7 @@ In 1977 Richard Nisbett and Timothy Wilson published a paper whose title is its 
 
 Their wider claim was that we do not observe the processes that produce our judgments. We see the result and then supply a reason, using a common-sense theory about what influences people like us. When the real cause is obvious and the theory is right, our reports come out accurate, and that hides the problem. The test comes when the real cause is one that nobody would suspect, such as where an item sits, and then people's reports are wrong in the same way an outsider's guess would be.
 
-The paper has been argued over ever since. People are not always wrong about why they act, and critics have said the stocking study shows less than it is often taken to show. The sensible reading is a modest one: your explanation of yourself is a hypothesis, and not a readout from the machinery.
+The paper has been argued over ever since. People are not always wrong about why they act, and Ericsson and Simon offered an alternative view in 1980. The paper has also been criticized for not defining clearly the difference between mental content and mental processes. The sensible reading is a modest one: your explanation of yourself is a hypothesis, and not a readout from the machinery.
 
 That suggests a better way to find out why you do things. Treat yourself as you would treat a subject. Look at what you actually do over several weeks, change one condition at a time, and see what moves. If you think noise is why you work badly, test it with one quiet day before you rebuild your life around the theory.
 

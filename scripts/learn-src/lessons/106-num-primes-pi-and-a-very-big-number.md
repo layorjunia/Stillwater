@@ -27,7 +27,7 @@ A 1994 analysis by Lee Badger in Mathematics Magazine concluded that such close 
 
 # The days that vanished
 @series history
-@src Gregory XIII, Inter gravissimas, 1582; Calendar (New Style) Act, 1750; Poole, Past and Present, 1998
+@src Gregory XIII, Inter gravissimas, 1582; Calendar (New Style) Act, 1750; Poole, Past and Present, 1995
 @conf solid
 
 The Julian calendar, introduced by Julius Caesar, gave every fourth year an extra day, which made its average year 365.25 days, almost eleven minutes longer than the real year of the seasons. The error was small but it accumulated, at about three days every four centuries. The Church fixed Easter by reference to the spring equinox, and it used March 21 as the date for its calculations, because that was where the equinox fell at the time of the Council of Nicaea in AD 325. By the 1500s the equinox was arriving around March 10 or 11, and Easter was drifting later in the season.

@@ -49,7 +49,7 @@ In 2004 Marcel Zeelenberg and Rik Pieters, psychologists at Tilburg University, 
 
 Researchers on regret generally find that it is felt most strongly under three conditions. The first is when the result of the option you did not take is visible, as with a winning neighbor, and not hidden. The second is when the choice was easy to make differently, such as skipping a small purchase. The third is when you were the one who decided, so that the fault is yours. Psychologists have also found a time pattern: Thomas Gilovich and Victoria Medvec reported in 1995 that in the short run people regret things they did more than things they failed to do, while over a lifetime the reverse holds, and the actions not taken weigh more.
 
-Marketers use all of this: do not miss out, join your neighbors, and the cost of staying out is made visible. People also buy insurance, extended warranties and tickets partly to keep regret away, and sometimes that is sound. It helps to ask how much regret you would really feel. Research on predictions about regret suggests people tend to expect more of it, and for longer, than they actually feel once the event is past.
+People buy insurance, extended warranties and tickets partly to keep regret away, and sometimes that is sound. It helps to ask how much regret you would really feel. In a 2004 study by Daniel Gilbert and colleagues, subway riders predicted that they would feel much more regret if they nearly caught their train than if they clearly missed it, and the difference they actually felt was smaller than they had predicted.
 
 # The cost of being able to change your mind
 @src Gilbert and Ebert, Journal of Personality and Social Psychology, 2002; Shin and Ariely, 2004
@@ -103,5 +103,5 @@ Sales of red items fell in both phases, and sales of green items rose in the fir
 
 Later analyses followed purchases for longer. A 2019 report in JAMA Network Open, using the employee ID cards of 5,695 workers, found that after two years the calories per purchase had fallen by 35, about 6.2 percent. Calories from red items had dropped about 23 percent and calories from green items had risen about 4 percent.
 
-The limits are clear. This was a before-and-after design in one hospital, with only the water comparison as an outside check, and it measured what was bought and not what was eaten or what happened to anyone's health. A 35-calorie drop per purchase is small, and an effect that size accumulates only if it persists. The approach is called a nudge, a term from Richard Thaler and Cass Sunstein's 2008 book. Nothing was banned, and the idea is that the environment can steer a choice while every option stays available.
+Among the 453 employees who bought food most often, the drop worked out to about 47 calories a day, which the authors estimated would mean about 2 kilograms of weight loss over 3 years if nothing else in their diet or activity changed. The study measured what was bought, not what was eaten. The approach is called a nudge, a term from Richard Thaler and Cass Sunstein's 2008 book. Nothing was banned, and the idea is that the environment can steer a choice while every option stays available.
 

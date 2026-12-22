@@ -433,7 +433,7 @@ The easiest way to see a geometry without parallels is on a sphere. On a globe, 
 
 In 1854 Bernhard Riemann gave a lecture setting out geometry for spaces of any dimension and any curvature. Sixty years later Albert Einstein used it for general relativity, which describes gravity as the curving of space and time by matter. It matters in daily life. The satellites of the GPS system carry clocks that tick measurably faster than ground clocks, by about 38 millionths of a second a day when both relativistic effects are combined. Without a correction, positions would drift by kilometers each day.
 
-This shows how mathematics explored for its own sake can become, decades later, the language that physics needs.
+The famous test came in 1919, when expeditions led by Arthur Eddington photographed stars near the Sun during a solar eclipse and found their light bent by about the amount general relativity predicted, 1.75 seconds of arc at the Sun's edge.
 
 # Fractals
 @src Mandelbrot, Science, 1967; Mandelbrot, 1975; Richardson, 1961; Carpenter, 1982

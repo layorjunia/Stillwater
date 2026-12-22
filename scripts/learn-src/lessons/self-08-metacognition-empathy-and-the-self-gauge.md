@@ -36,7 +36,7 @@ In 1991 Thomas Nelson and John Dunlosky reported a surprising result in Psycholo
 
 The explanation Nelson and Dunlosky offered is that right after studying, the material is still in short-term memory, so it feels familiar and easy. A judgment made then is based on that ease. After a delay, the judge has to try to pull the answer out of long-term memory, which is the same thing the final test will require. The delay turns the judgment into a small rehearsal of the test.
 
-There is a debate about exactly what is going on. Some researchers have argued that the delayed judgment partly works because people covertly practice retrieving the answer, which would mean the judging itself helps memory. A 1997 study by Dunlosky and Nelson tested whether the effect was an artifact of how people used the rating scale. Using the scale differently explained some of it, but most of the benefit came from better calibration, and the authors concluded the effect reflects a real improvement in self-monitoring.
+The kind of cue matters a great deal. In a 1992 follow-up, every one of 45 people showed the delayed-judgment effect when the cue was the first word alone, but there was little or no effect when they judged with the whole pair in view. So the useful way to check yourself is to cover the answer, not just to look at it again.
 
 The practical point is to distrust the feeling of knowing that comes right after reading. If you want to know whether you have learned something, close the book, wait, and try to bring it back from a cue. Whether it comes is better evidence than how it felt.
 
@@ -53,16 +53,16 @@ If the theory is right, it changes what it means to raise self-esteem. Trying to
 The sociometer is one theory among several, so treat it as a lens and not as settled fact. It is useful as a prompt for a question you can ask in a low moment, which is whether the feeling is really about you or about a sign of acceptance that you think you just missed.
 
 # Loving-kindness and the upward spiral
-@src Kok et al., Psychological Science (2013); Heathers et al. (2015); Kok & Fredrickson (2015)
+@src Kok et al., Psychol Sci, 2013; Heathers et al., 2015; Kok & Fredrickson, 2015; Fredrickson et al., JPSP, 2008
 @conf contested
 
 Loving-kindness meditation is a practice in which a person silently directs wishes of warmth and well-being toward other people and toward themselves. Barbara Fredrickson and her colleagues have studied it as a way of building positive emotion. In a 2013 study in Psychological Science, led by Bethany Kok, participants were randomly assigned to loving-kindness meditation or to a waiting list. The authors reported that the meditation increased positive emotions, that these increased vagal tone, a measure of heart-rate variability linked to calm and regulation, and that the link was carried by greater perceived social connection.
 
 That chain, from practice to feeling to sense of connection to body, was presented as part of an "upward spiral." In 2015 Heathers, Brown, Coyne and Friedman challenged the study, questioning the biological validity of some of its data points. Kok and Fredrickson replied that after statistical adjustment of extreme values the support for their three hypotheses held steady. They also noted that scientists still debate how cardiac vagal tone should be measured and interpreted, and that a direct effect of meditation on vagal tone is not needed to test their main idea. They acknowledged that the study of upward-spiral processes is still young.
 
-The sensible reading is that this is an interesting and unsettled result, not a settled one. The finding that wishing others well was linked to feeling more connected is plausible and fits what we know of social bonding. The physiological link is the part most in dispute, and the 2013 result has been challenged.
+The sensible reading is that the 2013 result is interesting and unsettled. The idea that wishing others well goes with feeling more connected is plausible, and an earlier study from the same group looked at everyday outcomes, not heart measures. In 2008 Fredrickson and colleagues randomly assigned 139 working adults to begin loving-kindness meditation or not, and the meditators reported more daily positive emotion, which in turn predicted gains in mindfulness, purpose and social support, fewer illness symptoms and higher life satisfaction.
 
-For ordinary use, the practice is simple and free. Just do not treat the claim that meditation raises vagal tone through connection as proven. It is a hypothesis with some evidence behind it, and an open argument around it.
+For ordinary use, the practice is simple and free. Expect it, at most, to lift mood and a sense of connection, since the claim that it raises vagal tone through connection remains unproven.
 
 # Two kinds of empathy
 @src Healey & Grossman, Frontiers in Neurology (2018); reviews of empathy and perspective-taking
