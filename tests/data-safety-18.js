@@ -230,21 +230,7 @@
     eq(localStorage.getItem(STUDY_KEY), before, 'Study data:'); eq(localStorage.getItem(KEY), jb, 'the journals, answers and check-ins:');
   });
 
-  // ============ a passage from a journey ============
-  t('a journey passage shows only its verses, with the whole chapter one tap away', async () => {
-    await enterStudy();
-    studyGo('jopen:abraham'); await wait(500);
-    const j = studyJourneys.find(x => x.id === 'abraham'), ix = j.i.findIndex(x => x.r === 'GEN 12:1-5');
-    ok(ix >= 0, 'the journey has Genesis 12:1-5');
-    tap('[data-st="jread:abraham:' + ix + '"]'); await wait(900);
-    eq($q('#rd-title').textContent, 'Genesis 12:1–5', 'title:');
-    eq(verseNums().join(','), '1,2,3,4,5', 'only its verses:');
-    const more = $q('#rd-inner [data-rd="whole"]'); ok(more, 'a way to the whole chapter');
-    more.click(); await wait(100);
-    eq(verseNums().length, (await getJson('bsb/GEN.json'))[11].length, 'the whole chapter:');
-    ok(!$q('#rd-inner [data-rd="whole"]'), 'and the button is gone');
-    readerClose();
-  });
+  // ============ a single passage ============
 
   t('a passage’s commentary is only the sections that touch its verses, and the overview waits for the whole chapter', async () => {
     reset(); readerOpen({ code: 'GEN', name: 'Genesis', ch: 12, v1: 1, v2: 5, tab: 'comm' }); await wait(900);
@@ -259,17 +245,6 @@
     readerClose();
   });
 
-  t('marking a journey passage read from the reader ticks it in the journey, and the Study streak is untouched', async () => {
-    await enterStudy(); studyGo('jopen:abraham'); await wait(500);
-    const j = studyJourneys.find(x => x.id === 'abraham'), x = j.i[0];
-    tap('[data-st="jread:abraham:0"]'); await wait(800);
-    ok(!$q('#rd-mark').hidden, 'the reader offers it');
-    tap('#rd-mark'); await wait(60);
-    ok(((study.topics.abraham || {})[x.r] || 0) > 0, 'the passage is ticked');
-    ok($q('#study-view .st-jp .st-check').classList.contains('on'), 'and shows in the journey behind');
-    eq(studyToday(dayKey()), 0, 'but today’s three chapters are not touched:');
-    readerClose();
-  });
 
   // ============ the old Daily chapter, and never leaving the app ============
   t('the Daily tab’s own Read button opens the reader too, and says Read, not NKJV', async () => {

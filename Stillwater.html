@@ -2995,8 +2995,6 @@
   .ln-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
   .ln-chip { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; letter-spacing: 1.3px; text-transform: uppercase; font-weight: 750; color: var(--c); }
   .ln-chip::before { content: ''; width: 9px; height: 9px; border-radius: 50%; background: var(--c); }
-  .ln-conf { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; border: 1px solid currentColor; }
-  .ln-conf.solid { color: var(--ln-good); } .ln-conf.mixed { color: var(--ln-warn); } .ln-conf.contested { color: var(--ln-bad); }
   .ln-h { font-size: 27px; line-height: 1.15; font-weight: 780; color: var(--ink); letter-spacing: -0.2px; }
   .ln-hook { font-size: 17px; line-height: 1.4; font-style: italic; color: var(--mm-sub); }
   .ln-viz { background: rgba(255, 255, 255, 0.045); border: 1px solid rgba(255, 255, 255, 0.16); border-radius: 14px; padding: 12px; overflow: hidden; }
@@ -3183,14 +3181,6 @@
   .st-p b { color: #F4D9A4; }
   .st-q { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.55; color: var(--ink); }
   .st-credit { font-size: 12.5px; color: var(--mm-sub); margin-top: 8px; }
-  .st-jrow em { flex: none; color: #F4D9A4; }
-  .st-jrow span { flex: 1; min-width: 0; color: var(--ink); font-weight: 600; font-size: 15px; }
-  .st-jp { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-top: 1px solid var(--mm-edge); }
-  .st-jp .st-check { width: auto; padding: 6px; min-height: 40px; }
-  .st-jt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; text-align: left; color: var(--ink); }
-  .st-jt b { font-size: 15px; font-weight: 650; }
-  .st-jt em { font-style: normal; font-size: 13.5px; color: var(--mm-sub); }
-  .st-jp.on .st-jt b { color: #F4D9A4; }
   #scripture-section[hidden] { display: none !important; }
   /* ================= READER ================= */
   .rd { position: fixed; inset: 0; z-index: 1800; display: flex; flex-direction: column; background: #06090E; color: #EDE6D6; }
@@ -3884,7 +3874,7 @@ const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
 const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
 
 const STORAGE_KEY = 'stillwater_v4';
-const APP_VERSION = "1.25.128";
+const APP_VERSION = "1.25.129";
 const APP_BUILT = "Nov 25";
 const UPDATE_ORIGIN = 'https://stillwater-space.vercel.app';
 
@@ -5845,7 +5835,6 @@ let study = { v: 3, days: {}, topics: {} };
 const stState = { screen: 'home', jid: null, open: {} };
 const studyMem = {};             // book code -> chapters object, or false when it could not be fetched
 const studyTried = new Set();
-let studyJourneys = null;        // null = not fetched, false = could not be
 let studySaveTimer = null, studyDirty = false;
 
 /* ---- storage: its own key, one previous copy, never trusts what it reads ---- */
@@ -5885,6 +5874,7 @@ function studyNormalize(raw) {
     if (typeof d.m === 'string' && /^[a-z0-9-]{3,40}$/.test(d.m)) { out.days[k].m = d.m; out.days[k].mr = Number(d.mr) > 0 ? Number(d.mr) : 0; }
     // a day planned as 15 to 20 minutes remembers which track led it (the next day is led by the next track); such a day is never re-planned
     if (STUDY_TRACKS.includes(d.l)) out.days[k].l = d.l;
+    if (Number(d.nt) > 0) out.days[k].nt = Number(d.nt);          // when the note was last typed: the later note wins between devices
     // a Seminary day may have a second Seminary lesson (m2, read at mr2): kept only beside a first, and never the same one
     if (out.days[k].m && typeof d.m2 === 'string' && /^[a-z0-9-]{3,40}$/.test(d.m2) && d.m2 !== d.m) { out.days[k].m2 = d.m2; out.days[k].mr2 = Number(d.mr2) > 0 ? Number(d.mr2) : 0; }
   }
@@ -5893,8 +5883,16 @@ function studyNormalize(raw) {
     out.topics[j] = {};
     for (const [ref, ts] of Object.entries(m)) if (Number(ts) > 0) out.topics[j][ref] = Number(ts);
   }
+  const un = unticks(raw.un); if (un) out.un = un;
   return out;
 }
+/** What he has un-ticked, and when ({ key: time }), so another device does not tick it again. null when there is nothing. */
+function unticks(m) {
+  let out = null, n = 0;
+  for (const [k, ts] of Object.entries(m && typeof m === 'object' ? m : {})) if (k.length <= 80 && Number(ts) > 0 && n++ < 5000) (out || (out = {}))[k] = Number(ts);
+  return out;
+}
+function unticksMerge(store, inc) { for (const [k, ts] of Object.entries(inc || {})) if (!store.un || !(store.un[k] >= ts)) (store.un || (store.un = {}))[k] = ts; }
 function studyLoad() {
   for (const key of [STUDY_KEY, STUDY_KEY + '_bak']) {
     try {
@@ -5913,6 +5911,7 @@ function studySaveNow() {
     if (prev) { try { JSON.parse(prev); safeSetItem(STUDY_KEY + '_bak', prev); } catch (e) { /* never keep a broken copy as the backup */ } }
     safeSetItem(STUDY_KEY, JSON.stringify(study));
   } catch (e) {}
+  try { progressChanged(); } catch (e) {}
 }
 function studySaveSoon() { studyDirty = true; clearTimeout(studySaveTimer); studySaveTimer = setTimeout(studySaveNow, 350); }
 function studyFlush() { if (studyDirty) studySaveNow(); }
@@ -6082,12 +6081,15 @@ function studyForExport() { return JSON.parse(JSON.stringify(study)); }
 function studyImport(raw) {
   if (!raw || typeof raw !== 'object') return 0;
   const inc = studyNormalize(raw); let added = 0;
+  unticksMerge(study, inc.un);
+  const gone = (k, id, ts) => !!study.un && study.un[k + '|' + id] >= ts;     // un-ticked after that mark was made
+  for (const [k, d] of Object.entries(study.days)) if (d.a) d.a.forEach((id, i) => { if (id && d.r[i] > 0 && gone(k, id, d.r[i])) { d.r[i] = 0; added++; } });
   for (const [k, d] of Object.entries(inc.days)) {
     const mine = study.days[k];
-    if (!mine) { study.days[k] = d; added++; continue; }
+    if (!mine) { if (d.a) d.a.forEach((id, i) => { if (id && gone(k, id, d.r[i])) d.r[i] = 0; }); study.days[k] = d; added++; continue; }
     // lessons are matched by NAME (the slots of two devices need not agree); a mark is only ever added or raised, never lowered
     if (d.a) d.a.forEach((id, i) => {
-      if (!id || !(d.r[i] > 0)) return;
+      if (!id || !(d.r[i] > 0) || gone(k, id, d.r[i])) return;
       if (!mine.a) mine.a = [null, null, null];
       let j = mine.a.indexOf(id);
       if (j < 0) j = mine.a.findIndex((x, s) => !x && !(mine.r[s] > 0));
@@ -6095,10 +6097,11 @@ function studyImport(raw) {
       if (!mine.a[j]) mine.a[j] = id;
       if (d.r[i] > mine.r[j]) { mine.r[j] = d.r[i]; added++; }
     });
-    if (!(mine.n || '').trim() && (d.n || '').trim()) mine.n = d.n;
+    if ((d.nt || 0) > (mine.nt || 0)) { if (mine.n !== d.n) added++; mine.n = d.n; mine.nt = d.nt; }
+    else if (!mine.nt && !(mine.n || '').trim() && (d.n || '').trim()) { mine.n = d.n; added++; }
     // a Seminary reading made elsewhere counts here too; an unread one never adds a requirement to a day (Import only ever adds progress)
-    if (d.m && d.mr > 0 && !(mine.mr > 0)) { if (!mine.m) mine.m = d.m; mine.mr = d.mr; added++; }
-    if (d.m2 && d.mr2 > 0 && mine.m && !(mine.mr2 > 0)) { if (!mine.m2 && d.m2 !== mine.m) mine.m2 = d.m2; if (mine.m2) { mine.mr2 = d.mr2; added++; } }
+    if (d.m && d.mr > 0 && !(mine.mr > 0) && !(sem.un && sem.un[d.m] >= d.mr)) { if (!mine.m) mine.m = d.m; mine.mr = d.mr; added++; }
+    if (d.m2 && d.mr2 > 0 && mine.m && !(mine.mr2 > 0) && !(sem.un && sem.un[d.m2] >= d.mr2)) { if (!mine.m2 && d.m2 !== mine.m) mine.m2 = d.m2; if (mine.m2) { mine.mr2 = d.mr2; added++; } }
   }
   for (const [j, m] of Object.entries(inc.topics)) {
     const mine = study.topics[j] || (study.topics[j] = {});
@@ -6358,21 +6361,6 @@ function studyHomeHtml() {
   h += '<section class="mm-card"><label class="mm-q" for="st-note">Notes</label><textarea id="st-note" class="ci-input mm-ta" rows="4" maxlength="3000">' + stEsc(rec.n || '') + '</textarea></section>';
   return h;
 }
-function studyJourneyHtml() {
-  const j = (studyJourneys || []).find(x => x.id === stState.jid);
-  if (!j) { stState.screen = 'home'; return studyHomeHtml(); }
-  const m = study.topics[j.id] || {}, got = j.i.filter(x => m[x.r] > 0).length;
-  let h = '<div class="mm-top"><button class="mm-back" data-st="jback" aria-label="Back"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button>' +
-    '<h2 class="daily-title sm">' + stEsc(j.n) + '</h2></div>' +
-    '<section class="mm-card"><div class="mm-card-head"><h3 class="mm-h">Passages</h3><b class="mm-count">' + got + ' of ' + j.i.length + '</b></div>' +
-    (j.b ? '<p class="st-p">' + stEsc(j.b) + '</p>' : '');
-  j.i.forEach((x, ix) => {
-    const on = m[x.r] > 0;
-    h += '<div class="st-jp' + (on ? ' on' : '') + '"><button class="st-check' + (on ? ' on' : '') + '" data-st="jdone:' + j.id + ':' + ix + '" aria-pressed="' + on + '" aria-label="Mark ' + stEsc(x.r) + ' as read"><span class="st-box">✓</span></button>' +
-      '<button class="st-jt" data-st="jread:' + j.id + ':' + ix + '"><b>' + stEsc(studyRefName(x.r)) + '</b><em>' + stEsc(x.t) + '</em></button></div>';
-  });
-  return h + '</section>';
-}
 /** "1SA 5:1-12" -> "1 Samuel 5:1-12" */
 function studyRefName(ref) {
   const m = /^(\w{3}) (.*)$/.exec(ref || '');
@@ -6382,7 +6370,7 @@ function studyRefName(ref) {
 
 function renderStudy(keepScroll) {
   const el = $('#st-inner'); if (!el) return;
-  el.innerHTML = stState.screen === 'journey' ? studyJourneyHtml() : stState.screen === 'course' ? semCourseHtml() : studyHomeHtml();
+  el.innerHTML = studyHomeHtml();
   const sc = $('#st-scroll'); if (sc && !keepScroll) sc.scrollTop = 0;
   // fetch whatever the cards need, then draw again once
   const rec = study.days[dayKey()], codes = rec ? studySlots(rec).map(i => studyItem(rec, i).code) : [];
@@ -6390,18 +6378,12 @@ function renderStudy(keepScroll) {
   const need = codes.filter(c => studyMem[c] === undefined && !studyTried.has(c));
   if (need.length) studyEnsure(need).then(() => { if (state.mode === 'study' && stState.screen === 'home') renderStudy(true); });
   semEnsureIndex(); semEnsureNotesIndex();
-  if (studyJourneys === null) {
-    studyJourneys = undefined;   // in flight
-    studyFetchJson('journeys.json').then(j => { studyJourneys = j; }, () => { studyJourneys = false; })
-      .then(() => { if (state.mode === 'study') renderStudy(true); });
-  }
 }
 function studyEnter() {
   studyFlush();
   for (const c of Object.keys(studyMem)) if (studyMem[c] === false) { delete studyMem[c]; studyTried.delete(c); }
   for (const k of Object.keys(rdMem)) if (rdMem[k] === false) delete rdMem[k];
   rdPrefetched.clear();
-  if (studyJourneys === false) studyJourneys = null;
   if (semIndex === false) semIndex = null;
   if (semNotesIndex === false) semNotesIndex = null;
   for (const m of [semBodies, semNotes]) for (const k of Object.keys(m)) if (m[k] === false) delete m[k];
@@ -6419,23 +6401,11 @@ function studyGo(act) {
       mark: { on: () => studyRead(study.days[dayKey()], i), toggle: () => studyGo('done:' + i) } });
   } else if (verb === 'done') {
     const i = Number(a), rec = study.days[day]; if (!rec || !studyItem(rec, i)) return;
-    rec.r[i] = rec.r[i] > 0 ? 0 : Date.now();
+    if (rec.r[i] > 0) { (study.un || (study.un = {}))[day + '|' + studyItem(rec, i).id] = Date.now(); rec.r[i] = 0; }
+    else rec.r[i] = Date.now();
     studySaveNow();
     renderStudy(true); studyPushWidget();
     if (rec.r[i] > 0 && studyDayDone(day)) toast('Study day complete');
-  } else if (verb === 'jopen') { stState.screen = 'journey'; stState.jid = a; renderStudy(); }
-  else if (verb === 'jback') { stState.screen = 'home'; renderStudy(); }
-  else if (verb === 'jdone' || verb === 'jread') {
-    const j = (studyJourneys || []).find(x => x.id === a), x = j && j.i[Number(b)]; if (!x) return;
-    if (verb === 'jread') {
-      const p = readerParseRef(x.r); if (!p) return;
-      readerOpen({ code: p.code, name: p.name, ch: p.ch, v1: p.v1, v2: p.v2, tab: 'text',
-        mark: { on: () => ((study.topics[j.id] || {})[x.r] || 0) > 0, toggle: () => studyGo('jdone:' + j.id + ':' + b) } });
-      return;
-    }
-    const m = study.topics[j.id] || (study.topics[j.id] = {});
-    if (m[x.r] > 0) delete m[x.r]; else m[x.r] = Date.now();
-    studySaveNow(); renderStudy(true);
   }
 }
 document.addEventListener('click', (e) => {
@@ -6445,7 +6415,7 @@ document.addEventListener('click', (e) => {
 document.addEventListener('input', (e) => {
   if (!e.target || e.target.id !== 'st-note') return;
   const rec = study.days[dayKey()]; if (!rec) return;
-  rec.n = e.target.value; studySaveSoon();
+  rec.n = e.target.value; rec.nt = Date.now(); studySaveSoon();
 }, true);
 studyLoad();
 
@@ -6485,6 +6455,7 @@ function semNormalize(raw) {
   for (const [id, ts] of Object.entries(raw.read || {})) { if (SEM_ID.test(id) && Number(ts) > 0 && n++ < 20000) out.read[id] = Math.floor(Number(ts)); }
   n = 0;
   for (const [k, id] of Object.entries(raw.days || {})) { if (SEM_DAY.test(k) && typeof id === 'string' && SEM_ID.test(id) && n++ < 20000) out.days[k] = id; }
+  const un = unticks(raw.un); if (un) out.un = un;
   return out;
 }
 function semLoad() {
@@ -6500,6 +6471,7 @@ function semSaveNow() {
     if (prev) { try { JSON.parse(prev); safeSetItem(SEM_KEY + '_bak', prev); } catch (e) { /* never keep a broken copy as the backup */ } }
     safeSetItem(SEM_KEY, JSON.stringify(sem));
   } catch (e) {}
+  try { progressChanged(); } catch (e) {}
 }
 function semFlush() { if (semDirty) semSaveNow(); }
 function semForExport() { return JSON.parse(JSON.stringify(sem)); }
@@ -6507,7 +6479,15 @@ function semForExport() { return JSON.parse(JSON.stringify(sem)); }
 function semImport(raw) {
   if (!raw || typeof raw !== 'object') return 0;
   const inc = semNormalize(raw); let added = 0;
+  unticksMerge(sem, inc.un);
+  for (const [id, ts] of Object.entries(sem.un || {})) {
+    if (sem.read[id] > 0 && sem.read[id] <= ts) { delete sem.read[id]; added++; }
+    let changed = false;
+    for (const d of Object.values(study.days)) { if (d.m === id && d.mr > 0 && d.mr <= ts) { d.mr = 0; changed = true; } if (d.m2 === id && d.mr2 > 0 && d.mr2 <= ts) { d.mr2 = 0; changed = true; } }
+    if (changed) studySaveNow();
+  }
   for (const [id, ts] of Object.entries(inc.read)) {
+    if (sem.un && sem.un[id] >= ts) continue;
     if (!(sem.read[id] > 0)) { sem.read[id] = ts; added++; } else if (ts < sem.read[id]) sem.read[id] = ts;
   }
   for (const [k, id] of Object.entries(inc.days)) if (!sem.days[k]) sem.days[k] = id;
@@ -6572,7 +6552,6 @@ function semPrefetch() {
 
 /* ---- which lesson, and how far he is ---- */
 const semRead = (id) => sem.read[id] > 0;
-const semCount = (ci) => { const l = semIndex.byCourse[ci]; return [l.filter(x => semRead(x.id)).length, l.length]; };
 /** How well a lesson goes with a Bible passage: 3 when one of its key passages overlaps the passage verse for verse, 2 when it lies in the same
     chapter, 1 when the lesson is the introduction to the passage's book, 0 when it has nothing to do with it. */
 function semFit(L, it) {
@@ -6708,20 +6687,6 @@ function semHomeHtml() {
   }
   return h;
 }
-function semCourseHtml() {
-  const i = semIndex ? semIndex.courses.findIndex(c => c.id === stState.cid) : -1;
-  if (i < 0 || !semIndex.byCourse[i].length) { stState.screen = 'home'; return studyHomeHtml(); }
-  const c = semIndex.courses[i], [g, t] = semCount(i);
-  let h = '<div class="mm-top"><button class="mm-back" data-sm="cback" aria-label="Back"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button>' +
-    '<h2 class="daily-title sm">' + stEsc(c.n) + '</h2></div>' +
-    '<section class="mm-card"><div class="mm-card-head"><h3 class="mm-h">Lessons</h3><b class="mm-count">' + g + ' of ' + t + '</b></div>';
-  for (const L of semIndex.byCourse[i]) {
-    const on = semRead(L.id);
-    h += '<div class="st-jp' + (on ? ' on' : '') + '"><button class="st-check' + (on ? ' on' : '') + '" data-sm="done:' + L.id + '" aria-pressed="' + on + '" aria-label="Mark ' + stEsc(L.t) + ' as read"><span class="st-box">✓</span></button>' +
-      '<button class="st-jt" data-sm="open:' + L.id + '"><b>' + stEsc(L.t) + '</b><em>' + stMin(L.m) + ' min</em></button></div>';
-  }
-  return h + '</section>';
-}
 function semRender(keepScroll) {
   const L = semIndex && semIndex.byId.get(semState.id); if (!semState.open || !L) return;
   const data = semBodies[L.cid], D = data && data[L.id];
@@ -6776,7 +6741,7 @@ function semClose() {
 }
 function semToggle(id) {
   if (!semIndex || !semIndex.byId.has(id)) return;
-  if (semRead(id)) delete sem.read[id]; else sem.read[id] = Date.now();
+  if (semRead(id)) { delete sem.read[id]; (sem.un || (sem.un = {}))[id] = Date.now(); } else sem.read[id] = Date.now();
   semSaveNow();
   const day = dayKey(), rec = study.days[day];
   if (rec && (rec.m === id || rec.m2 === id)) {                    // today's lesson is part of today
@@ -6792,8 +6757,6 @@ function semGo(act) {
   else if (verb === 'done') semToggle(arg);
   else if (verb === 'mark') semToggle(semState.id);
   else if (verb === 'close') semClose();
-  else if (verb === 'course') { stState.screen = 'course'; stState.cid = arg; renderStudy(); }
-  else if (verb === 'cback') { stState.screen = 'home'; renderStudy(); }
   else if (verb === 'retry') { const L = semIndex && semIndex.byId.get(semState.id); if (L) { delete semBodies[L.cid]; semRender(true); semLoadBody(L.cid).then(() => { if (semState.open) semRender(true); }); } }
   else if (verb === 'ref') {
     const p = readerParseRef(arg); if (!p) return;
@@ -7115,7 +7078,6 @@ const LEARN_GAPS = [1, 3, 7, 16, 35];         // days to the next review after 1
    rating is put off 21 days, and a second time it is let go for good. And a feed offers at most LEARN_REVIEW_MAX recalls. */
 const LEARN_READ_GAP = 4, LEARN_SKIP_GAP = 21, LEARN_SKIP_MAX = 2, LEARN_REVIEW_MAX = 4;
 const LEARN_BATCH = 5;
-const LEARN_CONF = { solid: 'Well established', mixed: 'Evidence is mixed', contested: 'Popular but contested' };
 const LEARN_DAY = /^\d{4}-\d{2}-\d{2}$/;
 let learn = { v: 1, days: {}, cards: {}, saved: {} };
 let learnData = null;                         // null = not fetched, false = could not be, else { tracks, cards, order }
@@ -7138,6 +7100,7 @@ function learnNormalize(raw) {
     out.cards[id] = { t: n(c.t, 1e15), b: Math.max(1, Math.min(LEARN_GAPS.length, n(c.b, 9))), d: LEARN_DAY.test(c.d) ? c.d : '', k: n(c.k, 9999), w: n(c.w, 9999), ts: n(c.ts, 1e15), sk: n(c.sk, 99) };
   }
   for (const [id, ts] of Object.entries(raw.saved || {})) if (/^[a-z0-9-]{3,30}$/.test(id) && Number(ts) > 0) out.saved[id] = Number(ts);
+  const un = unticks(raw.un); if (un) out.un = un;
   return out;
 }
 function learnLoad() {
@@ -7153,6 +7116,7 @@ function learnSaveNow() {
     if (prev) { try { JSON.parse(prev); safeSetItem(LEARN_KEY + '_bak', prev); } catch (e) { /* never keep a broken copy as the backup */ } }
     safeSetItem(LEARN_KEY, JSON.stringify(learn));
   } catch (e) {}
+  try { progressChanged(); } catch (e) {}
 }
 function learnSaveSoon() { lnState.dirty = true; clearTimeout(lnState.saveTimer); lnState.saveTimer = setTimeout(learnSaveNow, 600); }
 function learnFlush() { if (lnState.dirty) learnSaveNow(); }
@@ -7240,7 +7204,9 @@ function learnImport(raw) {
     if (c.ts > m.ts) { m.b = c.b; m.d = c.d; m.ts = c.ts; }
     m.k = Math.max(m.k, c.k); m.w = Math.max(m.w, c.w); m.t = m.t && c.t ? Math.min(m.t, c.t) : (m.t || c.t); m.sk = Math.max(m.sk || 0, c.sk || 0);
   }
-  for (const [id, ts] of Object.entries(inc.saved)) if (!learn.saved[id]) { learn.saved[id] = ts; added++; }
+  unticksMerge(learn, inc.un);
+  for (const [id, ts] of Object.entries(learn.un || {})) if (learn.saved[id] && learn.saved[id] <= ts) { delete learn.saved[id]; added++; }
+  for (const [id, ts] of Object.entries(inc.saved)) if (!learn.saved[id] && !(learn.un && learn.un[id] >= ts)) { learn.saved[id] = ts; added++; }
   if (added) learnSaveNow();
   return added;
 }
@@ -7356,7 +7322,7 @@ function learnShuffle(id) {                      // the same order every time fo
 }
 function learnCardHtml(c, kind) {
   const tr = learnTrack(c.t), isRev = kind === 'review', saved = !!learn.saved[c.id];
-  const top = '<div class="ln-top"><span class="ln-chip">' + lnE(tr.n) + (isRev ? ' · Review' : '') + '</span><span class="ln-conf ' + c.c + '">' + LEARN_CONF[c.c] + '</span></div>';
+  const top = '<div class="ln-top"><span class="ln-chip">' + lnE(tr.n) + (isRev ? ' · Review' : '') + '</span></div>';
   const foot = '<div class="ln-foot"><span class="ln-src">' + lnE(c.src) + '</span><button class="ln-save" data-ln="save" data-id="' + c.id + '" aria-pressed="' + saved + '">' + LN_MARK +
     '<span>' + (saved ? 'Saved' : 'Save') + '</span></button></div>';
   const open = '<section class="ln-card' + (isRev ? ' review' : '') + '" data-id="' + c.id + '" data-kind="' + kind + '" style="--c:' + tr.c + '">';
@@ -7505,7 +7471,7 @@ function learnGo(t) {
   else if (a === 'filter') { lnState.filter = t.dataset.v; renderLearn(); const sc = $('#ln-scroll'); if (sc) sc.scrollTop = 0; }
   else if (a === 'retry') { learnData = null; renderLearn(); learnFetchData().then(() => { if (state.mode === 'learn') renderLearn(); }); }
   else if (a === 'save') {
-    if (learn.saved[id]) delete learn.saved[id]; else learn.saved[id] = Date.now();
+    if (learn.saved[id]) { delete learn.saved[id]; (learn.un || (learn.un = {}))[id] = Date.now(); } else learn.saved[id] = Date.now();
     learnSaveNow(); t.setAttribute('aria-pressed', String(!!learn.saved[id])); t.querySelector('span').textContent = learn.saved[id] ? 'Saved' : 'Save';
   }
   else if (a === 'reveal') { card.classList.add('revealed'); t.hidden = true; }
@@ -11646,6 +11612,7 @@ function e2eeRemember() {
 function e2eeForget() {
   e2ee.key = null; e2ee.keyBytes = null; e2ee.uid = null; e2ee.salt = null; e2ee.iterUsed = 0;
   e2ee.seenRev = 0; e2ee.seenStray = false; e2ee.conflict = false; e2ee.prompted = false;
+  e2ee.progSig = ''; clearTimeout(progressTimer); progressTimer = null;
   sessionPin = null;
   try { localStorage.removeItem(E2EE_KEY_STORE); } catch (e) {}
 }
@@ -11737,6 +11704,64 @@ function currentPayload() {
     daily: state.daily, checkins: state.checkins, mind: state.mind, letters: state.letters, deleted: state.deleted });
 }
 
+/* ---- Study, Seminary and Learn progress travel inside the same encrypted copy. Merged on arrival, never replaced. ---- */
+const PROGRESS_WAIT = 20000;             // a change is sent within this long (at once when the app is put away)
+let progressTimer = null;
+const progressPayload = () => ({ study: studyForExport(), seminary: semForExport(), learn: learnForExport() });
+/** The same text for the same progress, whatever order it was written in. */
+function progressSig(p) {
+  const canon = (v) => Array.isArray(v) ? v.map(canon) : v && typeof v === 'object' ? Object.keys(v).sort().reduce((o, k) => { o[k] = canon(v[k]); return o; }, {}) : v;
+  const q = p || {};
+  return JSON.stringify(canon({ study: studyNormalize(q.study), seminary: semNormalize(q.seminary), learn: learnNormalize(q.learn) }));
+}
+/** Take in what another device did, and remember what the cloud holds. */
+function progressMerge(p) {
+  const q = p && typeof p === 'object' ? p : {};
+  const before = progressSig(progressPayload());
+  try { semImport(q.seminary); } catch (e) {}
+  try { studyImport(q.study); } catch (e) {}
+  try { learnImport(q.learn); } catch (e) {}
+  if (progressSig(progressPayload()) !== before) { semSaveNow(); studySaveNow(); learnSaveNow(); }
+  e2ee.progSig = progressSig(q);
+}
+const progressUnsent = () => progressSig(progressPayload()) !== (e2ee.progSig || progressSig(null));
+function progressChanged() {
+  if (!currentUser || !hasLoadedFromCloud || progressTimer) return;
+  progressTimer = setTimeout(progressSend, PROGRESS_WAIT);
+}
+function progressSend() {
+  clearTimeout(progressTimer); progressTimer = null;
+  if (currentUser && hasLoadedFromCloud && progressUnsent()) cloudSaveNow();
+}
+
+/* ---- another device may have written while this one was away ---- */
+let syncPulling = null;
+const typingNow = () => { const a = document.activeElement; return !!a && (a.isContentEditable || a.tagName === 'TEXTAREA' || (a.tagName === 'INPUT' && !/^(button|checkbox|radio|range|submit)$/.test(a.type))); };
+/** Bring in the cloud copy if it has changed since this session last saw it. Never while he is typing. */
+function syncPull() {
+  if (syncPulling) return syncPulling;
+  if (!currentUser || !hasLoadedFromCloud || document.hidden || typingNow()) return Promise.resolve(false);
+  const uid = currentUser.uid;
+  syncPulling = (async () => {
+    try {
+      if (cloudSaveTimer) { clearTimeout(cloudSaveTimer); cloudSaveTimer = null; await cloudSaveNow(); }
+      await e2ee.chain;
+      const snap = await fbDb.collection('users').doc(uid).get({ source: 'server' });
+      const env = readCloudEnvelope(snap.exists ? snap.data() : null);
+      if (!env.enc || env.rev === e2ee.seenRev || !currentUser || currentUser.uid !== uid || typingNow()) return false;
+      flushPending();
+      applySyncResult(await cloudLoadOrMigrate(uid));
+      return true;
+    } catch (e) { return false; }           // offline: try again next time
+    finally { syncPulling = null; }
+  })();
+  return syncPulling;
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden) syncPull(); });
+window.addEventListener('focus', () => syncPull());
+window.addEventListener('online', () => syncPull());
+setInterval(() => syncPull(), 90000);
+
 /** Open an encrypted copy with whatever key this device can produce, in order:
     the key in memory, the key cached on this device, the PIN just typed. */
 async function e2eeOpen(uid, envl) {
@@ -11808,8 +11833,13 @@ async function e2eeSyncUpNow(uid, opts) {
     }
     if (env.plain && !e2ee.seenStray && !opts.migrate) throw e2eeConflict('readable data appeared that this session has not merged');
 
-    const sealed = await e2eeEncrypt(currentPayload(), key, e2ee.salt, e2ee.iterUsed);
-    const doc = { enc: sealed.env, rev: env.rev + 1, updatedAt: Date.now() };
+    const progress = progressPayload();
+    let sealed = await e2eeEncrypt(Object.assign(currentPayload(), { progress }), key, e2ee.salt, e2ee.iterUsed), sentProgress = true;
+    let doc = { enc: sealed.env, rev: env.rev + 1, updatedAt: Date.now() };
+    if (firestoreProblem(doc)) {          // the journal comes first: progress never stops it syncing
+      sealed = await e2eeEncrypt(currentPayload(), key, e2ee.salt, e2ee.iterUsed); sentProgress = false;
+      doc = { enc: sealed.env, rev: env.rev + 1, updatedAt: Date.now() };
+    }
     const problem = firestoreProblem(doc);
     if (problem) throw new Error('The cloud would reject this copy: ' + problem);
 
@@ -11836,6 +11866,7 @@ async function e2eeSyncUpNow(uid, opts) {
       e2ee.seenRev = doc.rev;
     }
     e2ee.seenStray = false;
+    if (sentProgress) e2ee.progSig = progressSig(progress);
     e2eeRemember();
     setSyncState('synced');
     try {
@@ -11848,6 +11879,7 @@ async function e2eeSyncUpNow(uid, opts) {
       e2ee.conflict = true;
       setSyncState('error');
       toast('Your cloud copy changed elsewhere — reopen Stillwater to merge it');
+      setTimeout(() => syncPull(), 1500);      // and try to merge it now
       try { localStorage.setItem('sw_last_sync_error', JSON.stringify({ at: new Date().toISOString(), code: 'conflict', name: '', message: String(e.message).slice(0, 200) })); } catch (_) {}
       return 'conflict';
     }
@@ -11998,6 +12030,8 @@ async function cloudLoadOrMigrate(uid) {
   } else if (env.plain) {
     cloudData = env.plain;          // the readable copy, from before encryption
   }
+  e2ee.progSig = '';
+  if (cloudData && cloudData.progress) progressMerge(cloudData.progress);
   e2ee.seenRev = env.rev;
   e2ee.seenStray = !!(env.enc && env.plain);
 
@@ -12078,7 +12112,7 @@ async function cloudLoadOrMigrate(uid) {
 
     // Move the cloud over to the encrypted copy. The readable copy from before, or leftovers an
     // older build wrote beside it, are reason enough to write even if this device has nothing new.
-    if (localOnly || !env.enc || env.plain) {
+    if (localOnly || !env.enc || env.plain || progressUnsent()) {
       hasLoadedFromCloud = true;
       syncStatus = await e2eeSyncUp(uid, { migrate: !env.enc });
     }
@@ -12088,10 +12122,10 @@ async function cloudLoadOrMigrate(uid) {
     const localTotal = state.thoughts.length + state.grievances.length
       + state.journals.length + Object.keys(state.daily || {}).length
       + (state.checkins || []).length + (state.mind || []).length + (state.letters || []).length;
-    if (localTotal > 0) {
+    if (localTotal > 0 || progressUnsent()) {
       hasLoadedFromCloud = true; // allow the save below
       syncStatus = await e2eeSyncUp(uid, { migrate: false });
-      if (syncStatus === 'synced') toast(`Migrated ${localTotal} item${localTotal===1?'':'s'} to your cloud account.`);
+      if (syncStatus === 'synced' && localTotal > 0) toast(`Migrated ${localTotal} item${localTotal===1?'':'s'} to your cloud account.`);
     }
   }
   hasLoadedFromCloud = true;
@@ -12142,6 +12176,8 @@ async function cloudLoadOrMigrate(uid) {
     if (state.mode === 'daily') renderDaily(); else renderStreakUI(state.daily[dayKey()]);
     if (state.mode === 'checkin') renderCheckinList();
     if (state.mode === 'mind') renderMind(true);
+    if (state.mode === 'study' && stState.screen === 'home') renderStudy(true);
+    if (state.mode === 'learn' && lnState.screen !== 'feed') renderLearn();
     lettersChanged();
     lastStreakSeen = computeStreaks().current;
     updateShredButton();
@@ -12577,7 +12613,7 @@ function flushPending() {
   try { learnFlush(); } catch (e) {}
   try { ltCommit(); } catch (e) {}
 }
-document.addEventListener('visibilitychange', () => { if (document.hidden) flushPending(); });
+document.addEventListener('visibilitychange', () => { if (document.hidden) { flushPending(); try { progressSend(); } catch (e) {} } });
 window.addEventListener('pagehide', flushPending);
 window.addEventListener('beforeunload', flushPending);
 

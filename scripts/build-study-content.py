@@ -6,7 +6,6 @@
 Sources, all on this Mac and all Jacob's own or public domain:
   Matthew Henry's Commentary on the Whole Bible (CCEL, public domain)   Walk the Stories/Data/_raw/ccel/henry-mhc1..6.xml
   The Bible stories written for Walk the Stories                        Walk the Stories/Content/worlds/bible/src/pieces/*.json
-  Walk the Stories' journeys (Abraham, David, Paul ...)                 .../src/trails/*.json
 
 Per chapter it keeps, in this order of use:
   o  Henry's overview of the chapter        u  Henry's outline of it ("We have three things in this chapter")
@@ -22,7 +21,6 @@ ROOT = os.path.dirname(HERE)
 WTS = os.path.join(os.path.dirname(ROOT), 'Walk the Stories')
 HENRY = os.path.join(WTS, 'Data', '_raw', 'ccel')
 PIECES = os.path.join(WTS, 'Content', 'worlds', 'bible', 'src', 'pieces')
-TRAILS = os.path.join(WTS, 'Content', 'worlds', 'bible', 'src', 'trails')
 OUT = os.path.join(ROOT, 'study')
 
 # code (as the stories write it), name, chapters, volume, title in Henry's text
@@ -172,40 +170,11 @@ def main():
         total_bytes += len(data.encode())
         index.append({'c': code, 'n': name, 'k': count, 'v': vol})
 
-    # journeys: Walk the Stories' trails that follow a person or a period, as reading paths
-    story_refs = {}
-    for f in sorted(glob.glob(os.path.join(PIECES, '*.json'))):
-        d = json.load(open(f))
-        parts = d.get('parts', [])
-        if parts and parts[0].get('refs'):
-            story_refs[d['story']] = (parts[0]['refs'][0], parts[0].get('title', ''))
-    journeys = []
-    for f in sorted(glob.glob(os.path.join(TRAILS, '*.json'))):
-        if os.path.basename(f).startswith('book-'):
-            continue
-        t = json.load(open(f))
-        items, seen = [], set()
-        for stop in t.get('stops', []):
-            ids = []
-            for key in ('stories', 'story', 'storyIds', 'items'):
-                v = stop.get(key)
-                if isinstance(v, list): ids += [x if isinstance(x, str) else (x.get('story') or x.get('id')) for x in v]
-                elif isinstance(v, str): ids.append(v)
-            for sid in ids:
-                if sid in story_refs and sid not in seen:
-                    seen.add(sid)
-                    ref, title = story_refs[sid]
-                    m = re.match(r'^(\w{3}) (\d+):?(\d+)?', ref)
-                    items.append({'r': ref, 't': title})
-        if items:
-            journeys.append({'id': t['id'], 'n': t['name'], 'b': t.get('blurb', ''), 'i': items})
     json.dump({'books': index}, open(os.path.join(OUT, 'index.json'), 'w'), separators=(',', ':'))
-    json.dump(journeys, open(os.path.join(OUT, 'journeys.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 
     print(f'books written: {len(index)}   chapters: 1189   with Henry overview: {with_henry}   with a story: {with_story}')
     print(f'content: {total_bytes:,} bytes across 66 files; largest: ' +
           ', '.join(f'{os.path.basename(p)[:-5]} {os.path.getsize(p):,}' for p in sorted(glob.glob(os.path.join(OUT, '*.json')), key=os.path.getsize, reverse=True)[:3]))
-    print(f'journeys: {len(journeys)} ({sum(len(j["i"]) for j in journeys)} passages)')
     for p in problems:
         print('PROBLEM', p)
 

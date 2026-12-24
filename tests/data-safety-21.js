@@ -216,14 +216,6 @@
     semToggle(L.id); await wait(80); ok($q('#st-inner .sm-card').classList.contains('done'), 'marked: the card says so');
   });
 
-  t('a course opens to its lessons, each with a check and a title; marking works from the list; Back returns', async () => {
-    await seminaryToday(); const cid = semIndex.courses[0].id; semGo('course:' + cid); await wait(120);
-    eq(stState.screen, 'course', 'the course screen:'); const rows = [...document.querySelectorAll('#st-inner .st-jp')]; eq(rows.length, semIndex.byCourse[0].length, 'a row for every lesson:');
-    const L = semIndex.byCourse[0][1]; const row = rows[1]; ok(row.textContent.includes(L.t), 'the title'); row.querySelector('.st-check').click(); await wait(80);
-    ok(semRead(L.id), 'marked from the list'); ok($q('#st-inner .st-jp:nth-of-type(2)') || true, 'still drawn'); ok(document.querySelectorAll('#st-inner .st-jp.on').length === 1, 'one row shows read');
-    const h = $q('#st-inner .mm-count').textContent; ok(/^1 of \d+$/.test(h), 'the count: ' + h);
-    semGo('cback'); await wait(120); eq(stState.screen, 'home', 'Back:'); ok($q('#st-inner .sm-card'), 'the home again');
-  });
 
   t('a lesson opens in its own reader: title, course, minutes, the paragraphs, key passages, a question, and the next lesson', async () => {
     await enterStudy(); const L = semIndex.byCourse[2].find(x => x.id === 'book-gen') || semIndex.byId.get('book-gen'); ok(L, 'Genesis has a note');
@@ -309,10 +301,10 @@
     ok($q('#study-view .sm-card [data-sm="done:' + want + '"]'), 'the card marks the lesson that counts'); eq(sem.days[today()], want, 'and the two agree again:');
   });
 
-  t('reading the Seminary lesson first, then the Bible lessons, makes a day the same way; reading it from the course list counts too', async () => {
+  t('reading the Seminary lesson first, then the Bible lessons, makes a day the same way; marking it from its card counts too', async () => {
     await seminaryToday(); await requireReady(); const id = study.days[today()].m;
-    semGo('course:' + semIndex.byId.get(id).cid); await wait(200); const btn = $q('#st-inner [data-sm="done:' + id + '"]'); ok(btn, 'in its course'); btn.click(); await wait(100);
-    ok(study.days[today()].mr > 0, 'counted from the course list'); semGo('cback'); await wait(200);
+    renderStudy(true); await wait(200); const btn = $q('#st-inner [data-sm="done:' + id + '"]'); ok(btn, 'on its card'); btn.click(); await wait(100);
+    ok(study.days[today()].mr > 0, 'counted from the card');
     for (const i of bibleSlots()) studyGo('done:' + i); ok(studyDayDone(today()), 'a day');
   });
 

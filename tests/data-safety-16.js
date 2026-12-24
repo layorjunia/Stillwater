@@ -592,6 +592,7 @@
   scenario('a new phone gets the Mind Map back with only the PIN, and writes nothing', async () => {
     const sealed = await TestCloud.sealedDoc({ thoughts: [], grievances: [], journals: [], daily: {}, checkins: [], mind: mindDocs(), deleted: {} }, PIN, 3);
     const { cloud, un } = await rig({ 'users/u': sealed.doc });
+    study = studyNormalize(null); sem = semNormalize(null); learn = learnNormalize(null);   // a new phone has no progress either
     try {
       eq(await cloudLoadOrMigrate('u'), 'synced', 'result:');
       eq(canonMind(state.mind), canonMind(mindDocs()), 'the records:');

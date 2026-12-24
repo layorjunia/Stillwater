@@ -480,12 +480,6 @@
     ok(!/[<>]|&[a-z]+;|\[\[|scripRef/.test(d.o + d.i), 'no markup left in the text');
   });
 
-  t('the journeys are Walk the Stories’ own: thirteen of them, each a list of passages with a title', async () => {
-    const j = await (await fetch('/study/journeys.json')).json();
-    eq(j.length, 13, 'journeys:');
-    ok(j.every(x => x.id && x.n && x.i.length >= 3 && x.i.every(p => /^\w{3} \d+/.test(p.r) && p.t)), 'every one has passages with a reference and a title');
-    ok(j.some(x => x.id === 'abraham'), 'Abraham’s road is there');
-  });
 
   t('with the content unreachable the day’s lessons still show from the plan, the lesson says it needs a connection, and everything is tried again on the next visit', async () => {
     reset(); leadToThree();
@@ -575,18 +569,6 @@
     setMode('daily');
   });
 
-  t('the journeys list shows, a journey opens to its passages, and passages can be ticked off and opened', async () => {
-    reset(); setMode('study'); await wait(900);
-    ok(!document.querySelector('.st-jrow') && !document.querySelector('.sm-rows'), 'the home no longer lists the journeys or the Seminary courses');
-    studyGo('jopen:abraham');
-    const passages = document.querySelectorAll('.st-jp'); ok(passages.length >= 10, 'passages: ' + passages.length);
-    tap('.st-jp .st-check');
-    ok(Object.keys(study.topics.abraham).length === 1 && stored().topics.abraham, 'ticked and saved');
-    eq(document.querySelector('.mm-count').textContent, '1 of ' + passages.length, 'progress:');
-    captureOpen(); try { tap('.st-jp .st-jt'); eq(rdState.open && rdState.code + ' ' + rdState.ch + ':' + rdState.v1 + '-' + rdState.v2, 'GEN 11:27-32', 'opens the passage in the reader:'); eq(openedUrls.length, 0, 'and nothing outside the app:'); } finally { releaseOpen(); readerClose(); }
-    tap('[data-st="jback"]'); eq(stState.screen, 'home', 'back on the home:'); ok(!document.querySelector('.st-jrow'), 'with no journeys list');
-    setMode('daily');
-  });
 
   t('every tab has a name for when its label is hidden, and on a mid-sized desktop window the labels give way to icons so nothing is crowded', () => {
     const word = b => (b.querySelector('.l-full') || b.querySelector('.label')).textContent;
@@ -697,13 +679,13 @@
     return { bad, checked };
   }
   const BASE = { r: 11, g: 20, b: 31, a: 1 };            // the lightest point of the backdrop
-  t('every piece of text on the Study screens, home and a journey, passes the 4.5:1 bar', async () => {
+  t('every piece of text on the Study screens, the home, passes the 4.5:1 bar', async () => {
     reset(); setMode('study'); await wait(900);
     await planned(); tap('[data-st="done:0"]'); document.querySelector('#st-note').value = 'a note'; await wait(100);
     const fails = []; let total = 0;
     const run = (label) => { const r = audit(document.querySelector('#study-view'), BASE); total += r.checked; r.bad.forEach(b => fails.push(label + ': ' + b)); };
-    run('home'); studyGo('jopen:abraham'); run('journey');
-    ok(total > 60, 'enough text checked: ' + total);
+    run('home');
+    ok(total > 30, 'enough text checked: ' + total);
     eq(fails.join(' | '), '', `text under 4.5:1 (${total} checked):`);
     setMode('daily');
   });

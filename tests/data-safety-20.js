@@ -255,10 +255,10 @@
     const cards = [...document.querySelectorAll('#ln-inner .ln-card')]; eq(cards.length, 5, 'the first batch:');
     ok(cards.some(x => x.querySelector('.ln-hook')), 'at least one of the first five is a full idea');
     const c = cards.find(x => x.querySelector('.ln-hook')) || cards[0];
-    for (const sel of ['.ln-chip', '.ln-conf', '.ln-h', '.ln-hook', '.ln-viz', '.ln-p', '.ln-ex', '.ln-q', '.ln-opt', '.ln-src', '.ln-save']) ok(c.querySelector(sel), 'a card has ' + sel);
+    for (const sel of ['.ln-chip', '.ln-h', '.ln-hook', '.ln-viz', '.ln-p', '.ln-ex', '.ln-q', '.ln-opt', '.ln-src', '.ln-save']) ok(c.querySelector(sel), 'a card has ' + sel);
     eq(c.querySelectorAll('.ln-opt').length, 3, 'three options:');
     const idea = learnById.get(c.dataset.id); eq(c.querySelector('.ln-h').textContent, idea.h, 'the headline:'); eq(c.querySelector('.ln-src').textContent, idea.src, 'the source:');
-    eq(c.querySelector('.ln-conf').textContent, LEARN_CONF[idea.c], 'how settled it is:');
+    ok(!c.querySelector('.ln-conf'), 'and no confidence label');
     const shownSeries = [...document.querySelectorAll('#ln-inner .ln-card')].map(x => learnById.get(x.dataset.id).t);
     eq(shownSeries.join(), learnData.order.slice(0, 5).map(id => learnById.get(id).t).join(), 'the feed follows the library order:');
     ok(new Set(shownSeries).size === 5, 'five different series in the first five:');
@@ -594,7 +594,7 @@
     const ps = [...a.querySelectorAll('.ln-p')].map(x => x.textContent); eq(ps.join('|'), c.p.join('|'), 'the paragraphs, in order:');
     eq(a.querySelector('.ln-src').textContent, c.src, 'the source:');
     ok(a.querySelector('.ln-save') && !a.querySelector('.ln-opt') && !a.querySelector('.ln-q') && !a.querySelector('.ln-big') && !a.querySelector('.ln-hook'), 'Save, and nothing to answer, no number, no summary line');
-    ok(a.querySelector('.ln-conf').textContent === LEARN_CONF[c.c], 'it says how settled it is');
+    ok(!a.querySelector('.ln-conf'), 'no confidence label');
   });
 
   t('markup in a lesson cannot run: the text is escaped', async () => {
